@@ -1,0 +1,566 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2818",
+    "nut": "bieu:2818",
+    "chuong": "28",
+    "ten": "Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học; oxit nhôm; hydroxit nhôm",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "bfabc7b4be70d9dfdfbb6560f096fd304fb348c9c866fb047a87bee44d0515db",
+    "canCu": [
+      {
+        "idCau": "bieu:2818#1",
+        "trich": "Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học; oxit nhôm; hydroxit nhôm",
+        "vanTay": "6d19cdf9ac30846ef32bbcb621135e8090f121a7d3907b923db5a16307351982"
+      },
+      {
+        "idCau": "nhom:2818:ct:2#1",
+        "trich": "Corundum nhân tạo được tạo khi nung chảy oxit nhôm ở lò nung điện. ",
+        "vanTay": "b5d0ddc42decb4a068d3eb82193266b793f8a3413f99fb5e51c4e8f6b8757e01"
+      },
+      {
+        "idCau": "nhom:2818:ct:5#1",
+        "trich": "Nhôm oxit (nhôm khan hoặc nhôm nung) (Al2O3) được điều chế bằng cách nung hydroxit nhôm được miêu tả ở phần dưới, hoặc từ amoni nhôm. ",
+        "vanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05"
+      },
+      {
+        "idCau": "nhom:2818:ct:8#1",
+        "trich": "Nhôm hydroxit (oxit nhôm ngậm nước) (Al2O3. ",
+        "vanTay": "db84f1e0ccb5e2af605bdf24be89416e8cef2868378c0ec22c7d320b9244a802"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là corundum nhân tạo (đã hoặc chưa xác định về mặt hóa học), oxit nhôm (kể cả alumin hoạt hóa) hoặc hydroxit nhôm.",
+        "canCu": [
+          {
+            "idCau": "bieu:2818#1",
+            "trich": "Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học; oxit nhôm; hydroxit nhôm",
+            "vanTay": "6d19cdf9ac30846ef32bbcb621135e8090f121a7d3907b923db5a16307351982"
+          },
+          {
+            "idCau": "nhom:2818:ct:2#1",
+            "trich": "Corundum nhân tạo được tạo khi nung chảy oxit nhôm ở lò nung điện. ",
+            "vanTay": "b5d0ddc42decb4a068d3eb82193266b793f8a3413f99fb5e51c4e8f6b8757e01"
+          },
+          {
+            "idCau": "nhom:2818:ct:5#1",
+            "trich": "Nhôm oxit (nhôm khan hoặc nhôm nung) (Al2O3) được điều chế bằng cách nung hydroxit nhôm được miêu tả ở phần dưới, hoặc từ amoni nhôm. ",
+            "vanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05"
+          },
+          {
+            "idCau": "nhom:2818:ct:8#1",
+            "trich": "Nhôm hydroxit (oxit nhôm ngậm nước) (Al2O3. ",
+            "vanTay": "db84f1e0ccb5e2af605bdf24be89416e8cef2868378c0ec22c7d320b9244a802"
+          },
+          {
+            "idCau": "nhom:2818:ct:12#1",
+            "trich": "Nhóm này cũng bao gồm alumin hoạt hóa, được điều chế bằng cách xử lý nhiệt có kiểm soát alumin ngậm nước, trong quá trình này hầu hết nước có trong thành phần bị mất dần; ",
+            "vanTay": "908ef04ff0712f210bcb3ee55e930f4f4a45d4090e358ffd8540b51d2225d0a7"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Hỗn hợp trộn cơ học của corundum nhân tạo và các chất khác như zircon dioxit thuộc nhóm 38.24.",
+        "dich": "bieu:3824",
+        "canCu": [
+          {
+            "idCau": "nhom:2818:ct:2#3",
+            "trich": "Tuy nhiên, sự trộn cơ học của corundum nhân tạo và các chất khác, như là zircon dioxit, được loại trừ khỏi đây (nhóm 38.24).",
+            "vanTay": "4b532163d2f3c946a8a1cda6735feeb5fb10b62c9d6b8d7aa4e097e243e26289"
+          }
+        ]
+      },
+      {
+        "moTa": "Corundum tự nhiên (oxit nhôm tự nhiên) và bột mài (oxit nhôm có chứa oxit sắt) thuộc nhóm 25.13.",
+        "dich": "bieu:2513",
+        "canCu": [
+          {
+            "idCau": "nhom:2818:ct:14#1",
+            "trich": "(a) Corundum tự nhiên (oxit nhôm tự nhiên) và bột mài (oxit nhôm có chứa oxit sắt) (nhóm 25.13).",
+            "vanTay": "44c196899b2079287b86dfbb2acfb7eab0928f96132e955d3bdb6549e30743b6"
+          }
+        ]
+      },
+      {
+        "moTa": "Bôxit đã hoặc chưa được rửa và nung nhưng chưa được tinh chế hóa học thuộc nhóm 26.06.",
+        "dich": "bieu:2606",
+        "canCu": [
+          {
+            "idCau": "nhom:2818:ct:15#1",
+            "trich": "(b) Bôxit, đã hoặc chưa được rửa và nung, nhưng chưa được tinh chế hóa học (ví dụ, xử lý với soda) để sử dụng như một chất điện phân (nhóm 26.06).",
+            "vanTay": "c2da7bfd023120039ed302d24eccae678937efb36193f728bf71130e7469fd19"
+          }
+        ]
+      },
+      {
+        "moTa": "Bôxit hoạt tính thuộc nhóm 38.02.",
+        "dich": "bieu:3802",
+        "canCu": [
+          {
+            "idCau": "nhom:2818:ct:16#1",
+            "trich": "(c) Bôxit hoạt tính (nhóm 38.02).",
+            "vanTay": "ab81925052b124210c7a922d17e72e47faf2daa04f208bbca298053f9d43fddd"
+          }
+        ]
+      },
+      {
+        "moTa": "Dung dịch keo hydroxit nhôm (nhôm hòa tan) thuộc nhóm 38.24.",
+        "dich": "bieu:3824",
+        "canCu": [
+          {
+            "idCau": "nhom:2818:ct:17#1",
+            "trich": "(d) Dung dịch keo hydroxit nhôm (nhôm hòa tan) (nhóm 38.24).",
+            "vanTay": "52e6e5db8e722d392760f8e0cc5a4f11635127a1a0ec3017bde7661e2a78f5ed"
+          }
+        ]
+      },
+      {
+        "moTa": "Corundum nhân tạo trên giấy, bìa cát tông hoặc nguyên liệu khác (nhóm 68.05) hoặc kết tụ làm bánh nghiền, đá mài (nhóm 68.04).",
+        "dich": "bieu:6805",
+        "canCu": [
+          {
+            "idCau": "nhom:2818:ct:18#1",
+            "trich": "(e) Corundum nhân tạo trên giấy, giấy bìa cát tông hoặc các nguyên liệu khác (nhóm 68.05) hoặc kết tụ làm bánh nghiền, đá mài, đầu mài doa hoặc các hàng hoá khác thuộc nhóm 68.04.",
+            "vanTay": "45c336f6a78ca96dfbaad1fa535c9a81698503511633f79cb8f4f661fbef3dc1"
+          }
+        ]
+      },
+      {
+        "moTa": "Đá quý hoặc bán quý tự nhiên hoặc tổng hợp với thành phần cơ bản là oxit nhôm thuộc nhóm 71.03, 71.04 hoặc 71.05.",
+        "dich": "bieu:7104",
+        "canCu": [
+          {
+            "idCau": "nhom:2818:ct:19#1",
+            "trich": "(f) Đá quý hoặc bán quý tự nhiên với thành phần cơ bản là oxit nhôm (nhóm 71.03 hoặc 71.05).",
+            "vanTay": "621990203afaf61679699a111e1f271d47f74be2485466e20567cbccda80ee39"
+          },
+          {
+            "idCau": "nhom:2818:ct:20#1",
+            "trich": "(g) Đá quý hoặc bán quý tổng hợp với thành phần cơ bản là oxit nhôm (ví dụ, rubi nhân tạo) (nhóm 71.04 hoặc 71.05).",
+            "vanTay": "9352466fb250c956d9e20aa715f54d126a06d8652134342d94bf5d88d1ffc82c"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2827",
+        "phepThu": "Phân biệt nguyên liệu muối clorua với oxit: nhôm clorua thuộc nhóm 28.27; oxit nhôm (Al2O3) thu được từ việc nung hydroxit nhôm hoặc từ nhôm clorua thuộc nhóm 28.18.",
+        "canCu": [
+          {
+            "idCau": "nhom:2818:ct:5#1",
+            "trich": "Nhôm oxit (nhôm khan hoặc nhôm nung) (Al2O3) được điều chế bằng cách nung hydroxit nhôm được miêu tả ở phần dưới, hoặc từ amoni nhôm. ",
+            "vanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2841",
+        "phepThu": "Phân biệt hydroxit nhôm lưỡng tính với muối aluminat: nhôm hydroxit thuộc nhóm 28.18; các muối aluminat tương ứng thuộc nhóm 28.41.",
+        "canCu": [
+          {
+            "idCau": "nhom:2818:ct:11#1",
+            "trich": "Aluminat của nhóm 28.41 tương ứng với hydroxit lưỡng tính này.",
+            "vanTay": "b4942178860c77e6133d3a8b028ace96f5b823d8c921e07edd9cc5441955f4a1"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa corundum nhân tạo (2818.10), oxit nhôm trừ corundum nhân tạo (2818.20) và nhôm hydroxit (2818.30)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2818:8201",
+      "nut": "bieu:2818",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học",
+        "oxit nhôm",
+        "hydroxit nhôm"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2818#1",
+      "trich": "Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học; oxit nhôm; hydroxit nhôm",
+      "vanTay": "6d19cdf9ac30846ef32bbcb621135e8090f121a7d3907b923db5a16307351982",
+      "cauHoi": "Hàng hóa có phải là corundum nhân tạo (đã hoặc chưa xác định về mặt hóa học), oxit nhôm hoặc hydroxit nhôm không?",
+      "moNguon": "nhom:2818:ct:2#1",
+      "moNguonVanTay": "b5d0ddc42decb4a068d3eb82193266b793f8a3413f99fb5e51c4e8f6b8757e01"
+    },
+    {
+      "id": "hs:bieu:2818:8202",
+      "nut": "bieu:2818",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2818",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "corundum tự nhiên và bột mài (25.13)",
+        "bôxit chưa tinh chế hóa học (26.06)",
+        "bôxit hoạt tính (38.02)",
+        "dung dịch keo hydroxit nhôm và hỗn hợp cơ học của corundum nhân tạo (38.24)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2818:ct:14#1",
+      "trich": "(a) Corundum tự nhiên (oxit nhôm tự nhiên) và bột mài (oxit nhôm có chứa oxit sắt) (nhóm 25.13).",
+      "vanTay": "44c196899b2079287b86dfbb2acfb7eab0928f96132e955d3bdb6549e30743b6",
+      "cauHoi": "Hàng hóa có thuộc các trường hợp loại trừ khỏi nhóm 28.18 không?",
+      "moNguon": "nhom:2818:ct:14#1",
+      "moNguonVanTay": "44c196899b2079287b86dfbb2acfb7eab0928f96132e955d3bdb6549e30743b6"
+    },
+    {
+      "id": "hs:bieu:2818:8203",
+      "nut": "bieu:2818",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2827",
+        "bieu:2841"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2818:ct:5#1",
+          "trich": "Nhôm oxit (nhôm khan hoặc nhôm nung) (Al2O3) được điều chế bằng cách nung hydroxit nhôm được miêu tả ở phần dưới, hoặc từ amoni nhôm. ",
+          "vanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05",
+          "nhom": "bieu:2827"
+        },
+        {
+          "nguon": "nhom:2818:ct:11#1",
+          "trich": "Aluminat của nhóm 28.41 tương ứng với hydroxit lưỡng tính này.",
+          "vanTay": "b4942178860c77e6133d3a8b028ace96f5b823d8c921e07edd9cc5441955f4a1",
+          "nhom": "bieu:2841"
+        }
+      ],
+      "khongCanhTranh": [],
+      "trich": "Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học; oxit nhôm; hydroxit nhôm",
+      "nguon": "bieu:2818#1",
+      "vanTay": "6d19cdf9ac30846ef32bbcb621135e8090f121a7d3907b923db5a16307351982"
+    },
+    {
+      "id": "hs:bieu:281810:8201",
+      "nut": "bieu:281810",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:281810#1",
+      "trich": "- Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học",
+      "vanTay": "29700877fe60fe4c9b696246bc7fb360c6f30a0e1cbf478b9c9f5994bde2b949",
+      "cauHoi": "Hàng hóa có phải là corundum nhân tạo (đã hoặc chưa xác định về mặt hóa học) không?",
+      "moNguon": "nhom:2818:ct:2#1",
+      "moNguonVanTay": "b5d0ddc42decb4a068d3eb82193266b793f8a3413f99fb5e51c4e8f6b8757e01"
+    },
+    {
+      "id": "hs:bieu:28181000:8201",
+      "nut": "bieu:28181000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28181000#1",
+      "trich": "- Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học",
+      "vanTay": "29700877fe60fe4c9b696246bc7fb360c6f30a0e1cbf478b9c9f5994bde2b949",
+      "cauHoi": "Hàng hóa có phải là corundum nhân tạo (đã hoặc chưa xác định về mặt hóa học) thuộc mã 2818.10.00 không?",
+      "moNguon": "nhom:2818:ct:2#1",
+      "moNguonVanTay": "b5d0ddc42decb4a068d3eb82193266b793f8a3413f99fb5e51c4e8f6b8757e01"
+    },
+    {
+      "id": "hs:bieu:281820:8201",
+      "nut": "bieu:281820",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "oxit nhôm, trừ corundum nhân tạo",
+        "nhôm khan",
+        "nhôm nung",
+        "alumin hoạt hóa"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:281820#1",
+      "trich": "- Oxit nhôm, trừ corundum nhân tạo",
+      "vanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe",
+      "cauHoi": "Hàng hóa có phải là oxit nhôm (kể cả alumin hoạt hóa), trừ corundum nhân tạo không?",
+      "moNguon": "nhom:2818:ct:5#1",
+      "moNguonVanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05"
+    },
+    {
+      "id": "hs:bieu:28182000:8201",
+      "nut": "bieu:28182000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "oxit nhôm, trừ corundum nhân tạo",
+        "nhôm khan",
+        "nhôm nung",
+        "alumin hoạt hóa"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28182000#1",
+      "trich": "- Oxit nhôm, trừ corundum nhân tạo",
+      "vanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe",
+      "cauHoi": "Hàng hóa có phải là oxit nhôm (trừ corundum nhân tạo) thuộc mã 2818.20.00 không?",
+      "moNguon": "nhom:2818:ct:5#1",
+      "moNguonVanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05"
+    },
+    {
+      "id": "hs:bieu:281830:8201",
+      "nut": "bieu:281830",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nhôm hydroxit",
+        "oxit nhôm ngậm nước"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:281830#1",
+      "trich": "- Nhôm hydroxit",
+      "vanTay": "0379d7f518135f110d31ac2040948f74ddca9af6017caf84e55eaafc511af4fe",
+      "cauHoi": "Hàng hóa có phải là nhôm hydroxit (oxit nhôm ngậm nước) không?",
+      "moNguon": "nhom:2818:ct:8#1",
+      "moNguonVanTay": "db84f1e0ccb5e2af605bdf24be89416e8cef2868378c0ec22c7d320b9244a802"
+    },
+    {
+      "id": "hs:bieu:28183000:8201",
+      "nut": "bieu:28183000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nhôm hydroxit",
+        "oxit nhôm ngậm nước"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28183000#1",
+      "trich": "- Nhôm hydroxit",
+      "vanTay": "0379d7f518135f110d31ac2040948f74ddca9af6017caf84e55eaafc511af4fe",
+      "cauHoi": "Hàng hóa có phải là nhôm hydroxit thuộc mã 2818.30.00 không?",
+      "moNguon": "nhom:2818:ct:8#1",
+      "moNguonVanTay": "db84f1e0ccb5e2af605bdf24be89416e8cef2868378c0ec22c7d320b9244a802"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:281810",
+      "ten": "- Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (A) nhóm 28.18 định nghĩa rõ corundum nhân tạo thu được khi nung chảy oxit nhôm ở lò nung điện.",
+      "dieuKienIds": [
+        "hs:bieu:281810:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281820",
+        "bieu:281830"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281810#1",
+          "trich": "- Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "29700877fe60fe4c9b696246bc7fb360c6f30a0e1cbf478b9c9f5994bde2b949"
+        },
+        {
+          "idCau": "nhom:2818:ct:2#1",
+          "trich": "Corundum nhân tạo được tạo khi nung chảy oxit nhôm ở lò nung điện. ",
+          "vanTay": "b5d0ddc42decb4a068d3eb82193266b793f8a3413f99fb5e51c4e8f6b8757e01"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:281820",
+      "ten": "- Oxit nhôm, trừ corundum nhân tạo",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (B) nhóm 28.18 định nghĩa rõ oxit nhôm (Al2O3, kể cả alumin hoạt hóa), trừ corundum nhân tạo.",
+      "dieuKienIds": [
+        "hs:bieu:281820:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281810",
+        "bieu:281830"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281820#1",
+          "trich": "- Oxit nhôm, trừ corundum nhân tạo",
+          "vanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe"
+        },
+        {
+          "idCau": "nhom:2818:ct:5#1",
+          "trich": "Nhôm oxit (nhôm khan hoặc nhôm nung) (Al2O3) được điều chế bằng cách nung hydroxit nhôm được miêu tả ở phần dưới, hoặc từ amoni nhôm. ",
+          "vanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05"
+        },
+        {
+          "idCau": "nhom:2818:ct:12#1",
+          "trich": "Nhóm này cũng bao gồm alumin hoạt hóa, được điều chế bằng cách xử lý nhiệt có kiểm soát alumin ngậm nước, trong quá trình này hầu hết nước có trong thành phần bị mất dần; ",
+          "vanTay": "908ef04ff0712f210bcb3ee55e930f4f4a45d4090e358ffd8540b51d2225d0a7"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:281830",
+      "ten": "- Nhôm hydroxit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (C) nhóm 28.18 định nghĩa rõ nhôm hydroxit (oxit nhôm ngậm nước).",
+      "dieuKienIds": [
+        "hs:bieu:281830:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281810",
+        "bieu:281820"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281830#1",
+          "trich": "- Nhôm hydroxit",
+          "vanTay": "0379d7f518135f110d31ac2040948f74ddca9af6017caf84e55eaafc511af4fe"
+        },
+        {
+          "idCau": "nhom:2818:ct:8#1",
+          "trich": "Nhôm hydroxit (oxit nhôm ngậm nước) (Al2O3. ",
+          "vanTay": "db84f1e0ccb5e2af605bdf24be89416e8cef2868378c0ec22c7d320b9244a802"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28181000",
+      "ten": "- Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2818.10.00 trùng hoàn toàn phạm vi phân nhóm 2818.10.",
+      "dieuKienIds": [
+        "hs:bieu:28181000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28181000#1",
+          "trich": "- Corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "29700877fe60fe4c9b696246bc7fb360c6f30a0e1cbf478b9c9f5994bde2b949"
+        },
+        {
+          "idCau": "nhom:2818:ct:2#1",
+          "trich": "Corundum nhân tạo được tạo khi nung chảy oxit nhôm ở lò nung điện. ",
+          "vanTay": "b5d0ddc42decb4a068d3eb82193266b793f8a3413f99fb5e51c4e8f6b8757e01"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28182000",
+      "ten": "- Oxit nhôm, trừ corundum nhân tạo",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2818.20.00 trùng hoàn toàn phạm vi phân nhóm 2818.20.",
+      "dieuKienIds": [
+        "hs:bieu:28182000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28182000#1",
+          "trich": "- Oxit nhôm, trừ corundum nhân tạo",
+          "vanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe"
+        },
+        {
+          "idCau": "nhom:2818:ct:5#1",
+          "trich": "Nhôm oxit (nhôm khan hoặc nhôm nung) (Al2O3) được điều chế bằng cách nung hydroxit nhôm được miêu tả ở phần dưới, hoặc từ amoni nhôm. ",
+          "vanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28183000",
+      "ten": "- Nhôm hydroxit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2818.30.00 trùng hoàn toàn phạm vi phân nhóm 2818.30.",
+      "dieuKienIds": [
+        "hs:bieu:28183000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28183000#1",
+          "trich": "- Nhôm hydroxit",
+          "vanTay": "0379d7f518135f110d31ac2040948f74ddca9af6017caf84e55eaafc511af4fe"
+        },
+        {
+          "idCau": "nhom:2818:ct:8#1",
+          "trich": "Nhôm hydroxit (oxit nhôm ngậm nước) (Al2O3. ",
+          "vanTay": "db84f1e0ccb5e2af605bdf24be89416e8cef2868378c0ec22c7d320b9244a802"
+        }
+      ]
+    }
+  ],
+  "tenKhac": [
+    {
+      "ma": "bieu:28182000",
+      "ten": "nhôm khan",
+      "canCu": "nhom:2818:ct:5#1",
+      "ghiChu": "Tên gọi khác của nhôm oxit (Al2O3) nêu trong chú giải nhóm 28.18"
+    },
+    {
+      "ma": "bieu:28182000",
+      "ten": "alumin hoạt hóa",
+      "canCu": "nhom:2818:ct:12#1",
+      "ghiChu": "Dạng alumin điều chế bằng xử lý nhiệt có kiểm soát alumin ngậm nước thuộc phân nhóm 2818.20"
+    },
+    {
+      "ma": "bieu:28183000",
+      "ten": "oxit nhôm ngậm nước",
+      "canCu": "nhom:2818:ct:8#1",
+      "ghiChu": "Tên gọi khác của nhôm hydroxit (Al2O3.3H2O) nêu trong chú giải nhóm 28.18"
+    }
+  ],
+  "diemMoHo": []
+}

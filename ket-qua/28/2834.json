@@ -1,0 +1,1227 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2834",
+    "nut": "bieu:2834",
+    "chuong": "28",
+    "ten": "Nitrit; nitrat",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "d1a824a1bda0d1d6c3d477884e09f6548b8dd195719abcd74dd0e80a212acde1",
+    "canCu": [
+      {
+        "idCau": "bieu:2834#1",
+        "trich": "Nitrit; nitrat",
+        "vanTay": "8fce02cfa3a5c8f8375527e0bd4d1d6514886c099a752d50824910ba063d7b3f"
+      },
+      {
+        "idCau": "nhom:2834:ct:2#1",
+        "trich": "Ngoài các loại trừ đã nêu trong phần giới thiệu của Phân Chương này, nhóm này bao gồm nitrit, muối kim loại của axit nitrơ (HNO2) (nhóm 28.11).",
+        "vanTay": "0b35943a2272b12da70fcec38112dfe7181969711295a044c7cbd5e6075cab25"
+      },
+      {
+        "idCau": "nhom:2834:ct:9#1",
+        "trich": "Ngoài các loại trừ đã nêu trong phần giới thiệu ở Phân Chương này, nhóm này bao gồm nitrat, các muối kim loại của axit HNO3 (nhóm 28.08), trừ amoni nitrat và natri nitrat, tinh khiết hoặc không tinh khiết (nhóm 31.02 hoặc 31.05). (Xem các loại trừ khác dưới đây).",
+        "vanTay": "983b2e2e73d4ae83e1ec1eab9da372015bf431d0dadaebbab01c3db07efc4414"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là muối nitrit (muối của axit nitrous HNO2) hoặc muối nitrat (kể cả nitrat bazơ, trừ amoni nitrat và natri nitrat thuộc Chương 31 và các trường hợp loại trừ).",
+        "canCu": [
+          {
+            "idCau": "bieu:2834#1",
+            "trich": "Nitrit; nitrat",
+            "vanTay": "8fce02cfa3a5c8f8375527e0bd4d1d6514886c099a752d50824910ba063d7b3f"
+          },
+          {
+            "idCau": "nhom:2834:ct:2#1",
+            "trich": "Ngoài các loại trừ đã nêu trong phần giới thiệu của Phân Chương này, nhóm này bao gồm nitrit, muối kim loại của axit nitrơ (HNO2) (nhóm 28.11).",
+            "vanTay": "0b35943a2272b12da70fcec38112dfe7181969711295a044c7cbd5e6075cab25"
+          },
+          {
+            "idCau": "nhom:2834:ct:9#1",
+            "trich": "Ngoài các loại trừ đã nêu trong phần giới thiệu ở Phân Chương này, nhóm này bao gồm nitrat, các muối kim loại của axit HNO3 (nhóm 28.08), trừ amoni nitrat và natri nitrat, tinh khiết hoặc không tinh khiết (nhóm 31.02 hoặc 31.05). (Xem các loại trừ khác dưới đây).",
+            "vanTay": "983b2e2e73d4ae83e1ec1eab9da372015bf431d0dadaebbab01c3db07efc4414"
+          },
+          {
+            "idCau": "nhom:2834:ct:10#1",
+            "trich": "Dạng nitrat cơ bản cũng được phân loại ở đây.",
+            "vanTay": "57e99fc8fc6ca722a4c5fc66a8c2e13ad2175b479a1d68d4d5ec160d4d07f4a9"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Cobaltinitrites thuộc nhóm 28.42.",
+        "dich": "bieu:2842",
+        "canCu": [
+          {
+            "idCau": "nhom:2834:ct:7#1",
+            "trich": "Nhóm này loại trừ cobaltinitrites (nhóm 28.42).",
+            "vanTay": "5c07f0ade6c07cab5721b134aa3a555ba4bc04f76a908884ef7cec75b4486714"
+          }
+        ]
+      },
+      {
+        "moTa": "Amoni nitrat và natri nitrat, tinh khiết hay không tinh khiết, và muối kép của (NH4)2SO4 và NH4NO3 thuộc nhóm 31.02 hoặc 31.05.",
+        "dich": "bieu:3102",
+        "canCu": [
+          {
+            "idCau": "nhom:2834:ct:9#1",
+            "trich": "Ngoài các loại trừ đã nêu trong phần giới thiệu ở Phân Chương này, nhóm này bao gồm nitrat, các muối kim loại của axit HNO3 (nhóm 28.08), trừ amoni nitrat và natri nitrat, tinh khiết hoặc không tinh khiết (nhóm 31.02 hoặc 31.05). (Xem các loại trừ khác dưới đây).",
+            "vanTay": "983b2e2e73d4ae83e1ec1eab9da372015bf431d0dadaebbab01c3db07efc4414"
+          },
+          {
+            "idCau": "nhom:2834:ct:29#1",
+            "trich": "(c) Muối kép, tinh khiết hay không tinh khiết, của (NH4)2SO4 và NH4NO3 (nhóm 31.02 hoặc 31.05)",
+            "vanTay": "7330fa5402dffc2856216e2f089694b1da781eb9141633648aa4f8f828566821"
+          }
+        ]
+      },
+      {
+        "moTa": "Thủy ngân nitrat thuộc nhóm 28.52.",
+        "dich": "bieu:2852",
+        "canCu": [
+          {
+            "idCau": "nhom:2834:ct:27#1",
+            "trich": "(a) Thủy ngân nitrat (nhóm 28.52).",
+            "vanTay": "ebabc23563eb496d284ecec8c358a39dd99bedd7a451a48bbe87a3cfd745b5c9"
+          }
+        ]
+      },
+      {
+        "moTa": "Axetonitrat (ví dụ sắt axetonitrat) thuộc Chương 29.",
+        "dich": "chuong:29",
+        "canCu": [
+          {
+            "idCau": "nhom:2834:ct:28#1",
+            "trich": "(b) Axetonitrat (Chương 29) (ví dụ, sắt axetonitrat, được sử dụng như chất cẩn màu).",
+            "vanTay": "22f7d6af70906d7c66ae8195801c002ad6c5e94275b0b5cdafd5feb82e199d83"
+          }
+        ]
+      },
+      {
+        "moTa": "Các chất nổ có chứa hỗn hợp của các nitrat kim loại thuộc nhóm 36.02.",
+        "dich": "bieu:3602",
+        "canCu": [
+          {
+            "idCau": "nhom:2834:ct:30#1",
+            "trich": "(d) Các chất nổ có chứa hỗn hợp của các nitrat kim loại (nhóm 36.02).",
+            "vanTay": "7ce5e1f93b471680d71b4f1aea5f2339d384f3a706e4b3d387714c100286cc47"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2842",
+        "phepThu": "Phân biệt nitrit và nitrat đơn với muối phức nitrit (cobaltinitrit) và muối kép: nitrit và nitrat đơn thuộc nhóm 28.34; còn cobaltinitrit và các muối kép/phức vô cơ khác (trừ muối kép amoni sulphat-nitrat thuộc Chương 31) thuộc nhóm 28.42.",
+        "canCu": [
+          {
+            "idCau": "nhom:2834:ct:7#1",
+            "trich": "Nhóm này loại trừ cobaltinitrites (nhóm 28.42).",
+            "vanTay": "5c07f0ade6c07cab5721b134aa3a555ba4bc04f76a908884ef7cec75b4486714"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2841",
+        "lyDo": "Nhóm 2841 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2841#1",
+            "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+            "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2833",
+        "lyDo": "Nhóm 2833 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2833#1",
+            "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+            "vanTay": "439c8a1937f94b918e39678eaa9498261329a256b883537028927b400e1fb184"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2835",
+        "lyDo": "Nhóm 2835 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2835#1",
+            "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "5722e99f144745d0af3a660144848dfff26192dbffdf6959fef9cdf129146e62"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3204",
+        "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3207",
+        "lyDo": "Nhóm 3207 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2814",
+        "lyDo": "Nhóm 2814 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2814#1",
+            "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+            "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2815",
+        "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2815#1",
+            "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+            "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2303",
+        "lyDo": "Nhóm 2303 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2303#1",
+            "trich": "Phế liệu từ quá trình sản xuất tinh bột và phế liệu tương tự, bã ép củ cải đường, bã mía và phế liệu khác từ quá trình sản xuất đường, bã và phế liệu từ quá trình ủ hoặc chưng cất, ở dạng viên hoặc không ở dạng viên",
+            "vanTay": "dcfc14c9145867add609919dc50be886da0aff5579d0b02aed9f3d351c2d8f71"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2511",
+        "lyDo": "Nhóm 2511 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2511#1",
+            "trich": "Bari sulphat tự nhiên (barytes); bari carbonat tự nhiên (witherite), đã hoặc chưa nung, trừ bari oxit thuộc nhóm 28.16",
+            "vanTay": "5d62934658c251fa8cab9d057b45fca5497eeadb68197c495e7537225c41af02"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3304",
+        "lyDo": "Nhóm 3304 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3304#1",
+            "trich": "Mỹ phẩm hoặc các chế phẩm để trang điểm và các chế phẩm dưỡng da (trừ dược phẩm), kể cả các chế phẩm chống nắng hoặc bắt nắng; các chế phẩm dùng cho móng tay hoặc móng chân",
+            "vanTay": "839b7b4bab566b4e9bb23dc708d39466956e155914313d45bb768cf1f5c27f95"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3506",
+        "lyDo": "Nhóm 3506 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3506#1",
+            "trich": "Keo đã điều chế và các chất kết dính đã điều chế khác, chưa được chi tiết hoặc ghi ở nơi khác; các sản phẩm phù hợp dùng như keo hoặc các chất kết dính, đã đóng gói để bán lẻ như keo hoặc như các chất kết dính, khối lượng tịnh không quá 1 kg",
+            "vanTay": "e33ad92940da7ceb48a75d0c817af98f510b0b6b2aac07062d7beb1491f2bc09"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3809",
+        "lyDo": "Nhóm 3809 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4115",
+        "lyDo": "Nhóm 4115 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:4115#1",
+            "trich": "Da thuộc tổng hợp với thành phần cơ bản là da thuộc hoặc sợi da thuộc, dạng tấm, tấm mỏng hoặc dạng dải, có hoặc không ở dạng cuộn; da vụn và phế liệu khác từ da thuộc hoặc da tổng hợp, không phù hợp dùng cho sản xuất hàng da; bụi da và các loại bột da",
+            "vanTay": "0f838de8dd335d7446068323f0c5d28a68e560d967e30fe4fb609e08504fbbf3"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:5908",
+        "lyDo": "Nhóm 5908 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:5908#1",
+            "trich": "Các loại bấc dệt thoi, kết, tết hoặc dệt kim, dùng cho đèn, bếp dầu, bật lửa, nến hoặc loại tương tự; mạng đèn măng xông và các loại vải dệt kim hình ống dùng làm mạng đèn măng xông, đã hoặc chưa ngâm tẩm",
+            "vanTay": "aa7a699855cb565f4849c3580c0a6876cc88bd751e017311ed90d213c2ff21dd"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6603",
+        "lyDo": "Nhóm 6603 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:6603#1",
+            "trich": "Các bộ phận, đồ trang trí và đồ phụ trợ cho các mặt hàng thuộc nhóm 66.01 hoặc 66.02",
+            "vanTay": "7366da23f1d1cb53e322fc8728f7100a21d39e52aa0c9becfcc49b824929af4d"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8106",
+        "lyDo": "Nhóm 8106 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:8106#1",
+            "trich": "Bismut và các sản phẩm làm từ bismut, kể cả phế liệu và mảnh vụn",
+            "vanTay": "049f79a18ad55d9c25cb39c51067729a7e7f87416035ddf8ddac0b3e9cfcfda7"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8405",
+        "lyDo": "Nhóm 8405 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:8405#1",
+            "trich": "Máy sản xuất chất khí hoặc hơi nước, có hoặc không kèm theo bộ lọc; máy sản xuất khí axetylen và các loại máy sản xuất chất khí theo quy trình xử lý bằng nước tương tự, có hoặc không kèm theo bộ lọc",
+            "vanTay": "8b97b0872899883a2b81ed82370cb530c2c227f544f85d7acbd82274d1093ea3"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3104",
+        "lyDo": "Nhóm 3104 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3104#1",
+            "trich": "Phân khoáng hoặc phân hóa học, có chứa kali",
+            "vanTay": "363d4ae8a4516448c3c6d96e210f149167cfaeaa9dbf75bf0ce04b43941243cf"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2501",
+        "lyDo": "Nhóm 2501 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2501#1",
+            "trich": "Muối (kể cả muối thực phẩm và muối đã bị làm biến tính) và natri clorua tinh khiết, có hoặc không ở trong dung dịch nước hoặc có chứa chất chống đóng bánh hoặc chất làm tăng độ chẩy; nước biển",
+            "vanTay": "aea4f00c97e7210dc9896c72265cb21efe54291cfd87191f6344bac850755b02"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2826",
+        "lyDo": "Nhóm 2826 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2826#1",
+            "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+            "vanTay": "84f71c542a7679fed38446fc48d629260eb7531488cafbd197f0d5ae3f1730bd"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3804",
+        "lyDo": "Nhóm 3804 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3804#1",
+            "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+            "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4421",
+        "lyDo": "Nhóm 4421 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:4421#1",
+            "trich": "Các sản phẩm bằng gỗ khác",
+            "vanTay": "a6517e15e745588a47a828f9d05338b8ffd019df645a7c20e5a1d452adb3fbb7"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6913",
+        "lyDo": "Nhóm 6913 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:6913#1",
+            "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+            "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2827",
+        "lyDo": "Nhóm 2827 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2827#1",
+            "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+            "vanTay": "3f25132d4b4e3a4fa07a48d5f43f66bcca503e8e007a6d78c39cf8087fb8e5e1"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3301",
+        "lyDo": "Nhóm 3301 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3301#1",
+            "trich": "Tinh dầu (đã hoặc chưa khử terpen), kể cả tinh dầu sáp và tinh dầu nguyên chất; chất tựa nhựa; nhựa dầu đã chiết; tinh dầu cô đặc trong chất béo, trong các loại dầu không bay hơi, trong các loại sáp hoặc các chất tương tự, thu được bằng phương pháp tách hương liệu hoặc ngâm tẩm; sản phẩm phụ terpen từ quá trình khử terpen các loại tinh dầu; nước cất tinh dầu và dung dịch nước của các loại tinh dầu",
+            "vanTay": "76b4041d682522b2318a95ced91ef9c8ac7d64184cd18d253435a44cb0bf7101"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4420",
+        "lyDo": "Nhóm 4420 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:4420#1",
+            "trich": "Gỗ khảm và dát; tráp và các loại hộp đựng đồ trang sức hoặc đựng dao kéo, và các sản phẩm tương tự, bằng gỗ; tượng nhỏ và đồ trang trí khác, bằng gỗ; các loại đồ nội thất bằng gỗ không thuộc Chương 94",
+            "vanTay": "089c4d64290872a6aebb9cb31b01ec309a81df09cc234fd7b8875f46d508716a"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2808",
+        "lyDo": "Nhóm 2808 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2808#1",
+            "trich": "Axit nitric; axit sulphonitric.",
+            "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7013",
+        "lyDo": "Nhóm 7013 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:7013#1",
+            "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+            "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2836",
+        "lyDo": "Nhóm 2836 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:2836#1",
+            "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+            "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3823",
+        "lyDo": "Nhóm 3823 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3823#1",
+            "trich": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+            "vanTay": "03f3d1af98fe4120a4c6d91e3cca02f85f619eefe4004cb1c032ee534ec8e3e1"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6905",
+        "lyDo": "Nhóm 6905 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:6905#1",
+            "trich": "Ngói lợp, ống khói, chụp ống khói, lớp lót trong ống khói, hàng trang trí kiến trúc và hàng xây dựng bằng gốm, sứ khác",
+            "vanTay": "977a0abb20407def54d6d4cda95ed0b93e2b56eacad0918e972a2a79c3ea3eb1"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3825",
+        "lyDo": "Nhóm 3825 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7016",
+        "lyDo": "Nhóm 7016 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:7016#1",
+            "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+            "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:5805",
+        "lyDo": "Nhóm 5805 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34.",
+        "canCu": [
+          {
+            "idCau": "bieu:5805#1",
+            "trich": "Thảm trang trí dệt thoi thủ công theo kiểu Gobelins, Flanders, Aubusson, Beauvais và các kiểu tương tự, và các loại thảm trang trí thêu tay (ví dụ, thêu mũi nhỏ, thêu chữ thập), đã hoặc chưa hoàn thiện",
+            "vanTay": "7c5cb13baff15bcf3bb4591a79e94df919caa40ac612d9f9355447a11aa89876"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa nitrit (2834.10) và nitrat (2834.2x: của kali 2834.21 và loại khác 2834.29: của bismut 2834.29.10 và loại khác 2834.29.90)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2834:8201",
+      "nut": "bieu:2834",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nitrit",
+        "nitrat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2834#1",
+      "trich": "Nitrit; nitrat",
+      "vanTay": "8fce02cfa3a5c8f8375527e0bd4d1d6514886c099a752d50824910ba063d7b3f",
+      "cauHoi": "Hàng hóa có phải là muối nitrit hoặc muối nitrat không?",
+      "moNguon": "nhom:2834:ct:2#1",
+      "moNguonVanTay": "0b35943a2272b12da70fcec38112dfe7181969711295a044c7cbd5e6075cab25"
+    },
+    {
+      "id": "hs:bieu:2834:8202",
+      "nut": "bieu:2834",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2834",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "cobaltinitrites (28.42)",
+        "amoni nitrat, natri nitrat và muối kép amoni sulphat-nitrat (31.02, 31.05)",
+        "thủy ngân nitrat (28.52)",
+        "axetonitrat (Chương 29)",
+        "chất nổ chứa hỗn hợp nitrat kim loại (36.02)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2834:ct:7#1",
+      "trich": "Nhóm này loại trừ cobaltinitrites (nhóm 28.42).",
+      "vanTay": "5c07f0ade6c07cab5721b134aa3a555ba4bc04f76a908884ef7cec75b4486714",
+      "cauHoi": "Hàng hóa có thuộc các trường hợp loại trừ khỏi nhóm 28.34 không?",
+      "moNguon": "nhom:2834:ct:7#1",
+      "moNguonVanTay": "5c07f0ade6c07cab5721b134aa3a555ba4bc04f76a908884ef7cec75b4486714"
+    },
+    {
+      "id": "hs:bieu:2834:8203",
+      "nut": "bieu:2834",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2842"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2834:ct:7#1",
+          "trich": "Nhóm này loại trừ cobaltinitrites (nhóm 28.42).",
+          "vanTay": "5c07f0ade6c07cab5721b134aa3a555ba4bc04f76a908884ef7cec75b4486714",
+          "nhom": "bieu:2842"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:2841",
+          "nguon": "bieu:2841#1",
+          "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+          "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665",
+          "lyDo": "Nhóm 2841 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2833",
+          "nguon": "bieu:2833#1",
+          "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+          "vanTay": "439c8a1937f94b918e39678eaa9498261329a256b883537028927b400e1fb184",
+          "lyDo": "Nhóm 2833 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2835",
+          "nguon": "bieu:2835#1",
+          "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "5722e99f144745d0af3a660144848dfff26192dbffdf6959fef9cdf129146e62",
+          "lyDo": "Nhóm 2835 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3204",
+          "nguon": "bieu:3204#1",
+          "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
+          "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3207",
+          "nguon": "bieu:3207#1",
+          "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+          "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548",
+          "lyDo": "Nhóm 3207 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2814",
+          "nguon": "bieu:2814#1",
+          "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+          "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319",
+          "lyDo": "Nhóm 2814 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2815",
+          "nguon": "bieu:2815#1",
+          "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+          "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae",
+          "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2303",
+          "nguon": "bieu:2303#1",
+          "trich": "Phế liệu từ quá trình sản xuất tinh bột và phế liệu tương tự, bã ép củ cải đường, bã mía và phế liệu khác từ quá trình sản xuất đường, bã và phế liệu từ quá trình ủ hoặc chưng cất, ở dạng viên hoặc không ở dạng viên",
+          "vanTay": "dcfc14c9145867add609919dc50be886da0aff5579d0b02aed9f3d351c2d8f71",
+          "lyDo": "Nhóm 2303 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2511",
+          "nguon": "bieu:2511#1",
+          "trich": "Bari sulphat tự nhiên (barytes); bari carbonat tự nhiên (witherite), đã hoặc chưa nung, trừ bari oxit thuộc nhóm 28.16",
+          "vanTay": "5d62934658c251fa8cab9d057b45fca5497eeadb68197c495e7537225c41af02",
+          "lyDo": "Nhóm 2511 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3304",
+          "nguon": "bieu:3304#1",
+          "trich": "Mỹ phẩm hoặc các chế phẩm để trang điểm và các chế phẩm dưỡng da (trừ dược phẩm), kể cả các chế phẩm chống nắng hoặc bắt nắng; các chế phẩm dùng cho móng tay hoặc móng chân",
+          "vanTay": "839b7b4bab566b4e9bb23dc708d39466956e155914313d45bb768cf1f5c27f95",
+          "lyDo": "Nhóm 3304 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3506",
+          "nguon": "bieu:3506#1",
+          "trich": "Keo đã điều chế và các chất kết dính đã điều chế khác, chưa được chi tiết hoặc ghi ở nơi khác; các sản phẩm phù hợp dùng như keo hoặc các chất kết dính, đã đóng gói để bán lẻ như keo hoặc như các chất kết dính, khối lượng tịnh không quá 1 kg",
+          "vanTay": "e33ad92940da7ceb48a75d0c817af98f510b0b6b2aac07062d7beb1491f2bc09",
+          "lyDo": "Nhóm 3506 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3809",
+          "nguon": "bieu:3809#1",
+          "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+          "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57",
+          "lyDo": "Nhóm 3809 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:4115",
+          "nguon": "bieu:4115#1",
+          "trich": "Da thuộc tổng hợp với thành phần cơ bản là da thuộc hoặc sợi da thuộc, dạng tấm, tấm mỏng hoặc dạng dải, có hoặc không ở dạng cuộn; da vụn và phế liệu khác từ da thuộc hoặc da tổng hợp, không phù hợp dùng cho sản xuất hàng da; bụi da và các loại bột da",
+          "vanTay": "0f838de8dd335d7446068323f0c5d28a68e560d967e30fe4fb609e08504fbbf3",
+          "lyDo": "Nhóm 4115 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:5908",
+          "nguon": "bieu:5908#1",
+          "trich": "Các loại bấc dệt thoi, kết, tết hoặc dệt kim, dùng cho đèn, bếp dầu, bật lửa, nến hoặc loại tương tự; mạng đèn măng xông và các loại vải dệt kim hình ống dùng làm mạng đèn măng xông, đã hoặc chưa ngâm tẩm",
+          "vanTay": "aa7a699855cb565f4849c3580c0a6876cc88bd751e017311ed90d213c2ff21dd",
+          "lyDo": "Nhóm 5908 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:6603",
+          "nguon": "bieu:6603#1",
+          "trich": "Các bộ phận, đồ trang trí và đồ phụ trợ cho các mặt hàng thuộc nhóm 66.01 hoặc 66.02",
+          "vanTay": "7366da23f1d1cb53e322fc8728f7100a21d39e52aa0c9becfcc49b824929af4d",
+          "lyDo": "Nhóm 6603 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:8106",
+          "nguon": "bieu:8106#1",
+          "trich": "Bismut và các sản phẩm làm từ bismut, kể cả phế liệu và mảnh vụn",
+          "vanTay": "049f79a18ad55d9c25cb39c51067729a7e7f87416035ddf8ddac0b3e9cfcfda7",
+          "lyDo": "Nhóm 8106 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:8405",
+          "nguon": "bieu:8405#1",
+          "trich": "Máy sản xuất chất khí hoặc hơi nước, có hoặc không kèm theo bộ lọc; máy sản xuất khí axetylen và các loại máy sản xuất chất khí theo quy trình xử lý bằng nước tương tự, có hoặc không kèm theo bộ lọc",
+          "vanTay": "8b97b0872899883a2b81ed82370cb530c2c227f544f85d7acbd82274d1093ea3",
+          "lyDo": "Nhóm 8405 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3104",
+          "nguon": "bieu:3104#1",
+          "trich": "Phân khoáng hoặc phân hóa học, có chứa kali",
+          "vanTay": "363d4ae8a4516448c3c6d96e210f149167cfaeaa9dbf75bf0ce04b43941243cf",
+          "lyDo": "Nhóm 3104 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2501",
+          "nguon": "bieu:2501#1",
+          "trich": "Muối (kể cả muối thực phẩm và muối đã bị làm biến tính) và natri clorua tinh khiết, có hoặc không ở trong dung dịch nước hoặc có chứa chất chống đóng bánh hoặc chất làm tăng độ chẩy; nước biển",
+          "vanTay": "aea4f00c97e7210dc9896c72265cb21efe54291cfd87191f6344bac850755b02",
+          "lyDo": "Nhóm 2501 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2826",
+          "nguon": "bieu:2826#1",
+          "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+          "vanTay": "84f71c542a7679fed38446fc48d629260eb7531488cafbd197f0d5ae3f1730bd",
+          "lyDo": "Nhóm 2826 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3804",
+          "nguon": "bieu:3804#1",
+          "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
+          "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3",
+          "lyDo": "Nhóm 3804 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:4421",
+          "nguon": "bieu:4421#1",
+          "trich": "Các sản phẩm bằng gỗ khác",
+          "vanTay": "a6517e15e745588a47a828f9d05338b8ffd019df645a7c20e5a1d452adb3fbb7",
+          "lyDo": "Nhóm 4421 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:6913",
+          "nguon": "bieu:6913#1",
+          "trich": "Các loại tượng nhỏ và các loại sản phẩm trang trí bằng gốm, sứ khác",
+          "vanTay": "5dbedf720a78c6aecb089ab51a7e03d286eab39e1944585254f461e86179d815",
+          "lyDo": "Nhóm 6913 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2827",
+          "nguon": "bieu:2827#1",
+          "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+          "vanTay": "3f25132d4b4e3a4fa07a48d5f43f66bcca503e8e007a6d78c39cf8087fb8e5e1",
+          "lyDo": "Nhóm 2827 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3301",
+          "nguon": "bieu:3301#1",
+          "trich": "Tinh dầu (đã hoặc chưa khử terpen), kể cả tinh dầu sáp và tinh dầu nguyên chất; chất tựa nhựa; nhựa dầu đã chiết; tinh dầu cô đặc trong chất béo, trong các loại dầu không bay hơi, trong các loại sáp hoặc các chất tương tự, thu được bằng phương pháp tách hương liệu hoặc ngâm tẩm; sản phẩm phụ terpen từ quá trình khử terpen các loại tinh dầu; nước cất tinh dầu và dung dịch nước của các loại tinh dầu",
+          "vanTay": "76b4041d682522b2318a95ced91ef9c8ac7d64184cd18d253435a44cb0bf7101",
+          "lyDo": "Nhóm 3301 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:4420",
+          "nguon": "bieu:4420#1",
+          "trich": "Gỗ khảm và dát; tráp và các loại hộp đựng đồ trang sức hoặc đựng dao kéo, và các sản phẩm tương tự, bằng gỗ; tượng nhỏ và đồ trang trí khác, bằng gỗ; các loại đồ nội thất bằng gỗ không thuộc Chương 94",
+          "vanTay": "089c4d64290872a6aebb9cb31b01ec309a81df09cc234fd7b8875f46d508716a",
+          "lyDo": "Nhóm 4420 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2808",
+          "nguon": "bieu:2808#1",
+          "trich": "Axit nitric; axit sulphonitric.",
+          "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc",
+          "lyDo": "Nhóm 2808 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:7013",
+          "nguon": "bieu:7013#1",
+          "trich": "Bộ đồ ăn, đồ nhà bếp, đồ vệ sinh, đồ dùng văn phòng, đồ trang trí nội thất hoặc đồ dùng cho các mục đích tương tự bằng thủy tinh (trừ các sản phẩm thuộc nhóm 70.10 hoặc 70.18)",
+          "vanTay": "6aebdc906424c837e658cb3a3625bcf0a6bddf84635d9c018124014f8b33e535",
+          "lyDo": "Nhóm 7013 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:2836",
+          "nguon": "bieu:2836#1",
+          "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+          "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a",
+          "lyDo": "Nhóm 2836 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3823",
+          "nguon": "bieu:3823#1",
+          "trich": "Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+          "vanTay": "03f3d1af98fe4120a4c6d91e3cca02f85f619eefe4004cb1c032ee534ec8e3e1",
+          "lyDo": "Nhóm 3823 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:6905",
+          "nguon": "bieu:6905#1",
+          "trich": "Ngói lợp, ống khói, chụp ống khói, lớp lót trong ống khói, hàng trang trí kiến trúc và hàng xây dựng bằng gốm, sứ khác",
+          "vanTay": "977a0abb20407def54d6d4cda95ed0b93e2b56eacad0918e972a2a79c3ea3eb1",
+          "lyDo": "Nhóm 6905 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:3825",
+          "nguon": "bieu:3825#1",
+          "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+          "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739",
+          "lyDo": "Nhóm 3825 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:7016",
+          "nguon": "bieu:7016#1",
+          "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+          "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40",
+          "lyDo": "Nhóm 7016 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        },
+        {
+          "nhom": "bieu:5805",
+          "nguon": "bieu:5805#1",
+          "trich": "Thảm trang trí dệt thoi thủ công theo kiểu Gobelins, Flanders, Aubusson, Beauvais và các kiểu tương tự, và các loại thảm trang trí thêu tay (ví dụ, thêu mũi nhỏ, thêu chữ thập), đã hoặc chưa hoàn thiện",
+          "vanTay": "7c5cb13baff15bcf3bb4591a79e94df919caa40ac612d9f9355447a11aa89876",
+          "lyDo": "Nhóm 5805 không trùng phạm vi phân loại với nitrit; nitrat thuộc nhóm 28.34."
+        }
+      ],
+      "trich": "Nitrit; nitrat",
+      "nguon": "bieu:2834#1",
+      "vanTay": "8fce02cfa3a5c8f8375527e0bd4d1d6514886c099a752d50824910ba063d7b3f"
+    },
+    {
+      "id": "hs:bieu:283410:8201",
+      "nut": "bieu:283410",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nitrit",
+        "natri nitrit",
+        "kali nitrit",
+        "bari nitrit",
+        "amoni nitrit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283410#1",
+      "trich": "- Nitrit",
+      "vanTay": "7037dc06f0b9bbe32fcf663f6faf6a4458ac336c0d07c060a3d63940794524cc",
+      "cauHoi": "Hàng hóa có phải là muối nitrit (như natri nitrit, kali nitrit, bari nitrit, amoni nitrit...) không?",
+      "moNguon": "nhom:2834:ct:2#1",
+      "moNguonVanTay": "0b35943a2272b12da70fcec38112dfe7181969711295a044c7cbd5e6075cab25"
+    },
+    {
+      "id": "hs:bieu:28341000:8201",
+      "nut": "bieu:28341000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nitrit",
+        "natri nitrit",
+        "kali nitrit",
+        "bari nitrit",
+        "amoni nitrit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28341000#1",
+      "trich": "- Nitrit",
+      "vanTay": "7037dc06f0b9bbe32fcf663f6faf6a4458ac336c0d07c060a3d63940794524cc",
+      "cauHoi": "Hàng hóa có phải là muối nitrit thuộc mã 2834.10.00 không?",
+      "moNguon": "nhom:2834:ct:2#1",
+      "moNguonVanTay": "0b35943a2272b12da70fcec38112dfe7181969711295a044c7cbd5e6075cab25"
+    },
+    {
+      "id": "hs:bieu:28342:8201",
+      "nut": "bieu:28342",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nitrat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28342#1",
+      "trich": "- Nitrat:",
+      "vanTay": "3a7f9286ce0e3911491ae5d18f4fd9a5fbfd06bad5d2abdd298703564141e3a8",
+      "cauHoi": "Hàng hóa có phải là muối nitrat không?",
+      "moNguon": "nhom:2834:ct:9#1",
+      "moNguonVanTay": "983b2e2e73d4ae83e1ec1eab9da372015bf431d0dadaebbab01c3db07efc4414"
+    },
+    {
+      "id": "hs:bieu:283421:8201",
+      "nut": "bieu:283421",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "cation-kim-loai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "kali nitrat",
+        "salpetre",
+        "nitre"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283421#1",
+      "trich": "- - Của kali",
+      "vanTay": "82fd055108ce0c7fa5c4fb8ab7c7fe4bae1d7e4cb508f209484e8b2531a816cb",
+      "cauHoi": "Hàng hóa có phải là nitrat của kali (kali nitrat KNO3) không?",
+      "moNguon": "nhom:2834:ct:11#1",
+      "moNguonVanTay": "4658178c1b889ed2299aff857b6f333fef28a872116ed69edbb94b80b72d5c51"
+    },
+    {
+      "id": "hs:bieu:28342100:8201",
+      "nut": "bieu:28342100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "cation-kim-loai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "kali nitrat",
+        "salpetre",
+        "nitre"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28342100#1",
+      "trich": "- - Của kali",
+      "vanTay": "82fd055108ce0c7fa5c4fb8ab7c7fe4bae1d7e4cb508f209484e8b2531a816cb",
+      "cauHoi": "Hàng hóa có phải là nitrat của kali thuộc mã 2834.21.00 không?",
+      "moNguon": "nhom:2834:ct:11#1",
+      "moNguonVanTay": "4658178c1b889ed2299aff857b6f333fef28a872116ed69edbb94b80b72d5c51"
+    },
+    {
+      "id": "hs:bieu:283429:8201",
+      "nut": "bieu:283429",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "cation-kim-loai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "kali nitrat",
+        "salpetre",
+        "nitre"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283429#1",
+      "trich": "- - Loại khác:",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9",
+      "cauHoi": "Hàng hóa có phải là muối nitrat khác trừ kali nitrat (và trừ natri nitrat, amoni nitrat thuộc Chương 31) không?",
+      "tapDu": [
+        "kali nitrat",
+        "salpetre",
+        "nitre",
+        "bismut nitrat",
+        "magie nitrat",
+        "canxi nitrat",
+        "sắt III nitrat",
+        "coban nitrat",
+        "niken nitrat",
+        "đồng II nitrat",
+        "stronti nitrat",
+        "cadimi nitrat",
+        "bari nitrat",
+        "chì nitrat"
+      ],
+      "moNguon": "nhom:2834:ct:12#1",
+      "moNguonVanTay": "339ce2ef216308ca02ef3b98b98fd2ae770c52455180ec3bffd0609290b7416e"
+    },
+    {
+      "id": "hs:bieu:28342910:8201",
+      "nut": "bieu:28342910",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "cation-kim-loai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "bismut nitrat",
+        "bismut nitrat trung tính",
+        "bismut nitrat bazơ"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28342910#1",
+      "trich": "- - - Của bismut",
+      "vanTay": "81d0f3cd1a4b62f3d93c2bf9a51a51179c3a4963248a50056b051f2e834bbb04",
+      "cauHoi": "Hàng hóa có phải là nitrat của bismut (bismut nitrat trung tính hoặc bismut nitrat bazơ) không?",
+      "moNguon": "nhom:2834:ct:12#1",
+      "moNguonVanTay": "339ce2ef216308ca02ef3b98b98fd2ae770c52455180ec3bffd0609290b7416e"
+    },
+    {
+      "id": "hs:bieu:28342990:8201",
+      "nut": "bieu:28342990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "cation-kim-loai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "bismut nitrat",
+        "bismut nitrat trung tính",
+        "bismut nitrat bazơ"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28342990#1",
+      "trich": "- - - Loại khác",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f",
+      "cauHoi": "Hàng hóa có phải là muối nitrat khác thuộc phân nhóm 2834.29 (như của magie, canxi, sắt, coban, niken, đồng, stronti, cadimi, bari, chì) trừ của bismut không?",
+      "tapDu": [
+        "bismut nitrat",
+        "bismut nitrat trung tính",
+        "bismut nitrat bazơ",
+        "magie nitrat",
+        "canxi nitrat",
+        "sắt III nitrat",
+        "coban nitrat",
+        "niken nitrat",
+        "đồng II nitrat",
+        "stronti nitrat",
+        "cadimi nitrat",
+        "bari nitrat",
+        "chì nitrat"
+      ],
+      "moNguon": "nhom:2834:ct:15#1",
+      "moNguonVanTay": "eaac1272278b2ce636d30d1e9f240dd2a2c15c05ddab76c3b397d46c2c854d48"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:283410",
+      "ten": "- Nitrit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải mục (A) định nghĩa rõ các muối nitrit.",
+      "dieuKienIds": [
+        "hs:bieu:283410:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283421",
+        "bieu:283429"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283410#1",
+          "trich": "- Nitrit",
+          "vanTay": "7037dc06f0b9bbe32fcf663f6faf6a4458ac336c0d07c060a3d63940794524cc"
+        },
+        {
+          "idCau": "nhom:2834:ct:2#1",
+          "trich": "Ngoài các loại trừ đã nêu trong phần giới thiệu của Phân Chương này, nhóm này bao gồm nitrit, muối kim loại của axit nitrơ (HNO2) (nhóm 28.11).",
+          "vanTay": "0b35943a2272b12da70fcec38112dfe7181969711295a044c7cbd5e6075cab25"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:283421",
+      "ten": "- - Của kali",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải mục (B)(1) định nghĩa rõ kali nitrat (KNO3).",
+      "dieuKienIds": [
+        "hs:bieu:28342:8201",
+        "hs:bieu:283421:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283429"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283421#1",
+          "trich": "- - Của kali",
+          "vanTay": "82fd055108ce0c7fa5c4fb8ab7c7fe4bae1d7e4cb508f209484e8b2531a816cb"
+        },
+        {
+          "idCau": "nhom:2834:ct:11#1",
+          "trich": "(1) Kali nitrat (KNO3) (cũng được gọi là salpetre hoặc nitre). ",
+          "vanTay": "4658178c1b889ed2299aff857b6f333fef28a872116ed69edbb94b80b72d5c51"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:283429",
+      "ten": "- - Loại khác:",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm phần còn lại 2834.29 bao gồm các muối nitrat khác trừ kali nitrat.",
+      "dieuKienIds": [
+        "hs:bieu:28342:8201",
+        "hs:bieu:283429:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283421"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283429#1",
+          "trich": "- - Loại khác:",
+          "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        },
+        {
+          "idCau": "nhom:2834:ct:12#1",
+          "trich": "(2) Bismut nitrat.",
+          "vanTay": "339ce2ef216308ca02ef3b98b98fd2ae770c52455180ec3bffd0609290b7416e"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28341000",
+      "ten": "- Nitrit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2834.10.00 trùng hoàn toàn phạm vi phân nhóm 2834.10.",
+      "dieuKienIds": [
+        "hs:bieu:28341000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28341000#1",
+          "trich": "- Nitrit",
+          "vanTay": "7037dc06f0b9bbe32fcf663f6faf6a4458ac336c0d07c060a3d63940794524cc"
+        },
+        {
+          "idCau": "nhom:2834:ct:2#1",
+          "trich": "Ngoài các loại trừ đã nêu trong phần giới thiệu của Phân Chương này, nhóm này bao gồm nitrit, muối kim loại của axit nitrơ (HNO2) (nhóm 28.11).",
+          "vanTay": "0b35943a2272b12da70fcec38112dfe7181969711295a044c7cbd5e6075cab25"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28342100",
+      "ten": "- - Của kali",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2834.21.00 trùng hoàn toàn phạm vi phân nhóm 2834.21.",
+      "dieuKienIds": [
+        "hs:bieu:28342:8201",
+        "hs:bieu:28342100:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28342100#1",
+          "trich": "- - Của kali",
+          "vanTay": "82fd055108ce0c7fa5c4fb8ab7c7fe4bae1d7e4cb508f209484e8b2531a816cb"
+        },
+        {
+          "idCau": "nhom:2834:ct:11#1",
+          "trich": "(1) Kali nitrat (KNO3) (cũng được gọi là salpetre hoặc nitre). ",
+          "vanTay": "4658178c1b889ed2299aff857b6f333fef28a872116ed69edbb94b80b72d5c51"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28342910",
+      "ten": "- - - Của bismut",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải mục (B)(2) định nghĩa rõ bismut nitrat (trung tính và bazơ).",
+      "dieuKienIds": [
+        "hs:bieu:28342:8201",
+        "hs:bieu:283429:8201",
+        "hs:bieu:28342910:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28342990"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28342910#1",
+          "trich": "- - - Của bismut",
+          "vanTay": "81d0f3cd1a4b62f3d93c2bf9a51a51179c3a4963248a50056b051f2e834bbb04"
+        },
+        {
+          "idCau": "nhom:2834:ct:12#1",
+          "trich": "(2) Bismut nitrat.",
+          "vanTay": "339ce2ef216308ca02ef3b98b98fd2ae770c52455180ec3bffd0609290b7416e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28342990",
+      "ten": "- - - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phần còn lại của phân nhóm 2834.29: nitrat của magie, canxi, sắt, coban, niken, đồng, stronti, cadimi, bari, chì...",
+      "dieuKienIds": [
+        "hs:bieu:28342:8201",
+        "hs:bieu:283429:8201",
+        "hs:bieu:28342990:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28342910"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28342990#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        },
+        {
+          "idCau": "nhom:2834:ct:15#1",
+          "trich": "(3) Magie nitrat (Mg(NO3)2.6H2O). ",
+          "vanTay": "eaac1272278b2ce636d30d1e9f240dd2a2c15c05ddab76c3b397d46c2c854d48"
+        }
+      ]
+    }
+  ],
+  "tenKhac": [
+    {
+      "ma": "bieu:28342100",
+      "ten": "salpetre",
+      "canCu": "nhom:2834:ct:11#1",
+      "ghiChu": "Tên đồng nghĩa của kali nitrat (KNO3) nêu trong chú giải nhóm 28.34"
+    }
+  ],
+  "diemMoHo": []
+}

@@ -1,0 +1,371 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2806",
+    "nut": "bieu:2806",
+    "chuong": "28",
+    "ten": "Hydro clorua (axit hydrocloric); axit clorosulphuric",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "82f4a2ac903cb595c83336929456882eb86c725558418837ea45ab1d1f43c711",
+    "canCu": [
+      {
+        "idCau": "bieu:2806#1",
+        "trich": "Hydro clorua (axit hydrocloric); axit clorosulphuric",
+        "vanTay": "8e7d134ef76998628c8c18d2ba45e5568f8c56d316415af81e482e32f5c4581d"
+      },
+      {
+        "idCau": "nhom:2806:ct:2#1",
+        "trich": "Hydro clorua (HCl) là một loại khí bốc khói không màu có mùi nghẹt thở, thu được bằng cách cho hydro (hoặc nước và than cốc) tác dụng với clo, hoặc cho phản ứng của axit sulphuric với natri clorua.",
+        "vanTay": "58be9796e86f4a20ffa032981b97757412efd6a37a11091540c2a8213afed6e8"
+      },
+      {
+        "idCau": "nhom:2806:ct:3#3",
+        "trich": "Nó cũng tồn tại ở cả dạng dung dịch nước đậm đặc (nồng độ thường từ 28 đến 38%) (axit hydrocloric, axit muriatic, rượu của muối), đựng trong bình thủy tinh, bình sành sứ, hoặc trong các bồn xe tải hoặc bồn toa xe được bọc lót cao su.",
+        "vanTay": "00a15b1dcbc12a98890dde5dad5b0400744c148bd9952ab426c61244a2be86b4"
+      },
+      {
+        "idCau": "nhom:2806:ct:6#1",
+        "trich": "Axit clorosulphuric, dạng thương phẩm được coi là axit closulphonic (“sulphuric clorohydrin”) và có công thức hóa học là ClSO2OH, được tạo ra do kết hợp khô giữa hydro clorua (HCl) với lưu huỳnh trioxit (SO3) hoặc oleum.",
+        "vanTay": "b25cbde536c6703aeae74a985d30c829156d933a1e2499f63dd7de9867d465e0"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hàng hóa là một trong hai hợp chất axit vô cơ được định danh trong nhóm 28.06: hydro clorua (HCl, ở dạng khí, khí hóa lỏng dưới áp suất hoặc dung dịch nước axit hydrocloric/axit clohydric/axit muriatic) hoặc axit clorosulphuric (ClSO2OH, còn gọi là axit clorosulphonic hoặc sulphuric clorohydrin).",
+        "canCu": [
+          {
+            "idCau": "bieu:2806#1",
+            "trich": "Hydro clorua (axit hydrocloric); axit clorosulphuric",
+            "vanTay": "8e7d134ef76998628c8c18d2ba45e5568f8c56d316415af81e482e32f5c4581d"
+          },
+          {
+            "idCau": "nhom:2806:ct:3#3",
+            "trich": "Nó cũng tồn tại ở cả dạng dung dịch nước đậm đặc (nồng độ thường từ 28 đến 38%) (axit hydrocloric, axit muriatic, rượu của muối), đựng trong bình thủy tinh, bình sành sứ, hoặc trong các bồn xe tải hoặc bồn toa xe được bọc lót cao su.",
+            "vanTay": "00a15b1dcbc12a98890dde5dad5b0400744c148bd9952ab426c61244a2be86b4"
+          },
+          {
+            "idCau": "nhom:2806:ct:6#1",
+            "trich": "Axit clorosulphuric, dạng thương phẩm được coi là axit closulphonic (“sulphuric clorohydrin”) và có công thức hóa học là ClSO2OH, được tạo ra do kết hợp khô giữa hydro clorua (HCl) với lưu huỳnh trioxit (SO3) hoặc oleum.",
+            "vanTay": "b25cbde536c6703aeae74a985d30c829156d933a1e2499f63dd7de9867d465e0"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Axit hypochlorous, axit cloric hoặc axit percloric (nhóm 28.11)",
+        "dich": "bieu:2811",
+        "canCu": [
+          {
+            "idCau": "nhom:2806:ct:9#1",
+            "trich": "Nhóm này không bao gồm axit hypochlorous, axit cloric hoặc axit percloric (nhóm 28.11).",
+            "vanTay": "c58ebd7ef88747f0cd571744a43f63d3e23aaf01e705805b5be22f1449609ba0"
+          }
+        ]
+      },
+      {
+        "moTa": "Lưu huỳnh diclorua dioxit (sulphuryl chloride) thuộc nhóm 28.12",
+        "dich": "bieu:2812",
+        "canCu": [
+          {
+            "idCau": "nhom:2806:ct:9#2",
+            "trich": "Nhóm này cũng không gồm lưu huỳnh diclorua dioxit (sulphuryl chloride) (nhóm 28.12), mà đôi khi nó được hiểu nhầm là “clorosulphuric axit”.",
+            "vanTay": "bb7eb2ba47fb906d9fcffbcadbf158dfadecd810f355f35d5e66e0e11bc3fbab"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2811",
+        "phepThu": "Nhóm 28.06 chỉ bao gồm hydro clorua (HCl) và axit clorosulphuric (ClSO2OH); các axit chứa oxy của clo như axit hypochlorous, axit cloric hoặc axit percloric thuộc nhóm 28.11.",
+        "canCu": [
+          {
+            "idCau": "nhom:2806:ct:9#1",
+            "trich": "Nhóm này không bao gồm axit hypochlorous, axit cloric hoặc axit percloric (nhóm 28.11).",
+            "vanTay": "c58ebd7ef88747f0cd571744a43f63d3e23aaf01e705805b5be22f1449609ba0"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2812",
+        "phepThu": "Axit clorosulphuric (ClSO2OH) thuộc nhóm 28.06; còn lưu huỳnh diclorua dioxit (sulphuryl chloride, SO2Cl2) là oxit halogenua của phi kim nên thuộc nhóm 28.12.",
+        "canCu": [
+          {
+            "idCau": "nhom:2806:ct:9#2",
+            "trich": "Nhóm này cũng không gồm lưu huỳnh diclorua dioxit (sulphuryl chloride) (nhóm 28.12), mà đôi khi nó được hiểu nhầm là “clorosulphuric axit”.",
+            "vanTay": "bb7eb2ba47fb906d9fcffbcadbf158dfadecd810f355f35d5e66e0e11bc3fbab"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "hopChatAxit2806",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân chia các phân nhóm 6 số của nhóm 28.06 theo hợp chất hóa học: hydro clorua (axit hydrocloric) ở 2806.10 và axit clorosulphuric ở 2806.20."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2806:8201",
+      "nut": "bieu:2806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2806",
+      "daTri": false,
+      "tap": [
+        "hydro clorua (axit hydrocloric)",
+        "axit clorosulphuric"
+      ],
+      "tapDu": [
+        "hydro clorua (axit hydrocloric)",
+        "axit clorosulphuric"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "bieu:2806#1",
+      "trich": "Hydro clorua (axit hydrocloric); axit clorosulphuric",
+      "vanTay": "8e7d134ef76998628c8c18d2ba45e5568f8c56d316415af81e482e32f5c4581d",
+      "cauHoi": "Hàng hóa có phải là hydro clorua (axit hydrocloric/clohydric) hoặc axit clorosulphuric (ClSO2OH) không?"
+    },
+    {
+      "id": "hs:bieu:2806:8202",
+      "nut": "bieu:2806",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiHangBiLoaiKhoi2806",
+      "daTri": false,
+      "tap": [
+        "axit hypochlorous, axit cloric hoặc axit percloric thuộc nhóm 28.11",
+        "lưu huỳnh diclorua dioxit (sulphuryl chloride) thuộc nhóm 28.12"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2806:ct:9#1",
+      "moNguonVanTay": "c58ebd7ef88747f0cd571744a43f63d3e23aaf01e705805b5be22f1449609ba0",
+      "nguon": "nhom:2806:ct:9#2",
+      "trich": "Nhóm này cũng không gồm lưu huỳnh diclorua dioxit (sulphuryl chloride) (nhóm 28.12), mà đôi khi nó được hiểu nhầm là “clorosulphuric axit”.",
+      "vanTay": "bb7eb2ba47fb906d9fcffbcadbf158dfadecd810f355f35d5e66e0e11bc3fbab",
+      "cauHoi": "Hàng hóa có phải là axit hypochlorous, axit cloric, axit percloric (28.11) hoặc lưu huỳnh diclorua dioxit / sulphuryl chloride (28.12) không?"
+    },
+    {
+      "id": "hs:bieu:280610:8201",
+      "nut": "bieu:280610",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2806",
+      "daTri": false,
+      "tap": [
+        "hydro clorua (axit hydrocloric)"
+      ],
+      "tapDu": [
+        "hydro clorua (axit hydrocloric)",
+        "axit clorosulphuric"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2806:ct:2#1",
+      "moNguonVanTay": "58be9796e86f4a20ffa032981b97757412efd6a37a11091540c2a8213afed6e8",
+      "nguon": "bieu:280610#1",
+      "trich": "- Hydro clorua (axit hydrocloric)",
+      "vanTay": "b3e9fbc6a9db2b2acbb283bca90263b30f97d235ab0ff17f85360f6b711ef33e",
+      "cauHoi": "Hàng hóa có phải là hydro clorua (HCl, ở dạng khí, hóa lỏng hoặc dung dịch axit hydrocloric) không?"
+    },
+    {
+      "id": "hs:bieu:28061000:8201",
+      "nut": "bieu:28061000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2806",
+      "daTri": false,
+      "tap": [
+        "hydro clorua (axit hydrocloric)"
+      ],
+      "tapDu": [
+        "hydro clorua (axit hydrocloric)",
+        "axit clorosulphuric"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2806:ct:2#1",
+      "moNguonVanTay": "58be9796e86f4a20ffa032981b97757412efd6a37a11091540c2a8213afed6e8",
+      "nguon": "bieu:28061000#1",
+      "trich": "- Hydro clorua (axit hydrocloric)",
+      "vanTay": "b3e9fbc6a9db2b2acbb283bca90263b30f97d235ab0ff17f85360f6b711ef33e",
+      "cauHoi": "Hàng hóa có phải là hydro clorua (HCl, ở dạng khí, hóa lỏng hoặc dung dịch axit hydrocloric) không?"
+    },
+    {
+      "id": "hs:bieu:280620:8201",
+      "nut": "bieu:280620",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2806",
+      "daTri": false,
+      "tap": [
+        "axit clorosulphuric"
+      ],
+      "tapDu": [
+        "hydro clorua (axit hydrocloric)",
+        "axit clorosulphuric"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2806:ct:6#1",
+      "moNguonVanTay": "b25cbde536c6703aeae74a985d30c829156d933a1e2499f63dd7de9867d465e0",
+      "nguon": "bieu:280620#1",
+      "trich": "- Axit clorosulphuric",
+      "vanTay": "6a73912c3fd05fc34d3a5b95438fa659b5b8f3d1bd7a9b749a04f2145fa4df4f",
+      "cauHoi": "Hàng hóa có phải là axit clorosulphuric (ClSO2OH, còn gọi là axit clorosulphonic hoặc sulphuric clorohydrin) không?"
+    },
+    {
+      "id": "hs:bieu:28062000:8201",
+      "nut": "bieu:28062000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2806",
+      "daTri": false,
+      "tap": [
+        "axit clorosulphuric"
+      ],
+      "tapDu": [
+        "hydro clorua (axit hydrocloric)",
+        "axit clorosulphuric"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2806:ct:6#1",
+      "moNguonVanTay": "b25cbde536c6703aeae74a985d30c829156d933a1e2499f63dd7de9867d465e0",
+      "nguon": "bieu:28062000#1",
+      "trich": "- Axit clorosulphuric",
+      "vanTay": "6a73912c3fd05fc34d3a5b95438fa659b5b8f3d1bd7a9b749a04f2145fa4df4f",
+      "cauHoi": "Hàng hóa có phải là axit clorosulphuric (ClSO2OH, còn gọi là axit clorosulphonic hoặc sulphuric clorohydrin) không?"
+    },
+    {
+      "id": "hs:bieu:2806:8203",
+      "nut": "bieu:2806",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2811",
+        "bieu:2812"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2806:ct:9#1",
+          "trich": "Nhóm này không bao gồm axit hypochlorous, axit cloric hoặc axit percloric (nhóm 28.11).",
+          "vanTay": "c58ebd7ef88747f0cd571744a43f63d3e23aaf01e705805b5be22f1449609ba0",
+          "nhom": "bieu:2811"
+        },
+        {
+          "nguon": "nhom:2806:ct:9#2",
+          "trich": "Nhóm này cũng không gồm lưu huỳnh diclorua dioxit (sulphuryl chloride) (nhóm 28.12), mà đôi khi nó được hiểu nhầm là “clorosulphuric axit”.",
+          "vanTay": "bb7eb2ba47fb906d9fcffbcadbf158dfadecd810f355f35d5e66e0e11bc3fbab",
+          "nhom": "bieu:2812"
+        }
+      ],
+      "khongCanhTranh": [],
+      "trich": "Hydro clorua (axit hydrocloric); axit clorosulphuric",
+      "nguon": "bieu:2806#1",
+      "vanTay": "8e7d134ef76998628c8c18d2ba45e5568f8c56d316415af81e482e32f5c4581d"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:280610",
+      "ten": "- Hydro clorua (axit hydrocloric)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2806.10 chỉ định đích danh hợp chất hydro clorua (axit hydrocloric).",
+      "dieuKienIds": [
+        "hs:bieu:280610:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280620: là axit clorosulphuric (ClSO2OH)"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280610#1",
+          "trich": "- Hydro clorua (axit hydrocloric)",
+          "vanTay": "b3e9fbc6a9db2b2acbb283bca90263b30f97d235ab0ff17f85360f6b711ef33e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280620",
+      "ten": "- Axit clorosulphuric",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2806.20 chỉ định đích danh hợp chất axit clorosulphuric.",
+      "dieuKienIds": [
+        "hs:bieu:280620:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280610: là hydro clorua (axit hydrocloric)"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280620#1",
+          "trich": "- Axit clorosulphuric",
+          "vanTay": "6a73912c3fd05fc34d3a5b95438fa659b5b8f3d1bd7a9b749a04f2145fa4df4f"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28061000",
+      "ten": "- Hydro clorua (axit hydrocloric)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2806.10.00 trùng phạm vi phân nhóm 2806.10 (hydro clorua / axit hydrocloric).",
+      "dieuKienIds": [
+        "hs:bieu:28061000:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28062000: là axit clorosulphuric"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28061000#1",
+          "trich": "- Hydro clorua (axit hydrocloric)",
+          "vanTay": "b3e9fbc6a9db2b2acbb283bca90263b30f97d235ab0ff17f85360f6b711ef33e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28062000",
+      "ten": "- Axit clorosulphuric",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2806.20.00 trùng phạm vi phân nhóm 2806.20 (axit clorosulphuric).",
+      "dieuKienIds": [
+        "hs:bieu:28062000:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28061000: là hydro clorua (axit hydrocloric)"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28062000#1",
+          "trich": "- Axit clorosulphuric",
+          "vanTay": "6a73912c3fd05fc34d3a5b95438fa659b5b8f3d1bd7a9b749a04f2145fa4df4f"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

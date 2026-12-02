@@ -1,0 +1,1783 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2804",
+    "nut": "bieu:2804",
+    "chuong": "28",
+    "ten": "Hydro, khí hiếm và các phi kim loại khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "dd9b4f7855a85475d82701dc235df4fe6ab3822b449049d477695f7cd7ccc341",
+    "canCu": [
+      {
+        "idCau": "bieu:2804#1",
+        "trich": "Hydro, khí hiếm và các phi kim loại khác",
+        "vanTay": "ccb2eff9621e2edfe9ae5d5cdcf6e60cdb6abe35c708c51ac46b83b18ef7af5b"
+      },
+      {
+        "idCau": "nhom:2804:ct:7#1",
+        "trich": "Thuật ngữ “khí hiếm” (khí trơ) được áp dụng cho các nguyên tố liệt kê dưới đây.",
+        "vanTay": "29c99d99b2473d0ef38a1997776e0c1b36fe126634e9a73b816f674254ffdd31"
+      },
+      {
+        "idCau": "nhom:2804:ct:24#1",
+        "trich": "Nhóm này cũng bao gồm cả ozon, một dạng thù hình khác của oxy thu được nhờ phản ứng của tia lửa điện, hoặc phóng điện.",
+        "vanTay": "6693f7cec0da6a6f4118d224812b97518ef9f2a9fc5be3e34326588627d969f1"
+      },
+      {
+        "idCau": "chuong:28:cg:8#1",
+        "trich": "8. Các nguyên tố hoá học (ví dụ, silic và selen) đã được kích tạp dùng trong ngành điện tử phải xếp vào Chương này, nhưng chúng phải ở dạng chưa gia công như kéo, hoặc ở dạng hình trụ hoặc dạng que.",
+        "vanTay": "78f6ca72610bfbb577605e33489c931148d3efe48ec197495941d4fa5c3d3998"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hàng hóa là nguyên tố phi kim thuộc nhóm 28.04: hydro, khí hiếm (heli, neon, argon, krypton, xenon), nitơ, oxy (kể cả ozon), bo, telu, silic, phospho, arsen hoặc selen; kể cả các nguyên tố phi kim trong nhóm (như silic và selen) đã được kích tạp dùng trong ngành điện tử ở dạng chưa gia công như kéo, hoặc ở dạng hình trụ, ống, que, thanh.",
+        "canCu": [
+          {
+            "idCau": "bieu:2804#1",
+            "trich": "Hydro, khí hiếm và các phi kim loại khác",
+            "vanTay": "ccb2eff9621e2edfe9ae5d5cdcf6e60cdb6abe35c708c51ac46b83b18ef7af5b"
+          },
+          {
+            "idCau": "nhom:2804:ct:24#1",
+            "trich": "Nhóm này cũng bao gồm cả ozon, một dạng thù hình khác của oxy thu được nhờ phản ứng của tia lửa điện, hoặc phóng điện.",
+            "vanTay": "6693f7cec0da6a6f4118d224812b97518ef9f2a9fc5be3e34326588627d969f1"
+          },
+          {
+            "idCau": "chuong:28:cg:8#1",
+            "trich": "8. Các nguyên tố hoá học (ví dụ, silic và selen) đã được kích tạp dùng trong ngành điện tử phải xếp vào Chương này, nhưng chúng phải ở dạng chưa gia công như kéo, hoặc ở dạng hình trụ hoặc dạng que.",
+            "vanTay": "78f6ca72610bfbb577605e33489c931148d3efe48ec197495941d4fa5c3d3998"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Doteri (đồng vị bền vững của hydro) thuộc nhóm 28.45",
+        "dich": "bieu:2845",
+        "canCu": [
+          {
+            "idCau": "nhom:2804:ct:5#1",
+            "trich": "Nhóm này không bao gồm doteri (đồng vị bền vững của hydro) thuộc nhóm 28.45, và triti (đồng vị phóng xạ của hydro) thuộc nhóm 28.44.",
+            "vanTay": "934e558d4b61e6559fdec273b254d5e2b60bd5ba56a7d551b2359984cbc6ca18"
+          }
+        ]
+      },
+      {
+        "moTa": "Triti (đồng vị phóng xạ của hydro) và radon (khí trơ phóng xạ) thuộc nhóm 28.44",
+        "dich": "bieu:2844",
+        "canCu": [
+          {
+            "idCau": "nhom:2804:ct:5#1",
+            "trich": "Nhóm này không bao gồm doteri (đồng vị bền vững của hydro) thuộc nhóm 28.45, và triti (đồng vị phóng xạ của hydro) thuộc nhóm 28.44.",
+            "vanTay": "934e558d4b61e6559fdec273b254d5e2b60bd5ba56a7d551b2359984cbc6ca18"
+          },
+          {
+            "idCau": "nhom:2804:ct:14#1",
+            "trich": "Radon là khí trơ phóng xạ thuộc nhóm 28.44 được tạo ra bởi sự phân rã phóng xạ từ radium.",
+            "vanTay": "ee79c2fee224c8468845bf2f452bc5e4df76f77432a0658c6520aba892d3a19b"
+          }
+        ]
+      },
+      {
+        "moTa": "Selen ở dạng keo huyền phù được sử dụng trong y học (Chương 30)",
+        "dich": "chuong:30",
+        "canCu": [
+          {
+            "idCau": "nhom:2804:ct:51#1",
+            "trich": "Nhóm này không bao gồm selen ở dạng keo huyền phù (được sử dụng trong y học) (Chương 30).",
+            "vanTay": "3ee053f57d2644e65d6138a86fe30bc618706ab92dbf30ff760e0f00177e5660"
+          }
+        ]
+      },
+      {
+        "moTa": "Antimon được phân loại như là một kim loại (nhóm 81.10)",
+        "dich": "bieu:8110",
+        "canCu": [
+          {
+            "idCau": "nhom:2804:ct:52#1",
+            "trich": "Trong Danh mục, antimon được phân loại như là một kim loại (nhóm 81.10).",
+            "vanTay": "fe428b896843974140e6909106cb7893448962dda63f3ba0df820c42c0bca2ab"
+          }
+        ]
+      },
+      {
+        "moTa": "Các nguyên tố hóa học (như silic và selen) đã được kích tạp dùng trong ngành điện tử khi được cắt thành hình đĩa, miếng, dạng bánh hoặc hình dáng tương tự (nhóm 38.18)",
+        "dich": "bieu:3818",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:8#2",
+            "trich": "Khi được cắt thành hình đĩa, miếng hoặc hình dáng tương tự, chúng phải được xếp vào nhóm 38.18.",
+            "vanTay": "7ff2aeb986a647da7b70a9386f07e5f6c607bd32c2950d52076f8263e9a308ce"
+          },
+          {
+            "idCau": "nhom:2804:ct:53#3",
+            "trich": "Khi cắt thành dạng đĩa, dạng bánh hoặc các dạng tương tự, thì chúng được phân loại ở nhóm 38.18.",
+            "vanTay": "719c3c6ec534e6c19b16b765114062e2c2a2468bdb344c6aedfeb6c35c31719e"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2844",
+        "phepThu": "Nhóm 28.04 chỉ gồm hydro và khí hiếm không phóng xạ; đồng vị phóng xạ của hydro (triti) và khí trơ phóng xạ radon thuộc nhóm 28.44.",
+        "canCu": [
+          {
+            "idCau": "nhom:2804:ct:5#1",
+            "trich": "Nhóm này không bao gồm doteri (đồng vị bền vững của hydro) thuộc nhóm 28.45, và triti (đồng vị phóng xạ của hydro) thuộc nhóm 28.44.",
+            "vanTay": "934e558d4b61e6559fdec273b254d5e2b60bd5ba56a7d551b2359984cbc6ca18"
+          },
+          {
+            "idCau": "nhom:2804:ct:14#1",
+            "trich": "Radon là khí trơ phóng xạ thuộc nhóm 28.44 được tạo ra bởi sự phân rã phóng xạ từ radium.",
+            "vanTay": "ee79c2fee224c8468845bf2f452bc5e4df76f77432a0658c6520aba892d3a19b"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2845",
+        "phepThu": "Nhóm 28.04 bao gồm nguyên tố hydro thông thường; đồng vị bền vững của hydro (doteri) thuộc nhóm 28.45.",
+        "canCu": [
+          {
+            "idCau": "nhom:2804:ct:5#1",
+            "trich": "Nhóm này không bao gồm doteri (đồng vị bền vững của hydro) thuộc nhóm 28.45, và triti (đồng vị phóng xạ của hydro) thuộc nhóm 28.44.",
+            "vanTay": "934e558d4b61e6559fdec273b254d5e2b60bd5ba56a7d551b2359984cbc6ca18"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3818",
+        "phepThu": "Các nguyên tố phi kim thuộc nhóm 28.04 (như silic và selen) đã được kích tạp dùng trong ngành điện tử nếu còn ở dạng chưa gia công như kéo hoặc ở dạng hình trụ, ống, que, thanh thì thuộc nhóm 28.04; nếu đã được cắt thành hình đĩa, miếng, dạng bánh hoặc hình dáng tương tự thì phải xếp vào nhóm 38.18.",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:8#2",
+            "trich": "Khi được cắt thành hình đĩa, miếng hoặc hình dáng tương tự, chúng phải được xếp vào nhóm 38.18.",
+            "vanTay": "7ff2aeb986a647da7b70a9386f07e5f6c607bd32c2950d52076f8263e9a308ce"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8110",
+        "phepThu": "Nhóm 28.04 chỉ bao gồm các phi kim loại được liệt kê; trong Danh mục HS, antimon được phân loại như là một kim loại thuộc nhóm 81.10.",
+        "canCu": [
+          {
+            "idCau": "nhom:2804:ct:52#1",
+            "trich": "Trong Danh mục, antimon được phân loại như là một kim loại (nhóm 81.10).",
+            "vanTay": "fe428b896843974140e6909106cb7893448962dda63f3ba0df820c42c0bca2ab"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2512",
+        "lyDo": "Nhóm 25.12 là bột hóa thạch silic và đất silic tương tự (khoáng sản tự nhiên chứa silic dioxit), không phải nguyên tố silic đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:2512#1",
+            "trich": "Bột hóa thạch silic (ví dụ, đất tảo cát, tripolite và diatomite) và đất silic tương tự, đã hoặc chưa nung, có trọng lượng riêng biểu kiến không quá 1",
+            "vanTay": "cb5217ab46a27930fac01668e797cd7c8e9a23802eec58bea180bb957ddf3b3a"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2812",
+        "lyDo": "Nhóm 28.12 là hợp chất halogenua và oxit halogenua của phi kim loại, không phải nguyên tố phi kim đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:2812#1",
+            "trich": "Halogenua và oxit halogenua của phi kim loại",
+            "vanTay": "c2f0b74af8c5d6e7ce2ac6084028cc50e75ce6e453734446bb21f01d3b20ae44"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2813",
+        "lyDo": "Nhóm 28.13 là hợp chất sulphua của phi kim loại và phospho trisulphua thương phẩm, không phải nguyên tố phi kim đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:2813#1",
+            "trich": "Sulphua của phi kim loại; phospho trisulphua thương phẩm",
+            "vanTay": "df88b000759af0a851fda1d21449f0ecc2745c56d88ae7284185f3d448847486"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2849",
+        "lyDo": "Nhóm 28.49 là hợp chất carbua (như silic carbua, bo carbua), không phải nguyên tố phi kim đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:2849#1",
+            "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "49ce46b6016570196bbc577b8b25ea74c38acbf4b192eb39282244859006977e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2912",
+        "lyDo": "Nhóm 29.12 là hợp chất hữu cơ aldehyt, chỉ trùng từ khóa 'oxy' trong mô tả chức oxy, không phải nguyên tố oxy thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:2912#1",
+            "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+            "vanTay": "d0413affd80624798b81a5760b82e19753ff1ddafdc07f5656a94ec4e449bd78"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2929",
+        "lyDo": "Nhóm 29.29 là hợp chất hữu cơ chức nitơ khác, không phải nguyên tố nitơ đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:2929#1",
+            "trich": "Hợp chất chức nitơ khác",
+            "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2931",
+        "lyDo": "Nhóm 29.31 là hợp chất vô cơ - hữu cơ khác, không phải nguyên tố phi kim đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2933",
+        "lyDo": "Nhóm 29.33 là hợp chất hữu cơ dị vòng chỉ chứa dị tố nitơ, không phải nguyên tố nitơ đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:2933#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ",
+            "vanTay": "f26d036b0e2d961c7c32cbc4092bee88f478e6f72480bd8ce22fa9e1c6a5d89a"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3102",
+        "lyDo": "Nhóm 31.02 là phân khoáng hoặc phân hóa học có chứa nitơ, không phải nguyên tố nitơ đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:3102#1",
+            "trich": "Phân khoáng hoặc phân hóa học, có chứa nitơ",
+            "vanTay": "ac59715c0e5ba1b441c8d2dd0ada7ae101ea87102c1f589134553a867284263d"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3105",
+        "lyDo": "Nhóm 31.05 là phân khoáng hoặc phân hóa học chứa hai hoặc ba nguyên tố dinh dưỡng nitơ, phospho và kali, không phải nguyên tố nitơ hay phospho đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:3105#1",
+            "trich": "Phân khoáng hoặc phân hóa học chứa hai hoặc ba nguyên tố cấu thành phân bón là nitơ, phospho và ka li; phân bón khác; các mặt hàng của Chương này ở dạng viên (tablet) hoặc các dạng tương tự hoặc đóng gói với trọng lượng cả bì không quá 10 kg",
+            "vanTay": "3597932da3c65dd42d43499aeabae688f4de2892a07e386b99942fef2c66f17f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3910",
+        "lyDo": "Nhóm 39.10 là polyme silicon dạng nguyên sinh, không phải nguyên tố silic đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:3910#1",
+            "trich": "Các silicon dạng nguyên sinh",
+            "vanTay": "cc2b68525263ba54b034a2386933a0fb282d0271cdb90f8f3c492160c406e08d"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6901",
+        "lyDo": "Nhóm 69.01 là gạch và hàng gốm sứ làm từ bột silic hóa thạch, không phải nguyên tố silic thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:6901#1",
+            "trich": "Gạch, gạch khối, tấm lát (tiles) và các loại hàng gốm, sứ khác làm từ bột silic hóa thạch (ví dụ, đất tảo cát, đá tảo silic hoặc diatomit) hoặc từ các loại đất silic tương tự",
+            "vanTay": "fb2e341ead7603fd7b0deaa900cb18cd0a638ed53cccb2c48a80ab9f43e38f38"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7202",
+        "lyDo": "Nhóm 72.02 là hợp kim fero (như fero-silic), không phải nguyên tố silic đơn chất thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:7202#1",
+            "trich": "Hợp kim fero",
+            "vanTay": "5911b85ae50abcd6adfd5b2d79a257b552e6ac55b5724aa0f0209168d6a958ed"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7227",
+        "lyDo": "Nhóm 72.27 là thanh và que của thép hợp kim khác được cán nóng, không phải nguyên tố phi kim thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:7227#1",
+            "trich": "Các dạng thanh và que, của thép hợp kim khác, được cán nóng, dạng cuộn không đều",
+            "vanTay": "afae0f90ddf64cd16f103a39cbe50eb49e00a4633ed96306a3b0d0de4fa20103"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7229",
+        "lyDo": "Nhóm 72.29 là dây thép hợp kim khác, không phải nguyên tố phi kim thuộc nhóm 28.04.",
+        "canCu": [
+          {
+            "idCau": "bieu:7229#1",
+            "trich": "Dây thép hợp kim khác",
+            "vanTay": "c42aee6280aa68ef9a127b013c1d3485c5f3a61df4e832a671415d67829eba4c"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "nguyenToPhiKim2804",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân chia các nhánh con của nhóm 28.04 theo nguyên tố hoặc nhóm nguyên tố phi kim: hydro (2804.10), khí hiếm (2804.2x), nitơ (2804.30), oxy kể cả ozon (2804.40), bo hoặc telu (2804.50), silic (2804.6x), phospho (2804.70), arsen (2804.80), selen (2804.90)."
+      },
+      {
+        "truc": "loaiKhiHiem28042",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân chia nhánh 2804.2 (Khí hiếm) thành argon (2804.21) và các khí hiếm khác ngoài argon như heli, neon, krypton, xenon (2804.29)."
+      },
+      {
+        "truc": "hamLuongSilic",
+        "kieu": "SO",
+        "moTa": "Phân chia nhánh 2804.6 (Silic) theo hàm lượng silic tính theo trọng lượng: không dưới 99,99% (2804.61) và dưới 99,99% (2804.69)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2804:8201",
+      "nut": "bieu:2804",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "bieu:2804#1",
+      "trich": "Hydro, khí hiếm và các phi kim loại khác",
+      "vanTay": "ccb2eff9621e2edfe9ae5d5cdcf6e60cdb6abe35c708c51ac46b83b18ef7af5b",
+      "cauHoi": "Hàng hóa có phải là nguyên tố hydro, khí hiếm (heli, neon, argon, krypton, xenon) hoặc phi kim loại khác thuộc nhóm 28.04 (nitơ, oxy/ozon, bo, telu, silic, phospho, arsen, selen) không?"
+    },
+    {
+      "id": "hs:bieu:2804:8202",
+      "nut": "bieu:2804",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiHangBiLoaiKhoi2804",
+      "daTri": false,
+      "tap": [
+        "doteri (đồng vị bền vững của hydro) thuộc nhóm 28.45",
+        "triti (đồng vị phóng xạ của hydro) và radon (khí trơ phóng xạ) thuộc nhóm 28.44",
+        "selen ở dạng keo huyền phù được sử dụng trong y học thuộc Chương 30",
+        "antimon được phân loại như một kim loại thuộc nhóm 81.10",
+        "nguyên tố hóa học đã kích tạp dùng trong ngành điện tử đã được cắt thành hình đĩa, miếng, dạng bánh hoặc hình dáng tương tự thuộc nhóm 38.18"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:8#2",
+      "moNguonVanTay": "7ff2aeb986a647da7b70a9386f07e5f6c607bd32c2950d52076f8263e9a308ce",
+      "nguon": "chuong:28:cg:8#2",
+      "trich": "Khi được cắt thành hình đĩa, miếng hoặc hình dáng tương tự, chúng phải được xếp vào nhóm 38.18.",
+      "vanTay": "7ff2aeb986a647da7b70a9386f07e5f6c607bd32c2950d52076f8263e9a308ce",
+      "cauHoi": "Hàng hóa có thuộc diện bị loại trừ khỏi nhóm 28.04 (doteri 28.45, triti/radon 28.44, selen keo huyền phù y học Chương 30, antimon 81.10, hoặc phi kim kích tạp đã cắt thành hình đĩa/miếng 38.18) không?"
+    },
+    {
+      "id": "hs:bieu:280410:8201",
+      "nut": "bieu:280410",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "hydro"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:2#1",
+      "moNguonVanTay": "bd0735cb5257fcb562e06c4b7ea2f043c5fd01dbab089afe86b6fde5f245cd53",
+      "nguon": "bieu:280410#1",
+      "trich": "- Hydro",
+      "vanTay": "7e93bcf3c85bf6f8f9e97e6978d9be7a363de7dbe7cda56559b960acb8625744",
+      "cauHoi": "Hàng hóa có phải là nguyên tố hydro không?"
+    },
+    {
+      "id": "hs:bieu:28041000:8201",
+      "nut": "bieu:28041000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "hydro"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:2#1",
+      "moNguonVanTay": "bd0735cb5257fcb562e06c4b7ea2f043c5fd01dbab089afe86b6fde5f245cd53",
+      "nguon": "bieu:28041000#1",
+      "trich": "- Hydro",
+      "vanTay": "7e93bcf3c85bf6f8f9e97e6978d9be7a363de7dbe7cda56559b960acb8625744",
+      "cauHoi": "Hàng hóa có phải là nguyên tố hydro không?"
+    },
+    {
+      "id": "hs:bieu:28042:8201",
+      "nut": "bieu:28042",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "khí hiếm"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:7#1",
+      "moNguonVanTay": "29c99d99b2473d0ef38a1997776e0c1b36fe126634e9a73b816f674254ffdd31",
+      "nguon": "bieu:28042#1",
+      "trich": "- Khí hiếm:",
+      "vanTay": "9d7719b29277e4986018930a543c307487195c9aed4bb1a0a06d8ad4d7a15e11",
+      "cauHoi": "Hàng hóa có phải là khí hiếm (khí trơ: heli, neon, argon, krypton, xenon) không?"
+    },
+    {
+      "id": "hs:bieu:280421:8201",
+      "nut": "bieu:280421",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKhiHiem28042",
+      "daTri": false,
+      "tap": [
+        "argon"
+      ],
+      "tapDu": [
+        "argon",
+        "heli",
+        "neon",
+        "krypton",
+        "xenon"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:10#1",
+      "moNguonVanTay": "8dfac28ed4e1f4ef05764c5eebc7bf9394a743bc25eff5372704091cbb638402",
+      "nguon": "bieu:280421#1",
+      "trich": "- - Argon",
+      "vanTay": "fb4bb75e792f602e2afb011407b5a517329590b8a8ccff9d9a26c5e7e8b3107f",
+      "cauHoi": "Khí hiếm có phải là argon không?"
+    },
+    {
+      "id": "hs:bieu:28042100:8201",
+      "nut": "bieu:28042100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKhiHiem28042",
+      "daTri": false,
+      "tap": [
+        "argon"
+      ],
+      "tapDu": [
+        "argon",
+        "heli",
+        "neon",
+        "krypton",
+        "xenon"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:10#1",
+      "moNguonVanTay": "8dfac28ed4e1f4ef05764c5eebc7bf9394a743bc25eff5372704091cbb638402",
+      "nguon": "bieu:28042100#1",
+      "trich": "- - Argon",
+      "vanTay": "fb4bb75e792f602e2afb011407b5a517329590b8a8ccff9d9a26c5e7e8b3107f",
+      "cauHoi": "Khí hiếm có phải là argon không?"
+    },
+    {
+      "id": "hs:bieu:280429:8201",
+      "nut": "bieu:280429",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKhiHiem28042",
+      "daTri": false,
+      "tap": [
+        "argon"
+      ],
+      "tapDu": [
+        "argon",
+        "heli",
+        "neon",
+        "krypton",
+        "xenon"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:7#1",
+      "moNguonVanTay": "29c99d99b2473d0ef38a1997776e0c1b36fe126634e9a73b816f674254ffdd31",
+      "nguon": "bieu:280429#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
+      "cauHoi": "Khí hiếm có phải là argon (2804.21) không?"
+    },
+    {
+      "id": "hs:bieu:28042900:8201",
+      "nut": "bieu:28042900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiKhiHiem28042",
+      "daTri": false,
+      "tap": [
+        "argon"
+      ],
+      "tapDu": [
+        "argon",
+        "heli",
+        "neon",
+        "krypton",
+        "xenon"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:7#1",
+      "moNguonVanTay": "29c99d99b2473d0ef38a1997776e0c1b36fe126634e9a73b816f674254ffdd31",
+      "nguon": "bieu:28042900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
+      "cauHoi": "Khí hiếm có phải là argon (2804.21.00) không?"
+    },
+    {
+      "id": "hs:bieu:280430:8201",
+      "nut": "bieu:280430",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "nitơ"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:18#1",
+      "moNguonVanTay": "2faf428c8383ab3bf0fe6fe42b4b2e14ddc1c4751ce22f13340428c0e38a465d",
+      "nguon": "bieu:280430#1",
+      "trich": "- Nitơ",
+      "vanTay": "cbd27514226fa13a958e7ffd320879f65e64f04e8a99b0c180e9e2345519cf94",
+      "cauHoi": "Hàng hóa có phải là nguyên tố nitơ không?"
+    },
+    {
+      "id": "hs:bieu:28043000:8201",
+      "nut": "bieu:28043000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "nitơ"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:18#1",
+      "moNguonVanTay": "2faf428c8383ab3bf0fe6fe42b4b2e14ddc1c4751ce22f13340428c0e38a465d",
+      "nguon": "bieu:28043000#1",
+      "trich": "- Nitơ",
+      "vanTay": "cbd27514226fa13a958e7ffd320879f65e64f04e8a99b0c180e9e2345519cf94",
+      "cauHoi": "Hàng hóa có phải là nguyên tố nitơ không?"
+    },
+    {
+      "id": "hs:bieu:280440:8201",
+      "nut": "bieu:280440",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "oxy (kể cả ozon)"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:24#1",
+      "moNguonVanTay": "6693f7cec0da6a6f4118d224812b97518ef9f2a9fc5be3e34326588627d969f1",
+      "nguon": "bieu:280440#1",
+      "trich": "- Oxy",
+      "vanTay": "08d2299ce0aee51f87bacb0583fcf04078ea6eea4f5b5b47b93f96f5654e81b9",
+      "cauHoi": "Hàng hóa có phải là nguyên tố oxy (kể cả dạng thù hình ozon) không?"
+    },
+    {
+      "id": "hs:bieu:28044000:8201",
+      "nut": "bieu:28044000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "oxy (kể cả ozon)"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:24#1",
+      "moNguonVanTay": "6693f7cec0da6a6f4118d224812b97518ef9f2a9fc5be3e34326588627d969f1",
+      "nguon": "bieu:28044000#1",
+      "trich": "- Oxy",
+      "vanTay": "08d2299ce0aee51f87bacb0583fcf04078ea6eea4f5b5b47b93f96f5654e81b9",
+      "cauHoi": "Hàng hóa có phải là nguyên tố oxy (kể cả dạng thù hình ozon) không?"
+    },
+    {
+      "id": "hs:bieu:280450:8201",
+      "nut": "bieu:280450",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "bo",
+        "telu"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:26#1",
+      "moNguonVanTay": "dc2c7e01516945c469378d60167f93fc878be74e0d4aed824bf2f55d7fed1f02",
+      "nguon": "bieu:280450#1",
+      "trich": "- Bo; telu",
+      "vanTay": "512618c86d024fc070155bf72af415adee16fe4f1c362e83162aedd1840570aa",
+      "cauHoi": "Hàng hóa có phải là nguyên tố bo hoặc nguyên tố telu không?"
+    },
+    {
+      "id": "hs:bieu:28045000:8201",
+      "nut": "bieu:28045000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "bo",
+        "telu"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:26#1",
+      "moNguonVanTay": "dc2c7e01516945c469378d60167f93fc878be74e0d4aed824bf2f55d7fed1f02",
+      "nguon": "bieu:28045000#1",
+      "trich": "- Bo; telu",
+      "vanTay": "512618c86d024fc070155bf72af415adee16fe4f1c362e83162aedd1840570aa",
+      "cauHoi": "Hàng hóa có phải là nguyên tố bo hoặc nguyên tố telu không?"
+    },
+    {
+      "id": "hs:bieu:28046:8201",
+      "nut": "bieu:28046",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "silic"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:31#1",
+      "moNguonVanTay": "659b416ac658c3bbc82941404e45ac3ec01c332142c1e3151d2fa69d65ef90d5",
+      "nguon": "bieu:28046#1",
+      "trich": "- Silic:",
+      "vanTay": "68271ff8419c96c674e82bb978971de198f51e01f3ce1bade8ab579710ebfd8b",
+      "cauHoi": "Hàng hóa có phải là nguyên tố silic không?"
+    },
+    {
+      "id": "hs:bieu:280461:8201",
+      "nut": "bieu:280461",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "mo": "NGUONG",
+      "nguong": "hs:bieu:280461:7401",
+      "nguon": "bieu:280461#1",
+      "trich": "- - Có hàm lượng silic không dưới 99,99% tính theo trọng lượng",
+      "vanTay": "bc0cb0ab8d275298cf6d02740cd3ea14b8ed930a2796294b92cd0c70b96a5388",
+      "cauHoi": "Silic có hàm lượng không dưới 99,99% tính theo trọng lượng không?"
+    },
+    {
+      "id": "hs:bieu:28046100:8201",
+      "nut": "bieu:28046100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "mo": "NGUONG",
+      "nguong": "hs:bieu:28046100:7401",
+      "nguon": "bieu:28046100#1",
+      "trich": "- - Có hàm lượng silic không dưới 99,99% tính theo trọng lượng",
+      "vanTay": "bc0cb0ab8d275298cf6d02740cd3ea14b8ed930a2796294b92cd0c70b96a5388",
+      "cauHoi": "Silic có hàm lượng không dưới 99,99% tính theo trọng lượng không?"
+    },
+    {
+      "id": "hs:bieu:280469:8201",
+      "nut": "bieu:280469",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "mo": "NGUONG",
+      "nguong": "hs:bieu:280469:7401",
+      "nguon": "bieu:280469#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
+      "cauHoi": "Silic có hàm lượng dưới 99,99% tính theo trọng lượng không?"
+    },
+    {
+      "id": "hs:bieu:28046900:8201",
+      "nut": "bieu:28046900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "mo": "NGUONG",
+      "nguong": "hs:bieu:280469:7401",
+      "nguon": "bieu:28046900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
+      "cauHoi": "Silic có hàm lượng dưới 99,99% tính theo trọng lượng không?"
+    },
+    {
+      "id": "hs:bieu:280470:8201",
+      "nut": "bieu:280470",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "phospho"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:35#1",
+      "moNguonVanTay": "efd7d7ecd2c175f4f1023563b03308b2a61a0d2164d43fdcff22c134ff9fb08e",
+      "nguon": "bieu:280470#1",
+      "trich": "- Phospho",
+      "vanTay": "72ec15d81cc5abce0443e2126eed357f904ce242fd75750763d6cba328db4420",
+      "cauHoi": "Hàng hóa có phải là nguyên tố phospho (phospho trắng hoặc phospho đỏ) không?"
+    },
+    {
+      "id": "hs:bieu:28047000:8201",
+      "nut": "bieu:28047000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "phospho"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:35#1",
+      "moNguonVanTay": "efd7d7ecd2c175f4f1023563b03308b2a61a0d2164d43fdcff22c134ff9fb08e",
+      "nguon": "bieu:28047000#1",
+      "trich": "- Phospho",
+      "vanTay": "72ec15d81cc5abce0443e2126eed357f904ce242fd75750763d6cba328db4420",
+      "cauHoi": "Hàng hóa có phải là nguyên tố phospho (phospho trắng hoặc phospho đỏ) không?"
+    },
+    {
+      "id": "hs:bieu:280480:8201",
+      "nut": "bieu:280480",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "arsen"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:41#1",
+      "moNguonVanTay": "bba02e1811961aed15e824fbbd75ac0d938d79f6dd2b0590dc4e5c199168c25e",
+      "nguon": "bieu:280480#1",
+      "trich": "- Arsen",
+      "vanTay": "9bfdc05003bfb26bbd555a86fc2970d5c9145620ebf52b00d3c70e9b6d8a5385",
+      "cauHoi": "Hàng hóa có phải là nguyên tố arsen (asen kim loại hoặc asen vàng) không?"
+    },
+    {
+      "id": "hs:bieu:28048000:8201",
+      "nut": "bieu:28048000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "arsen"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:41#1",
+      "moNguonVanTay": "bba02e1811961aed15e824fbbd75ac0d938d79f6dd2b0590dc4e5c199168c25e",
+      "nguon": "bieu:28048000#1",
+      "trich": "- Arsen",
+      "vanTay": "9bfdc05003bfb26bbd555a86fc2970d5c9145620ebf52b00d3c70e9b6d8a5385",
+      "cauHoi": "Hàng hóa có phải là nguyên tố arsen (asen kim loại hoặc asen vàng) không?"
+    },
+    {
+      "id": "hs:bieu:280490:8201",
+      "nut": "bieu:280490",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "selen"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:47#1",
+      "moNguonVanTay": "856d6c4ea9b947af047911848c233fb3363fa0fd6d5c4543255a87ca4c9885c9",
+      "nguon": "bieu:280490#1",
+      "trich": "- Selen",
+      "vanTay": "8ce7b419af7ab1bf9da874fce9a8db5267e2ede46a4555aaafa8182d65df6917",
+      "cauHoi": "Hàng hóa có phải là nguyên tố selen không?"
+    },
+    {
+      "id": "hs:bieu:28049000:8201",
+      "nut": "bieu:28049000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToPhiKim2804",
+      "daTri": false,
+      "tap": [
+        "selen"
+      ],
+      "tapDu": [
+        "hydro",
+        "khí hiếm",
+        "nitơ",
+        "oxy (kể cả ozon)",
+        "bo",
+        "telu",
+        "silic",
+        "phospho",
+        "arsen",
+        "selen"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2804:ct:47#1",
+      "moNguonVanTay": "856d6c4ea9b947af047911848c233fb3363fa0fd6d5c4543255a87ca4c9885c9",
+      "nguon": "bieu:28049000#1",
+      "trich": "- Selen",
+      "vanTay": "8ce7b419af7ab1bf9da874fce9a8db5267e2ede46a4555aaafa8182d65df6917",
+      "cauHoi": "Hàng hóa có phải là nguyên tố selen không?"
+    },
+    {
+      "id": "hs:bieu:2804:8203",
+      "nut": "bieu:2804",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2844",
+        "bieu:2845",
+        "bieu:3818",
+        "bieu:8110"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2804:ct:14#1",
+          "trich": "Radon là khí trơ phóng xạ thuộc nhóm 28.44 được tạo ra bởi sự phân rã phóng xạ từ radium.",
+          "vanTay": "ee79c2fee224c8468845bf2f452bc5e4df76f77432a0658c6520aba892d3a19b",
+          "nhom": "bieu:2844"
+        },
+        {
+          "nguon": "nhom:2804:ct:5#1",
+          "trich": "Nhóm này không bao gồm doteri (đồng vị bền vững của hydro) thuộc nhóm 28.45, và triti (đồng vị phóng xạ của hydro) thuộc nhóm 28.44.",
+          "vanTay": "934e558d4b61e6559fdec273b254d5e2b60bd5ba56a7d551b2359984cbc6ca18",
+          "nhom": "bieu:2845"
+        },
+        {
+          "nguon": "chuong:28:cg:8#2",
+          "trich": "Khi được cắt thành hình đĩa, miếng hoặc hình dáng tương tự, chúng phải được xếp vào nhóm 38.18.",
+          "vanTay": "7ff2aeb986a647da7b70a9386f07e5f6c607bd32c2950d52076f8263e9a308ce",
+          "nhom": "bieu:3818"
+        },
+        {
+          "nguon": "nhom:2804:ct:52#1",
+          "trich": "Trong Danh mục, antimon được phân loại như là một kim loại (nhóm 81.10).",
+          "vanTay": "fe428b896843974140e6909106cb7893448962dda63f3ba0df820c42c0bca2ab",
+          "nhom": "bieu:8110"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:2512",
+          "nguon": "bieu:2512#1",
+          "trich": "Bột hóa thạch silic (ví dụ, đất tảo cát, tripolite và diatomite) và đất silic tương tự, đã hoặc chưa nung, có trọng lượng riêng biểu kiến không quá 1",
+          "vanTay": "cb5217ab46a27930fac01668e797cd7c8e9a23802eec58bea180bb957ddf3b3a",
+          "lyDo": "Nhóm 25.12 là bột hóa thạch silic và đất silic tương tự, không phải nguyên tố silic đơn chất."
+        },
+        {
+          "nhom": "bieu:2812",
+          "nguon": "bieu:2812#1",
+          "trich": "Halogenua và oxit halogenua của phi kim loại",
+          "vanTay": "c2f0b74af8c5d6e7ce2ac6084028cc50e75ce6e453734446bb21f01d3b20ae44",
+          "lyDo": "Nhóm 28.12 là hợp chất halogenua và oxit halogenua của phi kim loại."
+        },
+        {
+          "nhom": "bieu:2813",
+          "nguon": "bieu:2813#1",
+          "trich": "Sulphua của phi kim loại; phospho trisulphua thương phẩm",
+          "vanTay": "df88b000759af0a851fda1d21449f0ecc2745c56d88ae7284185f3d448847486",
+          "lyDo": "Nhóm 28.13 là hợp chất sulphua của phi kim loại."
+        },
+        {
+          "nhom": "bieu:2849",
+          "nguon": "bieu:2849#1",
+          "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "49ce46b6016570196bbc577b8b25ea74c38acbf4b192eb39282244859006977e",
+          "lyDo": "Nhóm 28.49 là hợp chất carbua."
+        },
+        {
+          "nhom": "bieu:2912",
+          "nguon": "bieu:2912#1",
+          "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+          "vanTay": "d0413affd80624798b81a5760b82e19753ff1ddafdc07f5656a94ec4e449bd78",
+          "lyDo": "Nhóm 29.12 là hợp chất hữu cơ aldehyt."
+        },
+        {
+          "nhom": "bieu:2929",
+          "nguon": "bieu:2929#1",
+          "trich": "Hợp chất chức nitơ khác",
+          "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57",
+          "lyDo": "Nhóm 29.29 là hợp chất hữu cơ chức nitơ khác."
+        },
+        {
+          "nhom": "bieu:2931",
+          "nguon": "bieu:2931#1",
+          "trich": "Hợp chất vô cơ - hữu cơ khác",
+          "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c",
+          "lyDo": "Nhóm 29.31 là hợp chất vô cơ - hữu cơ khác."
+        },
+        {
+          "nhom": "bieu:2933",
+          "nguon": "bieu:2933#1",
+          "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ",
+          "vanTay": "f26d036b0e2d961c7c32cbc4092bee88f478e6f72480bd8ce22fa9e1c6a5d89a",
+          "lyDo": "Nhóm 29.33 là hợp chất hữu cơ dị vòng chứa nitơ."
+        },
+        {
+          "nhom": "bieu:3102",
+          "nguon": "bieu:3102#1",
+          "trich": "Phân khoáng hoặc phân hóa học, có chứa nitơ",
+          "vanTay": "ac59715c0e5ba1b441c8d2dd0ada7ae101ea87102c1f589134553a867284263d",
+          "lyDo": "Nhóm 31.02 là phân bón chứa nitơ."
+        },
+        {
+          "nhom": "bieu:3105",
+          "nguon": "bieu:3105#1",
+          "trich": "Phân khoáng hoặc phân hóa học chứa hai hoặc ba nguyên tố cấu thành phân bón là nitơ, phospho và ka li; phân bón khác; các mặt hàng của Chương này ở dạng viên (tablet) hoặc các dạng tương tự hoặc đóng gói với trọng lượng cả bì không quá 10 kg",
+          "vanTay": "3597932da3c65dd42d43499aeabae688f4de2892a07e386b99942fef2c66f17f",
+          "lyDo": "Nhóm 31.05 là phân bón hỗn hợp chứa nitơ, phospho, kali."
+        },
+        {
+          "nhom": "bieu:3910",
+          "nguon": "bieu:3910#1",
+          "trich": "Các silicon dạng nguyên sinh",
+          "vanTay": "cc2b68525263ba54b034a2386933a0fb282d0271cdb90f8f3c492160c406e08d",
+          "lyDo": "Nhóm 39.10 là polyme silicon dạng nguyên sinh."
+        },
+        {
+          "nhom": "bieu:6901",
+          "nguon": "bieu:6901#1",
+          "trich": "Gạch, gạch khối, tấm lát (tiles) và các loại hàng gốm, sứ khác làm từ bột silic hóa thạch (ví dụ, đất tảo cát, đá tảo silic hoặc diatomit) hoặc từ các loại đất silic tương tự",
+          "vanTay": "fb2e341ead7603fd7b0deaa900cb18cd0a638ed53cccb2c48a80ab9f43e38f38",
+          "lyDo": "Nhóm 69.01 là gạch và hàng gốm sứ làm từ bột silic hóa thạch."
+        },
+        {
+          "nhom": "bieu:7202",
+          "nguon": "bieu:7202#1",
+          "trich": "Hợp kim fero",
+          "vanTay": "5911b85ae50abcd6adfd5b2d79a257b552e6ac55b5724aa0f0209168d6a958ed",
+          "lyDo": "Nhóm 72.02 là hợp kim fero."
+        },
+        {
+          "nhom": "bieu:7227",
+          "nguon": "bieu:7227#1",
+          "trich": "Các dạng thanh và que, của thép hợp kim khác, được cán nóng, dạng cuộn không đều",
+          "vanTay": "afae0f90ddf64cd16f103a39cbe50eb49e00a4633ed96306a3b0d0de4fa20103",
+          "lyDo": "Nhóm 72.27 là thanh và que của thép hợp kim khác."
+        },
+        {
+          "nhom": "bieu:7229",
+          "nguon": "bieu:7229#1",
+          "trich": "Dây thép hợp kim khác",
+          "vanTay": "c42aee6280aa68ef9a127b013c1d3485c5f3a61df4e832a671415d67829eba4c",
+          "lyDo": "Nhóm 72.29 là dây thép hợp kim khác."
+        }
+      ],
+      "trich": "Hydro, khí hiếm và các phi kim loại khác",
+      "nguon": "bieu:2804#1",
+      "vanTay": "ccb2eff9621e2edfe9ae5d5cdcf6e60cdb6abe35c708c51ac46b83b18ef7af5b"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:280410",
+      "ten": "- Hydro",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.10 chỉ định đích danh nguyên tố hydro.",
+      "dieuKienIds": [
+        "hs:bieu:280410:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280421: là khí hiếm argon",
+        "bieu:280429: là khí hiếm khác",
+        "bieu:280430: là nitơ",
+        "bieu:280440: là oxy",
+        "bieu:280450: là bo hoặc telu",
+        "bieu:280461: là silic hàm lượng >= 99,99%",
+        "bieu:280469: là silic khác",
+        "bieu:280470: là phospho",
+        "bieu:280480: là arsen",
+        "bieu:280490: là selen"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280410#1",
+          "trich": "- Hydro",
+          "vanTay": "7e93bcf3c85bf6f8f9e97e6978d9be7a363de7dbe7cda56559b960acb8625744"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280421",
+      "ten": "- - Argon",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.21 chỉ định đích danh khí hiếm argon.",
+      "dieuKienIds": [
+        "hs:bieu:28042:8201",
+        "hs:bieu:280421:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280429: là các khí hiếm khác ngoài argon (heli, neon, krypton, xenon)"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280421#1",
+          "trich": "- - Argon",
+          "vanTay": "fb4bb75e792f602e2afb011407b5a517329590b8a8ccff9d9a26c5e7e8b3107f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280429",
+      "ten": "- - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.29 là phần bù của 2804.21 dưới nhánh khí hiếm 2804.2, bao gồm các khí hiếm không phóng xạ còn lại (heli, neon, krypton, xenon).",
+      "dieuKienIds": [
+        "hs:bieu:28042:8201",
+        "hs:bieu:280429:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280421: là khí hiếm argon"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280429#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "nhom:2804:ct:7#1",
+          "trich": "Thuật ngữ “khí hiếm” (khí trơ) được áp dụng cho các nguyên tố liệt kê dưới đây.",
+          "vanTay": "29c99d99b2473d0ef38a1997776e0c1b36fe126634e9a73b816f674254ffdd31"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280430",
+      "ten": "- Nitơ",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.30 chỉ định đích danh nguyên tố nitơ.",
+      "dieuKienIds": [
+        "hs:bieu:280430:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280410: là hydro",
+        "bieu:280421: là argon",
+        "bieu:280429: là khí hiếm khác",
+        "bieu:280440: là oxy",
+        "bieu:280450: là bo hoặc telu",
+        "bieu:280461: là silic hàm lượng >= 99,99%",
+        "bieu:280469: là silic khác",
+        "bieu:280470: là phospho",
+        "bieu:280480: là arsen",
+        "bieu:280490: là selen"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280430#1",
+          "trich": "- Nitơ",
+          "vanTay": "cbd27514226fa13a958e7ffd320879f65e64f04e8a99b0c180e9e2345519cf94"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280440",
+      "ten": "- Oxy",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.40 chỉ định đích danh nguyên tố oxy (bao gồm cả dạng thù hình ozon theo chú giải nhóm 28.04).",
+      "dieuKienIds": [
+        "hs:bieu:280440:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280410: là hydro",
+        "bieu:280421: là argon",
+        "bieu:280429: là khí hiếm khác",
+        "bieu:280430: là nitơ",
+        "bieu:280450: là bo hoặc telu",
+        "bieu:280461: là silic hàm lượng >= 99,99%",
+        "bieu:280469: là silic khác",
+        "bieu:280470: là phospho",
+        "bieu:280480: là arsen",
+        "bieu:280490: là selen"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280440#1",
+          "trich": "- Oxy",
+          "vanTay": "08d2299ce0aee51f87bacb0583fcf04078ea6eea4f5b5b47b93f96f5654e81b9"
+        },
+        {
+          "idCau": "nhom:2804:ct:24#1",
+          "trich": "Nhóm này cũng bao gồm cả ozon, một dạng thù hình khác của oxy thu được nhờ phản ứng của tia lửa điện, hoặc phóng điện.",
+          "vanTay": "6693f7cec0da6a6f4118d224812b97518ef9f2a9fc5be3e34326588627d969f1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280450",
+      "ten": "- Bo; telu",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.50 chỉ định đích danh hai nguyên tố bo và telu.",
+      "dieuKienIds": [
+        "hs:bieu:280450:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280410: là hydro",
+        "bieu:280421: là argon",
+        "bieu:280429: là khí hiếm khác",
+        "bieu:280430: là nitơ",
+        "bieu:280440: là oxy",
+        "bieu:280461: là silic hàm lượng >= 99,99%",
+        "bieu:280469: là silic khác",
+        "bieu:280470: là phospho",
+        "bieu:280480: là arsen",
+        "bieu:280490: là selen"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280450#1",
+          "trich": "- Bo; telu",
+          "vanTay": "512618c86d024fc070155bf72af415adee16fe4f1c362e83162aedd1840570aa"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280461",
+      "ten": "- - Có hàm lượng silic không dưới 99,99% tính theo trọng lượng",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.61 xác định bằng ngưỡng định lượng rõ ràng: silic có hàm lượng không dưới 99,99% tính theo trọng lượng.",
+      "dieuKienIds": [
+        "hs:bieu:28046:8201",
+        "hs:bieu:280461:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280469: là silic có hàm lượng dưới 99,99% tính theo trọng lượng"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280461#1",
+          "trich": "- - Có hàm lượng silic không dưới 99,99% tính theo trọng lượng",
+          "vanTay": "bc0cb0ab8d275298cf6d02740cd3ea14b8ed930a2796294b92cd0c70b96a5388"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280469",
+      "ten": "- - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.69 là phần bù định lượng của 2804.61 dưới nhánh silic 2804.6: silic có hàm lượng dưới 99,99% tính theo trọng lượng.",
+      "dieuKienIds": [
+        "hs:bieu:28046:8201",
+        "hs:bieu:280469:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280461: là silic có hàm lượng không dưới 99,99% tính theo trọng lượng"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280469#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280470",
+      "ten": "- Phospho",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.70 chỉ định đích danh nguyên tố phospho (bao gồm cả phospho trắng và phospho đỏ).",
+      "dieuKienIds": [
+        "hs:bieu:280470:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280410: là hydro",
+        "bieu:280421: là argon",
+        "bieu:280429: là khí hiếm khác",
+        "bieu:280430: là nitơ",
+        "bieu:280440: là oxy",
+        "bieu:280450: là bo hoặc telu",
+        "bieu:280461: là silic hàm lượng >= 99,99%",
+        "bieu:280469: là silic khác",
+        "bieu:280480: là arsen",
+        "bieu:280490: là selen"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280470#1",
+          "trich": "- Phospho",
+          "vanTay": "72ec15d81cc5abce0443e2126eed357f904ce242fd75750763d6cba328db4420"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280480",
+      "ten": "- Arsen",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.80 chỉ định đích danh nguyên tố arsen.",
+      "dieuKienIds": [
+        "hs:bieu:280480:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280410: là hydro",
+        "bieu:280421: là argon",
+        "bieu:280429: là khí hiếm khác",
+        "bieu:280430: là nitơ",
+        "bieu:280440: là oxy",
+        "bieu:280450: là bo hoặc telu",
+        "bieu:280461: là silic hàm lượng >= 99,99%",
+        "bieu:280469: là silic khác",
+        "bieu:280470: là phospho",
+        "bieu:280490: là selen"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280480#1",
+          "trich": "- Arsen",
+          "vanTay": "9bfdc05003bfb26bbd555a86fc2970d5c9145620ebf52b00d3c70e9b6d8a5385"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280490",
+      "ten": "- Selen",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2804.90 chỉ định đích danh nguyên tố selen.",
+      "dieuKienIds": [
+        "hs:bieu:280490:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280410: là hydro",
+        "bieu:280421: là argon",
+        "bieu:280429: là khí hiếm khác",
+        "bieu:280430: là nitơ",
+        "bieu:280440: là oxy",
+        "bieu:280450: là bo hoặc telu",
+        "bieu:280461: là silic hàm lượng >= 99,99%",
+        "bieu:280469: là silic khác",
+        "bieu:280470: là phospho",
+        "bieu:280480: là arsen"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280490#1",
+          "trich": "- Selen",
+          "vanTay": "8ce7b419af7ab1bf9da874fce9a8db5267e2ede46a4555aaafa8182d65df6917"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28041000",
+      "ten": "- Hydro",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.10.00 trùng phạm vi phân nhóm 2804.10 (nguyên tố hydro).",
+      "dieuKienIds": [
+        "hs:bieu:28041000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28041000#1",
+          "trich": "- Hydro",
+          "vanTay": "7e93bcf3c85bf6f8f9e97e6978d9be7a363de7dbe7cda56559b960acb8625744"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28042100",
+      "ten": "- - Argon",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.21.00 trùng phạm vi phân nhóm 2804.21 (khí hiếm argon).",
+      "dieuKienIds": [
+        "hs:bieu:28042:8201",
+        "hs:bieu:28042100:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28042900: là các khí hiếm khác ngoài argon"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28042100#1",
+          "trich": "- - Argon",
+          "vanTay": "fb4bb75e792f602e2afb011407b5a517329590b8a8ccff9d9a26c5e7e8b3107f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28042900",
+      "ten": "- - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.29.00 trùng phạm vi phân nhóm 2804.29 (các khí hiếm khác ngoài argon).",
+      "dieuKienIds": [
+        "hs:bieu:28042:8201",
+        "hs:bieu:28042900:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28042100: là khí hiếm argon"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28042900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28043000",
+      "ten": "- Nitơ",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.30.00 trùng phạm vi phân nhóm 2804.30 (nguyên tố nitơ).",
+      "dieuKienIds": [
+        "hs:bieu:28043000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28043000#1",
+          "trich": "- Nitơ",
+          "vanTay": "cbd27514226fa13a958e7ffd320879f65e64f04e8a99b0c180e9e2345519cf94"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28044000",
+      "ten": "- Oxy",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.40.00 trùng phạm vi phân nhóm 2804.40 (nguyên tố oxy, kể cả ozon).",
+      "dieuKienIds": [
+        "hs:bieu:28044000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28044000#1",
+          "trich": "- Oxy",
+          "vanTay": "08d2299ce0aee51f87bacb0583fcf04078ea6eea4f5b5b47b93f96f5654e81b9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28045000",
+      "ten": "- Bo; telu",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.50.00 trùng phạm vi phân nhóm 2804.50 (nguyên tố bo hoặc telu).",
+      "dieuKienIds": [
+        "hs:bieu:28045000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28045000#1",
+          "trich": "- Bo; telu",
+          "vanTay": "512618c86d024fc070155bf72af415adee16fe4f1c362e83162aedd1840570aa"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28046100",
+      "ten": "- - Có hàm lượng silic không dưới 99,99% tính theo trọng lượng",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.61.00 trùng phạm vi phân nhóm 2804.61 (silic có hàm lượng không dưới 99,99% tính theo trọng lượng).",
+      "dieuKienIds": [
+        "hs:bieu:28046:8201",
+        "hs:bieu:28046100:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28046900: là silic có hàm lượng dưới 99,99% tính theo trọng lượng"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28046100#1",
+          "trich": "- - Có hàm lượng silic không dưới 99,99% tính theo trọng lượng",
+          "vanTay": "bc0cb0ab8d275298cf6d02740cd3ea14b8ed930a2796294b92cd0c70b96a5388"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28046900",
+      "ten": "- - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.69.00 trùng phạm vi phân nhóm 2804.69 (silic có hàm lượng dưới 99,99% tính theo trọng lượng).",
+      "dieuKienIds": [
+        "hs:bieu:28046:8201",
+        "hs:bieu:28046900:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28046100: là silic có hàm lượng không dưới 99,99% tính theo trọng lượng"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28046900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28047000",
+      "ten": "- Phospho",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.70.00 trùng phạm vi phân nhóm 2804.70 (nguyên tố phospho).",
+      "dieuKienIds": [
+        "hs:bieu:28047000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28047000#1",
+          "trich": "- Phospho",
+          "vanTay": "72ec15d81cc5abce0443e2126eed357f904ce242fd75750763d6cba328db4420"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28048000",
+      "ten": "- Arsen",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.80.00 trùng phạm vi phân nhóm 2804.80 (nguyên tố arsen).",
+      "dieuKienIds": [
+        "hs:bieu:28048000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28048000#1",
+          "trich": "- Arsen",
+          "vanTay": "9bfdc05003bfb26bbd555a86fc2970d5c9145620ebf52b00d3c70e9b6d8a5385"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28049000",
+      "ten": "- Selen",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2804.90.00 trùng phạm vi phân nhóm 2804.90 (nguyên tố selen).",
+      "dieuKienIds": [
+        "hs:bieu:28049000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28049000#1",
+          "trich": "- Selen",
+          "vanTay": "8ce7b419af7ab1bf9da874fce9a8db5267e2ede46a4555aaafa8182d65df6917"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

@@ -1,0 +1,572 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2845",
+    "nut": "bieu:2845",
+    "chuong": "28",
+    "ten": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "0f7fc85026dfb7e30a50e6145a872b64f703325185aa949e59f0d9893ddba7b0",
+    "canCu": [
+      {
+        "idCau": "bieu:2845#1",
+        "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+        "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385"
+      },
+      {
+        "idCau": "chuong:28:cg:6:ket#1",
+        "trich": "Theo mục đích của Chú giải này và cách diễn đạt của các nhóm 28.44 và 28.45, thuật ngữ “chất đồng vị”, đề cập tới:\n",
+        "vanTay": "52219f4ee03e861b6c6579a89518924a87470cd37c9873ca9452a13ab02935eb"
+      },
+      {
+        "idCau": "chuong:28:cg:6:ket#2",
+        "trich": "- các hạt nhân riêng lẻ, không kể những hạt nhân tồn tại trong thiên nhiên dưới dạng chất đồng vị đơn;\n",
+        "vanTay": "e173327389404181b2fb1a93dacb3193fda70007b3f443c1a65f81c20a243b3f"
+      },
+      {
+        "idCau": "chuong:28:cg:6:ket#3",
+        "trich": "- hỗn hợp các chất đồng vị của một nguyên tố và nguyên tố đó, đã được làm giàu bằng một hoặc vài chất đồng vị nói trên, nghĩa là các nguyên tố mà thành phần đồng vị tự nhiên đã được làm thay đổi một cách nhân tạo.",
+        "vanTay": "5f0fb114770b5e820b7b93899e3edc31cf05b0ccee22253f36dfb382a7246999"
+      },
+      {
+        "idCau": "nhom:2845:ct:2#1",
+        "trich": "Nhóm này bao gồm các đồng vị bền vững, đó là các chất không phải đồng vị phóng xạ và các hợp chất hữu cơ hoặc vô cơ của chúng, đã hoặc chưa được xác định về một hóa học.",
+        "vanTay": "04709c5bd0af309b0262558e9e06d62813275eaf7377369a6ab30d9e5f97aad3"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "dieuKien": "Là chất đồng vị bền vững (không phải đồng vị phóng xạ thuộc nhóm 28.44) hoặc các hợp chất vô cơ hay hữu cơ của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+        "canCu": [
+          {
+            "idCau": "bieu:2845#1",
+            "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385"
+          },
+          {
+            "idCau": "chuong:28:cg:6:ket#1",
+            "trich": "Theo mục đích của Chú giải này và cách diễn đạt của các nhóm 28.44 và 28.45, thuật ngữ “chất đồng vị”, đề cập tới:\n",
+            "vanTay": "52219f4ee03e861b6c6579a89518924a87470cd37c9873ca9452a13ab02935eb"
+          },
+          {
+            "idCau": "nhom:2845:ct:2#1",
+            "trich": "Nhóm này bao gồm các đồng vị bền vững, đó là các chất không phải đồng vị phóng xạ và các hợp chất hữu cơ hoặc vô cơ của chúng, đã hoặc chưa được xác định về một hóa học.",
+            "vanTay": "04709c5bd0af309b0262558e9e06d62813275eaf7377369a6ab30d9e5f97aad3"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các đồng vị phóng xạ và hợp chất của chúng (nhóm 28.44)",
+        "dich": "bieu:2844",
+        "canCu": [
+          {
+            "idCau": "bieu:2845#1",
+            "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385"
+          },
+          {
+            "idCau": "nhom:2845:ct:2#1",
+            "trich": "Nhóm này bao gồm các đồng vị bền vững, đó là các chất không phải đồng vị phóng xạ và các hợp chất hữu cơ hoặc vô cơ của chúng, đã hoặc chưa được xác định về một hóa học.",
+            "vanTay": "04709c5bd0af309b0262558e9e06d62813275eaf7377369a6ab30d9e5f97aad3"
+          }
+        ]
+      },
+      {
+        "moTa": "Những hạt nhân tồn tại trong thiên nhiên dưới dạng chất đồng vị đơn (phân loại vào nhóm nguyên tố hóa học tương ứng)",
+        "dich": "bieu:2804",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:6:ket#2",
+            "trich": "- các hạt nhân riêng lẻ, không kể những hạt nhân tồn tại trong thiên nhiên dưới dạng chất đồng vị đơn;\n",
+            "vanTay": "e173327389404181b2fb1a93dacb3193fda70007b3f443c1a65f81c20a243b3f"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:8401",
+        "lyDo": "Nhóm 8401 (Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2845 (Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học).",
+        "canCu": [
+          {
+            "idCau": "bieu:8401#1",
+            "trich": "Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị",
+            "vanTay": "e48b91024115cc0323b4adb7068d2b7bd84b621a3bc1f47aed97d58e2c61ec60"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "loai-dong-vi-hoac-hop-chat",
+        "kieu": "GIA_TRI",
+        "moTa": "Nước nặng (deuterium oxide, 2845.10), bo được làm giàu bo-10 và hợp chất (2845.20), liti được làm giàu liti-6 và hợp chất (2845.30), heli-3 (2845.40), hay loại khác (2845.90)"
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2845:8201",
+      "nut": "bieu:2845",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nhom-hop-chat-vo-co",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:2845#1",
+      "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+      "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385",
+      "cauHoi": "Mặt hàng có phải là chất đồng vị bền vững (trừ nhóm 28.44) hoặc hợp chất vô cơ/hữu cơ của các đồng vị này không?",
+      "moNguon": "chuong:28:cg:6:ket#1",
+      "moNguonVanTay": "52219f4ee03e861b6c6579a89518924a87470cd37c9873ca9452a13ab02935eb"
+    },
+    {
+      "id": "hs:bieu:284510:8201",
+      "nut": "bieu:284510",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nước nặng (deuterium oxide)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:284510#1",
+      "trich": "- Nước nặng (deuterium oxide)",
+      "vanTay": "494c1375bf5b780b13000d6121f3fd360bc6af269e2765896fc9f83e1fd8eb30",
+      "cauHoi": "Mặt hàng có phải là nước nặng (deuterium oxide) không?"
+    },
+    {
+      "id": "hs:bieu:28451000:8201",
+      "nut": "bieu:28451000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nước nặng (deuterium oxide)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:28451000#1",
+      "trich": "- Nước nặng (deuterium oxide)",
+      "vanTay": "494c1375bf5b780b13000d6121f3fd360bc6af269e2765896fc9f83e1fd8eb30",
+      "cauHoi": "Mặt hàng có phải là nước nặng (deuterium oxide) không?"
+    },
+    {
+      "id": "hs:bieu:284520:8201",
+      "nut": "bieu:284520",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "bo được làm giàu bo-10 và các hợp chất của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:284520#1",
+      "trich": "- Bo được làm giàu bo-10 và các hợp chất của nó",
+      "vanTay": "cefa433a002381c9eaa6ecc4c78124a418610ef3d9e0fe54a2bb5f74751b6a73",
+      "cauHoi": "Mặt hàng có phải là bo được làm giàu bo-10 hoặc các hợp chất của nó không?"
+    },
+    {
+      "id": "hs:bieu:28452000:8201",
+      "nut": "bieu:28452000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "bo được làm giàu bo-10 và các hợp chất của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:28452000#1",
+      "trich": "- Bo được làm giàu bo-10 và các hợp chất của nó",
+      "vanTay": "cefa433a002381c9eaa6ecc4c78124a418610ef3d9e0fe54a2bb5f74751b6a73",
+      "cauHoi": "Mặt hàng có phải là bo được làm giàu bo-10 hoặc các hợp chất của nó không?"
+    },
+    {
+      "id": "hs:bieu:284530:8201",
+      "nut": "bieu:284530",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "liti được làm giàu liti-6 và các hợp chất của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:284530#1",
+      "trich": "- Liti được làm giàu liti-6 và các hợp chất của nó",
+      "vanTay": "05de22a7f724eaca769b683eb5acf78ed290243bc22df86524327325c32d7f08",
+      "cauHoi": "Mặt hàng có phải là liti được làm giàu liti-6 hoặc các hợp chất của nó không?"
+    },
+    {
+      "id": "hs:bieu:28453000:8201",
+      "nut": "bieu:28453000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "liti được làm giàu liti-6 và các hợp chất của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:28453000#1",
+      "trich": "- Liti được làm giàu liti-6 và các hợp chất của nó",
+      "vanTay": "05de22a7f724eaca769b683eb5acf78ed290243bc22df86524327325c32d7f08",
+      "cauHoi": "Mặt hàng có phải là liti được làm giàu liti-6 hoặc các hợp chất của nó không?"
+    },
+    {
+      "id": "hs:bieu:284540:8201",
+      "nut": "bieu:284540",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "heli-3"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:284540#1",
+      "trich": "- Heli-3",
+      "vanTay": "51432f84c76c314c25aca02325b4610edff86146cd7e611e3514a1e919ce09aa",
+      "cauHoi": "Mặt hàng có phải là heli-3 không?"
+    },
+    {
+      "id": "hs:bieu:28454000:8201",
+      "nut": "bieu:28454000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "heli-3"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:28454000#1",
+      "trich": "- Heli-3",
+      "vanTay": "51432f84c76c314c25aca02325b4610edff86146cd7e611e3514a1e919ce09aa",
+      "cauHoi": "Mặt hàng có phải là heli-3 không?"
+    },
+    {
+      "id": "hs:bieu:284590:8201",
+      "nut": "bieu:284590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nước nặng (deuterium oxide)",
+        "bo được làm giàu bo-10 và các hợp chất của nó",
+        "liti được làm giàu liti-6 và các hợp chất của nó",
+        "heli-3"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:284590#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Mặt hàng có phải là đồng vị bền vững khác hoặc hợp chất của chúng (như deuterium, carbon-13...) ngoài 2845.10 đến 2845.40 không?",
+      "moNguon": "nhom:2845:ct:2#1",
+      "moNguonVanTay": "04709c5bd0af309b0262558e9e06d62813275eaf7377369a6ab30d9e5f97aad3"
+    },
+    {
+      "id": "hs:bieu:28459000:8201",
+      "nut": "bieu:28459000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-dong-vi-hoac-hop-chat",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nước nặng (deuterium oxide)",
+        "bo được làm giàu bo-10 và các hợp chất của nó",
+        "liti được làm giàu liti-6 và các hợp chất của nó",
+        "heli-3"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28459000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Mặt hàng có phải là đồng vị bền vững khác hoặc hợp chất của chúng ngoài 2845.10 đến 2845.40 không?",
+      "moNguon": "nhom:2845:ct:2#1",
+      "moNguonVanTay": "04709c5bd0af309b0262558e9e06d62813275eaf7377369a6ab30d9e5f97aad3"
+    },
+    {
+      "id": "hs:bieu:2845:8203",
+      "nut": "bieu:2845",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [],
+      "phepThu": [],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:8401",
+          "nguon": "bieu:8401#1",
+          "trich": "Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị",
+          "vanTay": "e48b91024115cc0323b4adb7068d2b7bd84b621a3bc1f47aed97d58e2c61ec60",
+          "lyDo": "Nhóm 8401 (Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2845 (Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học)."
+        }
+      ],
+      "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+      "nguon": "bieu:2845#1",
+      "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:284510",
+      "ten": "- Nước nặng (deuterium oxide)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Nước nặng (deuterium oxide) theo quy tắc 1 và 6.",
+      "dieuKienIds": [
+        "hs:bieu:2845:8201",
+        "hs:bieu:284510:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:284520",
+        "bieu:284530",
+        "bieu:284540",
+        "bieu:284590"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:284510#1",
+          "trich": "- Nước nặng (deuterium oxide)",
+          "vanTay": "494c1375bf5b780b13000d6121f3fd360bc6af269e2765896fc9f83e1fd8eb30"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:284520",
+      "ten": "- Bo được làm giàu bo-10 và các hợp chất của nó",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Bo được làm giàu bo-10 và các hợp chất của nó.",
+      "dieuKienIds": [
+        "hs:bieu:2845:8201",
+        "hs:bieu:284520:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:284510",
+        "bieu:284530",
+        "bieu:284540",
+        "bieu:284590"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:284520#1",
+          "trich": "- Bo được làm giàu bo-10 và các hợp chất của nó",
+          "vanTay": "cefa433a002381c9eaa6ecc4c78124a418610ef3d9e0fe54a2bb5f74751b6a73"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:284530",
+      "ten": "- Liti được làm giàu liti-6 và các hợp chất của nó",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Liti được làm giàu liti-6 và các hợp chất của nó.",
+      "dieuKienIds": [
+        "hs:bieu:2845:8201",
+        "hs:bieu:284530:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:284510",
+        "bieu:284520",
+        "bieu:284540",
+        "bieu:284590"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:284530#1",
+          "trich": "- Liti được làm giàu liti-6 và các hợp chất của nó",
+          "vanTay": "05de22a7f724eaca769b683eb5acf78ed290243bc22df86524327325c32d7f08"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:284540",
+      "ten": "- Heli-3",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Heli-3 theo quy tắc 1 và 6.",
+      "dieuKienIds": [
+        "hs:bieu:2845:8201",
+        "hs:bieu:284540:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:284510",
+        "bieu:284520",
+        "bieu:284530",
+        "bieu:284590"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:284540#1",
+          "trich": "- Heli-3",
+          "vanTay": "51432f84c76c314c25aca02325b4610edff86146cd7e611e3514a1e919ce09aa"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:284590",
+      "ten": "- Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Các đồng vị bền vững khác và hợp chất của chúng sau khi loại trừ 2845.10 đến 2845.40.",
+      "dieuKienIds": [
+        "hs:bieu:2845:8201",
+        "hs:bieu:284590:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:284510",
+        "bieu:284520",
+        "bieu:284530",
+        "bieu:284540"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:284590#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "nhom:2845:ct:2#1",
+          "trich": "Nhóm này bao gồm các đồng vị bền vững, đó là các chất không phải đồng vị phóng xạ và các hợp chất hữu cơ hoặc vô cơ của chúng, đã hoặc chưa được xác định về một hóa học.",
+          "vanTay": "04709c5bd0af309b0262558e9e06d62813275eaf7377369a6ab30d9e5f97aad3"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28451000",
+      "ten": "- Nước nặng (deuterium oxide)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số duy nhất của 2845.10.",
+      "dieuKienIds": [
+        "hs:bieu:28451000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28451000#1",
+          "trich": "- Nước nặng (deuterium oxide)",
+          "vanTay": "494c1375bf5b780b13000d6121f3fd360bc6af269e2765896fc9f83e1fd8eb30"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28452000",
+      "ten": "- Bo được làm giàu bo-10 và các hợp chất của nó",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số duy nhất của 2845.20.",
+      "dieuKienIds": [
+        "hs:bieu:28452000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28452000#1",
+          "trich": "- Bo được làm giàu bo-10 và các hợp chất của nó",
+          "vanTay": "cefa433a002381c9eaa6ecc4c78124a418610ef3d9e0fe54a2bb5f74751b6a73"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28453000",
+      "ten": "- Liti được làm giàu liti-6 và các hợp chất của nó",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số duy nhất của 2845.30.",
+      "dieuKienIds": [
+        "hs:bieu:28453000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28453000#1",
+          "trich": "- Liti được làm giàu liti-6 và các hợp chất của nó",
+          "vanTay": "05de22a7f724eaca769b683eb5acf78ed290243bc22df86524327325c32d7f08"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28454000",
+      "ten": "- Heli-3",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số duy nhất của 2845.40.",
+      "dieuKienIds": [
+        "hs:bieu:28454000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28454000#1",
+          "trich": "- Heli-3",
+          "vanTay": "51432f84c76c314c25aca02325b4610edff86146cd7e611e3514a1e919ce09aa"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28459000",
+      "ten": "- Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số duy nhất của 2845.90.",
+      "dieuKienIds": [
+        "hs:bieu:28459000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28459000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [],
+  "tenKhac": []
+}

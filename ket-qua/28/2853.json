@@ -1,0 +1,667 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2853",
+    "nut": "bieu:2853",
+    "chuong": "28",
+    "ten": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "dfce42dcaf6bcf3671924cbb84bf001f09b46ae57a8d751705eeb67b46f4f283",
+    "canCu": [
+      {
+        "idCau": "bieu:2853#1",
+        "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+        "vanTay": "f283005653548b8921edeeb994d7b9d433d2a1e91d80b6936e0e7c9e9d8c21cd"
+      },
+      {
+        "idCau": "chuong:28:cg:1:a#1",
+        "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+        "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+      },
+      {
+        "idCau": "chuong:28:cg:2:e#1",
+        "trich": "(e) Hydro peoxit, được làm rắn bằng urê (nhóm 28.47), oxysulphua carbon, halogenua thiocarbonyl, xyanogen, halogenua xyanogen và xyanamit và các dẫn xuất kim loại của chúng (nhóm 28.53) trừ xyanamit canxi, dạng tinh khiết hoặc không tinh khiết (Chương 31).",
+        "vanTay": "da7eda0e61d04e68c4d6ee65c5872f1104507f71cc1f09a3094b3d4ca2c0ed92"
+      },
+      {
+        "idCau": "chuong:28:cg:7#1",
+        "trich": "7. Nhóm 28.53 bao gồm đồng phosphua (phosphor copper) có chứa trên 15% tính theo trọng lượng của phospho.",
+        "vanTay": "cdae269e6feab572aea1f6c7444ea6dca14b996133dfd0df5e646bba83925aeb"
+      },
+      {
+        "idCau": "nhom:2853:ct:1#1",
+        "trich": "(A) PHOSPHUA, ĐÃ HOẶC CHƯA XÁC ĐỊNH VỀ MẶT HÓA HỌC, KHÔNG BAO GỒM PHOSPHUA SẮT",
+        "vanTay": "ffd506f5b08bb1a04b3dd3ac7154b53c42cb34a929f6d066430429b638c42355"
+      },
+      {
+        "idCau": "nhom:2853:ct:17#1",
+        "trich": "Các sản phẩm hóa vô cơ còn chưa được ghi hoặc chi tiết ở nơi khác cũng được đưa vào trong nhóm này (kể cả một số hợp chất của cacbon được ghi trong Chú giải 2 của Chương).",
+        "vanTay": "1c94fa40383773195268e634cf8038d41bae93c109ab1d2f9ca71e1ed8365163"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "dieuKien": "Là phosphua đã hoặc chưa xác định về mặt hóa học (trừ phosphua sắt; đối với đồng phosphua phải chứa trên 15% phospho tính theo trọng lượng); hoặc hợp chất vô cơ khác chưa được chi tiết ở nơi khác (oxysulphua carbon, halogenua thiocarbonyl, xyanogen, halogenua xyanogen như cyanogen chloride, xyanamit và dẫn xuất kim loại trừ canxi xyanamit; nước cất, nước khử độ dẫn, nước khử khoáng và nước tinh khiết tương tự; không khí hóa lỏng, khí nén); hoặc hỗn hống trừ hỗn hống của kim loại quý",
+        "canCu": [
+          {
+            "idCau": "bieu:2853#1",
+            "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+            "vanTay": "f283005653548b8921edeeb994d7b9d433d2a1e91d80b6936e0e7c9e9d8c21cd"
+          },
+          {
+            "idCau": "chuong:28:cg:2:e#1",
+            "trich": "(e) Hydro peoxit, được làm rắn bằng urê (nhóm 28.47), oxysulphua carbon, halogenua thiocarbonyl, xyanogen, halogenua xyanogen và xyanamit và các dẫn xuất kim loại của chúng (nhóm 28.53) trừ xyanamit canxi, dạng tinh khiết hoặc không tinh khiết (Chương 31).",
+            "vanTay": "da7eda0e61d04e68c4d6ee65c5872f1104507f71cc1f09a3094b3d4ca2c0ed92"
+          },
+          {
+            "idCau": "chuong:28:cg:7#1",
+            "trich": "7. Nhóm 28.53 bao gồm đồng phosphua (phosphor copper) có chứa trên 15% tính theo trọng lượng của phospho.",
+            "vanTay": "cdae269e6feab572aea1f6c7444ea6dca14b996133dfd0df5e646bba83925aeb"
+          },
+          {
+            "idCau": "nhom:2853:ct:17#1",
+            "trich": "Các sản phẩm hóa vô cơ còn chưa được ghi hoặc chi tiết ở nơi khác cũng được đưa vào trong nhóm này (kể cả một số hợp chất của cacbon được ghi trong Chú giải 2 của Chương).",
+            "vanTay": "1c94fa40383773195268e634cf8038d41bae93c109ab1d2f9ca71e1ed8365163"
+          },
+          {
+            "idCau": "nhom:2853:ct:19#1",
+            "trich": "(1) Cyanogen và hợp chất halogen của cyanogen, ví dụ, cyanogen clorua (CNCI) cyananit và dẫn xuất kim loại của nó (trừ canxi cyanamit (nhóm 31.02 hoặc 31.05)).",
+            "vanTay": "f6664cbc260fa1dba8bf1013d866ea3934cb77eec6d07ae547a8854e3e02e123"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Hợp chất của phospho với oxy (28.09), với halogen (28.12), với lưu huỳnh (28.13); phosphua của kim loại quý (28.43); phosphua sắt (ferrophosphorus, nhóm 72.02); đồng phosphua chứa từ 15% phospho trở xuống (Chương 74)",
+        "dich": "bieu:7202",
+        "canCu": [
+          {
+            "idCau": "nhom:2853:ct:10#1",
+            "trich": "(a) Hợp chất của Phospho với Oxy (nhóm 28.09), với halogens (nhóm 28.12) hoặc với sulphua (nhóm 28.13).",
+            "vanTay": "9abe707a39d58d57b5d7d1ed5984df2e1f148568b9a9b691991835d435b8ac02"
+          },
+          {
+            "idCau": "nhom:2853:ct:11#1",
+            "trich": "(b) Phosphua của bạch kim và các kim loại quý (nhóm 28.43)",
+            "vanTay": "b86242fecf08e3592a79e7f8b3f716d2055606f5378a1cb84e4872cf4e4d781d"
+          },
+          {
+            "idCau": "nhom:2853:ct:12#1",
+            "trich": "(c) Ferrophosphorus (Phosphua sắt) (nhóm 72.02).",
+            "vanTay": "c3a631d22bd54a6bd66bdefe3a0c7b2362c1cd7c749a4efb1201dca36122cd6e"
+          },
+          {
+            "idCau": "chuong:28:cg:7#1",
+            "trich": "7. Nhóm 28.53 bao gồm đồng phosphua (phosphor copper) có chứa trên 15% tính theo trọng lượng của phospho.",
+            "vanTay": "cdae269e6feab572aea1f6c7444ea6dca14b996133dfd0df5e646bba83925aeb"
+          },
+          {
+            "idCau": "nhom:2853:ct:4#4",
+            "trich": "Nếu dưới giới hạn này thì chúng thường được xếp vào Chương 74. ",
+            "vanTay": "6d9ed39adc0df7cda3410229c1156e52d356a1e4022d7900198d22a7b5d890c6"
+          }
+        ]
+      },
+      {
+        "moTa": "Nước tự nhiên, kể cả đã lọc, tiệt trùng, làm sạch hoặc làm mềm (nhóm 22.01); nước cất đóng gói như thuốc phân liều hoặc bán lẻ (nhóm 30.04); canxi xyanamit (Chương 31)",
+        "dich": "bieu:2201",
+        "canCu": [
+          {
+            "idCau": "nhom:2853:ct:15#1",
+            "trich": "Nước tự nhiên, thậm chí nếu đã được lọc, tiệt trùng, làm sạch hoặc làm mềm, được loại trừ (nhóm 22.01). ",
+            "vanTay": "82f40f204621da6df694698d10f5443ace63bc6b0ae85f5cb8d0bf5a9a6156c8"
+          },
+          {
+            "idCau": "nhom:2853:ct:15#2",
+            "trich": "Khi đóng gói như thuốc ở dạng đã phân thành liều hoặc đóng gói để bán lẻ, thì nước được xếp vào nhóm 30.04.",
+            "vanTay": "f9f66fbe59221a2c5579b6a7af345a99e086340d46b621cde1b10d62cee08ec9"
+          },
+          {
+            "idCau": "chuong:28:cg:2:e#1",
+            "trich": "(e) Hydro peoxit, được làm rắn bằng urê (nhóm 28.47), oxysulphua carbon, halogenua thiocarbonyl, xyanogen, halogenua xyanogen và xyanamit và các dẫn xuất kim loại của chúng (nhóm 28.53) trừ xyanamit canxi, dạng tinh khiết hoặc không tinh khiết (Chương 31).",
+            "vanTay": "da7eda0e61d04e68c4d6ee65c5872f1104507f71cc1f09a3094b3d4ca2c0ed92"
+          }
+        ]
+      },
+      {
+        "moTa": "Hỗn hống chứa kim loại quý (nhóm 28.43); hợp chất của thủy ngân trừ hỗn hống (nhóm 28.52)",
+        "dich": "bieu:2843",
+        "canCu": [
+          {
+            "idCau": "nhom:2853:ct:40#1",
+            "trich": "Những hỗn hống chứa kim loại quý, có hay không kết hợp với các kim loại cơ bản, bị loại trừ (nhóm 28.43). ",
+            "vanTay": "c88c9b9185675d79ae59be713801b692a6469dd364dc95e5d8cac8b89d39b2f4"
+          },
+          {
+            "idCau": "nhom:2853:ct:40#2",
+            "trich": "Những hợp chất của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ các hỗn hống thuộc nhóm 28.52.",
+            "vanTay": "b6f8f41de7b5aca9cd11d7e6e38158984b8e178bbe0f7f4a0880c7603ffc3368"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2812",
+        "phepThu": "Hợp chất của phospho với halogen (như phospho triclorua) thuộc nhóm 28.12; cyanogen chloride và các hợp chất halogen của cyanogen thuộc nhóm 28.53.",
+        "canCu": [
+          {
+            "idCau": "nhom:2853:ct:10#1",
+            "trich": "(a) Hợp chất của Phospho với Oxy (nhóm 28.09), với halogens (nhóm 28.12) hoặc với sulphua (nhóm 28.13).",
+            "vanTay": "9abe707a39d58d57b5d7d1ed5984df2e1f148568b9a9b691991835d435b8ac02"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2852",
+        "phepThu": "Các hợp chất của thủy ngân (trừ hỗn hống) thuộc nhóm 28.52; hỗn hống của các kim loại cơ bản với thủy ngân thuộc nhóm 28.53.",
+        "canCu": [
+          {
+            "idCau": "nhom:2853:ct:40#2",
+            "trich": "Những hợp chất của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ các hỗn hống thuộc nhóm 28.52.",
+            "vanTay": "b6f8f41de7b5aca9cd11d7e6e38158984b8e178bbe0f7f4a0880c7603ffc3368"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2843",
+        "phepThu": "Hỗn hống chứa kim loại quý và phosphua của kim loại quý thuộc nhóm 28.43; hỗn hống hoàn toàn của kim loại cơ bản thuộc nhóm 28.53.",
+        "canCu": [
+          {
+            "idCau": "nhom:2853:ct:40#1",
+            "trich": "Những hỗn hống chứa kim loại quý, có hay không kết hợp với các kim loại cơ bản, bị loại trừ (nhóm 28.43). ",
+            "vanTay": "c88c9b9185675d79ae59be713801b692a6469dd364dc95e5d8cac8b89d39b2f4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3004",
+        "phepThu": "Nước cất đóng gói như thuốc ở dạng đã phân thành liều hoặc đóng gói để bán lẻ thuộc nhóm 30.04; nước cất, nước khử độ dẫn, nước khử khoáng dạng khác thuộc nhóm 28.53.",
+        "canCu": [
+          {
+            "idCau": "nhom:2853:ct:15#2",
+            "trich": "Khi đóng gói như thuốc ở dạng đã phân thành liều hoặc đóng gói để bán lẻ, thì nước được xếp vào nhóm 30.04.",
+            "vanTay": "f9f66fbe59221a2c5579b6a7af345a99e086340d46b621cde1b10d62cee08ec9"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:3003",
+        "lyDo": "Nhóm 3003 (Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm từ hai hoặc nhiều thành phần trở lên đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa được đóng gói theo liều lượng hoặc làm thành hình dạng nhất định hoặc đóng gói để bán lẻ) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý).",
+        "canCu": [
+          {
+            "idCau": "bieu:3003#1",
+            "trich": "Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm từ hai hoặc nhiều thành phần trở lên đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa được đóng gói theo liều lượng hoặc làm thành hình dạng nhất định hoặc đóng gói để bán lẻ",
+            "vanTay": "c3e73ccf246d704af4ac292d25a28c8b081e204f4c85ecb72172190f38d39d39"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3204",
+        "lyDo": "Nhóm 3204 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý).",
+        "canCu": [
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3825",
+        "lyDo": "Nhóm 3825 (Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý).",
+        "canCu": [
+          {
+            "idCau": "bieu:3825#1",
+            "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+            "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7112",
+        "lyDo": "Nhóm 7112 (Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý).",
+        "canCu": [
+          {
+            "idCau": "bieu:7112#1",
+            "trich": "Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49",
+            "vanTay": "14da0dc50331f5266961c638f9ea1e85620387a9c9c553fc09aec0cc2993c884"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7228",
+        "lyDo": "Nhóm 7228 (Các dạng thanh và que khác bằng thép hợp kim khác; các dạng góc, khuôn và hình, bằng thép hợp kim khác; thanh và que rỗng, bằng thép hợp kim hoặc không hợp kim) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý).",
+        "canCu": [
+          {
+            "idCau": "bieu:7228#1",
+            "trich": "Các dạng thanh và que khác bằng thép hợp kim khác; các dạng góc, khuôn và hình, bằng thép hợp kim khác; thanh và que rỗng, bằng thép hợp kim hoặc không hợp kim",
+            "vanTay": "1252b9c3cac3f9525c76aa7a18575728408c6f415453f692384cb225ade9cea3"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8414",
+        "lyDo": "Nhóm 8414 (Bơm không khí hoặc bơm chân không, máy nén không khí hoặc chất khí khác và quạt; nắp chụp hút tuần hoàn gió hoặc thông gió có kèm theo quạt, có hoặc không lắp bộ phận lọc; tủ an toàn sinh học kín khí, có hoặc không lắp bộ phận lọc) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý).",
+        "canCu": [
+          {
+            "idCau": "bieu:8414#1",
+            "trich": "Bơm không khí hoặc bơm chân không, máy nén không khí hoặc chất khí khác và quạt; nắp chụp hút tuần hoàn gió hoặc thông gió có kèm theo quạt, có hoặc không lắp bộ phận lọc; tủ an toàn sinh học kín khí, có hoặc không lắp bộ phận lọc",
+            "vanTay": "613c8f3dc9a5c3d135b281111b62cc006c572db339cf7dea5ea7b9ca290f30ee"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8467",
+        "lyDo": "Nhóm 8467 (Dụng cụ cầm tay, hoạt động bằng khí nén, thủy lực hoặc có gắn động cơ dùng điện hoặc không dùng điện) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý).",
+        "canCu": [
+          {
+            "idCau": "bieu:8467#1",
+            "trich": "Dụng cụ cầm tay, hoạt động bằng khí nén, thủy lực hoặc có gắn động cơ dùng điện hoặc không dùng điện",
+            "vanTay": "e7137cd124a47ee0e1fe8a499bac6c0cc750a3eed99caab10480a3c787d7722e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3212",
+        "lyDo": "Nhóm 3212 (Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý).",
+        "canCu": [
+          {
+            "idCau": "bieu:3212#1",
+            "trich": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+            "vanTay": "3cdb573df2c557f08db3dafe048fbfccc8892c3574c86a654b680414a1f6dc5d"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7310",
+        "lyDo": "Nhóm 7310 (Các loại đồ chứa dạng két, thùng phuy, thùng hình trống, hình hộp, lon và các loại đồ chứa tương tự, dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), bằng sắt hoặc thép, dung tích không quá 300 lít, đã hoặc chưa được lót hoặc được cách nhiệt, nhưng chưa được ghép với thiết bị cơ khí hoặc thiết bị nhiệt) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý).",
+        "canCu": [
+          {
+            "idCau": "bieu:7310#1",
+            "trich": "Các loại đồ chứa dạng két, thùng phuy, thùng hình trống, hình hộp, lon và các loại đồ chứa tương tự, dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), bằng sắt hoặc thép, dung tích không quá 300 lít, đã hoặc chưa được lót hoặc được cách nhiệt, nhưng chưa được ghép với thiết bị cơ khí hoặc thiết bị nhiệt",
+            "vanTay": "a77c59d77ba98398e86d503237bc533fd71dc980afe746a7fd63f12dd04b9f51"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "loai-san-pham",
+        "kieu": "GIA_TRI",
+        "moTa": "Cyanogen chloride (chlorcyan, 2853.10) hay loại khác (2853.90: nước khử khoáng 2853.90.10 hay loại khác 2853.90.90)"
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2853:8201",
+      "nut": "bieu:2853",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nhom-hop-chat-vo-co",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "phosphua, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất, nước khử độ dẫn, nước tinh khiết tương tự); khí hóa lỏng; khí nén; hỗn hống, trừ hỗn hống của kim loại quý"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2853#1",
+      "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+      "vanTay": "f283005653548b8921edeeb994d7b9d433d2a1e91d80b6936e0e7c9e9d8c21cd",
+      "cauHoi": "Mặt hàng có phải là phosphua (trừ phosphua sắt), nước cất/nước khử độ dẫn/nước khử khoáng, không khí hóa lỏng, khí nén, hỗn hống kim loại cơ bản hoặc hợp chất vô cơ khác thuộc nhóm 28.53 không?",
+      "moNguon": "nhom:2853:ct:17#1",
+      "moNguonVanTay": "1c94fa40383773195268e634cf8038d41bae93c109ab1d2f9ca71e1ed8365163"
+    },
+    {
+      "id": "hs:bieu:2853:8202",
+      "nut": "bieu:2853",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "mo": "NGUONG",
+      "nguong": "hs:chuong:28:7403",
+      "nguon": "chuong:28:cg:7#1",
+      "trich": "7. Nhóm 28.53 bao gồm đồng phosphua (phosphor copper) có chứa trên 15% tính theo trọng lượng của phospho.",
+      "vanTay": "cdae269e6feab572aea1f6c7444ea6dca14b996133dfd0df5e646bba83925aeb",
+      "cauHoi": "Nếu mặt hàng là đồng phosphua (phosphor copper), hàm lượng phospho có trên 15% tính theo trọng lượng không?"
+    },
+    {
+      "id": "hs:bieu:285310:8201",
+      "nut": "bieu:285310",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-san-pham",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "cyanogen chloride (chlorcyan)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:285310#1",
+      "trich": "- Cyanogen chloride (chlorcyan)",
+      "vanTay": "8bb6644fb64b7d5ef7e82fda071005606fd756dac7851fdb801ea2516675c669",
+      "cauHoi": "Mặt hàng có phải là cyanogen chloride (chlorcyan) không?",
+      "moNguon": "nhom:2853:ct:19#1",
+      "moNguonVanTay": "f6664cbc260fa1dba8bf1013d866ea3934cb77eec6d07ae547a8854e3e02e123"
+    },
+    {
+      "id": "hs:bieu:28531000:8201",
+      "nut": "bieu:28531000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-san-pham",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "cyanogen chloride (chlorcyan)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28531000#1",
+      "trich": "- Cyanogen chloride (chlorcyan)",
+      "vanTay": "8bb6644fb64b7d5ef7e82fda071005606fd756dac7851fdb801ea2516675c669",
+      "cauHoi": "Mặt hàng có phải là cyanogen chloride (chlorcyan) không?",
+      "moNguon": "nhom:2853:ct:19#1",
+      "moNguonVanTay": "f6664cbc260fa1dba8bf1013d866ea3934cb77eec6d07ae547a8854e3e02e123"
+    },
+    {
+      "id": "hs:bieu:285390:8201",
+      "nut": "bieu:285390",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-san-pham",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "cyanogen chloride (chlorcyan)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:285390#1",
+      "trich": "- Loại khác:",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec",
+      "cauHoi": "Mặt hàng có phải là sản phẩm khác thuộc nhóm 28.53 (trừ cyanogen chloride) không?",
+      "moNguon": "nhom:2853:ct:17#1",
+      "moNguonVanTay": "1c94fa40383773195268e634cf8038d41bae93c109ab1d2f9ca71e1ed8365163"
+    },
+    {
+      "id": "hs:bieu:28539010:8201",
+      "nut": "bieu:28539010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-san-pham",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nước khử khoáng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:28539010#1",
+      "trich": "- - Nước khử khoáng",
+      "vanTay": "9cc91072720778d163d8d3f23d53618641c4471d1d4765d99544474c78a61827",
+      "cauHoi": "Mặt hàng có phải là nước khử khoáng không?"
+    },
+    {
+      "id": "hs:bieu:28539090:8201",
+      "nut": "bieu:28539090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-san-pham",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "nước khử khoáng"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28539090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
+      "cauHoi": "Mặt hàng có phải là sản phẩm khác thuộc phân nhóm 2853.90 (như phosphua, nước cất, không khí hóa lỏng, khí nén, hỗn hống kim loại cơ bản, hợp chất vô cơ khác trừ cyanogen chloride và nước khử khoáng) không?",
+      "moNguon": "nhom:2853:ct:17#1",
+      "moNguonVanTay": "1c94fa40383773195268e634cf8038d41bae93c109ab1d2f9ca71e1ed8365163"
+    },
+    {
+      "id": "hs:bieu:2853:8203",
+      "nut": "bieu:2853",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2812",
+        "bieu:2852",
+        "bieu:2843",
+        "bieu:3004"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2853:ct:10#1",
+          "trich": "(a) Hợp chất của Phospho với Oxy (nhóm 28.09), với halogens (nhóm 28.12) hoặc với sulphua (nhóm 28.13).",
+          "vanTay": "9abe707a39d58d57b5d7d1ed5984df2e1f148568b9a9b691991835d435b8ac02",
+          "nhom": "bieu:2812"
+        },
+        {
+          "nguon": "nhom:2853:ct:40#2",
+          "trich": "Những hợp chất của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ các hỗn hống thuộc nhóm 28.52.",
+          "vanTay": "b6f8f41de7b5aca9cd11d7e6e38158984b8e178bbe0f7f4a0880c7603ffc3368",
+          "nhom": "bieu:2852"
+        },
+        {
+          "nguon": "nhom:2853:ct:40#1",
+          "trich": "Những hỗn hống chứa kim loại quý, có hay không kết hợp với các kim loại cơ bản, bị loại trừ (nhóm 28.43). ",
+          "vanTay": "c88c9b9185675d79ae59be713801b692a6469dd364dc95e5d8cac8b89d39b2f4",
+          "nhom": "bieu:2843"
+        },
+        {
+          "nguon": "nhom:2853:ct:15#2",
+          "trich": "Khi đóng gói như thuốc ở dạng đã phân thành liều hoặc đóng gói để bán lẻ, thì nước được xếp vào nhóm 30.04.",
+          "vanTay": "f9f66fbe59221a2c5579b6a7af345a99e086340d46b621cde1b10d62cee08ec9",
+          "nhom": "bieu:3004"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:3003",
+          "nguon": "bieu:3003#1",
+          "trich": "Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm từ hai hoặc nhiều thành phần trở lên đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa được đóng gói theo liều lượng hoặc làm thành hình dạng nhất định hoặc đóng gói để bán lẻ",
+          "vanTay": "c3e73ccf246d704af4ac292d25a28c8b081e204f4c85ecb72172190f38d39d39",
+          "lyDo": "Nhóm 3003 (Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm từ hai hoặc nhiều thành phần trở lên đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa được đóng gói theo liều lượng hoặc làm thành hình dạng nhất định hoặc đóng gói để bán lẻ) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý)."
+        },
+        {
+          "nhom": "bieu:3204",
+          "nguon": "bieu:3204#1",
+          "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
+          "lyDo": "Nhóm 3204 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý)."
+        },
+        {
+          "nhom": "bieu:3825",
+          "nguon": "bieu:3825#1",
+          "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
+          "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739",
+          "lyDo": "Nhóm 3825 (Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý)."
+        },
+        {
+          "nhom": "bieu:7112",
+          "nguon": "bieu:7112#1",
+          "trich": "Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49",
+          "vanTay": "14da0dc50331f5266961c638f9ea1e85620387a9c9c553fc09aec0cc2993c884",
+          "lyDo": "Nhóm 7112 (Phế liệu và mảnh vụn của kim loại quý hoặc kim loại dát phủ kim loại quý; phế liệu và mảnh vụn khác chứa kim loại quý hoặc các hợp chất kim loại quý, loại sử dụng chủ yếu cho việc thu hồi kim loại quý trừ hàng hóa thuộc nhóm 85.49) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý)."
+        },
+        {
+          "nhom": "bieu:7228",
+          "nguon": "bieu:7228#1",
+          "trich": "Các dạng thanh và que khác bằng thép hợp kim khác; các dạng góc, khuôn và hình, bằng thép hợp kim khác; thanh và que rỗng, bằng thép hợp kim hoặc không hợp kim",
+          "vanTay": "1252b9c3cac3f9525c76aa7a18575728408c6f415453f692384cb225ade9cea3",
+          "lyDo": "Nhóm 7228 (Các dạng thanh và que khác bằng thép hợp kim khác; các dạng góc, khuôn và hình, bằng thép hợp kim khác; thanh và que rỗng, bằng thép hợp kim hoặc không hợp kim) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý)."
+        },
+        {
+          "nhom": "bieu:8414",
+          "nguon": "bieu:8414#1",
+          "trich": "Bơm không khí hoặc bơm chân không, máy nén không khí hoặc chất khí khác và quạt; nắp chụp hút tuần hoàn gió hoặc thông gió có kèm theo quạt, có hoặc không lắp bộ phận lọc; tủ an toàn sinh học kín khí, có hoặc không lắp bộ phận lọc",
+          "vanTay": "613c8f3dc9a5c3d135b281111b62cc006c572db339cf7dea5ea7b9ca290f30ee",
+          "lyDo": "Nhóm 8414 (Bơm không khí hoặc bơm chân không, máy nén không khí hoặc chất khí khác và quạt; nắp chụp hút tuần hoàn gió hoặc thông gió có kèm theo quạt, có hoặc không lắp bộ phận lọc; tủ an toàn sinh học kín khí, có hoặc không lắp bộ phận lọc) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý)."
+        },
+        {
+          "nhom": "bieu:8467",
+          "nguon": "bieu:8467#1",
+          "trich": "Dụng cụ cầm tay, hoạt động bằng khí nén, thủy lực hoặc có gắn động cơ dùng điện hoặc không dùng điện",
+          "vanTay": "e7137cd124a47ee0e1fe8a499bac6c0cc750a3eed99caab10480a3c787d7722e",
+          "lyDo": "Nhóm 8467 (Dụng cụ cầm tay, hoạt động bằng khí nén, thủy lực hoặc có gắn động cơ dùng điện hoặc không dùng điện) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý)."
+        },
+        {
+          "nhom": "bieu:3212",
+          "nguon": "bieu:3212#1",
+          "trich": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+          "vanTay": "3cdb573df2c557f08db3dafe048fbfccc8892c3574c86a654b680414a1f6dc5d",
+          "lyDo": "Nhóm 3212 (Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý)."
+        },
+        {
+          "nhom": "bieu:7310",
+          "nguon": "bieu:7310#1",
+          "trich": "Các loại đồ chứa dạng két, thùng phuy, thùng hình trống, hình hộp, lon và các loại đồ chứa tương tự, dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), bằng sắt hoặc thép, dung tích không quá 300 lít, đã hoặc chưa được lót hoặc được cách nhiệt, nhưng chưa được ghép với thiết bị cơ khí hoặc thiết bị nhiệt",
+          "vanTay": "a77c59d77ba98398e86d503237bc533fd71dc980afe746a7fd63f12dd04b9f51",
+          "lyDo": "Nhóm 7310 (Các loại đồ chứa dạng két, thùng phuy, thùng hình trống, hình hộp, lon và các loại đồ chứa tương tự, dùng để chứa mọi loại vật liệu (trừ khí nén hoặc khí hóa lỏng), bằng sắt hoặc thép, dung tích không quá 300 lít, đã hoặc chưa được lót hoặc được cách nhiệt, nhưng chưa được ghép với thiết bị cơ khí hoặc thiết bị nhiệt) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2853 (Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý)."
+        }
+      ],
+      "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+      "nguon": "bieu:2853#1",
+      "vanTay": "f283005653548b8921edeeb994d7b9d433d2a1e91d80b6936e0e7c9e9d8c21cd"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:285310",
+      "ten": "- Cyanogen chloride (chlorcyan)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Cyanogen chloride (chlorcyan) theo quy tắc 1 và 6.",
+      "dieuKienIds": [
+        "hs:bieu:2853:8201",
+        "hs:bieu:285310:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:285390"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:285310#1",
+          "trich": "- Cyanogen chloride (chlorcyan)",
+          "vanTay": "8bb6644fb64b7d5ef7e82fda071005606fd756dac7851fdb801ea2516675c669"
+        },
+        {
+          "idCau": "nhom:2853:ct:19#1",
+          "trich": "(1) Cyanogen và hợp chất halogen của cyanogen, ví dụ, cyanogen clorua (CNCI) cyananit và dẫn xuất kim loại của nó (trừ canxi cyanamit (nhóm 31.02 hoặc 31.05)).",
+          "vanTay": "f6664cbc260fa1dba8bf1013d866ea3934cb77eec6d07ae547a8854e3e02e123"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:285390",
+      "ten": "- Loại khác:",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Sản phẩm khác thuộc nhóm 28.53 sau khi loại trừ cyanogen chloride (2853.10).",
+      "dieuKienIds": [
+        "hs:bieu:2853:8201",
+        "hs:bieu:285390:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:285310"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:285390#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        },
+        {
+          "idCau": "nhom:2853:ct:17#1",
+          "trich": "Các sản phẩm hóa vô cơ còn chưa được ghi hoặc chi tiết ở nơi khác cũng được đưa vào trong nhóm này (kể cả một số hợp chất của cacbon được ghi trong Chú giải 2 của Chương).",
+          "vanTay": "1c94fa40383773195268e634cf8038d41bae93c109ab1d2f9ca71e1ed8365163"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28531000",
+      "ten": "- Cyanogen chloride (chlorcyan)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số duy nhất của 2853.10.",
+      "dieuKienIds": [
+        "hs:bieu:28531000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28531000#1",
+          "trich": "- Cyanogen chloride (chlorcyan)",
+          "vanTay": "8bb6644fb64b7d5ef7e82fda071005606fd756dac7851fdb801ea2516675c669"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28539010",
+      "ten": "- - Nước khử khoáng",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Nước khử khoáng.",
+      "dieuKienIds": [
+        "hs:bieu:285390:8201",
+        "hs:bieu:28539010:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28539090"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28539010#1",
+          "trich": "- - Nước khử khoáng",
+          "vanTay": "9cc91072720778d163d8d3f23d53618641c4471d1d4765d99544474c78a61827"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28539090",
+      "ten": "- - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Sản phẩm khác thuộc 2853.90 (phosphua kể cả đồng phosphua > 15% P, nước cất, không khí hóa lỏng, khí nén, hỗn hống kim loại cơ bản, các hợp chất vô cơ khác) sau khi loại trừ nước khử khoáng (2853.90.10).",
+      "dieuKienIds": [
+        "hs:bieu:285390:8201",
+        "hs:bieu:28539090:8201",
+        "hs:bieu:2853:8202"
+      ],
+      "loaiAnhEm": [
+        "bieu:28539010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28539090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "chuong:28:cg:7#1",
+          "trich": "7. Nhóm 28.53 bao gồm đồng phosphua (phosphor copper) có chứa trên 15% tính theo trọng lượng của phospho.",
+          "vanTay": "cdae269e6feab572aea1f6c7444ea6dca14b996133dfd0df5e646bba83925aeb"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [],
+  "tenKhac": []
+}

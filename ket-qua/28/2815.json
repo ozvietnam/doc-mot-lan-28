@@ -1,0 +1,795 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2815",
+    "nut": "bieu:2815",
+    "chuong": "28",
+    "ten": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "d56db05cae2b40ff13afacac5bd45878453f7e646618c33022be2855520f8ab3",
+    "canCu": [
+      {
+        "idCau": "bieu:2815#1",
+        "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+        "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae"
+      },
+      {
+        "idCau": "nhom:2815:ct:2#1",
+        "trich": "Natri hydroxit (xút ăn da) (NaOH) không nên nhầm với soda thương phẩm, là carbonat natri (nhóm 28.36).",
+        "vanTay": "a73ffa754e02eb3e0c36c486cab61c9877246000e001cf4d815636bfa6c89544"
+      },
+      {
+        "idCau": "nhom:2815:ct:9#1",
+        "trich": "Kali hydroxit (potash ăn da) (KOH) rất giống như NaOH được mô tả ở trên. ",
+        "vanTay": "504a14a49596a37f101c2ae9126240acaae7bf224c267300f0a1960372776abb"
+      },
+      {
+        "idCau": "nhom:2815:ct:14#1",
+        "trich": "Natri peroxit (dinatri dioxit) (Na2O2), được điều chế bằng cách đốt cháy natri, một chất bột trắng hoặc hơi vàng rất dễ chảy rữa, tỷ trọng khoảng 2,8. ",
+        "vanTay": "596398dffc57cf5324a3b4f611e77ce2ebbcc9dec3e2abffe8858e7cbe6165a8"
+      },
+      {
+        "idCau": "nhom:2815:ct:17#1",
+        "trich": "Kali peroxit (dikali dioxit) (K2O2) rất giống natri peroxit cả về tính chất, ứng dụng và quy trình sản xuất.",
+        "vanTay": "b7be73a5869658cbcdeb9f6e7d14b4fdb520de29b55a02dda2a9413f3f8a6970"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là hợp chất hóa học vô cơ được xác định riêng về mặt hóa học (kể cả hòa tan trong nước).",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:1:a#1",
+            "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+            "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+          },
+          {
+            "idCau": "chuong:28:cg:1:b#1",
+            "trich": "(b) Các sản phẩm được nêu ở mục (a) trên đây đã được hòa tan trong nước;",
+            "vanTay": "7a501b3c18ac463f42eeb242e1eee5277ad18bdcb2d68138f3c27b446ead5103"
+          }
+        ]
+      },
+      {
+        "moTa": "Là natri hydroxit (xút ăn da, NaOH), kali hydroxit (potash ăn da, KOH), natri peroxit (Na2O2) hoặc kali peroxit (K2O2).",
+        "canCu": [
+          {
+            "idCau": "bieu:2815#1",
+            "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+            "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae"
+          },
+          {
+            "idCau": "nhom:2815:ct:2#1",
+            "trich": "Natri hydroxit (xút ăn da) (NaOH) không nên nhầm với soda thương phẩm, là carbonat natri (nhóm 28.36).",
+            "vanTay": "a73ffa754e02eb3e0c36c486cab61c9877246000e001cf4d815636bfa6c89544"
+          },
+          {
+            "idCau": "nhom:2815:ct:9#1",
+            "trich": "Kali hydroxit (potash ăn da) (KOH) rất giống như NaOH được mô tả ở trên. ",
+            "vanTay": "504a14a49596a37f101c2ae9126240acaae7bf224c267300f0a1960372776abb"
+          },
+          {
+            "idCau": "nhom:2815:ct:14#1",
+            "trich": "Natri peroxit (dinatri dioxit) (Na2O2), được điều chế bằng cách đốt cháy natri, một chất bột trắng hoặc hơi vàng rất dễ chảy rữa, tỷ trọng khoảng 2,8. ",
+            "vanTay": "596398dffc57cf5324a3b4f611e77ce2ebbcc9dec3e2abffe8858e7cbe6165a8"
+          },
+          {
+            "idCau": "nhom:2815:ct:17#1",
+            "trich": "Kali peroxit (dikali dioxit) (K2O2) rất giống natri peroxit cả về tính chất, ứng dụng và quy trình sản xuất.",
+            "vanTay": "b7be73a5869658cbcdeb9f6e7d14b4fdb520de29b55a02dda2a9413f3f8a6970"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Soda thương phẩm (natri carbonat) và kali carbonat (K2CO3) thuộc nhóm 28.36.",
+        "dich": "bieu:2836",
+        "canCu": [
+          {
+            "idCau": "nhom:2815:ct:2#1",
+            "trich": "Natri hydroxit (xút ăn da) (NaOH) không nên nhầm với soda thương phẩm, là carbonat natri (nhóm 28.36).",
+            "vanTay": "a73ffa754e02eb3e0c36c486cab61c9877246000e001cf4d815636bfa6c89544"
+          },
+          {
+            "idCau": "nhom:2815:ct:9#2",
+            "trich": "Nó phải được phân biệt với K2CO3 (kali carbonat) (nhóm 28.36) hoặc potash thương phẩm (một cái tên được áp dụng lỏng lẻo ở một số nước cho một vài muối kali nào đó, đặc biệt là dạng clorua).",
+            "vanTay": "a1df5d0e18c9e6b656755405493500bd5b424e9759cdb7ab6e8d9845899d0217"
+          }
+        ]
+      },
+      {
+        "moTa": "Cặn dung dịch kiềm (soda dung dịch kiềm) từ sản xuất bột gỗ bằng quá trình kiềm hóa hoặc sulphat hóa thuộc nhóm 38.04.",
+        "dich": "bieu:3804",
+        "canCu": [
+          {
+            "idCau": "nhom:2815:ct:6#1",
+            "trich": "Nhóm này không bao gồm cặn dung dịch kiềm (soda dung dịch kiềm) thu được như sản phẩm còn dư từ sản xuất bột gỗ bằng quá trình kiềm hóa hoặc sulphat hóa (nhóm 38.04); ",
+            "vanTay": "2cd2d6ae500d5590b40b1bfa6aa84ea67c3a0a79c34e6d7d2839fe476a434cbc"
+          }
+        ]
+      },
+      {
+        "moTa": "Hỗn hợp của NaOH và vôi (\"vôi sôđa\") và natri peroxit trộn lẫn với các chất xúc tác thuộc nhóm 38.24.",
+        "dich": "bieu:3824",
+        "canCu": [
+          {
+            "idCau": "nhom:2815:ct:7#1",
+            "trich": "Nhóm này cũng không bao gồm hỗn hợp của NaOH và vôi được gọi là \"vôi sôđa\" (nhóm 38.24).",
+            "vanTay": "7e0326d7e3f22bc28bcf626acdcc145e97060f795459cc08d360e8b5529d1691"
+          },
+          {
+            "idCau": "nhom:2815:ct:15#2",
+            "trich": "Khi trộn lẫn với các chất xúc tác (một chút của muối đồng hoặc niken, ...) để nhanh chóng tạo ra hydro peroxit, nó thuộc chế phẩm nhóm 38.24.",
+            "vanTay": "20f336b879a08b16ae193b6b17ab83bdb7f1e4641ef061ea6e70668afa487658"
+          }
+        ]
+      },
+      {
+        "moTa": "Kali hydroxit trộn với nước vôi dùng làm chất đốt diệt trùng trong y học thuộc nhóm 30.03 hoặc 30.04.",
+        "dich": "bieu:3003",
+        "canCu": [
+          {
+            "idCau": "nhom:2815:ct:12#2",
+            "trich": "Nó cũng được sử dụng trong y học như một chất đốt diệt trùng trong y học (các vết khâu), đối với mục đích này, nó đôi khi được trộn với nước vôi và khi đó được phân loại vào nhóm 30.03 hoặc 30.04.",
+            "vanTay": "cb78ec9f006fb434a07e1a71b41292c55cd674e73438a45348d3e148023d5d01"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2836",
+        "phepThu": "Phân biệt hydroxit kiềm với muối carbonat kiềm: natri hydroxit (xút ăn da, NaOH) và kali hydroxit (potash ăn da, KOH) thuộc nhóm 28.15; còn soda thương phẩm (natri carbonat, Na2CO3) và kali carbonat (K2CO3) thuộc nhóm 28.36.",
+        "canCu": [
+          {
+            "idCau": "nhom:2815:ct:2#1",
+            "trich": "Natri hydroxit (xút ăn da) (NaOH) không nên nhầm với soda thương phẩm, là carbonat natri (nhóm 28.36).",
+            "vanTay": "a73ffa754e02eb3e0c36c486cab61c9877246000e001cf4d815636bfa6c89544"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3804",
+        "phepThu": "Phân biệt dung dịch natri hydroxit với cặn dung dịch kiềm từ sản xuất bột gỗ: dung dịch nước NaOH thuộc nhóm 28.15; còn cặn dung dịch kiềm (soda dung dịch kiềm) thu được từ sản xuất bột gỗ bằng quá trình kiềm hóa hoặc sulphat hóa thuộc nhóm 38.04.",
+        "canCu": [
+          {
+            "idCau": "nhom:2815:ct:6#1",
+            "trich": "Nhóm này không bao gồm cặn dung dịch kiềm (soda dung dịch kiềm) thu được như sản phẩm còn dư từ sản xuất bột gỗ bằng quá trình kiềm hóa hoặc sulphat hóa (nhóm 38.04); ",
+            "vanTay": "2cd2d6ae500d5590b40b1bfa6aa84ea67c3a0a79c34e6d7d2839fe476a434cbc"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2814",
+        "lyDo": "Nhóm 2814 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:2814#1",
+            "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+            "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8474",
+        "lyDo": "Nhóm 8474 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:8474#1",
+            "trich": "Máy dùng để phân loại, sàng lọc, phân tách, rửa, nghiền, xay, trộn hoặc nhào đất, đá, quặng hoặc các khoáng vật khác, dạng rắn (kể cả dạng bột hoặc dạng nhão); máy dùng để đóng khối, tạo hình hoặc đúc khuôn các nhiên liệu khoáng rắn, bột gốm nhão, xi măng chưa đông cứng, thạch cao hoặc các sản phẩm khoáng khác ở dạng bột hoặc dạng nhão; máy để tạo khuôn đúc bằng cát",
+            "vanTay": "12fa07340c5619df31dc8323ecc368cf003418c13ee12eea7411c5bf9b1cb15a"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3401",
+        "lyDo": "Nhóm 3401 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:3401#1",
+            "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+            "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7010",
+        "lyDo": "Nhóm 7010 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:7010#1",
+            "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+            "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3204",
+        "lyDo": "Nhóm 3204 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7016",
+        "lyDo": "Nhóm 7016 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:7016#1",
+            "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+            "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa natri hydroxit (2815.1x), kali hydroxit (2815.20) và natri hoặc kali peroxit (2815.30)."
+      },
+      {
+        "truc": "dang-ton-tai",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt natri hydroxit ở dạng rắn (2815.11) và dạng dung dịch nước (2815.12)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2815:8201",
+      "nut": "bieu:2815",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri hydroxit (xút ăn da)",
+        "kali hydroxit (potash ăn da)",
+        "natri peroxit",
+        "kali peroxit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:2#1",
+      "moNguonVanTay": "a73ffa754e02eb3e0c36c486cab61c9877246000e001cf4d815636bfa6c89544",
+      "nguon": "bieu:2815#1",
+      "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+      "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae",
+      "cauHoi": "Hàng hóa có phải là natri hydroxit, kali hydroxit, natri peroxit hoặc kali peroxit không?"
+    },
+    {
+      "id": "hs:bieu:2815:8202",
+      "nut": "bieu:2815",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2815",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "soda thương phẩm (natri carbonat) và kali carbonat",
+        "cặn dung dịch kiềm từ sản xuất bột gỗ (38.04)",
+        "vôi sôđa và natri peroxit trộn chất xúc tác (38.24)",
+        "kali hydroxit trộn nước vôi dùng trong y học (30.03, 30.04)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:6#1",
+      "moNguonVanTay": "2cd2d6ae500d5590b40b1bfa6aa84ea67c3a0a79c34e6d7d2839fe476a434cbc",
+      "nguon": "nhom:2815:ct:6#1",
+      "trich": "Nhóm này không bao gồm cặn dung dịch kiềm (soda dung dịch kiềm) thu được như sản phẩm còn dư từ sản xuất bột gỗ bằng quá trình kiềm hóa hoặc sulphat hóa (nhóm 38.04); ",
+      "vanTay": "2cd2d6ae500d5590b40b1bfa6aa84ea67c3a0a79c34e6d7d2839fe476a434cbc",
+      "cauHoi": "Hàng hóa có thuộc các trường hợp loại trừ khỏi nhóm 28.15 không?"
+    },
+    {
+      "id": "hs:bieu:2815:8203",
+      "nut": "bieu:2815",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2836",
+        "bieu:3804"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2815:ct:2#1",
+          "trich": "Natri hydroxit (xút ăn da) (NaOH) không nên nhầm với soda thương phẩm, là carbonat natri (nhóm 28.36).",
+          "vanTay": "a73ffa754e02eb3e0c36c486cab61c9877246000e001cf4d815636bfa6c89544",
+          "nhom": "bieu:2836"
+        },
+        {
+          "nguon": "nhom:2815:ct:6#1",
+          "trich": "Nhóm này không bao gồm cặn dung dịch kiềm (soda dung dịch kiềm) thu được như sản phẩm còn dư từ sản xuất bột gỗ bằng quá trình kiềm hóa hoặc sulphat hóa (nhóm 38.04); ",
+          "vanTay": "2cd2d6ae500d5590b40b1bfa6aa84ea67c3a0a79c34e6d7d2839fe476a434cbc",
+          "nhom": "bieu:3804"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:2814",
+          "nguon": "bieu:2814#1",
+          "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+          "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319",
+          "lyDo": "Nhóm 2814 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15."
+        },
+        {
+          "nhom": "bieu:8474",
+          "nguon": "bieu:8474#1",
+          "trich": "Máy dùng để phân loại, sàng lọc, phân tách, rửa, nghiền, xay, trộn hoặc nhào đất, đá, quặng hoặc các khoáng vật khác, dạng rắn (kể cả dạng bột hoặc dạng nhão); máy dùng để đóng khối, tạo hình hoặc đúc khuôn các nhiên liệu khoáng rắn, bột gốm nhão, xi măng chưa đông cứng, thạch cao hoặc các sản phẩm khoáng khác ở dạng bột hoặc dạng nhão; máy để tạo khuôn đúc bằng cát",
+          "vanTay": "12fa07340c5619df31dc8323ecc368cf003418c13ee12eea7411c5bf9b1cb15a",
+          "lyDo": "Nhóm 8474 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15."
+        },
+        {
+          "nhom": "bieu:3401",
+          "nguon": "bieu:3401#1",
+          "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+          "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66",
+          "lyDo": "Nhóm 3401 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15."
+        },
+        {
+          "nhom": "bieu:7010",
+          "nguon": "bieu:7010#1",
+          "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+          "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e",
+          "lyDo": "Nhóm 7010 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15."
+        },
+        {
+          "nhom": "bieu:3204",
+          "nguon": "bieu:3204#1",
+          "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
+          "lyDo": "Nhóm 3204 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15."
+        },
+        {
+          "nhom": "bieu:7016",
+          "nguon": "bieu:7016#1",
+          "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
+          "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40",
+          "lyDo": "Nhóm 7016 chỉ được nhắc đến trong phần mô tả ứng dụng hoặc bao bì chứa, không trùng phạm vi pháp lý với nhóm 28.15."
+        }
+      ],
+      "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+      "nguon": "bieu:2815#1",
+      "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae"
+    },
+    {
+      "id": "hs:bieu:28151:8201",
+      "nut": "bieu:28151",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri hydroxit",
+        "xút ăn da"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:2#1",
+      "moNguonVanTay": "a73ffa754e02eb3e0c36c486cab61c9877246000e001cf4d815636bfa6c89544",
+      "nguon": "bieu:28151#1",
+      "trich": "- Natri hydroxit (xút ăn da):",
+      "vanTay": "09ef05ec4f62a18639da377c24bf40cc81910eea06f3bc730bc01768e2f3ea98",
+      "cauHoi": "Hàng hóa có phải là natri hydroxit (xút ăn da, NaOH) không?"
+    },
+    {
+      "id": "hs:bieu:281511:8201",
+      "nut": "bieu:281511",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "dang-ton-tai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng rắn"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:3#3",
+      "moNguonVanTay": "5b43f8a92d813d6a2fbf16542beda2183248e57963a0fe794dd399862deb23d5",
+      "nguon": "bieu:281511#1",
+      "trich": "- - Dạng rắn",
+      "vanTay": "b1cc55e5d72682d2743c76a1a433bc8c404aecebddba030394444ca246b8473c",
+      "cauHoi": "Natri hydroxit có ở dạng rắn (cục, mảnh, viên, khối) không?"
+    },
+    {
+      "id": "hs:bieu:28151100:8201",
+      "nut": "bieu:28151100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "dang-ton-tai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng rắn"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:3#3",
+      "moNguonVanTay": "5b43f8a92d813d6a2fbf16542beda2183248e57963a0fe794dd399862deb23d5",
+      "nguon": "bieu:28151100#1",
+      "trich": "- - Dạng rắn",
+      "vanTay": "b1cc55e5d72682d2743c76a1a433bc8c404aecebddba030394444ca246b8473c",
+      "cauHoi": "Natri hydroxit có ở dạng rắn thuộc mã 2815.11.00 không?"
+    },
+    {
+      "id": "hs:bieu:281512:8201",
+      "nut": "bieu:281512",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "dang-ton-tai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng dung dịch nước",
+        "soda kiềm",
+        "soda lỏng"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:3#2",
+      "moNguonVanTay": "a822d60e21c96e8f751c6b7860ec9319b0ea2482dd6e92afb1b6dee980333106",
+      "nguon": "bieu:281512#1",
+      "trich": "- - Dạng dung dịch nước (soda kiềm hoặc soda lỏng)",
+      "vanTay": "f1fd55a96bcc41f4736d00da85d965430af9e223f11e472032902fe55a178035",
+      "cauHoi": "Natri hydroxit có ở dạng dung dịch nước (soda kiềm hoặc soda lỏng) không?"
+    },
+    {
+      "id": "hs:bieu:28151200:8201",
+      "nut": "bieu:28151200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "dang-ton-tai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng dung dịch nước",
+        "soda kiềm",
+        "soda lỏng"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:3#2",
+      "moNguonVanTay": "a822d60e21c96e8f751c6b7860ec9319b0ea2482dd6e92afb1b6dee980333106",
+      "nguon": "bieu:28151200#1",
+      "trich": "- - Dạng dung dịch nước (soda kiềm hoặc soda lỏng)",
+      "vanTay": "f1fd55a96bcc41f4736d00da85d965430af9e223f11e472032902fe55a178035",
+      "cauHoi": "Natri hydroxit có ở dạng dung dịch nước thuộc mã 2815.12.00 không?"
+    },
+    {
+      "id": "hs:bieu:281520:8201",
+      "nut": "bieu:281520",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "kali hydroxit",
+        "potash ăn da",
+        "potash kiềm"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:9#1",
+      "moNguonVanTay": "504a14a49596a37f101c2ae9126240acaae7bf224c267300f0a1960372776abb",
+      "nguon": "bieu:281520#1",
+      "trich": "- Kali hydroxit (potash ăn da)",
+      "vanTay": "3a1662bd5ca4aa36303fc6d6d78232f2a918f9bb4c4d85589d33d00ab01f02f9",
+      "cauHoi": "Hàng hóa có phải là kali hydroxit (potash ăn da, KOH) không?"
+    },
+    {
+      "id": "hs:bieu:28152000:8201",
+      "nut": "bieu:28152000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "kali hydroxit",
+        "potash ăn da",
+        "potash kiềm"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:9#1",
+      "moNguonVanTay": "504a14a49596a37f101c2ae9126240acaae7bf224c267300f0a1960372776abb",
+      "nguon": "bieu:28152000#1",
+      "trich": "- Kali hydroxit (potash ăn da)",
+      "vanTay": "3a1662bd5ca4aa36303fc6d6d78232f2a918f9bb4c4d85589d33d00ab01f02f9",
+      "cauHoi": "Hàng hóa có phải là kali hydroxit thuộc mã 2815.20.00 không?"
+    },
+    {
+      "id": "hs:bieu:281530:8201",
+      "nut": "bieu:281530",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri peroxit",
+        "dinatri dioxit",
+        "kali peroxit",
+        "dikali dioxit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:14#1",
+      "moNguonVanTay": "596398dffc57cf5324a3b4f611e77ce2ebbcc9dec3e2abffe8858e7cbe6165a8",
+      "nguon": "bieu:281530#1",
+      "trich": "- Natri hoặc kali peroxit",
+      "vanTay": "598d54d52f65c0148ecc5ee6e3e15a6cb4a75e7c2b15b0c8901676506361e079",
+      "cauHoi": "Hàng hóa có phải là natri peroxit (Na2O2) hoặc kali peroxit (K2O2) không?"
+    },
+    {
+      "id": "hs:bieu:28153000:8201",
+      "nut": "bieu:28153000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri peroxit",
+        "dinatri dioxit",
+        "kali peroxit",
+        "dikali dioxit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2815:ct:14#1",
+      "moNguonVanTay": "596398dffc57cf5324a3b4f611e77ce2ebbcc9dec3e2abffe8858e7cbe6165a8",
+      "nguon": "bieu:28153000#1",
+      "trich": "- Natri hoặc kali peroxit",
+      "vanTay": "598d54d52f65c0148ecc5ee6e3e15a6cb4a75e7c2b15b0c8901676506361e079",
+      "cauHoi": "Hàng hóa có phải là natri hoặc kali peroxit thuộc mã 2815.30.00 không?"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:281511",
+      "ten": "- - Dạng rắn",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (A) nhóm 28.15 định nghĩa rõ natri hydroxit ở dạng rắn khan (cục, mảnh, viên hoặc khối).",
+      "dieuKienIds": [
+        "hs:bieu:28151:8201",
+        "hs:bieu:281511:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281512"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281511#1",
+          "trich": "- - Dạng rắn",
+          "vanTay": "b1cc55e5d72682d2743c76a1a433bc8c404aecebddba030394444ca246b8473c"
+        },
+        {
+          "idCau": "nhom:2815:ct:3#2",
+          "trich": "Nó có thể tồn tại dưới dạng dung dịch nước hay dạng rắn khan. ",
+          "vanTay": "a822d60e21c96e8f751c6b7860ec9319b0ea2482dd6e92afb1b6dee980333106"
+        },
+        {
+          "idCau": "nhom:2815:ct:3#3",
+          "trich": "Khi làm bay hơi NaOH dạng dung dịch nước sẽ tạo nên Natri Hydroxit dạng rắn dưới dạng cục hoặc dạng mảnh. ",
+          "vanTay": "5b43f8a92d813d6a2fbf16542beda2183248e57963a0fe794dd399862deb23d5"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:281512",
+      "ten": "- - Dạng dung dịch nước (soda kiềm hoặc soda lỏng)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (A) nhóm 28.15 định nghĩa rõ natri hydroxit ở dạng dung dịch nước.",
+      "dieuKienIds": [
+        "hs:bieu:28151:8201",
+        "hs:bieu:281512:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281511"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281512#1",
+          "trich": "- - Dạng dung dịch nước (soda kiềm hoặc soda lỏng)",
+          "vanTay": "f1fd55a96bcc41f4736d00da85d965430af9e223f11e472032902fe55a178035"
+        },
+        {
+          "idCau": "nhom:2815:ct:3#2",
+          "trich": "Nó có thể tồn tại dưới dạng dung dịch nước hay dạng rắn khan. ",
+          "vanTay": "a822d60e21c96e8f751c6b7860ec9319b0ea2482dd6e92afb1b6dee980333106"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:281520",
+      "ten": "- Kali hydroxit (potash ăn da)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (B) nhóm 28.15 định nghĩa rõ kali hydroxit (potash ăn da, KOH) ở cả dạng rắn và dạng dung dịch nước (potash kiềm).",
+      "dieuKienIds": [
+        "hs:bieu:281520:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281511",
+        "bieu:281512",
+        "bieu:281530"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281520#1",
+          "trich": "- Kali hydroxit (potash ăn da)",
+          "vanTay": "3a1662bd5ca4aa36303fc6d6d78232f2a918f9bb4c4d85589d33d00ab01f02f9"
+        },
+        {
+          "idCau": "nhom:2815:ct:9#1",
+          "trich": "Kali hydroxit (potash ăn da) (KOH) rất giống như NaOH được mô tả ở trên. ",
+          "vanTay": "504a14a49596a37f101c2ae9126240acaae7bf224c267300f0a1960372776abb"
+        },
+        {
+          "idCau": "nhom:2815:ct:11#1",
+          "trich": "KOH có thể tồn tại dạng dung dịch nước (potash kiềm), nồng độ cao hơn hoặc ít hơn (thông thường khoảng 50%), hoặc dạng rắn chứa kali clorua (một số các tạp khác). ",
+          "vanTay": "e5f52716fa24c29c6e248dc9bba16a063a059ebc00d0f578137f737afdab0a61"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:281530",
+      "ten": "- Natri hoặc kali peroxit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (C) và (D) nhóm 28.15 định nghĩa rõ natri peroxit (dinatri dioxit, Na2O2) và kali peroxit (dikali dioxit, K2O2).",
+      "dieuKienIds": [
+        "hs:bieu:281530:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281511",
+        "bieu:281512",
+        "bieu:281520"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281530#1",
+          "trich": "- Natri hoặc kali peroxit",
+          "vanTay": "598d54d52f65c0148ecc5ee6e3e15a6cb4a75e7c2b15b0c8901676506361e079"
+        },
+        {
+          "idCau": "nhom:2815:ct:14#1",
+          "trich": "Natri peroxit (dinatri dioxit) (Na2O2), được điều chế bằng cách đốt cháy natri, một chất bột trắng hoặc hơi vàng rất dễ chảy rữa, tỷ trọng khoảng 2,8. ",
+          "vanTay": "596398dffc57cf5324a3b4f611e77ce2ebbcc9dec3e2abffe8858e7cbe6165a8"
+        },
+        {
+          "idCau": "nhom:2815:ct:17#1",
+          "trich": "Kali peroxit (dikali dioxit) (K2O2) rất giống natri peroxit cả về tính chất, ứng dụng và quy trình sản xuất.",
+          "vanTay": "b7be73a5869658cbcdeb9f6e7d14b4fdb520de29b55a02dda2a9413f3f8a6970"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28151100",
+      "ten": "- - Dạng rắn",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số trùng hoàn toàn với phân nhóm 2815.11.",
+      "dieuKienIds": [
+        "hs:bieu:28151:8201",
+        "hs:bieu:281511:8201",
+        "hs:bieu:28151100:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28151100#1",
+          "trich": "- - Dạng rắn",
+          "vanTay": "b1cc55e5d72682d2743c76a1a433bc8c404aecebddba030394444ca246b8473c"
+        },
+        {
+          "idCau": "nhom:2815:ct:3#3",
+          "trich": "Khi làm bay hơi NaOH dạng dung dịch nước sẽ tạo nên Natri Hydroxit dạng rắn dưới dạng cục hoặc dạng mảnh. ",
+          "vanTay": "5b43f8a92d813d6a2fbf16542beda2183248e57963a0fe794dd399862deb23d5"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28151200",
+      "ten": "- - Dạng dung dịch nước (soda kiềm hoặc soda lỏng)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số trùng hoàn toàn với phân nhóm 2815.12.",
+      "dieuKienIds": [
+        "hs:bieu:28151:8201",
+        "hs:bieu:281512:8201",
+        "hs:bieu:28151200:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28151200#1",
+          "trich": "- - Dạng dung dịch nước (soda kiềm hoặc soda lỏng)",
+          "vanTay": "f1fd55a96bcc41f4736d00da85d965430af9e223f11e472032902fe55a178035"
+        },
+        {
+          "idCau": "nhom:2815:ct:3#2",
+          "trich": "Nó có thể tồn tại dưới dạng dung dịch nước hay dạng rắn khan. ",
+          "vanTay": "a822d60e21c96e8f751c6b7860ec9319b0ea2482dd6e92afb1b6dee980333106"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28152000",
+      "ten": "- Kali hydroxit (potash ăn da)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số trùng hoàn toàn với phân nhóm 2815.20.",
+      "dieuKienIds": [
+        "hs:bieu:281520:8201",
+        "hs:bieu:28152000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28152000#1",
+          "trich": "- Kali hydroxit (potash ăn da)",
+          "vanTay": "3a1662bd5ca4aa36303fc6d6d78232f2a918f9bb4c4d85589d33d00ab01f02f9"
+        },
+        {
+          "idCau": "nhom:2815:ct:9#1",
+          "trich": "Kali hydroxit (potash ăn da) (KOH) rất giống như NaOH được mô tả ở trên. ",
+          "vanTay": "504a14a49596a37f101c2ae9126240acaae7bf224c267300f0a1960372776abb"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28153000",
+      "ten": "- Natri hoặc kali peroxit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số trùng hoàn toàn với phân nhóm 2815.30.",
+      "dieuKienIds": [
+        "hs:bieu:281530:8201",
+        "hs:bieu:28153000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28153000#1",
+          "trich": "- Natri hoặc kali peroxit",
+          "vanTay": "598d54d52f65c0148ecc5ee6e3e15a6cb4a75e7c2b15b0c8901676506361e079"
+        },
+        {
+          "idCau": "nhom:2815:ct:14#1",
+          "trich": "Natri peroxit (dinatri dioxit) (Na2O2), được điều chế bằng cách đốt cháy natri, một chất bột trắng hoặc hơi vàng rất dễ chảy rữa, tỷ trọng khoảng 2,8. ",
+          "vanTay": "596398dffc57cf5324a3b4f611e77ce2ebbcc9dec3e2abffe8858e7cbe6165a8"
+        },
+        {
+          "idCau": "nhom:2815:ct:17#1",
+          "trich": "Kali peroxit (dikali dioxit) (K2O2) rất giống natri peroxit cả về tính chất, ứng dụng và quy trình sản xuất.",
+          "vanTay": "b7be73a5869658cbcdeb9f6e7d14b4fdb520de29b55a02dda2a9413f3f8a6970"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

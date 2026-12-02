@@ -1,0 +1,411 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2831",
+    "nut": "bieu:2831",
+    "chuong": "28",
+    "ten": "Dithionit và sulphoxylat",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "063ecb2a9db97f274da002426d5b3bd9cb8edb26542fd2ce7009810e13cea379",
+    "canCu": [
+      {
+        "idCau": "bieu:2831#1",
+        "trich": "Dithionit và sulphoxylat",
+        "vanTay": "f496c7f4d07bbd9069604d7f9a3478a6a31944fab2b56616ee8e707a31939ecc"
+      },
+      {
+        "idCau": "nhom:2831:ct:1#1",
+        "trich": "Dithionit (hydrosulphit) là dạng muối của axit dithionous (“hydrosulphurous”) (H2S2O4) là chất không được phân lập ở trạng thái tự do. ",
+        "vanTay": "119772c83c371e14baa00b5f8bce1e333c023c12f17db79af845d4a2f2ad08e9"
+      },
+      {
+        "idCau": "nhom:2831:ct:4#1",
+        "trich": "Nhóm này bao gồm tất cả các dithionit đã ổn định và các fomaldehyt sulphoxylat như một sản phẩm tương tự.",
+        "vanTay": "962784804d717e6011e8aa60ecf12ed30c95ff53aabd2dd1c9d5f9ef12b06423"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là muối dithionit (hydrosulphit, muối của axit dithionous H2S2O4) hoặc sulphoxylat (kể cả loại đã được làm ổn định bằng các chất hữu cơ như fomaldehyt sulphoxylat).",
+        "canCu": [
+          {
+            "idCau": "bieu:2831#1",
+            "trich": "Dithionit và sulphoxylat",
+            "vanTay": "f496c7f4d07bbd9069604d7f9a3478a6a31944fab2b56616ee8e707a31939ecc"
+          },
+          {
+            "idCau": "nhom:2831:ct:1#1",
+            "trich": "Dithionit (hydrosulphit) là dạng muối của axit dithionous (“hydrosulphurous”) (H2S2O4) là chất không được phân lập ở trạng thái tự do. ",
+            "vanTay": "119772c83c371e14baa00b5f8bce1e333c023c12f17db79af845d4a2f2ad08e9"
+          },
+          {
+            "idCau": "nhom:2831:ct:4#1",
+            "trich": "Nhóm này bao gồm tất cả các dithionit đã ổn định và các fomaldehyt sulphoxylat như một sản phẩm tương tự.",
+            "vanTay": "962784804d717e6011e8aa60ecf12ed30c95ff53aabd2dd1c9d5f9ef12b06423"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Sulphit và thiosulphat thuộc nhóm 28.32.",
+        "dich": "bieu:2832",
+        "canCu": [
+          {
+            "idCau": "nhom:2831:ct:5#1",
+            "trich": "Sulphit và thiosulphat được loại trừ (nhóm 28.32).",
+            "vanTay": "6f1ed914bb634c83a6edfa7faa26cc797d653e759c10a95640b34a561c3eeb16"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2832",
+        "phepThu": "Phân biệt dithionit (hydrosulphit) và sulphoxylat với sulphit và thiosulphat: dithionit (muối của axit H2S2O4, kể cả đã ổn định bằng chất hữu cơ) và sulphoxylat thuộc nhóm 28.31; còn sulphit và thiosulphat bị loại trừ sang nhóm 28.32.",
+        "canCu": [
+          {
+            "idCau": "nhom:2831:ct:5#1",
+            "trich": "Sulphit và thiosulphat được loại trừ (nhóm 28.32).",
+            "vanTay": "6f1ed914bb634c83a6edfa7faa26cc797d653e759c10a95640b34a561c3eeb16"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2815",
+        "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với dithionit và sulphoxylat thuộc nhóm 28.31.",
+        "canCu": [
+          {
+            "idCau": "bieu:2815#1",
+            "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+            "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3204",
+        "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với dithionit và sulphoxylat thuộc nhóm 28.31.",
+        "canCu": [
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "cation-kim-loai",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa dithionit và sulphoxylat của natri (2831.10) và loại khác như của kali, canxi, magie, kẽm (2831.90)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2831:8201",
+      "nut": "bieu:2831",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dithionit",
+        "hydrosulphit",
+        "sulphoxylat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2831#1",
+      "trich": "Dithionit và sulphoxylat",
+      "vanTay": "f496c7f4d07bbd9069604d7f9a3478a6a31944fab2b56616ee8e707a31939ecc",
+      "cauHoi": "Hàng hóa có phải là dithionit (hydrosulphit) hoặc sulphoxylat (kể cả đã ổn định bằng chất hữu cơ) không?",
+      "moNguon": "nhom:2831:ct:1#1",
+      "moNguonVanTay": "119772c83c371e14baa00b5f8bce1e333c023c12f17db79af845d4a2f2ad08e9"
+    },
+    {
+      "id": "hs:bieu:2831:8202",
+      "nut": "bieu:2831",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2831",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "sulphit và thiosulphat (28.32)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2831:ct:5#1",
+      "trich": "Sulphit và thiosulphat được loại trừ (nhóm 28.32).",
+      "vanTay": "6f1ed914bb634c83a6edfa7faa26cc797d653e759c10a95640b34a561c3eeb16",
+      "cauHoi": "Hàng hóa có phải là sulphit hoặc thiosulphat thuộc nhóm 28.32 bị loại trừ khỏi nhóm 28.31 không?",
+      "moNguon": "nhom:2831:ct:5#1",
+      "moNguonVanTay": "6f1ed914bb634c83a6edfa7faa26cc797d653e759c10a95640b34a561c3eeb16"
+    },
+    {
+      "id": "hs:bieu:2831:8203",
+      "nut": "bieu:2831",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2832"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2831:ct:5#1",
+          "trich": "Sulphit và thiosulphat được loại trừ (nhóm 28.32).",
+          "vanTay": "6f1ed914bb634c83a6edfa7faa26cc797d653e759c10a95640b34a561c3eeb16",
+          "nhom": "bieu:2832"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:2815",
+          "nguon": "bieu:2815#1",
+          "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+          "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae",
+          "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với dithionit và sulphoxylat thuộc nhóm 28.31."
+        },
+        {
+          "nhom": "bieu:3204",
+          "nguon": "bieu:3204#1",
+          "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
+          "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với dithionit và sulphoxylat thuộc nhóm 28.31."
+        }
+      ],
+      "trich": "Dithionit và sulphoxylat",
+      "nguon": "bieu:2831#1",
+      "vanTay": "f496c7f4d07bbd9069604d7f9a3478a6a31944fab2b56616ee8e707a31939ecc"
+    },
+    {
+      "id": "hs:bieu:283110:8201",
+      "nut": "bieu:283110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "cation-kim-loai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri dithionit",
+        "natri hydrosulphit",
+        "natri sulphoxylat",
+        "natri fomaldehyt sulphoxylat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283110#1",
+      "trich": "- Của natri",
+      "vanTay": "60de82187a489ef39d89b41ec71e1cb8ce454819e727461c0f60297c6d0392cf",
+      "cauHoi": "Hàng hóa có phải là dithionit hoặc sulphoxylat của natri không?",
+      "moNguon": "nhom:2831:ct:2#1",
+      "moNguonVanTay": "479820072c1d6b3a5d0a878a4522c8f8db9b1e66b536c7a5aa035dcea7a9335b"
+    },
+    {
+      "id": "hs:bieu:28311000:8201",
+      "nut": "bieu:28311000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "cation-kim-loai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri dithionit",
+        "natri hydrosulphit",
+        "natri sulphoxylat",
+        "natri fomaldehyt sulphoxylat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28311000#1",
+      "trich": "- Của natri",
+      "vanTay": "60de82187a489ef39d89b41ec71e1cb8ce454819e727461c0f60297c6d0392cf",
+      "cauHoi": "Hàng hóa có phải là dithionit hoặc sulphoxylat của natri thuộc mã 2831.10.00 không?",
+      "moNguon": "nhom:2831:ct:2#1",
+      "moNguonVanTay": "479820072c1d6b3a5d0a878a4522c8f8db9b1e66b536c7a5aa035dcea7a9335b"
+    },
+    {
+      "id": "hs:bieu:283190:8201",
+      "nut": "bieu:283190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "cation-kim-loai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri dithionit",
+        "natri hydrosulphit",
+        "natri sulphoxylat",
+        "natri fomaldehyt sulphoxylat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283190#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Hàng hóa có phải là dithionit hoặc sulphoxylat của kim loại khác trừ natri (như của kali, canxi, magie, kẽm) không?",
+      "tapDu": [
+        "natri dithionit",
+        "natri hydrosulphit",
+        "natri sulphoxylat",
+        "natri fomaldehyt sulphoxylat",
+        "dithionit và sulphoxylat của kali",
+        "dithionit và sulphoxylat của canxi",
+        "dithionit và sulphoxylat của magie",
+        "dithionit và sulphoxylat của kẽm"
+      ],
+      "moNguon": "nhom:2831:ct:3#1",
+      "moNguonVanTay": "7abe38d27934eaf247eaf0671053f232b155b8a988265f5d7b329a3eae37c70b"
+    },
+    {
+      "id": "hs:bieu:28319000:8201",
+      "nut": "bieu:28319000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "cation-kim-loai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri dithionit",
+        "natri hydrosulphit",
+        "natri sulphoxylat",
+        "natri fomaldehyt sulphoxylat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28319000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Hàng hóa có phải là dithionit hoặc sulphoxylat của kim loại khác trừ natri thuộc mã 2831.90.00 không?",
+      "tapDu": [
+        "natri dithionit",
+        "natri hydrosulphit",
+        "natri sulphoxylat",
+        "natri fomaldehyt sulphoxylat",
+        "dithionit và sulphoxylat của kali",
+        "dithionit và sulphoxylat của canxi",
+        "dithionit và sulphoxylat của magie",
+        "dithionit và sulphoxylat của kẽm"
+      ],
+      "moNguon": "nhom:2831:ct:3#1",
+      "moNguonVanTay": "7abe38d27934eaf247eaf0671053f232b155b8a988265f5d7b329a3eae37c70b"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:283110",
+      "ten": "- Của natri",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải nhóm 28.31 định nghĩa rõ natri dithionit (Na2S2O4) và natri fomaldehyt sulphoxylat.",
+      "dieuKienIds": [
+        "hs:bieu:283110:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283190"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283110#1",
+          "trich": "- Của natri",
+          "vanTay": "60de82187a489ef39d89b41ec71e1cb8ce454819e727461c0f60297c6d0392cf"
+        },
+        {
+          "idCau": "nhom:2831:ct:2#1",
+          "trich": "Chất quan trọng nhất là natri dithionit (Na2S2O4), dạng bột màu trắng khan, hòa tan trong nước, hoặc ngậm nước (với 2H2O) ở dạng tinh thể không màu. ",
+          "vanTay": "479820072c1d6b3a5d0a878a4522c8f8db9b1e66b536c7a5aa035dcea7a9335b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:283190",
+      "ten": "- Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm phần còn lại 2831.90 bao gồm dithionit và sulphoxylat của kali, canxi, magie, kẽm...",
+      "dieuKienIds": [
+        "hs:bieu:283190:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283110"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283190#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "nhom:2831:ct:3#1",
+          "trich": "Dithionit của kali, canxi, magie và kẽm, chúng cũng được ổn định bằng quy trình tương tự, là các sản phẩm tương tự natri dithionit về cả tính chất và ứng dụng.",
+          "vanTay": "7abe38d27934eaf247eaf0671053f232b155b8a988265f5d7b329a3eae37c70b"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28311000",
+      "ten": "- Của natri",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2831.10.00 trùng hoàn toàn phạm vi phân nhóm 2831.10.",
+      "dieuKienIds": [
+        "hs:bieu:28311000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28311000#1",
+          "trich": "- Của natri",
+          "vanTay": "60de82187a489ef39d89b41ec71e1cb8ce454819e727461c0f60297c6d0392cf"
+        },
+        {
+          "idCau": "nhom:2831:ct:2#1",
+          "trich": "Chất quan trọng nhất là natri dithionit (Na2S2O4), dạng bột màu trắng khan, hòa tan trong nước, hoặc ngậm nước (với 2H2O) ở dạng tinh thể không màu. ",
+          "vanTay": "479820072c1d6b3a5d0a878a4522c8f8db9b1e66b536c7a5aa035dcea7a9335b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28319000",
+      "ten": "- Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2831.90.00 trùng hoàn toàn phạm vi phân nhóm 2831.90.",
+      "dieuKienIds": [
+        "hs:bieu:28319000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28319000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "nhom:2831:ct:3#1",
+          "trich": "Dithionit của kali, canxi, magie và kẽm, chúng cũng được ổn định bằng quy trình tương tự, là các sản phẩm tương tự natri dithionit về cả tính chất và ứng dụng.",
+          "vanTay": "7abe38d27934eaf247eaf0671053f232b155b8a988265f5d7b329a3eae37c70b"
+        }
+      ]
+    }
+  ],
+  "tenKhac": [
+    {
+      "ma": "bieu:28311000",
+      "ten": "natri hydrosulphit",
+      "canCu": "nhom:2831:ct:1#1",
+      "ghiChu": "Tên đồng nghĩa của natri dithionit nêu trong chú giải nhóm 28.31"
+    }
+  ],
+  "diemMoHo": []
+}

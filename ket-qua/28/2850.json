@@ -1,0 +1,364 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2850",
+    "nut": "bieu:2850",
+    "chuong": "28",
+    "ten": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "f62daa01675042665ca696cbaa831f5f350bdb9cc3ca7e5cf4dd9ecc7858f79d",
+    "canCu": [
+      {
+        "idCau": "bieu:2850#1",
+        "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+        "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b"
+      },
+      {
+        "idCau": "chuong:28:cg:1:a#1",
+        "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+        "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+      },
+      {
+        "idCau": "nhom:2850:ct:1#1",
+        "trich": "Các hợp chất của 4 nhóm bao gồm trong nhóm này là mỗi nhóm có chứa 2 hoặc nhiều nguyên tố, một trong số này đã được miêu tả bởi thuật ngữ đã dùng (hydro, nitơ, silic hoặc bo), số khác là kim loại hoặc á kim.",
+        "vanTay": "109b6efdc6acd4c656ef49e1c7074be54f975212712ba6ed72d4ec065dc763a8"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "dieuKien": "Là hydrua, nitrua, azit (muối của axit hydrazoic), silicua hoặc borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+        "canCu": [
+          {
+            "idCau": "bieu:2850#1",
+            "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+            "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b"
+          },
+          {
+            "idCau": "nhom:2850:ct:1#1",
+            "trich": "Các hợp chất của 4 nhóm bao gồm trong nhóm này là mỗi nhóm có chứa 2 hoặc nhiều nguyên tố, một trong số này đã được miêu tả bởi thuật ngữ đã dùng (hydro, nitơ, silic hoặc bo), số khác là kim loại hoặc á kim.",
+            "vanTay": "109b6efdc6acd4c656ef49e1c7074be54f975212712ba6ed72d4ec065dc763a8"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các hợp chất carbua như silic carbua, borocarbua, carbonitrua (nhóm 28.49)",
+        "dich": "bieu:2849",
+        "canCu": [
+          {
+            "idCau": "bieu:2850#1",
+            "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+            "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b"
+          },
+          {
+            "idCau": "nhom:2850:ct:19#3",
+            "trich": "Carbon silicua (silic cacbua) được xếp vào nhóm 28.49, silicua của bạch kim và kim loại quý khác (nhóm 28.43), hợp kim sắt và các hợp kim chủ có chứa silic ở nhóm 72.02 hoặc 74.05, và hợp kim silic nhôm ở Chương 76. ",
+            "vanTay": "b2fba11bd7be2f2367a2c5a82296b0fc4b8482f5874677e3bd7059142154eee2"
+          },
+          {
+            "idCau": "nhom:2850:ct:25#1",
+            "trich": "Nhóm này không bao gồm hợp chất của bo với các nguyên tố sau: oxy (nhóm 28.10), halogen (nhóm 28.12), lưu huỳnh (nhóm 28.13), kim loại quý (nhóm 28.43), phospho (nhóm 28.53), carbon (nhóm 28.49). ",
+            "vanTay": "387b504329db1ddeba2c099fa41407f7e854453dee2a7fb6b4278624bbe59af7"
+          }
+        ]
+      },
+      {
+        "moTa": "Hydrua, nitrua, azit, silicua, borua của kim loại quý (nhóm 28.43), của các nguyên tố phóng xạ như thori và urani nitrua (nhóm 28.44), của đất hiếm (nhóm 28.46), hoặc của thủy ngân (nhóm 28.52)",
+        "dich": "bieu:2843",
+        "canCu": [
+          {
+            "idCau": "nhom:2850:ct:5#5",
+            "trich": "Paladi hydrua và các hydrua kim loại quý khác được xếp vào trong nhóm 28.43.",
+            "vanTay": "9acebf50f778331edf103f8362de24c92d8416cc42224c597a130f8b73213b90"
+          },
+          {
+            "idCau": "nhom:2850:ct:9#2",
+            "trich": "Bạc nitrua và các nitrua của kim loại quý khác được xếp vào nhóm 28.43, thori và urani nitrua được xếp vào nhóm 28.44.",
+            "vanTay": "06fcc80837cd3a8ad674ce18e749d7b9b4a3e89dd674f1b0a6531f9602349f30"
+          },
+          {
+            "idCau": "nhom:2850:ct:19#3",
+            "trich": "Carbon silicua (silic cacbua) được xếp vào nhóm 28.49, silicua của bạch kim và kim loại quý khác (nhóm 28.43), hợp kim sắt và các hợp kim chủ có chứa silic ở nhóm 72.02 hoặc 74.05, và hợp kim silic nhôm ở Chương 76. ",
+            "vanTay": "b2fba11bd7be2f2367a2c5a82296b0fc4b8482f5874677e3bd7059142154eee2"
+          },
+          {
+            "idCau": "nhom:2850:ct:25#1",
+            "trich": "Nhóm này không bao gồm hợp chất của bo với các nguyên tố sau: oxy (nhóm 28.10), halogen (nhóm 28.12), lưu huỳnh (nhóm 28.13), kim loại quý (nhóm 28.43), phospho (nhóm 28.53), carbon (nhóm 28.49). ",
+            "vanTay": "387b504329db1ddeba2c099fa41407f7e854453dee2a7fb6b4278624bbe59af7"
+          }
+        ]
+      },
+      {
+        "moTa": "Hợp kim fero-silic (nhóm 72.02), hợp kim chủ đồng-silic hoặc đồng-bo (nhóm 74.05), hợp kim nhôm-silic (Chương 76)",
+        "dich": "bieu:7202",
+        "canCu": [
+          {
+            "idCau": "nhom:2850:ct:17#1",
+            "trich": "(3) Đồng silicua (trừ hợp kim đồng silic chủ yếu của nhóm 74.05). ",
+            "vanTay": "4d76f2ac86c0d13fecda4bcb7e5718ad43275fd2a7c98d5da6636ae1c3ceea23"
+          },
+          {
+            "idCau": "nhom:2850:ct:19#3",
+            "trich": "Carbon silicua (silic cacbua) được xếp vào nhóm 28.49, silicua của bạch kim và kim loại quý khác (nhóm 28.43), hợp kim sắt và các hợp kim chủ có chứa silic ở nhóm 72.02 hoặc 74.05, và hợp kim silic nhôm ở Chương 76. ",
+            "vanTay": "b2fba11bd7be2f2367a2c5a82296b0fc4b8482f5874677e3bd7059142154eee2"
+          },
+          {
+            "idCau": "nhom:2850:ct:26#1",
+            "trich": "Nhóm này loại trừ hợp kim chủ đồng - bo (xem Chú giải chi tiết nhóm 74.05).",
+            "vanTay": "c61527790c59df8e9a3a9be96c3f51bacfb9e9707589a19d37f76c5df57e9b40"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2940",
+        "lyDo": "Nhóm 2940 (Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49).",
+        "canCu": [
+          {
+            "idCau": "bieu:2940#1",
+            "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39",
+            "vanTay": "6f48c40589e66be46484cef65f817e46653eb9da599f7d95322f5cbd75a56a28"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3208",
+        "lyDo": "Nhóm 3208 (Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49).",
+        "canCu": [
+          {
+            "idCau": "bieu:3208#1",
+            "trich": "Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này",
+            "vanTay": "8963c0539aed3d3a7f0ecedd42166a9eb0f7d334a1f2e01086e8200a0a0066e4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6804",
+        "lyDo": "Nhóm 6804 (Đá nghiền, đá mài, đá mài dạng hình tròn và tương tự, không có cốt, dùng để nghiền, mài, đánh bóng, giũa hoặc cắt, đá mài hoặc đá đánh bóng bằng tay, và các phần của chúng, bằng đá tự nhiên, bằng các vật liệu mài tự nhiên hoặc nhân tạo đã được kết khối, hoặc bằng gốm, có hoặc không kèm theo các bộ phận bằng các vật liệu khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49).",
+        "canCu": [
+          {
+            "idCau": "bieu:6804#1",
+            "trich": "Đá nghiền, đá mài, đá mài dạng hình tròn và tương tự, không có cốt, dùng để nghiền, mài, đánh bóng, giũa hoặc cắt, đá mài hoặc đá đánh bóng bằng tay, và các phần của chúng, bằng đá tự nhiên, bằng các vật liệu mài tự nhiên hoặc nhân tạo đã được kết khối, hoặc bằng gốm, có hoặc không kèm theo các bộ phận bằng các vật liệu khác",
+            "vanTay": "8c6b806d3be5d2d19059b09daff38337d46aebfc5b67662ddbfba74783433664"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7015",
+        "lyDo": "Nhóm 7015 (Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49).",
+        "canCu": [
+          {
+            "idCau": "bieu:7015#1",
+            "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+            "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8547",
+        "lyDo": "Nhóm 8547 (Phụ kiện cách điện dùng cho máy điện, dụng cụ điện hoặc thiết bị điện, được làm hoàn toàn bằng vật liệu cách điện trừ một số phụ kiện thứ yếu bằng kim loại (ví dụ, phần ống có ren) đã làm sẵn khi đúc chủ yếu để lắp, trừ cách điện thuộc nhóm 85.46; ống dẫn dây điện và các khớp nối của chúng, bằng kim loại cơ bản được lót lớp vật liệu cách điện) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49).",
+        "canCu": [
+          {
+            "idCau": "bieu:8547#1",
+            "trich": "Phụ kiện cách điện dùng cho máy điện, dụng cụ điện hoặc thiết bị điện, được làm hoàn toàn bằng vật liệu cách điện trừ một số phụ kiện thứ yếu bằng kim loại (ví dụ, phần ống có ren) đã làm sẵn khi đúc chủ yếu để lắp, trừ cách điện thuộc nhóm 85.46; ống dẫn dây điện và các khớp nối của chúng, bằng kim loại cơ bản được lót lớp vật liệu cách điện",
+            "vanTay": "6d3ad8cb482719b6a2f4f6b8752bae99fb2ff41d9bab1639fed1270cafb7af25"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2827",
+        "lyDo": "Nhóm 2827 (Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49).",
+        "canCu": [
+          {
+            "idCau": "bieu:2827#1",
+            "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+            "vanTay": "3f25132d4b4e3a4fa07a48d5f43f66bcca503e8e007a6d78c39cf8087fb8e5e1"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3209",
+        "lyDo": "Nhóm 3209 (Sơn và vecni (kể cả các loại men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường nước) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49).",
+        "canCu": [
+          {
+            "idCau": "bieu:3209#1",
+            "trich": "Sơn và vecni (kể cả các loại men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường nước",
+            "vanTay": "7e6a033ba31a5149115bac0d585d93fda0e39c1a87790b2968489ee4534458f6"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": []
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2850:8201",
+      "nut": "bieu:2850",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nhom-hop-chat-vo-co",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2850#1",
+      "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+      "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b",
+      "cauHoi": "Mặt hàng có phải là hydrua, nitrua, azit, silicua hoặc borua (trừ các hợp chất carbua của nhóm 28.49) không?",
+      "moNguon": "nhom:2850:ct:1#1",
+      "moNguonVanTay": "109b6efdc6acd4c656ef49e1c7074be54f975212712ba6ed72d4ec065dc763a8"
+    },
+    {
+      "id": "hs:bieu:285000:8201",
+      "nut": "bieu:285000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nhom-hop-chat-vo-co",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:285000#1",
+      "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+      "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b",
+      "cauHoi": "Mặt hàng có phải là hydrua, nitrua, azit, silicua hoặc borua (trừ các hợp chất carbua của nhóm 28.49) không?",
+      "moNguon": "nhom:2850:ct:1#1",
+      "moNguonVanTay": "109b6efdc6acd4c656ef49e1c7074be54f975212712ba6ed72d4ec065dc763a8"
+    },
+    {
+      "id": "hs:bieu:28500000:8201",
+      "nut": "bieu:28500000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nhom-hop-chat-vo-co",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28500000#1",
+      "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+      "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b",
+      "cauHoi": "Mặt hàng có phải là hydrua, nitrua, azit, silicua hoặc borua (trừ các hợp chất carbua của nhóm 28.49) không?",
+      "moNguon": "nhom:2850:ct:1#1",
+      "moNguonVanTay": "109b6efdc6acd4c656ef49e1c7074be54f975212712ba6ed72d4ec065dc763a8"
+    },
+    {
+      "id": "hs:bieu:2850:8203",
+      "nut": "bieu:2850",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [],
+      "phepThu": [],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:2940",
+          "nguon": "bieu:2940#1",
+          "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39",
+          "vanTay": "6f48c40589e66be46484cef65f817e46653eb9da599f7d95322f5cbd75a56a28",
+          "lyDo": "Nhóm 2940 (Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49)."
+        },
+        {
+          "nhom": "bieu:3208",
+          "nguon": "bieu:3208#1",
+          "trich": "Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này",
+          "vanTay": "8963c0539aed3d3a7f0ecedd42166a9eb0f7d334a1f2e01086e8200a0a0066e4",
+          "lyDo": "Nhóm 3208 (Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49)."
+        },
+        {
+          "nhom": "bieu:6804",
+          "nguon": "bieu:6804#1",
+          "trich": "Đá nghiền, đá mài, đá mài dạng hình tròn và tương tự, không có cốt, dùng để nghiền, mài, đánh bóng, giũa hoặc cắt, đá mài hoặc đá đánh bóng bằng tay, và các phần của chúng, bằng đá tự nhiên, bằng các vật liệu mài tự nhiên hoặc nhân tạo đã được kết khối, hoặc bằng gốm, có hoặc không kèm theo các bộ phận bằng các vật liệu khác",
+          "vanTay": "8c6b806d3be5d2d19059b09daff38337d46aebfc5b67662ddbfba74783433664",
+          "lyDo": "Nhóm 6804 (Đá nghiền, đá mài, đá mài dạng hình tròn và tương tự, không có cốt, dùng để nghiền, mài, đánh bóng, giũa hoặc cắt, đá mài hoặc đá đánh bóng bằng tay, và các phần của chúng, bằng đá tự nhiên, bằng các vật liệu mài tự nhiên hoặc nhân tạo đã được kết khối, hoặc bằng gốm, có hoặc không kèm theo các bộ phận bằng các vật liệu khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49)."
+        },
+        {
+          "nhom": "bieu:7015",
+          "nguon": "bieu:7015#1",
+          "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
+          "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3",
+          "lyDo": "Nhóm 7015 (Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49)."
+        },
+        {
+          "nhom": "bieu:8547",
+          "nguon": "bieu:8547#1",
+          "trich": "Phụ kiện cách điện dùng cho máy điện, dụng cụ điện hoặc thiết bị điện, được làm hoàn toàn bằng vật liệu cách điện trừ một số phụ kiện thứ yếu bằng kim loại (ví dụ, phần ống có ren) đã làm sẵn khi đúc chủ yếu để lắp, trừ cách điện thuộc nhóm 85.46; ống dẫn dây điện và các khớp nối của chúng, bằng kim loại cơ bản được lót lớp vật liệu cách điện",
+          "vanTay": "6d3ad8cb482719b6a2f4f6b8752bae99fb2ff41d9bab1639fed1270cafb7af25",
+          "lyDo": "Nhóm 8547 (Phụ kiện cách điện dùng cho máy điện, dụng cụ điện hoặc thiết bị điện, được làm hoàn toàn bằng vật liệu cách điện trừ một số phụ kiện thứ yếu bằng kim loại (ví dụ, phần ống có ren) đã làm sẵn khi đúc chủ yếu để lắp, trừ cách điện thuộc nhóm 85.46; ống dẫn dây điện và các khớp nối của chúng, bằng kim loại cơ bản được lót lớp vật liệu cách điện) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49)."
+        },
+        {
+          "nhom": "bieu:2827",
+          "nguon": "bieu:2827#1",
+          "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+          "vanTay": "3f25132d4b4e3a4fa07a48d5f43f66bcca503e8e007a6d78c39cf8087fb8e5e1",
+          "lyDo": "Nhóm 2827 (Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49)."
+        },
+        {
+          "nhom": "bieu:3209",
+          "nguon": "bieu:3209#1",
+          "trich": "Sơn và vecni (kể cả các loại men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường nước",
+          "vanTay": "7e6a033ba31a5149115bac0d585d93fda0e39c1a87790b2968489ee4534458f6",
+          "lyDo": "Nhóm 3209 (Sơn và vecni (kể cả các loại men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường nước) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49)."
+        }
+      ],
+      "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+      "nguon": "bieu:2850#1",
+      "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:285000",
+      "ten": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 6 số duy nhất của nhóm 28.50.",
+      "dieuKienIds": [
+        "hs:bieu:2850:8201",
+        "hs:bieu:285000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:285000#1",
+          "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+          "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28500000",
+      "ten": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số duy nhất của nhóm 28.50.",
+      "dieuKienIds": [
+        "hs:bieu:28500000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28500000#1",
+          "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+          "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [],
+  "tenKhac": []
+}

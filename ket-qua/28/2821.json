@@ -1,0 +1,501 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2821",
+    "nut": "bieu:2821",
+    "chuong": "28",
+    "ten": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "65e422e6a74c43e526f7f9a7850a4e5596aeb6690f89dc6f7b422f014e2f07b6",
+    "canCu": [
+      {
+        "idCau": "bieu:2821#1",
+        "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+        "vanTay": "bcfa1b1b1ef71e2b44fcb6e825029655bc9caba067485391be1de2c594af21fa"
+      },
+      {
+        "idCau": "nhom:2821:ct:1#1",
+        "trich": "Chất màu từ đất với nền tảng là oxit sắt tự nhiên, chứa 70% trở lên tính theo trọng lượng là Fe2O3, được phân loại vào nhóm này. ",
+        "vanTay": "294063ea86aa88a58142e3b5f19919c4eeea597e4ff6e5debd49279b72bb7d3a"
+      },
+      {
+        "idCau": "nhom:2821:ct:2#1",
+        "trich": "Nhóm này cũng bao gồm các loại oxit và hydroxit nhân tạo sau:",
+        "vanTay": "aa703aa3533af34d4563396a349e59e147673d1e5005049a5d920bbc5c4885e9"
+      },
+      {
+        "idCau": "nhom:2821:ct:4#1",
+        "trich": "Oxit sắt (Fe2O3). ",
+        "vanTay": "91a0ff8f0fc9eceadd29a5179084e60c9ac3041d13a71e19dbfbfeb2ea141291"
+      },
+      {
+        "idCau": "nhom:2821:ct:6#1",
+        "trich": "(1) Hydroxit sắt II (Fe(OH)2). ",
+        "vanTay": "ae1f634cc6b96a2f8b31b8a2f8d29e9f560d6c77443fe119ad8b044ffcc5db0f"
+      },
+      {
+        "idCau": "nhom:2821:ct:7#1",
+        "trich": "(2) Hydroxit sắt III (oxit nâu) Fe(OH)3. ",
+        "vanTay": "533c79f91b9a1d0ee2d74ed3c5bbcb739a1751f20484e958d5dceac017b41d51"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là oxit sắt, hydroxit sắt nhân tạo hoặc chất màu từ đất có nền tảng là oxit sắt tự nhiên chứa hàm lượng sắt hóa hợp tính theo Fe2O3 từ 70% trở lên tính theo trọng lượng.",
+        "canCu": [
+          {
+            "idCau": "bieu:2821#1",
+            "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+            "vanTay": "bcfa1b1b1ef71e2b44fcb6e825029655bc9caba067485391be1de2c594af21fa"
+          },
+          {
+            "idCau": "nhom:2821:ct:1#1",
+            "trich": "Chất màu từ đất với nền tảng là oxit sắt tự nhiên, chứa 70% trở lên tính theo trọng lượng là Fe2O3, được phân loại vào nhóm này. ",
+            "vanTay": "294063ea86aa88a58142e3b5f19919c4eeea597e4ff6e5debd49279b72bb7d3a"
+          },
+          {
+            "idCau": "nhom:2821:ct:2#1",
+            "trich": "Nhóm này cũng bao gồm các loại oxit và hydroxit nhân tạo sau:",
+            "vanTay": "aa703aa3533af34d4563396a349e59e147673d1e5005049a5d920bbc5c4885e9"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Chất màu từ đất sắt chứa ít hơn 70% tính theo trọng lượng là Fe2O3, hoặc hỗn hợp với các chất màu từ đất khác, và oxit sắt mica thuộc nhóm 25.30.",
+        "dich": "bieu:2530",
+        "canCu": [
+          {
+            "idCau": "nhom:2821:ct:10#1",
+            "trich": "(a) Chất màu từ đất sắt có chứa hàm lượng ít hơn 70% tính theo trọng lượng là Fe2O3, hoặc hỗn hợp với các chất màu từ đất khác; ",
+            "vanTay": "9d6859677c11a88762384d11f9b6bb31af36e1b3bb9cc391def62f31273c1b6f"
+          },
+          {
+            "idCau": "nhom:2821:ct:10#2",
+            "trich": "oxit sắt mica (nhóm 25.30).",
+            "vanTay": "a4c5a0fcbed9b5a89db510ca2eb614558e1a0e26cf9a4886ed225205d57e30cc"
+          }
+        ]
+      },
+      {
+        "moTa": "Quặng sắt thuộc nhóm 26.01 (haematite đỏ, haematite nâu, limonite, magnetite).",
+        "dich": "bieu:2601",
+        "canCu": [
+          {
+            "idCau": "nhom:2821:ct:11#1",
+            "trich": "(b) Quặng sắt của nhóm 26.01, ví dụ, haematite đỏ (kể cả quặng oxit sắt specular và martite), haematite nâu (minettes, oxit hydrat chứa sắt và carbonat canxi), limonit (oxit hydrat), magnetite (oxit magnetite).",
+            "vanTay": "9f0b7db62fb40dc50f1196e9e0e8000fe3558751ec293369b5f30042c0a42ab7"
+          }
+        ]
+      },
+      {
+        "moTa": "Vảy sắt, oxit thô được tách từ bề mặt của sắt khi nung nóng đỏ hay bị đập phá thuộc nhóm 26.19.",
+        "dich": "bieu:2619",
+        "canCu": [
+          {
+            "idCau": "nhom:2821:ct:12#1",
+            "trich": "(c) Vảy sắt, oxit thô được tách từ bề mặt của sắt khi nung nóng đỏ hay bị đập phá (nhóm 26.19).",
+            "vanTay": "62efb95925472910ce69d3354840b8b245811bdb5c4697ca86e0868d7d3db519"
+          }
+        ]
+      },
+      {
+        "moTa": "Oxit sắt kiềm để tinh chế khí thuộc nhóm 38.25.",
+        "dich": "bieu:3825",
+        "canCu": [
+          {
+            "idCau": "nhom:2821:ct:13#1",
+            "trich": "(d) Oxit sắt kiềm để tinh chế khí (nhóm 38.25).",
+            "vanTay": "bdf2a15b703d766c355ef4aeeda4af549e8821fd302dfc76ec5d44617899f82a"
+          }
+        ]
+      },
+      {
+        "moTa": "Oxit sắt (haematite) ở dạng đá bán quý thuộc nhóm 71.03 hoặc 71.05.",
+        "dich": "bieu:7103",
+        "canCu": [
+          {
+            "idCau": "nhom:2821:ct:14#1",
+            "trich": "(e) Oxit sắt (haematite) ở dạng đá bán quý (nhóm 71.03 hoặc 71.05).",
+            "vanTay": "f0876652e42f5f04219642e1ba6a7d8388c2c94517beceab62954562876c87e8"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2530",
+        "phepThu": "Phân biệt theo hàm lượng sắt hóa hợp tính theo Fe2O3 trong chất màu từ đất: chất màu từ đất chứa từ 70% Fe2O3 trở lên tính theo trọng lượng thuộc nhóm 28.21; còn chất màu từ đất chứa ít hơn 70% Fe2O3, hoặc hỗn hợp với các chất màu từ đất khác, và oxit sắt mica thuộc nhóm 25.30.",
+        "canCu": [
+          {
+            "idCau": "nhom:2821:ct:10#1",
+            "trich": "(a) Chất màu từ đất sắt có chứa hàm lượng ít hơn 70% tính theo trọng lượng là Fe2O3, hoặc hỗn hợp với các chất màu từ đất khác; ",
+            "vanTay": "9d6859677c11a88762384d11f9b6bb31af36e1b3bb9cc391def62f31273c1b6f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2601",
+        "phepThu": "Phân biệt quặng sắt tự nhiên với oxit sắt nhân tạo và chất màu từ đất: quặng sắt tự nhiên (haematite đỏ, haematite nâu, limonite, magnetite) thuộc nhóm 26.01; còn oxit/hydroxit sắt nhân tạo và chất màu từ đất chứa >= 70% Fe2O3 thuộc nhóm 28.21.",
+        "canCu": [
+          {
+            "idCau": "nhom:2821:ct:11#1",
+            "trich": "(b) Quặng sắt của nhóm 26.01, ví dụ, haematite đỏ (kể cả quặng oxit sắt specular và martite), haematite nâu (minettes, oxit hydrat chứa sắt và carbonat canxi), limonit (oxit hydrat), magnetite (oxit magnetite).",
+            "vanTay": "9f0b7db62fb40dc50f1196e9e0e8000fe3558751ec293369b5f30042c0a42ab7"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa hydroxit và oxit sắt (2821.10) với chất màu từ đất có hàm lượng Fe2O3 >= 70% (2821.20)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2821:8201",
+      "nut": "bieu:2821",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "oxit sắt",
+        "hydroxit sắt"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2821#1",
+      "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+      "vanTay": "bcfa1b1b1ef71e2b44fcb6e825029655bc9caba067485391be1de2c594af21fa",
+      "cauHoi": "Hàng hóa có phải là oxit sắt hoặc hydroxit sắt không?",
+      "moNguon": "nhom:2821:ct:2#1",
+      "moNguonVanTay": "aa703aa3533af34d4563396a349e59e147673d1e5005049a5d920bbc5c4885e9"
+    },
+    {
+      "id": "hs:bieu:2821:8202",
+      "nut": "bieu:2821",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2821",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chất màu từ đất chứa dưới 70% Fe2O3 và oxit sắt mica (25.30)",
+        "quặng sắt tự nhiên (26.01)",
+        "vảy sắt (26.19)",
+        "oxit sắt kiềm tinh chế khí (38.25)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2821:ct:10#1",
+      "trich": "(a) Chất màu từ đất sắt có chứa hàm lượng ít hơn 70% tính theo trọng lượng là Fe2O3, hoặc hỗn hợp với các chất màu từ đất khác; ",
+      "vanTay": "9d6859677c11a88762384d11f9b6bb31af36e1b3bb9cc391def62f31273c1b6f",
+      "cauHoi": "Hàng hóa có thuộc các trường hợp bị loại trừ khỏi nhóm 28.21 không?",
+      "moNguon": "nhom:2821:ct:10#1",
+      "moNguonVanTay": "9d6859677c11a88762384d11f9b6bb31af36e1b3bb9cc391def62f31273c1b6f"
+    },
+    {
+      "id": "hs:bieu:2821:8203",
+      "nut": "bieu:2821",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2530",
+        "bieu:2601"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2821:ct:10#1",
+          "trich": "(a) Chất màu từ đất sắt có chứa hàm lượng ít hơn 70% tính theo trọng lượng là Fe2O3, hoặc hỗn hợp với các chất màu từ đất khác; ",
+          "vanTay": "9d6859677c11a88762384d11f9b6bb31af36e1b3bb9cc391def62f31273c1b6f",
+          "nhom": "bieu:2530"
+        },
+        {
+          "nguon": "nhom:2821:ct:11#1",
+          "trich": "(b) Quặng sắt của nhóm 26.01, ví dụ, haematite đỏ (kể cả quặng oxit sắt specular và martite), haematite nâu (minettes, oxit hydrat chứa sắt và carbonat canxi), limonit (oxit hydrat), magnetite (oxit magnetite).",
+          "vanTay": "9f0b7db62fb40dc50f1196e9e0e8000fe3558751ec293369b5f30042c0a42ab7",
+          "nhom": "bieu:2601"
+        }
+      ],
+      "khongCanhTranh": [],
+      "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+      "nguon": "bieu:2821#1",
+      "vanTay": "bcfa1b1b1ef71e2b44fcb6e825029655bc9caba067485391be1de2c594af21fa"
+    },
+    {
+      "id": "hs:bieu:2821:8204",
+      "nut": "bieu:2821",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chất màu từ đất"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2821#1",
+      "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+      "vanTay": "bcfa1b1b1ef71e2b44fcb6e825029655bc9caba067485391be1de2c594af21fa",
+      "cauHoi": "Hàng hóa có phải là chất màu từ đất với nền tảng là oxit sắt tự nhiên không?",
+      "moNguon": "nhom:2821:ct:1#1",
+      "moNguonVanTay": "294063ea86aa88a58142e3b5f19919c4eeea597e4ff6e5debd49279b72bb7d3a"
+    },
+    {
+      "id": "hs:bieu:2821:8205",
+      "nut": "bieu:2821",
+      "loai": "DIEU_KIEN",
+      "ve": 1,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:2821:7401",
+      "mo": "NGUONG",
+      "nguon": "bieu:2821#1",
+      "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+      "vanTay": "bcfa1b1b1ef71e2b44fcb6e825029655bc9caba067485391be1de2c594af21fa",
+      "cauHoi": "Chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng không?"
+    },
+    {
+      "id": "hs:bieu:282110:8201",
+      "nut": "bieu:282110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hydroxit sắt",
+        "oxit sắt"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:282110#1",
+      "trich": "- Hydroxit và oxit sắt",
+      "vanTay": "f7fcfb19e76f68d212ba78c8249bf6b0c4c4a77579d097e40c6b0509c7137558",
+      "cauHoi": "Hàng hóa có phải là hydroxit sắt hoặc oxit sắt không?",
+      "moNguon": "nhom:2821:ct:2#1",
+      "moNguonVanTay": "aa703aa3533af34d4563396a349e59e147673d1e5005049a5d920bbc5c4885e9"
+    },
+    {
+      "id": "hs:bieu:28211000:8201",
+      "nut": "bieu:28211000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hydroxit sắt",
+        "oxit sắt"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28211000#1",
+      "trich": "- Hydroxit và oxit sắt",
+      "vanTay": "f7fcfb19e76f68d212ba78c8249bf6b0c4c4a77579d097e40c6b0509c7137558",
+      "cauHoi": "Hàng hóa có phải là hydroxit sắt hoặc oxit sắt thuộc mã 2821.10.00 không?",
+      "moNguon": "nhom:2821:ct:2#1",
+      "moNguonVanTay": "aa703aa3533af34d4563396a349e59e147673d1e5005049a5d920bbc5c4885e9"
+    },
+    {
+      "id": "hs:bieu:282120:8201",
+      "nut": "bieu:282120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chất màu từ đất"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:282120#1",
+      "trich": "- Chất màu từ đất",
+      "vanTay": "b29f47fae2902e1eb546d4f9c23a6a4aebc0afa7da12f69d8a9e413825e582f9",
+      "cauHoi": "Hàng hóa có phải là chất màu từ đất không?",
+      "moNguon": "nhom:2821:ct:1#1",
+      "moNguonVanTay": "294063ea86aa88a58142e3b5f19919c4eeea597e4ff6e5debd49279b72bb7d3a"
+    },
+    {
+      "id": "hs:bieu:282120:8202",
+      "nut": "bieu:282120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:2821:7401",
+      "mo": "NGUONG",
+      "nguon": "bieu:2821#1",
+      "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+      "vanTay": "bcfa1b1b1ef71e2b44fcb6e825029655bc9caba067485391be1de2c594af21fa",
+      "cauHoi": "Chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng không?"
+    },
+    {
+      "id": "hs:bieu:28212000:8201",
+      "nut": "bieu:28212000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chất màu từ đất"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28212000#1",
+      "trich": "- Chất màu từ đất",
+      "vanTay": "b29f47fae2902e1eb546d4f9c23a6a4aebc0afa7da12f69d8a9e413825e582f9",
+      "cauHoi": "Hàng hóa có phải là chất màu từ đất thuộc mã 2821.20.00 không?",
+      "moNguon": "nhom:2821:ct:1#1",
+      "moNguonVanTay": "294063ea86aa88a58142e3b5f19919c4eeea597e4ff6e5debd49279b72bb7d3a"
+    },
+    {
+      "id": "hs:bieu:28212000:8202",
+      "nut": "bieu:28212000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "nguong": "hs:bieu:2821:7401",
+      "mo": "NGUONG",
+      "nguon": "bieu:2821#1",
+      "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+      "vanTay": "bcfa1b1b1ef71e2b44fcb6e825029655bc9caba067485391be1de2c594af21fa",
+      "cauHoi": "Chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng không?"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:282110",
+      "ten": "- Hydroxit và oxit sắt",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (A) và (B) nhóm 28.21 định nghĩa rõ oxit sắt và hydroxit sắt nhân tạo.",
+      "dieuKienIds": [
+        "hs:bieu:282110:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:282120"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:282110#1",
+          "trich": "- Hydroxit và oxit sắt",
+          "vanTay": "f7fcfb19e76f68d212ba78c8249bf6b0c4c4a77579d097e40c6b0509c7137558"
+        },
+        {
+          "idCau": "nhom:2821:ct:4#1",
+          "trich": "Oxit sắt (Fe2O3). ",
+          "vanTay": "91a0ff8f0fc9eceadd29a5179084e60c9ac3041d13a71e19dbfbfeb2ea141291"
+        },
+        {
+          "idCau": "nhom:2821:ct:6#1",
+          "trich": "(1) Hydroxit sắt II (Fe(OH)2). ",
+          "vanTay": "ae1f634cc6b96a2f8b31b8a2f8d29e9f560d6c77443fe119ad8b044ffcc5db0f"
+        },
+        {
+          "idCau": "nhom:2821:ct:7#1",
+          "trich": "(2) Hydroxit sắt III (oxit nâu) Fe(OH)3. ",
+          "vanTay": "533c79f91b9a1d0ee2d74ed3c5bbcb739a1751f20484e958d5dceac017b41d51"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:282120",
+      "ten": "- Chất màu từ đất",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết nhóm 28.21 định nghĩa rõ chất màu từ đất với nền tảng là oxit sắt tự nhiên chứa từ 70% trở lên tính theo trọng lượng là Fe2O3.",
+      "dieuKienIds": [
+        "hs:bieu:282120:8201",
+        "hs:bieu:282120:8202"
+      ],
+      "loaiAnhEm": [
+        "bieu:282110"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:282120#1",
+          "trich": "- Chất màu từ đất",
+          "vanTay": "b29f47fae2902e1eb546d4f9c23a6a4aebc0afa7da12f69d8a9e413825e582f9"
+        },
+        {
+          "idCau": "nhom:2821:ct:1#1",
+          "trich": "Chất màu từ đất với nền tảng là oxit sắt tự nhiên, chứa 70% trở lên tính theo trọng lượng là Fe2O3, được phân loại vào nhóm này. ",
+          "vanTay": "294063ea86aa88a58142e3b5f19919c4eeea597e4ff6e5debd49279b72bb7d3a"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28211000",
+      "ten": "- Hydroxit và oxit sắt",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2821.10.00 trùng hoàn toàn phạm vi phân nhóm 2821.10.",
+      "dieuKienIds": [
+        "hs:bieu:28211000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28211000#1",
+          "trich": "- Hydroxit và oxit sắt",
+          "vanTay": "f7fcfb19e76f68d212ba78c8249bf6b0c4c4a77579d097e40c6b0509c7137558"
+        },
+        {
+          "idCau": "nhom:2821:ct:4#1",
+          "trich": "Oxit sắt (Fe2O3). ",
+          "vanTay": "91a0ff8f0fc9eceadd29a5179084e60c9ac3041d13a71e19dbfbfeb2ea141291"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28212000",
+      "ten": "- Chất màu từ đất",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2821.20.00 trùng hoàn toàn phạm vi phân nhóm 2821.20.",
+      "dieuKienIds": [
+        "hs:bieu:28212000:8201",
+        "hs:bieu:28212000:8202"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28212000#1",
+          "trich": "- Chất màu từ đất",
+          "vanTay": "b29f47fae2902e1eb546d4f9c23a6a4aebc0afa7da12f69d8a9e413825e582f9"
+        },
+        {
+          "idCau": "nhom:2821:ct:1#1",
+          "trich": "Chất màu từ đất với nền tảng là oxit sắt tự nhiên, chứa 70% trở lên tính theo trọng lượng là Fe2O3, được phân loại vào nhóm này. ",
+          "vanTay": "294063ea86aa88a58142e3b5f19919c4eeea597e4ff6e5debd49279b72bb7d3a"
+        }
+      ]
+    }
+  ],
+  "tenKhac": [
+    {
+      "ma": "bieu:28211000",
+      "ten": "minium sắt",
+      "canCu": "nhom:2821:ct:4#4",
+      "ghiChu": "Tên gọi của oxit sắt (Fe2O3) dùng làm chất màu nêu trong chú giải nhóm 28.21"
+    }
+  ],
+  "diemMoHo": []
+}

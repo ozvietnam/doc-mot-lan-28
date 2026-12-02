@@ -1,0 +1,555 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2801",
+    "nut": "bieu:2801",
+    "chuong": "28",
+    "ten": "Flo, clo, brom và iot",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "03d1d2975d3833f9fad8714a9a4470b2566ca36565613f152ec185365cba673a",
+    "canCu": [
+      {
+        "idCau": "bieu:2801#1",
+        "trich": "Flo, clo, brom và iot",
+        "vanTay": "1ce5e49ac84d3ffc892fa0c6f13489179cc9522a18aeb7a6f808974656ccd893"
+      },
+      {
+        "idCau": "chuong:28:cg:1:a#1",
+        "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+        "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+      },
+      {
+        "idCau": "nhom:2801:ct:1#1",
+        "trich": "Nhóm này bao gồm các phi kim như halogen, trừ nguyên tố phóng xạ nhân tạo (nhóm 28.44)",
+        "vanTay": "be98ab8347eb1527d53d1e1843aab8ab4a4418701738ba9cc2773d1aefbc70d7"
+      },
+      {
+        "idCau": "nhom:2801:ct:11#5",
+        "trich": "Nhóm này loại trừ các dung dịch brom trong axit axetic (nhóm 38.24).",
+        "vanTay": "861fb89b3c7e497445fb26e976e6b3a7280c34e8ad7d08d16db7f10b28c457bc"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hàng hóa là một trong bốn nguyên tố hóa học halogen riêng biệt: flo, clo, brom hoặc iot (có hoặc không chứa tạp chất, hoặc ở dạng dung dịch nước/có chất ổn định theo Chú giải 1 Chương 28).",
+        "canCu": [
+          {
+            "idCau": "bieu:2801#1",
+            "trich": "Flo, clo, brom và iot",
+            "vanTay": "1ce5e49ac84d3ffc892fa0c6f13489179cc9522a18aeb7a6f808974656ccd893"
+          },
+          {
+            "idCau": "chuong:28:cg:1:a#1",
+            "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+            "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nguyên tố phóng xạ nhân tạo và đồng vị phóng xạ",
+        "dich": "bieu:2844",
+        "canCu": [
+          {
+            "idCau": "nhom:2801:ct:1#1",
+            "trich": "Nhóm này bao gồm các phi kim như halogen, trừ nguyên tố phóng xạ nhân tạo (nhóm 28.44)",
+            "vanTay": "be98ab8347eb1527d53d1e1843aab8ab4a4418701738ba9cc2773d1aefbc70d7"
+          },
+          {
+            "idCau": "phan:VI:cg:1:A#1",
+            "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+            "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+          }
+        ]
+      },
+      {
+        "moTa": "Các chất đồng vị không phóng xạ thuộc nhóm 28.45",
+        "dich": "bieu:2845",
+        "canCu": [
+          {
+            "idCau": "phan:VI:cg:1:A#1",
+            "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+            "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+          }
+        ]
+      },
+      {
+        "moTa": "Dung dịch brom trong axit axetic",
+        "dich": "bieu:3824",
+        "canCu": [
+          {
+            "idCau": "nhom:2801:ct:11#5",
+            "trich": "Nhóm này loại trừ các dung dịch brom trong axit axetic (nhóm 38.24).",
+            "vanTay": "861fb89b3c7e497445fb26e976e6b3a7280c34e8ad7d08d16db7f10b28c457bc"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2844",
+        "phepThu": "Nhóm 28.01 chỉ bao gồm các nguyên tố halogen không phóng xạ (flo, clo, brom, iot); các nguyên tố halogen phóng xạ nhân tạo (như astatin) hoặc đồng vị phóng xạ của flo, clo, brom, iot thuộc nhóm 28.44.",
+        "canCu": [
+          {
+            "idCau": "nhom:2801:ct:1#1",
+            "trich": "Nhóm này bao gồm các phi kim như halogen, trừ nguyên tố phóng xạ nhân tạo (nhóm 28.44)",
+            "vanTay": "be98ab8347eb1527d53d1e1843aab8ab4a4418701738ba9cc2773d1aefbc70d7"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3824",
+        "phepThu": "Nhóm 28.01 bao gồm brom nguyên tố riêng biệt hoặc hòa tan trong nước theo Chú giải 1 Chương 28; các dung dịch brom hòa tan trong axit axetic thuộc nhóm 38.24.",
+        "canCu": [
+          {
+            "idCau": "nhom:2801:ct:11#5",
+            "trich": "Nhóm này loại trừ các dung dịch brom trong axit axetic (nhóm 38.24).",
+            "vanTay": "861fb89b3c7e497445fb26e976e6b3a7280c34e8ad7d08d16db7f10b28c457bc"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "nguyenToHalogen2801",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân chia các phân nhóm 6 số theo nguyên tố halogen cụ thể: clo (2801.10), iot (2801.20), flo hoặc brom (2801.30)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2801:8201",
+      "nut": "bieu:2801",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToHalogen2801",
+      "daTri": false,
+      "tap": [
+        "flo",
+        "clo",
+        "brom",
+        "iot"
+      ],
+      "tapDu": [
+        "flo",
+        "clo",
+        "brom",
+        "iot"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "bieu:2801#1",
+      "trich": "Flo, clo, brom và iot",
+      "vanTay": "1ce5e49ac84d3ffc892fa0c6f13489179cc9522a18aeb7a6f808974656ccd893",
+      "cauHoi": "Hàng hóa có phải là nguyên tố hóa học riêng biệt thuộc một trong bốn halogen: flo, clo, brom hoặc iot không?"
+    },
+    {
+      "id": "hs:bieu:2801:8202",
+      "nut": "bieu:2801",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "dieuKienChuGiai1Chuong28",
+      "daTri": false,
+      "tap": [
+        "nguyên tố hóa học riêng biệt (có hoặc không chứa tạp chất, hoặc hòa tan trong nước/dung môi và chất ổn định theo Chú giải 1 Chương 28)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "chuong:28:cg:1:a#1",
+      "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+      "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "cauHoi": "Hàng hóa có ở dạng nguyên tố hóa học riêng biệt (có hoặc không chứa tạp chất, hoặc hòa tan trong nước/có chất ổn định theo Chú giải 1 Chương 28) không?"
+    },
+    {
+      "id": "hs:bieu:2801:8203",
+      "nut": "bieu:2801",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiHangBiLoaiKhoi2801",
+      "daTri": false,
+      "tap": [
+        "nguyên tố phóng xạ nhân tạo hoặc đồng vị phóng xạ thuộc nhóm 28.44"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2801:ct:1#1",
+      "moNguonVanTay": "be98ab8347eb1527d53d1e1843aab8ab4a4418701738ba9cc2773d1aefbc70d7",
+      "nguon": "nhom:2801:ct:1#1",
+      "trich": "Nhóm này bao gồm các phi kim như halogen, trừ nguyên tố phóng xạ nhân tạo (nhóm 28.44)",
+      "vanTay": "be98ab8347eb1527d53d1e1843aab8ab4a4418701738ba9cc2773d1aefbc70d7",
+      "cauHoi": "Hàng hóa có phải là nguyên tố phóng xạ nhân tạo hoặc đồng vị phóng xạ thuộc nhóm 28.44 không?"
+    },
+    {
+      "id": "hs:bieu:2801:8204",
+      "nut": "bieu:2801",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiHangBiLoaiKhoi2801",
+      "daTri": false,
+      "tap": [
+        "chất đồng vị không phóng xạ thuộc nhóm 28.45"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "phan:VI:cg:1:A#1",
+      "moNguonVanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "nguon": "phan:VI:cg:1:A#1",
+      "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+      "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+      "cauHoi": "Hàng hóa có phải là chất đồng vị không phóng xạ thuộc nhóm 28.45 không?"
+    },
+    {
+      "id": "hs:bieu:2801:8205",
+      "nut": "bieu:2801",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiHangBiLoaiKhoi2801",
+      "daTri": false,
+      "tap": [
+        "dung dịch brom trong axit axetic thuộc nhóm 38.24"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2801:ct:11#5",
+      "moNguonVanTay": "861fb89b3c7e497445fb26e976e6b3a7280c34e8ad7d08d16db7f10b28c457bc",
+      "nguon": "nhom:2801:ct:11#5",
+      "trich": "Nhóm này loại trừ các dung dịch brom trong axit axetic (nhóm 38.24).",
+      "vanTay": "861fb89b3c7e497445fb26e976e6b3a7280c34e8ad7d08d16db7f10b28c457bc",
+      "cauHoi": "Hàng hóa có phải là dung dịch brom trong axit axetic (nhóm 38.24) không?"
+    },
+    {
+      "id": "hs:bieu:280110:8201",
+      "nut": "bieu:280110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToHalogen2801",
+      "daTri": false,
+      "tap": [
+        "clo"
+      ],
+      "tapDu": [
+        "flo",
+        "clo",
+        "brom",
+        "iot"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "bieu:280110#1",
+      "trich": "- Clo",
+      "vanTay": "f058acad71637323910dec4832403f3eac9379d97d75bfda36f0c0da2610a74d",
+      "cauHoi": "Hàng hóa có phải là nguyên tố clo không?"
+    },
+    {
+      "id": "hs:bieu:28011000:8201",
+      "nut": "bieu:28011000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToHalogen2801",
+      "daTri": false,
+      "tap": [
+        "clo"
+      ],
+      "tapDu": [
+        "flo",
+        "clo",
+        "brom",
+        "iot"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "bieu:28011000#1",
+      "trich": "- Clo",
+      "vanTay": "f058acad71637323910dec4832403f3eac9379d97d75bfda36f0c0da2610a74d",
+      "cauHoi": "Hàng hóa có phải là nguyên tố clo không?"
+    },
+    {
+      "id": "hs:bieu:280120:8201",
+      "nut": "bieu:280120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToHalogen2801",
+      "daTri": false,
+      "tap": [
+        "iot"
+      ],
+      "tapDu": [
+        "flo",
+        "clo",
+        "brom",
+        "iot"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "bieu:280120#1",
+      "trich": "- Iot",
+      "vanTay": "7e8ae46605090c05fbdb793cf607f07ebb3be752d63f23ce1f3231e2ea767686",
+      "cauHoi": "Hàng hóa có phải là nguyên tố iot không?"
+    },
+    {
+      "id": "hs:bieu:28012000:8201",
+      "nut": "bieu:28012000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToHalogen2801",
+      "daTri": false,
+      "tap": [
+        "iot"
+      ],
+      "tapDu": [
+        "flo",
+        "clo",
+        "brom",
+        "iot"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "bieu:28012000#1",
+      "trich": "- Iot",
+      "vanTay": "7e8ae46605090c05fbdb793cf607f07ebb3be752d63f23ce1f3231e2ea767686",
+      "cauHoi": "Hàng hóa có phải là nguyên tố iot không?"
+    },
+    {
+      "id": "hs:bieu:280130:8201",
+      "nut": "bieu:280130",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToHalogen2801",
+      "daTri": false,
+      "tap": [
+        "flo",
+        "brom"
+      ],
+      "tapDu": [
+        "flo",
+        "clo",
+        "brom",
+        "iot"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "bieu:280130#1",
+      "trich": "- Flo; brom",
+      "vanTay": "89a03fbb18fedce3b32c828dc29a2c41cf07dc7bea5eb8d3374d8d3186ed0576",
+      "cauHoi": "Hàng hóa có phải là nguyên tố flo hoặc nguyên tố brom không?"
+    },
+    {
+      "id": "hs:bieu:28013000:8201",
+      "nut": "bieu:28013000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nguyenToHalogen2801",
+      "daTri": false,
+      "tap": [
+        "flo",
+        "brom"
+      ],
+      "tapDu": [
+        "flo",
+        "clo",
+        "brom",
+        "iot"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:28:cg:1:a#1",
+      "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
+      "nguon": "bieu:28013000#1",
+      "trich": "- Flo; brom",
+      "vanTay": "89a03fbb18fedce3b32c828dc29a2c41cf07dc7bea5eb8d3374d8d3186ed0576",
+      "cauHoi": "Hàng hóa có phải là nguyên tố flo hoặc nguyên tố brom không?"
+    },
+    {
+      "id": "hs:bieu:2801:8206",
+      "nut": "bieu:2801",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2844",
+        "bieu:3824"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2801:ct:1#1",
+          "trich": "Nhóm này bao gồm các phi kim như halogen, trừ nguyên tố phóng xạ nhân tạo (nhóm 28.44)",
+          "vanTay": "be98ab8347eb1527d53d1e1843aab8ab4a4418701738ba9cc2773d1aefbc70d7",
+          "nhom": "bieu:2844"
+        },
+        {
+          "nguon": "nhom:2801:ct:11#5",
+          "trich": "Nhóm này loại trừ các dung dịch brom trong axit axetic (nhóm 38.24).",
+          "vanTay": "861fb89b3c7e497445fb26e976e6b3a7280c34e8ad7d08d16db7f10b28c457bc",
+          "nhom": "bieu:3824"
+        }
+      ],
+      "khongCanhTranh": [],
+      "trich": "Flo, clo, brom và iot",
+      "nguon": "bieu:2801#1",
+      "vanTay": "1ce5e49ac84d3ffc892fa0c6f13489179cc9522a18aeb7a6f808974656ccd893"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:280110",
+      "ten": "- Clo",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2801.10 chỉ định đích danh nguyên tố hóa học clo (Cl2), không có điểm mơ hồ về phạm vi nguyên tố.",
+      "dieuKienIds": [
+        "hs:bieu:280110:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280120: là nguyên tố iot, khác nguyên tố clo trên trục nguyenToHalogen2801",
+        "bieu:280130: là nguyên tố flo hoặc brom, khác nguyên tố clo trên trục nguyenToHalogen2801"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280110#1",
+          "trich": "- Clo",
+          "vanTay": "f058acad71637323910dec4832403f3eac9379d97d75bfda36f0c0da2610a74d"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280120",
+      "ten": "- Iot",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2801.20 chỉ định đích danh nguyên tố hóa học iot (I2), không có điểm mơ hồ về phạm vi nguyên tố.",
+      "dieuKienIds": [
+        "hs:bieu:280120:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280110: là nguyên tố clo, khác nguyên tố iot trên trục nguyenToHalogen2801",
+        "bieu:280130: là nguyên tố flo hoặc brom, khác nguyên tố iot trên trục nguyenToHalogen2801"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280120#1",
+          "trich": "- Iot",
+          "vanTay": "7e8ae46605090c05fbdb793cf607f07ebb3be752d63f23ce1f3231e2ea767686"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:280130",
+      "ten": "- Flo; brom",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2801.30 chỉ định đích danh hai nguyên tố hóa học còn lại của nhóm 28.01 là flo (F2) và brom (Br2).",
+      "dieuKienIds": [
+        "hs:bieu:280130:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:280110: là nguyên tố clo, khác nguyên tố flo và brom trên trục nguyenToHalogen2801",
+        "bieu:280120: là nguyên tố iot, khác nguyên tố flo và brom trên trục nguyenToHalogen2801"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:280130#1",
+          "trich": "- Flo; brom",
+          "vanTay": "89a03fbb18fedce3b32c828dc29a2c41cf07dc7bea5eb8d3374d8d3186ed0576"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28011000",
+      "ten": "- Clo",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2801.10.00 trùng phạm vi phân nhóm 2801.10 (nguyên tố hóa học clo).",
+      "dieuKienIds": [
+        "hs:bieu:28011000:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28012000: là nguyên tố iot, khác nguyên tố clo trên trục nguyenToHalogen2801",
+        "bieu:28013000: là nguyên tố flo hoặc brom, khác nguyên tố clo trên trục nguyenToHalogen2801"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28011000#1",
+          "trich": "- Clo",
+          "vanTay": "f058acad71637323910dec4832403f3eac9379d97d75bfda36f0c0da2610a74d"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28012000",
+      "ten": "- Iot",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2801.20.00 trùng phạm vi phân nhóm 2801.20 (nguyên tố hóa học iot).",
+      "dieuKienIds": [
+        "hs:bieu:28012000:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28011000: là nguyên tố clo, khác nguyên tố iot trên trục nguyenToHalogen2801",
+        "bieu:28013000: là nguyên tố flo hoặc brom, khác nguyên tố iot trên trục nguyenToHalogen2801"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28012000#1",
+          "trich": "- Iot",
+          "vanTay": "7e8ae46605090c05fbdb793cf607f07ebb3be752d63f23ce1f3231e2ea767686"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28013000",
+      "ten": "- Flo; brom",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2801.30.00 trùng phạm vi phân nhóm 2801.30 (nguyên tố hóa học flo hoặc brom).",
+      "dieuKienIds": [
+        "hs:bieu:28013000:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28011000: là nguyên tố clo, khác nguyên tố flo và brom trên trục nguyenToHalogen2801",
+        "bieu:28012000: là nguyên tố iot, khác nguyên tố flo và brom trên trục nguyenToHalogen2801"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28013000#1",
+          "trich": "- Flo; brom",
+          "vanTay": "89a03fbb18fedce3b32c828dc29a2c41cf07dc7bea5eb8d3374d8d3186ed0576"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

@@ -1,0 +1,414 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2810",
+    "nut": "bieu:2810",
+    "chuong": "28",
+    "ten": "Oxit bo; axit boric",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "42cf1af8a4cef1ebe3a4008f7d64f55a25f32daab0fbed67415a9d25b77f98cb",
+    "canCu": [
+      {
+        "idCau": "bieu:2810#1",
+        "trich": "Oxit bo; axit boric",
+        "vanTay": "574af149817c66ec0adb426adce109ae38a7eb4bb58aee49a3b834e042f1e999"
+      },
+      {
+        "idCau": "nhom:2810:ct:2#1",
+        "trich": "Diboron trioxide (Boron sesquioxide) (B2O3) tồn tại ở các dạng hình khối trong suốt, tinh thể hoặc vảy màu trắng.",
+        "vanTay": "6c530bc280ce7830393406ced2d893c6ac3edf5742e6890bf37dfaa00a6ed469"
+      },
+      {
+        "idCau": "nhom:2810:ct:6#1",
+        "trich": "Axit boric (axit orthoboric) (H3BO3) thu được hoặc bằng cách phân hủy axit của muối borat tự nhiên, hoặc bằng phương pháp xử lý hóa lý axit boric thô.",
+        "vanTay": "f2eb9894fe97c2e16b3bc26ed6e1139350b7cddb027f147650e8f579c343788b"
+      },
+      {
+        "idCau": "nhom:2810:ct:9#2",
+        "trich": "khi hàm lượng axit boric (H3BO3) trên 85%, thì được phân loại trong nhóm này. ",
+        "vanTay": "f64bf228639f36af3a9cc41ad7804a8e5b49f4238a4d02163bb82670a8d89bfb"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là hợp chất hóa học được xác định riêng về mặt hóa học (kể cả hòa tan trong nước).",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:1:a#1",
+            "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+            "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+          },
+          {
+            "idCau": "chuong:28:cg:1:b#1",
+            "trich": "(b) Các sản phẩm được nêu ở mục (a) trên đây đã được hòa tan trong nước;",
+            "vanTay": "7a501b3c18ac463f42eeb242e1eee5277ad18bdcb2d68138f3c27b446ead5103"
+          }
+        ]
+      },
+      {
+        "moTa": "Là oxit của bo (như diboron trioxide B2O3 và các oxit khác của bo) hoặc axit boric (axit orthoboric H3BO3, axit metaboric, kể cả axit boric tự nhiên có hàm lượng H3BO3 trên 85% tính theo trọng lượng khô).",
+        "canCu": [
+          {
+            "idCau": "bieu:2810#1",
+            "trich": "Oxit bo; axit boric",
+            "vanTay": "574af149817c66ec0adb426adce109ae38a7eb4bb58aee49a3b834e042f1e999"
+          },
+          {
+            "idCau": "nhom:2810:ct:2#1",
+            "trich": "Diboron trioxide (Boron sesquioxide) (B2O3) tồn tại ở các dạng hình khối trong suốt, tinh thể hoặc vảy màu trắng.",
+            "vanTay": "6c530bc280ce7830393406ced2d893c6ac3edf5742e6890bf37dfaa00a6ed469"
+          },
+          {
+            "idCau": "nhom:2810:ct:4#1",
+            "trich": "Nhóm này cũng bao gồm tất cả các loại oxit khác của Bo.",
+            "vanTay": "40c465f52e4e663858ca2fbeddf1785dfb862805aa96a0a8bd90c5cf6df50151"
+          },
+          {
+            "idCau": "nhom:2810:ct:6#1",
+            "trich": "Axit boric (axit orthoboric) (H3BO3) thu được hoặc bằng cách phân hủy axit của muối borat tự nhiên, hoặc bằng phương pháp xử lý hóa lý axit boric thô.",
+            "vanTay": "f2eb9894fe97c2e16b3bc26ed6e1139350b7cddb027f147650e8f579c343788b"
+          },
+          {
+            "idCau": "nhom:2810:ct:9#2",
+            "trich": "khi hàm lượng axit boric (H3BO3) trên 85%, thì được phân loại trong nhóm này. ",
+            "vanTay": "f64bf228639f36af3a9cc41ad7804a8e5b49f4238a4d02163bb82670a8d89bfb"
+          },
+          {
+            "idCau": "nhom:2810:ct:9#3",
+            "trich": "Axit metaboric (HBO2)n cũng được phân loại ở đây.",
+            "vanTay": "e680bcd421db4aa9289366620f04abf7ba7d03763741fa6d2d7779f907ae734c"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Axit boric thô tự nhiên chứa hàm lượng H3BO3 không quá 85% tính theo trọng lượng khô thuộc nhóm 25.28.",
+        "dich": "bieu:2528",
+        "canCu": [
+          {
+            "idCau": "nhom:2810:ct:9#1",
+            "trich": "Axit boric thô tự nhiên thô phân loại trong nhóm 25.28 khi chứa hàm lượng H3BO3 không quá 85% tính theo trọng lượng khô; ",
+            "vanTay": "1f91e927e082d732ab892ef03ac2ced4c013504281d32b051b4a02cb428e9ad9"
+          }
+        ]
+      },
+      {
+        "moTa": "Axit tetrafluoroboric (axit fluoroboric) thuộc nhóm 28.11.",
+        "dich": "bieu:2811",
+        "canCu": [
+          {
+            "idCau": "nhom:2810:ct:11#1",
+            "trich": "(a) Axit tetrafluoroboric (axit fluoroboric) (nhóm 28.11).",
+            "vanTay": "5f0b36ae4dcb07e96b47e74edf182dabba689562b2a912edd81308750c8250af"
+          }
+        ]
+      },
+      {
+        "moTa": "Axit glyceroboric thuộc nhóm 29.20.",
+        "dich": "bieu:2920",
+        "canCu": [
+          {
+            "idCau": "nhom:2810:ct:12#1",
+            "trich": "(b) Axit glyceroboric (nhóm 29.20).",
+            "vanTay": "df4bdfa396fc6e130a90913ba79a176854b245be8a4ea40920aca32bcf970522"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2528",
+        "phepThu": "Phân biệt theo hàm lượng H3BO3 đối với axit boric tự nhiên: nếu chứa không quá 85% H3BO3 tính theo trọng lượng khô thì thuộc nhóm 25.28; nếu trên 85% H3BO3 hoặc là axit boric điều chế nhân tạo thì thuộc nhóm 28.10.",
+        "canCu": [
+          {
+            "idCau": "nhom:2810:ct:9#1",
+            "trich": "Axit boric thô tự nhiên thô phân loại trong nhóm 25.28 khi chứa hàm lượng H3BO3 không quá 85% tính theo trọng lượng khô; ",
+            "vanTay": "1f91e927e082d732ab892ef03ac2ced4c013504281d32b051b4a02cb428e9ad9"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2811",
+        "phepThu": "Phân biệt theo bản chất axit vô cơ của bo: axit boric (H3BO3) và axit metaboric thuộc nhóm 28.10, còn axit phức chứa flo của bo như axit tetrafluoroboric (HBF4) thuộc nhóm 28.11.",
+        "canCu": [
+          {
+            "idCau": "nhom:2810:ct:11#1",
+            "trich": "(a) Axit tetrafluoroboric (axit fluoroboric) (nhóm 28.11).",
+            "vanTay": "5f0b36ae4dcb07e96b47e74edf182dabba689562b2a912edd81308750c8250af"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:7104",
+        "lyDo": "Nhóm 7104 là đá quý hoặc đá bán quý tổng hợp/tái tạo (sản phẩm ứng dụng có dùng oxit bo trong chế tạo), khác bản chất với hóa chất vô cơ oxit bo và axit boric thuộc nhóm 28.10.",
+        "canCu": [
+          {
+            "idCau": "bieu:7104#1",
+            "trich": "Đá quý hoặc đá bán quý tổng hợp hoặc tái tạo, đã hoặc chưa gia công hoặc phân loại nhưng chưa xâu thành chuỗi, chưa gắn hoặc nạm dát; đá quý hoặc đá bán quý tổng hợp hoặc tái tạo chưa phân loại, đã được xâu thành chuỗi tạm thời để tiện vận chuyển",
+            "vanTay": "43603e69f174cf79e138ea93bb014b9cd53c5ff7e6e2bb8058fc05a02affe595"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa oxit bo (2810.00.10) và axit boric (2810.00.20)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2810:8201",
+      "nut": "bieu:2810",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "oxit bo",
+        "diboron trioxide",
+        "boron sesquioxide",
+        "axit boric",
+        "axit orthoboric",
+        "axit metaboric"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2810:ct:2#1",
+      "moNguonVanTay": "6c530bc280ce7830393406ced2d893c6ac3edf5742e6890bf37dfaa00a6ed469",
+      "nguon": "bieu:2810#1",
+      "trich": "Oxit bo; axit boric",
+      "vanTay": "574af149817c66ec0adb426adce109ae38a7eb4bb58aee49a3b834e042f1e999",
+      "cauHoi": "Hàng hóa có phải là oxit bo hoặc axit boric không?"
+    },
+    {
+      "id": "hs:bieu:2810:8202",
+      "nut": "bieu:2810",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2810",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "axit boric thô tự nhiên chứa không quá 85% H3BO3 tính theo trọng lượng khô",
+        "axit tetrafluoroboric",
+        "axit glyceroboric"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2810:ct:9#1",
+      "moNguonVanTay": "1f91e927e082d732ab892ef03ac2ced4c013504281d32b051b4a02cb428e9ad9",
+      "nguon": "nhom:2810:ct:9#1",
+      "trich": "Axit boric thô tự nhiên thô phân loại trong nhóm 25.28 khi chứa hàm lượng H3BO3 không quá 85% tính theo trọng lượng khô; ",
+      "vanTay": "1f91e927e082d732ab892ef03ac2ced4c013504281d32b051b4a02cb428e9ad9",
+      "cauHoi": "Hàng hóa có phải là axit boric tự nhiên chứa không quá 85% H3BO3, axit tetrafluoroboric hay axit glyceroboric không?"
+    },
+    {
+      "id": "hs:bieu:2810:8203",
+      "nut": "bieu:2810",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2528",
+        "bieu:2811"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2810:ct:9#1",
+          "trich": "Axit boric thô tự nhiên thô phân loại trong nhóm 25.28 khi chứa hàm lượng H3BO3 không quá 85% tính theo trọng lượng khô; ",
+          "vanTay": "1f91e927e082d732ab892ef03ac2ced4c013504281d32b051b4a02cb428e9ad9",
+          "nhom": "bieu:2528"
+        },
+        {
+          "nguon": "nhom:2810:ct:11#1",
+          "trich": "(a) Axit tetrafluoroboric (axit fluoroboric) (nhóm 28.11).",
+          "vanTay": "5f0b36ae4dcb07e96b47e74edf182dabba689562b2a912edd81308750c8250af",
+          "nhom": "bieu:2811"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:7104",
+          "nguon": "bieu:7104#1",
+          "trich": "Đá quý hoặc đá bán quý tổng hợp hoặc tái tạo, đã hoặc chưa gia công hoặc phân loại nhưng chưa xâu thành chuỗi, chưa gắn hoặc nạm dát; đá quý hoặc đá bán quý tổng hợp hoặc tái tạo chưa phân loại, đã được xâu thành chuỗi tạm thời để tiện vận chuyển",
+          "vanTay": "43603e69f174cf79e138ea93bb014b9cd53c5ff7e6e2bb8058fc05a02affe595",
+          "lyDo": "Nhóm 7104 là đá quý hoặc đá bán quý tổng hợp/tái tạo (sản phẩm ứng dụng có dùng oxit bo trong chế tạo), khác bản chất với hóa chất vô cơ oxit bo và axit boric thuộc nhóm 28.10."
+        }
+      ],
+      "trich": "Oxit bo; axit boric",
+      "nguon": "bieu:2810#1",
+      "vanTay": "574af149817c66ec0adb426adce109ae38a7eb4bb58aee49a3b834e042f1e999"
+    },
+    {
+      "id": "hs:bieu:281000:8201",
+      "nut": "bieu:281000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "oxit bo",
+        "axit boric"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2810:ct:2#1",
+      "moNguonVanTay": "6c530bc280ce7830393406ced2d893c6ac3edf5742e6890bf37dfaa00a6ed469",
+      "nguon": "bieu:281000#1",
+      "trich": "Oxit bo; axit boric",
+      "vanTay": "574af149817c66ec0adb426adce109ae38a7eb4bb58aee49a3b834e042f1e999",
+      "cauHoi": "Hàng hóa có phải là oxit bo hoặc axit boric thuộc phân nhóm 2810.00 không?"
+    },
+    {
+      "id": "hs:bieu:28100010:8201",
+      "nut": "bieu:28100010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "oxit bo",
+        "diboron trioxide",
+        "boron sesquioxide"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2810:ct:2#1",
+      "moNguonVanTay": "6c530bc280ce7830393406ced2d893c6ac3edf5742e6890bf37dfaa00a6ed469",
+      "nguon": "bieu:28100010#1",
+      "trich": "- Oxit bo",
+      "vanTay": "dcb3a334996d8bd7c912541b5f8eb6fb15d146bae8a718aeb5f09e81e675e8ef",
+      "cauHoi": "Hàng hóa có phải là oxit bo không?"
+    },
+    {
+      "id": "hs:bieu:28100020:8201",
+      "nut": "bieu:28100020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "axit boric",
+        "axit orthoboric",
+        "axit metaboric"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2810:ct:6#1",
+      "moNguonVanTay": "f2eb9894fe97c2e16b3bc26ed6e1139350b7cddb027f147650e8f579c343788b",
+      "nguon": "bieu:28100020#1",
+      "trich": "- Axit boric",
+      "vanTay": "afd961e9431e7f4950188650a3732b8d8b65bd2dbab1277158bc3e87477c8832",
+      "cauHoi": "Hàng hóa có phải là axit boric không?"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:281000",
+      "ten": "Oxit bo; axit boric",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2810.00 trùng toàn bộ phạm vi nhóm 28.10 gồm các oxit của bo và axit boric được mô tả tại Chú giải chi tiết nhóm 28.10.",
+      "dieuKienIds": [
+        "hs:bieu:281000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:281000#1",
+          "trich": "Oxit bo; axit boric",
+          "vanTay": "574af149817c66ec0adb426adce109ae38a7eb4bb58aee49a3b834e042f1e999"
+        },
+        {
+          "idCau": "nhom:2810:ct:2#1",
+          "trich": "Diboron trioxide (Boron sesquioxide) (B2O3) tồn tại ở các dạng hình khối trong suốt, tinh thể hoặc vảy màu trắng.",
+          "vanTay": "6c530bc280ce7830393406ced2d893c6ac3edf5742e6890bf37dfaa00a6ed469"
+        },
+        {
+          "idCau": "nhom:2810:ct:6#1",
+          "trich": "Axit boric (axit orthoboric) (H3BO3) thu được hoặc bằng cách phân hủy axit của muối borat tự nhiên, hoặc bằng phương pháp xử lý hóa lý axit boric thô.",
+          "vanTay": "f2eb9894fe97c2e16b3bc26ed6e1139350b7cddb027f147650e8f579c343788b"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28100010",
+      "ten": "- Oxit bo",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (A) nhóm 28.10 xác định rõ các oxit của bo gồm diboron trioxide (boron sesquioxide, B2O3) và tất cả các loại oxit khác của bo.",
+      "dieuKienIds": [
+        "hs:bieu:28100010:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28100020"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28100010#1",
+          "trich": "- Oxit bo",
+          "vanTay": "dcb3a334996d8bd7c912541b5f8eb6fb15d146bae8a718aeb5f09e81e675e8ef"
+        },
+        {
+          "idCau": "nhom:2810:ct:2#1",
+          "trich": "Diboron trioxide (Boron sesquioxide) (B2O3) tồn tại ở các dạng hình khối trong suốt, tinh thể hoặc vảy màu trắng.",
+          "vanTay": "6c530bc280ce7830393406ced2d893c6ac3edf5742e6890bf37dfaa00a6ed469"
+        },
+        {
+          "idCau": "nhom:2810:ct:4#1",
+          "trich": "Nhóm này cũng bao gồm tất cả các loại oxit khác của Bo.",
+          "vanTay": "40c465f52e4e663858ca2fbeddf1785dfb862805aa96a0a8bd90c5cf6df50151"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28100020",
+      "ten": "- Axit boric",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (B) nhóm 28.10 xác định rõ axit boric gồm axit orthoboric (H3BO3, kể cả axit boric tự nhiên chứa trên 85% H3BO3 tính theo trọng lượng khô) và axit metaboric (HBO2)n.",
+      "dieuKienIds": [
+        "hs:bieu:28100020:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28100010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28100020#1",
+          "trich": "- Axit boric",
+          "vanTay": "afd961e9431e7f4950188650a3732b8d8b65bd2dbab1277158bc3e87477c8832"
+        },
+        {
+          "idCau": "nhom:2810:ct:6#1",
+          "trich": "Axit boric (axit orthoboric) (H3BO3) thu được hoặc bằng cách phân hủy axit của muối borat tự nhiên, hoặc bằng phương pháp xử lý hóa lý axit boric thô.",
+          "vanTay": "f2eb9894fe97c2e16b3bc26ed6e1139350b7cddb027f147650e8f579c343788b"
+        },
+        {
+          "idCau": "nhom:2810:ct:9#2",
+          "trich": "khi hàm lượng axit boric (H3BO3) trên 85%, thì được phân loại trong nhóm này. ",
+          "vanTay": "f64bf228639f36af3a9cc41ad7804a8e5b49f4238a4d02163bb82670a8d89bfb"
+        },
+        {
+          "idCau": "nhom:2810:ct:9#3",
+          "trich": "Axit metaboric (HBO2)n cũng được phân loại ở đây.",
+          "vanTay": "e680bcd421db4aa9289366620f04abf7ba7d03763741fa6d2d7779f907ae734c"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

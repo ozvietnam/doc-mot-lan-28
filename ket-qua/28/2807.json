@@ -1,0 +1,358 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2807",
+    "nut": "bieu:2807",
+    "chuong": "28",
+    "ten": "Axit sulphuric; axit sulphuric bốc khói (oleum)",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "cfdd2f3cf0cc32e8b4c3329b1a1c315ebc4724f521b83352a0512b2bb9d561a1",
+    "canCu": [
+      {
+        "idCau": "bieu:2807#1",
+        "trich": "Axit sulphuric; axit sulphuric bốc khói (oleum)",
+        "vanTay": "d7c544db76862e5c37e18c48d2f0ca81e469e04a687d7a3d3b7f0ce3b1e1a874"
+      },
+      {
+        "idCau": "nhom:2807:ct:2#1",
+        "trich": "Axit sulphuric (H2SO4), được điều chế chủ yếu bằng cách cho oxy và dioxit lưu huỳnh đi qua xúc tác (platin, oxit sắt III, vanadi pentoxit,v.v.).",
+        "vanTay": "ed288e7f7fe49a5ddc7ea62e07eb1696ccf3c23b2cebcf268a4978b8b6a32c0b"
+      },
+      {
+        "idCau": "nhom:2807:ct:7#1",
+        "trich": "Oleum (axit sulphuric bốc khói) là loại axit sulphuric được nạp với lượng dư (tới 80%) SO3 (lưu huỳnh trioxit).",
+        "vanTay": "e685b325bdd695c0156f93e1b15b07ec16d90c012b1249d416ec9555717a7a9d"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hàng hóa là axit sulphuric (H2SO4) hoặc axit sulphuric bốc khói (oleum - axit sulphuric được nạp lượng dư lưu huỳnh trioxit SO3 tới 80%).",
+        "canCu": [
+          {
+            "idCau": "bieu:2807#1",
+            "trich": "Axit sulphuric; axit sulphuric bốc khói (oleum)",
+            "vanTay": "d7c544db76862e5c37e18c48d2f0ca81e469e04a687d7a3d3b7f0ce3b1e1a874"
+          },
+          {
+            "idCau": "nhom:2807:ct:7#1",
+            "trich": "Oleum (axit sulphuric bốc khói) là loại axit sulphuric được nạp với lượng dư (tới 80%) SO3 (lưu huỳnh trioxit).",
+            "vanTay": "e685b325bdd695c0156f93e1b15b07ec16d90c012b1249d416ec9555717a7a9d"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Axit clorosulphuric (nhóm 28.06) và axit sulphonitric (nhóm 28.08)",
+        "dich": "bieu:2806",
+        "canCu": [
+          {
+            "idCau": "nhom:2807:ct:10#1",
+            "trich": "(a) Clorosulphuric axit (“sulphuric clorohydrin”) và sulphonitric axit (nhóm 28.06 và 28.08 tương ứng).",
+            "vanTay": "6564e17dbf770818a2e31849afb83257566444547c72a07cdc2162394aacd476"
+          }
+        ]
+      },
+      {
+        "moTa": "Lưu huỳnh trioxit, hydro sulphua, axit peroxosulphuric (persulphuric), axit sulphamic và các axit khoáng của dãy thionic (axit polythionic) thuộc nhóm 28.11",
+        "dich": "bieu:2811",
+        "canCu": [
+          {
+            "idCau": "nhom:2807:ct:11#1",
+            "trich": "(b) Lưu huỳnh trioxit, hydro sulphua, peroxosulphuric (pesulphuric) axit, sulphamic axit và các axit khoáng của dãy thionic (các axit polythionic (nhóm 28.11).",
+            "vanTay": "362f4240b19ab1af944c129bdfae888b9eb822cc8d60391b0be4ab7af34dd245"
+          }
+        ]
+      },
+      {
+        "moTa": "Thionyl hoặc sulphuryl clorua thuộc nhóm 28.12",
+        "dich": "bieu:2812",
+        "canCu": [
+          {
+            "idCau": "nhom:2807:ct:12#1",
+            "trich": "(c) Thionyl hoặc sulphuryl clorua (nhóm 28.12).",
+            "vanTay": "b440585c5ba672bc8f934a7389299ccb3400ebce12f518b7bd4d8b57d23b9fb8"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2806",
+        "phepThu": "Axit clorosulphuric (ClSO2OH) thuộc nhóm 28.06; axit sulphuric (H2SO4) và oleum thuộc nhóm 28.07.",
+        "canCu": [
+          {
+            "idCau": "nhom:2807:ct:10#1",
+            "trich": "(a) Clorosulphuric axit (“sulphuric clorohydrin”) và sulphonitric axit (nhóm 28.06 và 28.08 tương ứng).",
+            "vanTay": "6564e17dbf770818a2e31849afb83257566444547c72a07cdc2162394aacd476"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2808",
+        "phepThu": "Axit sulphonitric (hỗn hợp tỷ lệ xác định của axit nitric và axit sulphuric đậm đặc) thuộc nhóm 28.08; axit sulphuric riêng biệt và oleum thuộc nhóm 28.07.",
+        "canCu": [
+          {
+            "idCau": "nhom:2807:ct:10#1",
+            "trich": "(a) Clorosulphuric axit (“sulphuric clorohydrin”) và sulphonitric axit (nhóm 28.06 và 28.08 tương ứng).",
+            "vanTay": "6564e17dbf770818a2e31849afb83257566444547c72a07cdc2162394aacd476"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2811",
+        "phepThu": "Nhóm 28.07 chỉ bao gồm axit sulphuric và oleum; còn lưu huỳnh trioxit (SO3) riêng biệt, axit peroxosulphuric, axit sulphamic và các axit polythionic thuộc nhóm 28.11.",
+        "canCu": [
+          {
+            "idCau": "nhom:2807:ct:11#1",
+            "trich": "(b) Lưu huỳnh trioxit, hydro sulphua, peroxosulphuric (pesulphuric) axit, sulphamic axit và các axit khoáng của dãy thionic (các axit polythionic (nhóm 28.11).",
+            "vanTay": "362f4240b19ab1af944c129bdfae888b9eb822cc8d60391b0be4ab7af34dd245"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "hamLuongH2SO4",
+        "kieu": "SO",
+        "moTa": "Phân chia các dòng 8 số dưới 2807.00 theo hàm lượng H2SO4 tính theo trọng lượng: axit sulphuric chứa H2SO4 trên 80% (2807.00.10) và loại khác gồm axit sulphuric có hàm lượng H2SO4 từ 80% trở xuống cùng với axit sulphuric bốc khói/oleum (2807.00.90)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2807:8201",
+      "nut": "bieu:2807",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2807",
+      "daTri": false,
+      "tap": [
+        "axit sulphuric",
+        "axit sulphuric bốc khói (oleum)"
+      ],
+      "tapDu": [
+        "axit sulphuric",
+        "axit sulphuric bốc khói (oleum)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2807:ct:2#1",
+      "moNguonVanTay": "ed288e7f7fe49a5ddc7ea62e07eb1696ccf3c23b2cebcf268a4978b8b6a32c0b",
+      "nguon": "bieu:2807#1",
+      "trich": "Axit sulphuric; axit sulphuric bốc khói (oleum)",
+      "vanTay": "d7c544db76862e5c37e18c48d2f0ca81e469e04a687d7a3d3b7f0ce3b1e1a874",
+      "cauHoi": "Hàng hóa có phải là axit sulphuric (H2SO4) hoặc axit sulphuric bốc khói (oleum) không?"
+    },
+    {
+      "id": "hs:bieu:2807:8202",
+      "nut": "bieu:2807",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiHangBiLoaiKhoi2807",
+      "daTri": false,
+      "tap": [
+        "axit clorosulphuric thuộc nhóm 28.06 và axit sulphonitric thuộc nhóm 28.08",
+        "lưu huỳnh trioxit, hydro sulphua, axit peroxosulphuric, axit sulphamic và các axit polythionic thuộc nhóm 28.11",
+        "thionyl hoặc sulphuryl clorua thuộc nhóm 28.12"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2807:ct:10#1",
+      "moNguonVanTay": "6564e17dbf770818a2e31849afb83257566444547c72a07cdc2162394aacd476",
+      "nguon": "nhom:2807:ct:11#1",
+      "trich": "(b) Lưu huỳnh trioxit, hydro sulphua, peroxosulphuric (pesulphuric) axit, sulphamic axit và các axit khoáng của dãy thionic (các axit polythionic (nhóm 28.11).",
+      "vanTay": "362f4240b19ab1af944c129bdfae888b9eb822cc8d60391b0be4ab7af34dd245",
+      "cauHoi": "Hàng hóa có thuộc các hợp chất bị loại trừ khỏi nhóm 28.07 (axit clorosulphuric 28.06, axit sulphonitric 28.08, SO3/H2S/axit peroxosulphuric/axit sulphamic/axit polythionic 28.11, thionyl hoặc sulphuryl clorua 28.12) không?"
+    },
+    {
+      "id": "hs:bieu:280700:8201",
+      "nut": "bieu:280700",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2807",
+      "daTri": false,
+      "tap": [
+        "axit sulphuric",
+        "axit sulphuric bốc khói (oleum)"
+      ],
+      "tapDu": [
+        "axit sulphuric",
+        "axit sulphuric bốc khói (oleum)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2807:ct:2#1",
+      "moNguonVanTay": "ed288e7f7fe49a5ddc7ea62e07eb1696ccf3c23b2cebcf268a4978b8b6a32c0b",
+      "nguon": "bieu:280700#1",
+      "trich": "Axit sulphuric; axit sulphuric bốc khói (oleum)",
+      "vanTay": "d7c544db76862e5c37e18c48d2f0ca81e469e04a687d7a3d3b7f0ce3b1e1a874",
+      "cauHoi": "Hàng hóa có phải là axit sulphuric hoặc axit sulphuric bốc khói (oleum) không?"
+    },
+    {
+      "id": "hs:bieu:28070010:8201",
+      "nut": "bieu:28070010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "mo": "NGUONG",
+      "nguong": "hs:bieu:28070010:7401",
+      "nguon": "bieu:28070010#1",
+      "trich": "- Axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng",
+      "vanTay": "c64408ddb821c07853acb7545f0187686d1b515c1160d8913bb5a9400ed83b2e",
+      "cauHoi": "Hàng hóa có phải là axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng không?"
+    },
+    {
+      "id": "hs:bieu:28070090:8201",
+      "nut": "bieu:28070090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "SO",
+      "mo": "NGUONG",
+      "nguong": "hs:bieu:28070090:7401",
+      "nguon": "bieu:28070090#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Hàng hóa có phải là axit sulphuric có hàm lượng H2SO4 từ 80% tính theo trọng lượng trở xuống hoặc axit sulphuric bốc khói (oleum) không?"
+    },
+    {
+      "id": "hs:bieu:2807:8203",
+      "nut": "bieu:2807",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2806",
+        "bieu:2808",
+        "bieu:2811"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2807:ct:10#1",
+          "trich": "(a) Clorosulphuric axit (“sulphuric clorohydrin”) và sulphonitric axit (nhóm 28.06 và 28.08 tương ứng).",
+          "vanTay": "6564e17dbf770818a2e31849afb83257566444547c72a07cdc2162394aacd476",
+          "nhom": "bieu:2806"
+        },
+        {
+          "nguon": "nhom:2807:ct:10#1",
+          "trich": "(a) Clorosulphuric axit (“sulphuric clorohydrin”) và sulphonitric axit (nhóm 28.06 và 28.08 tương ứng).",
+          "vanTay": "6564e17dbf770818a2e31849afb83257566444547c72a07cdc2162394aacd476",
+          "nhom": "bieu:2808"
+        },
+        {
+          "nguon": "nhom:2807:ct:11#1",
+          "trich": "(b) Lưu huỳnh trioxit, hydro sulphua, peroxosulphuric (pesulphuric) axit, sulphamic axit và các axit khoáng của dãy thionic (các axit polythionic (nhóm 28.11).",
+          "vanTay": "362f4240b19ab1af944c129bdfae888b9eb822cc8d60391b0be4ab7af34dd245",
+          "nhom": "bieu:2811"
+        }
+      ],
+      "khongCanhTranh": [],
+      "trich": "Axit sulphuric; axit sulphuric bốc khói (oleum)",
+      "nguon": "bieu:2807#1",
+      "vanTay": "d7c544db76862e5c37e18c48d2f0ca81e469e04a687d7a3d3b7f0ce3b1e1a874"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:280700",
+      "ten": "Axit sulphuric; axit sulphuric bốc khói (oleum)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Nhóm 28.07 không chia phân nhóm 6 số, toàn bộ phạm vi nhóm thuộc 2807.00.",
+      "dieuKienIds": [
+        "hs:bieu:280700:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:280700#1",
+          "trich": "Axit sulphuric; axit sulphuric bốc khói (oleum)",
+          "vanTay": "d7c544db76862e5c37e18c48d2f0ca81e469e04a687d7a3d3b7f0ce3b1e1a874"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28070010",
+      "ten": "- Axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2807.00.10 xác định bằng ngưỡng định lượng rõ ràng: axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng.",
+      "dieuKienIds": [
+        "hs:bieu:28070010:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28070090: là axit sulphuric có hàm lượng H2SO4 từ 80% trở xuống hoặc oleum"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28070010#1",
+          "trich": "- Axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng",
+          "vanTay": "c64408ddb821c07853acb7545f0187686d1b515c1160d8913bb5a9400ed83b2e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28070090",
+      "ten": "- Loại khác",
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Hàng hóa là axit sulphuric có hàm lượng H2SO4 từ 80% trở xuống hay là axit sulphuric bốc khói (oleum)?",
+      "lyDo": "Dòng 2807.00.90 ('- Loại khác') là phần bù của 2807.00.10 ('- Axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng'), nhưng oleum (axit sulphuric bốc khói chứa H2SO4 nạp dư SO3 tự do tới 80%) vừa được tách thành vế riêng trong tên nhóm 28.07 vừa có hàm lượng H2SO4 nền/quy đổi vượt 80% nên chữ luật chưa chỉ rõ oleum thuộc 2807.00.90 hay 2807.00.10.",
+      "dieuKienIds": [
+        "hs:bieu:28070090:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28070010: là axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28070090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "nhom:2807:ct:7#1",
+          "trich": "Oleum (axit sulphuric bốc khói) là loại axit sulphuric được nạp với lượng dư (tới 80%) SO3 (lưu huỳnh trioxit).",
+          "vanTay": "e685b325bdd695c0156f93e1b15b07ec16d90c012b1249d416ec9555717a7a9d"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [
+    {
+      "id": "mo-ho:2807:1",
+      "nut": "bieu:28070090",
+      "loaiMoHo": "PHAN_CON_LAI_MO",
+      "cauHoi": "Axit sulphuric bốc khói (oleum - axit sulphuric nạp lượng dư SO3 tới 80%) được phân loại vào dòng 2807.00.90 ('- Loại khác') hay vào dòng 2807.00.10 ('- Axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng') khi tên nhóm 28.07 tách riêng hai vế 'Axit sulphuric; axit sulphuric bốc khói (oleum)' bằng dấu chấm phẩy?",
+      "cachHieu": [
+        "Phân loại oleum vào 2807.00.90 ('- Loại khác') vì 2807.00.10 chỉ nêu 'Axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng' (vế thứ nhất của nhóm 28.07), còn 2807.00.90 bao gồm axit sulphuric <= 80% H2SO4 và toàn bộ vế thứ hai là axit sulphuric bốc khói (oleum).",
+        "Phân loại oleum vào 2807.00.10 nếu hàm lượng H2SO4 thực tế (hoặc H2SO4 quy đổi tương đương trên 100%) trong oleum lớn hơn 80% tính theo trọng lượng."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:2807#1",
+          "trich": "Axit sulphuric; axit sulphuric bốc khói (oleum)",
+          "vanTay": "d7c544db76862e5c37e18c48d2f0ca81e469e04a687d7a3d3b7f0ce3b1e1a874"
+        },
+        {
+          "idCau": "bieu:28070010#1",
+          "trich": "- Axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng",
+          "vanTay": "c64408ddb821c07853acb7545f0187686d1b515c1160d8913bb5a9400ed83b2e"
+        },
+        {
+          "idCau": "nhom:2807:ct:7#1",
+          "trich": "Oleum (axit sulphuric bốc khói) là loại axit sulphuric được nạp với lượng dư (tới 80%) SO3 (lưu huỳnh trioxit).",
+          "vanTay": "e685b325bdd695c0156f93e1b15b07ec16d90c012b1249d416ec9555717a7a9d"
+        }
+      ]
+    }
+  ]
+}

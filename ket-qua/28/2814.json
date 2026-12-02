@@ -1,0 +1,383 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2814",
+    "nut": "bieu:2814",
+    "chuong": "28",
+    "ten": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "f18ac93b2c4c7fc6c42e31c7503e4e5bf85cd0dec7c6b1a841fb50bb7fbb7ded",
+    "canCu": [
+      {
+        "idCau": "bieu:2814#1",
+        "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+        "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319"
+      },
+      {
+        "idCau": "nhom:2814:ct:3#1",
+        "trich": "(1) Amoniac khan (NH3), là dạng khí không màu. ",
+        "vanTay": "02e0952cdd02c6c6caec2610023f4ed8d76d9c120f58f8fdd5afbfc700f1f97b"
+      },
+      {
+        "idCau": "nhom:2814:ct:4#1",
+        "trich": "(2) Amoniac trong dung dịch nước (NH4OH), là dạng hydroxit của “nguyên tố” giả thiết amoni (NH4). ",
+        "vanTay": "6578e29cdf14b71a397b05f888035112eaa09788cfbfad99375fac78b80efbfe"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là hợp chất hóa học vô cơ được xác định riêng về mặt hóa học (kể cả hòa tan trong nước).",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:1:a#1",
+            "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+            "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+          },
+          {
+            "idCau": "chuong:28:cg:1:b#1",
+            "trich": "(b) Các sản phẩm được nêu ở mục (a) trên đây đã được hòa tan trong nước;",
+            "vanTay": "7a501b3c18ac463f42eeb242e1eee5277ad18bdcb2d68138f3c27b446ead5103"
+          }
+        ]
+      },
+      {
+        "moTa": "Là amoniac ở dạng khan (NH3) hoặc ở dạng dung dịch nước (NH4OH).",
+        "canCu": [
+          {
+            "idCau": "bieu:2814#1",
+            "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+            "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319"
+          },
+          {
+            "idCau": "nhom:2814:ct:3#1",
+            "trich": "(1) Amoniac khan (NH3), là dạng khí không màu. ",
+            "vanTay": "02e0952cdd02c6c6caec2610023f4ed8d76d9c120f58f8fdd5afbfc700f1f97b"
+          },
+          {
+            "idCau": "nhom:2814:ct:4#1",
+            "trich": "(2) Amoniac trong dung dịch nước (NH4OH), là dạng hydroxit của “nguyên tố” giả thiết amoni (NH4). ",
+            "vanTay": "6578e29cdf14b71a397b05f888035112eaa09788cfbfad99375fac78b80efbfe"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Dung dịch cồn của amoniac thuộc nhóm 38.24.",
+        "dich": "bieu:3824",
+        "canCu": [
+          {
+            "idCau": "nhom:2814:ct:4#3",
+            "trich": "Dung dịch cồn của amoniac bị loại trừ (nhóm 38.24).",
+            "vanTay": "12cd6ac6f37b83a364dab03d096c47f079b7cbf54ebb79a2f5f94f9d5eded835"
+          }
+        ]
+      },
+      {
+        "moTa": "Nước khí ga amoniac không tinh khiết thu được trong lọc khí than hoặc chế biến than cốc thuộc nhóm 38.25.",
+        "dich": "bieu:3825",
+        "canCu": [
+          {
+            "idCau": "nhom:2814:ct:1#1",
+            "trich": "Amoniac thu được hoặc từ sản xuất khí ga lỏng amoniac không tinh khiết trong lọc khí than hoặc trong chế biến than cốc (xem Chú giải Chi tiết nhóm 38.25, Phần (A) (3)), hoặc bằng phương pháp tổng hợp từ hydro và nitơ.",
+            "vanTay": "81a1ee6807ee6e0f0e6ff6664d3bf0213ac7c97fe11ce2d095fc218a782e63aa"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:3824",
+        "phepThu": "Phân biệt theo dung môi hòa tan amoniac: amoniac khan hoặc hòa tan trong nước thuộc nhóm 28.14; còn dung dịch cồn của amoniac thuộc nhóm 38.24.",
+        "canCu": [
+          {
+            "idCau": "nhom:2814:ct:4#3",
+            "trich": "Dung dịch cồn của amoniac bị loại trừ (nhóm 38.24).",
+            "vanTay": "12cd6ac6f37b83a364dab03d096c47f079b7cbf54ebb79a2f5f94f9d5eded835"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3825",
+        "phepThu": "Phân biệt theo độ tinh khiết/nguồn gốc: amoniac tinh khiết/xác định về mặt hóa học thuộc nhóm 28.14; còn nước khí ga amoniac thô thu được từ lọc khí than hoặc chế biến than cốc thuộc nhóm 38.25.",
+        "canCu": [
+          {
+            "idCau": "nhom:2814:ct:1#1",
+            "trich": "Amoniac thu được hoặc từ sản xuất khí ga lỏng amoniac không tinh khiết trong lọc khí than hoặc trong chế biến than cốc (xem Chú giải Chi tiết nhóm 38.25, Phần (A) (3)), hoặc bằng phương pháp tổng hợp từ hydro và nitơ.",
+            "vanTay": "81a1ee6807ee6e0f0e6ff6664d3bf0213ac7c97fe11ce2d095fc218a782e63aa"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "dang-ton-tai",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt amoniac dạng khan (2814.10) và amoniac dạng dung dịch nước (2814.20)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2814:8201",
+      "nut": "bieu:2814",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "amoniac khan",
+        "amoniac dạng dung dịch nước"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2814:ct:3#1",
+      "moNguonVanTay": "02e0952cdd02c6c6caec2610023f4ed8d76d9c120f58f8fdd5afbfc700f1f97b",
+      "nguon": "bieu:2814#1",
+      "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+      "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319",
+      "cauHoi": "Hàng hóa có phải là amoniac dạng khan hoặc dạng dung dịch nước không?"
+    },
+    {
+      "id": "hs:bieu:2814:8202",
+      "nut": "bieu:2814",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2814",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dung dịch cồn của amoniac",
+        "khí ga lỏng amoniac không tinh khiết từ lọc khí than"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2814:ct:4#3",
+      "moNguonVanTay": "12cd6ac6f37b83a364dab03d096c47f079b7cbf54ebb79a2f5f94f9d5eded835",
+      "nguon": "nhom:2814:ct:4#3",
+      "trich": "Dung dịch cồn của amoniac bị loại trừ (nhóm 38.24).",
+      "vanTay": "12cd6ac6f37b83a364dab03d096c47f079b7cbf54ebb79a2f5f94f9d5eded835",
+      "cauHoi": "Hàng hóa có phải là dung dịch cồn của amoniac (38.24) hoặc nước khí ga amoniac thô (38.25) không?"
+    },
+    {
+      "id": "hs:bieu:2814:8203",
+      "nut": "bieu:2814",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:3824",
+        "bieu:3825"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2814:ct:4#3",
+          "trich": "Dung dịch cồn của amoniac bị loại trừ (nhóm 38.24).",
+          "vanTay": "12cd6ac6f37b83a364dab03d096c47f079b7cbf54ebb79a2f5f94f9d5eded835",
+          "nhom": "bieu:3824"
+        },
+        {
+          "nguon": "nhom:2814:ct:1#1",
+          "trich": "Amoniac thu được hoặc từ sản xuất khí ga lỏng amoniac không tinh khiết trong lọc khí than hoặc trong chế biến than cốc (xem Chú giải Chi tiết nhóm 38.25, Phần (A) (3)), hoặc bằng phương pháp tổng hợp từ hydro và nitơ.",
+          "vanTay": "81a1ee6807ee6e0f0e6ff6664d3bf0213ac7c97fe11ce2d095fc218a782e63aa",
+          "nhom": "bieu:3825"
+        }
+      ],
+      "khongCanhTranh": [],
+      "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+      "nguon": "bieu:2814#1",
+      "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319"
+    },
+    {
+      "id": "hs:bieu:281410:8201",
+      "nut": "bieu:281410",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "dang-ton-tai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng khan",
+        "amoniac khan (NH3)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2814:ct:3#1",
+      "moNguonVanTay": "02e0952cdd02c6c6caec2610023f4ed8d76d9c120f58f8fdd5afbfc700f1f97b",
+      "nguon": "bieu:281410#1",
+      "trich": "- Dạng khan",
+      "vanTay": "86a14d5766c20edce73b01be27c2008df2d719cfb9fdf91cd1529e7acbc63cb9",
+      "cauHoi": "Amoniac có ở dạng khan (NH3) không?"
+    },
+    {
+      "id": "hs:bieu:28141000:8201",
+      "nut": "bieu:28141000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "dang-ton-tai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng khan",
+        "amoniac khan (NH3)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2814:ct:3#1",
+      "moNguonVanTay": "02e0952cdd02c6c6caec2610023f4ed8d76d9c120f58f8fdd5afbfc700f1f97b",
+      "nguon": "bieu:28141000#1",
+      "trich": "- Dạng khan",
+      "vanTay": "86a14d5766c20edce73b01be27c2008df2d719cfb9fdf91cd1529e7acbc63cb9",
+      "cauHoi": "Amoniac có ở dạng khan thuộc mã 2814.10.00 không?"
+    },
+    {
+      "id": "hs:bieu:281420:8201",
+      "nut": "bieu:281420",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "dang-ton-tai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng dung dịch nước",
+        "amoniac trong dung dịch nước (NH4OH)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2814:ct:4#1",
+      "moNguonVanTay": "6578e29cdf14b71a397b05f888035112eaa09788cfbfad99375fac78b80efbfe",
+      "nguon": "bieu:281420#1",
+      "trich": "- Dạng dung dịch nước",
+      "vanTay": "8dd1df3168252e3903d788dc2e9a8b8eac17f8bf591d5806515f259b98934419",
+      "cauHoi": "Amoniac có ở dạng dung dịch nước (NH4OH) không?"
+    },
+    {
+      "id": "hs:bieu:28142000:8201",
+      "nut": "bieu:28142000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "dang-ton-tai",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng dung dịch nước",
+        "amoniac trong dung dịch nước (NH4OH)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2814:ct:4#1",
+      "moNguonVanTay": "6578e29cdf14b71a397b05f888035112eaa09788cfbfad99375fac78b80efbfe",
+      "nguon": "bieu:28142000#1",
+      "trich": "- Dạng dung dịch nước",
+      "vanTay": "8dd1df3168252e3903d788dc2e9a8b8eac17f8bf591d5806515f259b98934419",
+      "cauHoi": "Amoniac có ở dạng dung dịch nước thuộc mã 2814.20.00 không?"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:281410",
+      "ten": "- Dạng khan",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (1) nhóm 28.14 định nghĩa rõ amoniac khan (NH3) ở dạng khí không màu hoặc hóa lỏng khi nén.",
+      "dieuKienIds": [
+        "hs:bieu:281410:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281420"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281410#1",
+          "trich": "- Dạng khan",
+          "vanTay": "86a14d5766c20edce73b01be27c2008df2d719cfb9fdf91cd1529e7acbc63cb9"
+        },
+        {
+          "idCau": "nhom:2814:ct:3#1",
+          "trich": "(1) Amoniac khan (NH3), là dạng khí không màu. ",
+          "vanTay": "02e0952cdd02c6c6caec2610023f4ed8d76d9c120f58f8fdd5afbfc700f1f97b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:281420",
+      "ten": "- Dạng dung dịch nước",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (2) nhóm 28.14 định nghĩa rõ amoniac trong dung dịch nước (NH4OH).",
+      "dieuKienIds": [
+        "hs:bieu:281420:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281410"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281420#1",
+          "trich": "- Dạng dung dịch nước",
+          "vanTay": "8dd1df3168252e3903d788dc2e9a8b8eac17f8bf591d5806515f259b98934419"
+        },
+        {
+          "idCau": "nhom:2814:ct:4#1",
+          "trich": "(2) Amoniac trong dung dịch nước (NH4OH), là dạng hydroxit của “nguyên tố” giả thiết amoni (NH4). ",
+          "vanTay": "6578e29cdf14b71a397b05f888035112eaa09788cfbfad99375fac78b80efbfe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28141000",
+      "ten": "- Dạng khan",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số trùng hoàn toàn với phân nhóm 2814.10.",
+      "dieuKienIds": [
+        "hs:bieu:281410:8201",
+        "hs:bieu:28141000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28141000#1",
+          "trich": "- Dạng khan",
+          "vanTay": "86a14d5766c20edce73b01be27c2008df2d719cfb9fdf91cd1529e7acbc63cb9"
+        },
+        {
+          "idCau": "nhom:2814:ct:3#1",
+          "trich": "(1) Amoniac khan (NH3), là dạng khí không màu. ",
+          "vanTay": "02e0952cdd02c6c6caec2610023f4ed8d76d9c120f58f8fdd5afbfc700f1f97b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28142000",
+      "ten": "- Dạng dung dịch nước",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số trùng hoàn toàn với phân nhóm 2814.20.",
+      "dieuKienIds": [
+        "hs:bieu:281420:8201",
+        "hs:bieu:28142000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28142000#1",
+          "trich": "- Dạng dung dịch nước",
+          "vanTay": "8dd1df3168252e3903d788dc2e9a8b8eac17f8bf591d5806515f259b98934419"
+        },
+        {
+          "idCau": "nhom:2814:ct:4#1",
+          "trich": "(2) Amoniac trong dung dịch nước (NH4OH), là dạng hydroxit của “nguyên tố” giả thiết amoni (NH4). ",
+          "vanTay": "6578e29cdf14b71a397b05f888035112eaa09788cfbfad99375fac78b80efbfe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

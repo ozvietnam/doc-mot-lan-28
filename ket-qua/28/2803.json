@@ -1,0 +1,730 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2803",
+    "nut": "bieu:2803",
+    "chuong": "28",
+    "ten": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "1a69ca837a0679a4ed6ac98996d4b4e31617da5aca6cb0841cb7aea3a43c0c4f",
+    "canCu": [
+      {
+        "idCau": "bieu:2803#1",
+        "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+        "vanTay": "b878b41ab56be9b99978eacb36954aa957dd43d79348a14b0afaad34e54d7dd8"
+      },
+      {
+        "idCau": "nhom:2803:ct:3#1",
+        "trich": "Muội carbon thu được từ việc đốt cháy không hoàn toàn hoặc cracking (bằng cách gia nhiệt, bằng hồ quang điện hoặc bằng tia lửa điện) các chất hữu cơ giàu carbon, như",
+        "vanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5"
+      },
+      {
+        "idCau": "nhom:2803:ct:4#2",
+        "trich": "Muội axetylen, là một sản phẩm rất mịn và tinh khiết, được tạo ra do sự phân hủy tức thời của khí nén axetylen bằng cách sử dụng tia lửa điện.",
+        "vanTay": "bb8b189f8e786362db3f20e6a161b20eb8f02d96eff3893e65f944dc41e4a494"
+      },
+      {
+        "idCau": "nhom:2803:ct:6#1",
+        "trich": "Muội carbon cũng có thể được miêu tả như một dạng bồ hóng hoặc muội của lò nung, tùy theo với phương pháp sản xuất.",
+        "vanTay": "6bce8895a8b4c3299372d2c43a8f20df4a966b4df5c61a3308a2e86bcba0a595"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hàng hóa là nguyên tố phi kim carbon ở dạng muội carbon (thu được từ đốt cháy không hoàn toàn hoặc cracking các chất hữu cơ giàu carbon như khí tự nhiên, metan, khí antraxen, axetylen, naphthalen, nhựa, dầu; có thể chứa tạp chất dầu) hoặc các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác trong Danh mục.",
+        "canCu": [
+          {
+            "idCau": "bieu:2803#1",
+            "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+            "vanTay": "b878b41ab56be9b99978eacb36954aa957dd43d79348a14b0afaad34e54d7dd8"
+          },
+          {
+            "idCau": "nhom:2803:ct:3#1",
+            "trich": "Muội carbon thu được từ việc đốt cháy không hoàn toàn hoặc cracking (bằng cách gia nhiệt, bằng hồ quang điện hoặc bằng tia lửa điện) các chất hữu cơ giàu carbon, như",
+            "vanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5"
+          },
+          {
+            "idCau": "nhom:2803:ct:7#1",
+            "trich": "Muội carbon có thể chứa tạp chất dầu",
+            "vanTay": "9e3e9c2db1a51902ca9627214c4cbd3927981da5d6fe69a82b5c367320a38f6e"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Graphit tự nhiên",
+        "dich": "bieu:2504",
+        "canCu": [
+          {
+            "idCau": "nhom:2803:ct:10#1",
+            "trich": "(a) Graphit tự nhiên (nhóm 25.04).",
+            "vanTay": "9aad2dc3a7a86294620e2562a120f2f1a3624fb5ee89c7323ad0c584edb2d575"
+          }
+        ]
+      },
+      {
+        "moTa": "Carbon tự nhiên ở dạng nhiên liệu rắn (than antraxit, than đá, than non); than cốc, nhiên liệu tích tụ và khí carbon thuộc Chương 27",
+        "dich": "chuong:27",
+        "canCu": [
+          {
+            "idCau": "nhom:2803:ct:11#1",
+            "trich": "(b) Carbon tự nhiên ở dạng nhiên liệu rắn (than antraxit, than đá, than non); ",
+            "vanTay": "3c341dcd1edee393110c1ba9cddefac2a5e7c5c81087ceaede6ed22a7f0d23bf"
+          },
+          {
+            "idCau": "nhom:2803:ct:11#2",
+            "trich": "than cốc, nhiên liệu tích tụ và khí carbon (Chương 27).",
+            "vanTay": "d01009b515db7044c7a78b4f35269e314f1a9520e53ed3377c0933db0697b5e0"
+          }
+        ]
+      },
+      {
+        "moTa": "Một số chất màu từ muội khoáng (ví dụ, muội nhôm, muội silic, muội sét)",
+        "dich": "bieu:3206",
+        "canCu": [
+          {
+            "idCau": "nhom:2803:ct:12#1",
+            "trich": "(c) Một số chất màu từ muội khoáng của nhóm 32.06 (ví dụ, muội nhôm, muội silic, muội sét).",
+            "vanTay": "dd8a23b3811073170a2972e4bcee416325fc4d6935d543bad1682a33f45b42d1"
+          }
+        ]
+      },
+      {
+        "moTa": "Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo và chế phẩm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc bán thành phẩm khác",
+        "dich": "bieu:3801",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:3:e#1",
+            "trich": "(e) Graphit nhân tạo (nhóm 38.01); ",
+            "vanTay": "1498be4ab2434398aec6ed4c87e3beb55aea355665846213f9c717d55ccaaeb4"
+          },
+          {
+            "idCau": "nhom:2803:ct:13#1",
+            "trich": "(d) Graphit nhân tạo; ",
+            "vanTay": "6ac94776af1b7b17630058d4f43be841649b678d8d39abc2c84cf5fcb05b9827"
+          },
+          {
+            "idCau": "nhom:2803:ct:13#2",
+            "trich": "graphit dạng keo hoặc dạng bán keo (ví dụ, nhóm 38.01).",
+            "vanTay": "4feab7622cabad5bf171ef71c65bb59abafc7451582270e20f1ec7c0343f1075"
+          }
+        ]
+      },
+      {
+        "moTa": "Carbon hoạt tính và muội động vật",
+        "dich": "bieu:3802",
+        "canCu": [
+          {
+            "idCau": "nhom:2803:ct:14#1",
+            "trich": "(e) Carbon hoạt tính, muội động vật (nhóm 38.02).",
+            "vanTay": "05ae7e531093c136692b59f25844963c3cf3ca22487be13945b73cc1ad4d8608"
+          }
+        ]
+      },
+      {
+        "moTa": "Than củi",
+        "dich": "bieu:4402",
+        "canCu": [
+          {
+            "idCau": "nhom:2803:ct:15#1",
+            "trich": "(f) Than củi (nhóm 44.02).",
+            "vanTay": "21163ec499c6c7787cde3f7c5e31ec203284597e475935c71a4b8ca25884cdba"
+          }
+        ]
+      },
+      {
+        "moTa": "Carbon kết tinh ở dạng kim cương (nhóm 71.02 và 71.04)",
+        "dich": "bieu:7102",
+        "canCu": [
+          {
+            "idCau": "nhom:2803:ct:16#1",
+            "trich": "(g) Carbon kết tinh ở dạng kim cương (nhóm 71.02 và 71.04).",
+            "vanTay": "7d8e134c143d1df4cb85b78a9f33d6cb4383a652c9fdbd6cef3da5a5681f6910"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:3801",
+        "phepThu": "Nhóm 28.03 bao gồm muội carbon và các dạng carbon nguyên tố chưa chi tiết ở nơi khác; còn graphit nhân tạo, graphit dạng keo hoặc bán keo và các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc bán thành phẩm khác thuộc nhóm 38.01.",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:3:e#1",
+            "trich": "(e) Graphit nhân tạo (nhóm 38.01); ",
+            "vanTay": "1498be4ab2434398aec6ed4c87e3beb55aea355665846213f9c717d55ccaaeb4"
+          },
+          {
+            "idCau": "nhom:2803:ct:13#1",
+            "trich": "(d) Graphit nhân tạo; ",
+            "vanTay": "6ac94776af1b7b17630058d4f43be841649b678d8d39abc2c84cf5fcb05b9827"
+          },
+          {
+            "idCau": "nhom:2803:ct:13#2",
+            "trich": "graphit dạng keo hoặc dạng bán keo (ví dụ, nhóm 38.01).",
+            "vanTay": "4feab7622cabad5bf171ef71c65bb59abafc7451582270e20f1ec7c0343f1075"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3802",
+        "phepThu": "Nhóm 28.03 bao gồm muội carbon chưa hoạt hóa thu từ đốt không hoàn toàn hoặc cracking hydrocarbon; nếu là carbon đã được hoạt tính hóa (carbon hoạt tính) hoặc muội có nguồn gốc từ carbon hóa vật liệu động vật (muội động vật) thì phân loại vào nhóm 38.02.",
+        "canCu": [
+          {
+            "idCau": "nhom:2803:ct:14#1",
+            "trich": "(e) Carbon hoạt tính, muội động vật (nhóm 38.02).",
+            "vanTay": "05ae7e531093c136692b59f25844963c3cf3ca22487be13945b73cc1ad4d8608"
+          },
+          {
+            "idCau": "bieu:3802#1",
+            "trich": "Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+            "vanTay": "3a39a2cdb0ccb044d9c2fe8fd7ba8bfc36cf3a493c8e8bb1d5864ca29ccb424c"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6815",
+        "phepThu": "Nhóm 28.03 là nguyên tố carbon ở dạng muội carbon hoặc dạng nguyên liệu chưa ghi ở nơi khác; còn xơ carbon, các sản phẩm bằng xơ carbon và các sản phẩm làm từ graphit hoặc từ carbon khác không phải sản phẩm điện (như bộ lọc, vòng đệm, ổ bi đũa, ống tuýp) thuộc nhóm 68.15.",
+        "canCu": [
+          {
+            "idCau": "bieu:6815#1",
+            "trich": "Các sản phẩm bằng đá hoặc bằng các chất liệu khoáng khác (kể cả xơ carbon, các sản phẩm bằng xơ carbon và các sản phẩm làm bằng than bùn), chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "ba2242f85751dd19426646b3057b11ed5ba7ce409bc61baa01e2da655205f7ea"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:8477",
+        "lyDo": "Nhóm 84.77 là máy móc dùng để gia công cao su hoặc plastic; chỉ trùng từ khóa 'sản xuất cao su' với dòng 2803.00.41 (muội carbon loại sử dụng để sản xuất cao su), không phải nguyên liệu hóa chất carbon.",
+        "canCu": [
+          {
+            "idCau": "bieu:8477#1",
+            "trich": "Máy dùng để gia công cao su hoặc plastic hoặc dùng trong việc sản xuất các sản phẩm từ những vật liệu trên, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này",
+            "vanTay": "07275354ef9ff1f85f01d47b65b503996201e0600bc30a60cda9a2b21d90d9b9"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "loaiCarbon2803",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân chia dòng hàng 8 số dưới 2803.00 theo loại carbon: muội axetylen (2803.00.20), muội carbon khác (2803.00.4x), và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác (2803.00.90)."
+      },
+      {
+        "truc": "congDungMuoiCarbonKhac",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân chia mục 2803.00.4 (Muội carbon khác) theo công dụng: loại sử dụng để sản xuất cao su (2803.00.41) và loại khác (2803.00.49)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2803:8201",
+      "nut": "bieu:2803",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiCarbon2803",
+      "daTri": false,
+      "tap": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "tapDu": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2803:ct:3#1",
+      "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
+      "nguon": "bieu:2803#1",
+      "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+      "vanTay": "b878b41ab56be9b99978eacb36954aa957dd43d79348a14b0afaad34e54d7dd8",
+      "cauHoi": "Hàng hóa có phải là muội carbon (như muội axetylen, muội đèn, bồ hóng, muội lò nung) hoặc dạng khác của nguyên tố carbon chưa được chi tiết hoặc ghi ở nơi khác không?"
+    },
+    {
+      "id": "hs:bieu:2803:8202",
+      "nut": "bieu:2803",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "dangCarbonBiLoaiKhoi2803",
+      "daTri": false,
+      "tap": [
+        "graphit tự nhiên thuộc nhóm 25.04",
+        "carbon tự nhiên ở dạng nhiên liệu rắn, than cốc, nhiên liệu tích tụ và khí carbon thuộc Chương 27",
+        "chất màu từ muội khoáng thuộc nhóm 32.06",
+        "graphit nhân tạo, graphit dạng keo hoặc bán keo thuộc nhóm 38.01",
+        "carbon hoạt tính và muội động vật thuộc nhóm 38.02",
+        "than củi thuộc nhóm 44.02",
+        "carbon kết tinh ở dạng kim cương thuộc nhóm 71.02 hoặc 71.04"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2803:ct:13#2",
+      "moNguonVanTay": "4feab7622cabad5bf171ef71c65bb59abafc7451582270e20f1ec7c0343f1075",
+      "nguon": "chuong:28:cg:3:e#1",
+      "trich": "(e) Graphit nhân tạo (nhóm 38.01); ",
+      "vanTay": "1498be4ab2434398aec6ed4c87e3beb55aea355665846213f9c717d55ccaaeb4",
+      "cauHoi": "Hàng hóa có thuộc các dạng carbon đã được phân loại ở nhóm khác (graphit tự nhiên 25.04, nhiên liệu than Chương 27, chất màu muội khoáng 32.06, graphit nhân tạo/keo 38.01, carbon hoạt tính/muội động vật 38.02, than củi 44.02, kim cương 71.02/71.04) không?"
+    },
+    {
+      "id": "hs:bieu:280300:8201",
+      "nut": "bieu:280300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiCarbon2803",
+      "daTri": false,
+      "tap": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "tapDu": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2803:ct:3#1",
+      "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
+      "nguon": "bieu:280300#1",
+      "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+      "vanTay": "b878b41ab56be9b99978eacb36954aa957dd43d79348a14b0afaad34e54d7dd8",
+      "cauHoi": "Hàng hóa có phải là muội carbon hoặc dạng khác của carbon thuộc nhóm 28.03 không?"
+    },
+    {
+      "id": "hs:bieu:28030020:8201",
+      "nut": "bieu:28030020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiCarbon2803",
+      "daTri": false,
+      "tap": [
+        "muội axetylen"
+      ],
+      "tapDu": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2803:ct:4#2",
+      "moNguonVanTay": "bb8b189f8e786362db3f20e6a161b20eb8f02d96eff3893e65f944dc41e4a494",
+      "nguon": "bieu:28030020#1",
+      "trich": "- Muội axetylen",
+      "vanTay": "73b8ef26b84f9e214c5117dad08f87c9e9411b84d31034a0968d6f2bfd760c58",
+      "cauHoi": "Hàng hóa có phải là muội axetylen (sản phẩm mịn và tinh khiết tạo ra từ phân hủy khí axetylen) không?"
+    },
+    {
+      "id": "hs:bieu:2803004:8201",
+      "nut": "bieu:2803004",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiCarbon2803",
+      "daTri": false,
+      "tap": [
+        "muội carbon khác"
+      ],
+      "tapDu": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2803:ct:3#1",
+      "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
+      "nguon": "bieu:2803004#1",
+      "trich": "- Muội carbon khác:",
+      "vanTay": "97c3ae9513d82b9a0607057380e1945532ec3a3f1f7cd517bf111a34822de5a8",
+      "cauHoi": "Hàng hóa có phải là muội carbon khác (không phải muội axetylen) không?"
+    },
+    {
+      "id": "hs:bieu:2803004:8202",
+      "nut": "bieu:2803004",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiCarbon2803",
+      "daTri": false,
+      "tap": [
+        "muội axetylen"
+      ],
+      "tapDu": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2803:ct:4#2",
+      "moNguonVanTay": "bb8b189f8e786362db3f20e6a161b20eb8f02d96eff3893e65f944dc41e4a494",
+      "nguon": "bieu:28030020#1",
+      "trich": "- Muội axetylen",
+      "vanTay": "73b8ef26b84f9e214c5117dad08f87c9e9411b84d31034a0968d6f2bfd760c58",
+      "cauHoi": "Hàng hóa có phải là muội axetylen thuộc mã 2803.00.20 không?"
+    },
+    {
+      "id": "hs:bieu:28030041:8201",
+      "nut": "bieu:28030041",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiCarbon2803",
+      "daTri": false,
+      "tap": [
+        "muội carbon khác"
+      ],
+      "tapDu": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2803:ct:3#1",
+      "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
+      "nguon": "bieu:2803004#1",
+      "trich": "- Muội carbon khác:",
+      "vanTay": "97c3ae9513d82b9a0607057380e1945532ec3a3f1f7cd517bf111a34822de5a8",
+      "cauHoi": "Hàng hóa có phải là muội carbon khác (ngoài muội axetylen) không?"
+    },
+    {
+      "id": "hs:bieu:28030041:8202",
+      "nut": "bieu:28030041",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "congDungMuoiCarbonKhac",
+      "daTri": false,
+      "tap": [
+        "loại sử dụng để sản xuất cao su"
+      ],
+      "tapDu": [
+        "loại sử dụng để sản xuất cao su",
+        "công dụng khác ngoài sản xuất cao su"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "sen:28030041:1#1",
+      "moNguonVanTay": "ba92e65dfe89124f64ead30c14173a67c4ee74fe952e3f2e3e105e2fec85187e",
+      "nguon": "bieu:28030041#1",
+      "trich": "- - Loại sử dụng để sản xuất cao su (SEN)",
+      "vanTay": "02fbefc21f3ea61c5af01baf77d28ad4ab45393906752c9143ee203a2715d9ab",
+      "cauHoi": "Muội carbon này có thuộc loại sử dụng để sản xuất cao su (như tác nhân gia cố trong công nghiệp cao su theo ASTM D1765-14 tại SEN 2803.00.41) không?"
+    },
+    {
+      "id": "hs:bieu:28030049:8201",
+      "nut": "bieu:28030049",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loaiCarbon2803",
+      "daTri": false,
+      "tap": [
+        "muội carbon khác"
+      ],
+      "tapDu": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2803:ct:3#1",
+      "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
+      "nguon": "bieu:2803004#1",
+      "trich": "- Muội carbon khác:",
+      "vanTay": "97c3ae9513d82b9a0607057380e1945532ec3a3f1f7cd517bf111a34822de5a8",
+      "cauHoi": "Hàng hóa có phải là muội carbon khác (ngoài muội axetylen) không?"
+    },
+    {
+      "id": "hs:bieu:28030049:8202",
+      "nut": "bieu:28030049",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "congDungMuoiCarbonKhac",
+      "daTri": false,
+      "tap": [
+        "loại sử dụng để sản xuất cao su"
+      ],
+      "tapDu": [
+        "loại sử dụng để sản xuất cao su",
+        "công dụng khác ngoài sản xuất cao su"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "sen:28030041:1#1",
+      "moNguonVanTay": "ba92e65dfe89124f64ead30c14173a67c4ee74fe952e3f2e3e105e2fec85187e",
+      "nguon": "bieu:28030041#1",
+      "trich": "- - Loại sử dụng để sản xuất cao su (SEN)",
+      "vanTay": "02fbefc21f3ea61c5af01baf77d28ad4ab45393906752c9143ee203a2715d9ab",
+      "cauHoi": "Muội carbon này có thuộc loại sử dụng để sản xuất cao su thuộc mã 2803.00.41 không?"
+    },
+    {
+      "id": "hs:bieu:28030090:8201",
+      "nut": "bieu:28030090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiCarbon2803",
+      "daTri": false,
+      "tap": [
+        "muội axetylen",
+        "muội carbon khác"
+      ],
+      "tapDu": [
+        "muội axetylen",
+        "muội carbon khác",
+        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2803:ct:3#1",
+      "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
+      "nguon": "bieu:28030090#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Hàng hóa có phải là muội axetylen (2803.00.20) hoặc muội carbon khác (2803.00.4x) không?"
+    },
+    {
+      "id": "hs:bieu:2803:8203",
+      "nut": "bieu:2803",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:3801",
+        "bieu:3802",
+        "bieu:6815"
+      ],
+      "phepThu": [
+        {
+          "nguon": "chuong:28:cg:3:e#1",
+          "trich": "(e) Graphit nhân tạo (nhóm 38.01); ",
+          "vanTay": "1498be4ab2434398aec6ed4c87e3beb55aea355665846213f9c717d55ccaaeb4",
+          "nhom": "bieu:3801"
+        },
+        {
+          "nguon": "nhom:2803:ct:14#1",
+          "trich": "(e) Carbon hoạt tính, muội động vật (nhóm 38.02).",
+          "vanTay": "05ae7e531093c136692b59f25844963c3cf3ca22487be13945b73cc1ad4d8608",
+          "nhom": "bieu:3802"
+        },
+        {
+          "nguon": "bieu:6815#1",
+          "trich": "Các sản phẩm bằng đá hoặc bằng các chất liệu khoáng khác (kể cả xơ carbon, các sản phẩm bằng xơ carbon và các sản phẩm làm bằng than bùn), chưa được chi tiết hoặc ghi ở nơi khác",
+          "vanTay": "ba2242f85751dd19426646b3057b11ed5ba7ce409bc61baa01e2da655205f7ea",
+          "nhom": "bieu:6815"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:8477",
+          "nguon": "bieu:8477#1",
+          "trich": "Máy dùng để gia công cao su hoặc plastic hoặc dùng trong việc sản xuất các sản phẩm từ những vật liệu trên, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này",
+          "vanTay": "07275354ef9ff1f85f01d47b65b503996201e0600bc30a60cda9a2b21d90d9b9",
+          "lyDo": "Nhóm 84.77 là máy gia công cao su hoặc plastic, không phải nguyên tố carbon."
+        }
+      ],
+      "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+      "nguon": "bieu:2803#1",
+      "vanTay": "b878b41ab56be9b99978eacb36954aa957dd43d79348a14b0afaad34e54d7dd8"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:280300",
+      "ten": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Nhóm 28.03 không chia phân nhóm 6 số, toàn bộ phạm vi nhóm thuộc phân nhóm 2803.00.",
+      "dieuKienIds": [
+        "hs:bieu:280300:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:280300#1",
+          "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+          "vanTay": "b878b41ab56be9b99978eacb36954aa957dd43d79348a14b0afaad34e54d7dd8"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28030020",
+      "ten": "- Muội axetylen",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2803.00.20 chỉ định đích danh muội axetylen (sản phẩm tạo ra do phân hủy khí axetylen).",
+      "dieuKienIds": [
+        "hs:bieu:28030020:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28030041: thuộc nhánh muội carbon khác (2803.00.4), không phải muội axetylen",
+        "bieu:28030049: thuộc nhánh muội carbon khác (2803.00.4), không phải muội axetylen",
+        "bieu:28030090: là các dạng khác của carbon ngoài muội axetylen và muội carbon khác"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28030020#1",
+          "trich": "- Muội axetylen",
+          "vanTay": "73b8ef26b84f9e214c5117dad08f87c9e9411b84d31034a0968d6f2bfd760c58"
+        },
+        {
+          "idCau": "nhom:2803:ct:4#2",
+          "trich": "Muội axetylen, là một sản phẩm rất mịn và tinh khiết, được tạo ra do sự phân hủy tức thời của khí nén axetylen bằng cách sử dụng tia lửa điện.",
+          "vanTay": "bb8b189f8e786362db3f20e6a161b20eb8f02d96eff3893e65f944dc41e4a494"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28030041",
+      "ten": "- - Loại sử dụng để sản xuất cao su (SEN)",
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Muội carbon này có thuộc phân hạng dùng cho sản xuất cao su theo tiêu chuẩn ASTM D1765-14 hoặc có mục đích sử dụng chính để sản xuất cao su không?",
+      "lyDo": "Dòng 2803.00.41 quy định 'Loại sử dụng để sản xuất cao su (SEN)' và SEN 2803.00.41 dẫn chiếu hệ thống phân loại tiêu chuẩn ASTM D1765-14 nhưng chỉ liệt kê các thông số vật lý chung của muội carbon.",
+      "dieuKienIds": [
+        "hs:bieu:28030041:8201",
+        "hs:bieu:28030041:8202"
+      ],
+      "loaiAnhEm": [
+        "bieu:28030020: là muội axetylen đã định danh riêng ở nhánh một gạch 2803.00.20",
+        "bieu:28030049: là muội carbon khác không thuộc loại sử dụng để sản xuất cao su",
+        "bieu:28030090: là dạng carbon khác ngoài muội carbon"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28030041#1",
+          "trich": "- - Loại sử dụng để sản xuất cao su (SEN)",
+          "vanTay": "02fbefc21f3ea61c5af01baf77d28ad4ab45393906752c9143ee203a2715d9ab"
+        },
+        {
+          "idCau": "sen:28030041:1#1",
+          "trich": "2803.00.41\nMUỘI CARBON LOẠI SỬ DỤNG ĐỂ SẢN XUẤT CAO SU\nHệ thống phân loại tiêu chuẩn cho muội carbon sử dụng trong các sản phẩm cao su",
+          "vanTay": "ba92e65dfe89124f64ead30c14173a67c4ee74fe952e3f2e3e105e2fec85187e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28030049",
+      "ten": "- - Loại khác",
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Muội carbon này (không phải muội axetylen) có phải là loại dùng cho mục đích khác ngoài sản xuất cao su (như sản xuất sơn, mực in, xi đánh giày, giấy than) không?",
+      "lyDo": "Là dòng phần bù 'Loại khác' của tiêu đề 2803.00.4 ('- Muội carbon khác:'), phụ thuộc trực tiếp vào ranh giới công dụng và tiêu chuẩn ASTM D1765-14 của mã 2803.00.41.",
+      "dieuKienIds": [
+        "hs:bieu:28030049:8201",
+        "hs:bieu:28030049:8202"
+      ],
+      "loaiAnhEm": [
+        "bieu:28030020: là muội axetylen thuộc nhánh một gạch 2803.00.20",
+        "bieu:28030041: là muội carbon khác loại sử dụng để sản xuất cao su",
+        "bieu:28030090: là các dạng khác của carbon ngoài muội carbon"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28030049#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "nhom:2803:ct:8#1",
+          "trich": "Muội carbon được sử dụng như một chất màu cho sản xuất sơn, mực in, xi đánh giày,..., trong sản xuất giấy than, và cũng được sử dụng như một tác nhân gia cố trong công nghiệp cao su.",
+          "vanTay": "44521c77e29896740b3bb480971ae21089027fef5dbe7443c0710816f9f88930"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28030090",
+      "ten": "- Loại khác",
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Hàng hóa có phải là một dạng khác của nguyên tố carbon chưa được chi tiết ở nơi khác và không phải là muội carbon (2803.00.20, 2803.00.4x) không?",
+      "lyDo": "Sau khi hai nhánh một gạch 2803.00.20 ('- Muội axetylen') và 2803.00.4 ('- Muội carbon khác:') đã bao trùm toàn bộ muội carbon, dòng một gạch 2803.00.90 ('- Loại khác') tương ứng với phần 'các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác' trong tên nhóm 28.03 nhưng Chú giải chi tiết không liệt kê cụ thể.",
+      "dieuKienIds": [
+        "hs:bieu:28030090:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28030020: là muội axetylen",
+        "bieu:28030041: là muội carbon khác loại sử dụng để sản xuất cao su",
+        "bieu:28030049: là muội carbon khác ngoài loại dùng để sản xuất cao su"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:2803#1",
+          "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+          "vanTay": "b878b41ab56be9b99978eacb36954aa957dd43d79348a14b0afaad34e54d7dd8"
+        },
+        {
+          "idCau": "bieu:28030090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [
+    {
+      "id": "mo-ho:2803:1",
+      "nut": "bieu:28030041",
+      "loaiMoHo": "RANH_GIOI_CONG_DUNG",
+      "cauHoi": "Phân biệt muội carbon 'Loại sử dụng để sản xuất cao su (SEN)' (2803.00.41) và muội carbon 'Loại khác' (2803.00.49) như thế nào khi SEN 2803.00.41 dẫn chiếu tiêu chuẩn ASTM D1765-14 nhưng các chỉ tiêu vật lý nêu trong SEN (trọng lượng phân tử 12, dạng rắn/bột/viên, màu đen, không hòa tan trong nước) là tính chất chung của mọi muội carbon?",
+      "cachHieu": [
+        "Phân loại vào 2803.00.41 nếu hàng hóa thuộc một trong các mác muội carbon dùng cho cao su được quy định trong tiêu chuẩn ASTM D1765-14 (ví dụ hệ mã N110–N990), bất kể người nhập khẩu thực tế dùng cho ngành nào.",
+        "Phân loại theo mục đích sử dụng thực tế của lô hàng nhập khẩu (nếu nhập để sản xuất cao su thì vào 2803.00.41; nếu nhập để làm mực in, sơn, xi đánh giày, giấy than thì vào 2803.00.49)."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28030041#1",
+          "trich": "- - Loại sử dụng để sản xuất cao su (SEN)",
+          "vanTay": "02fbefc21f3ea61c5af01baf77d28ad4ab45393906752c9143ee203a2715d9ab"
+        },
+        {
+          "idCau": "sen:28030041:1#1",
+          "trich": "2803.00.41\nMUỘI CARBON LOẠI SỬ DỤNG ĐỂ SẢN XUẤT CAO SU\nHệ thống phân loại tiêu chuẩn cho muội carbon sử dụng trong các sản phẩm cao su",
+          "vanTay": "ba92e65dfe89124f64ead30c14173a67c4ee74fe952e3f2e3e105e2fec85187e"
+        }
+      ]
+    },
+    {
+      "id": "mo-ho:2803:2",
+      "nut": "bieu:28030090",
+      "loaiMoHo": "PHAN_CON_LAI_MO",
+      "cauHoi": "Sau khi hai nhánh một gạch 2803.00.20 ('- Muội axetylen') và 2803.00.4 ('- Muội carbon khác:') đã bao trùm toàn bộ muội carbon, dòng một gạch 2803.00.90 ('- Loại khác') bao gồm những dạng carbon cụ thể nào khi Chú giải chi tiết nhóm 28.03 chỉ mô tả muội carbon?",
+      "cachHieu": [
+        "2803.00.90 bao gồm mọi dạng thù hình hoặc dạng nguyên tố carbon riêng biệt khác chưa được chi tiết ở nơi khác trong Danh mục (ngoài muội carbon và ngoài các dạng đã bị loại trừ sang 25.04, Chương 27, 38.01, 38.02, 44.02, 68.15, 71.02, 71.04).",
+        "2803.00.90 chỉ áp dụng khi hàng hóa là nguyên tố carbon không thu được từ quá trình đốt không hoàn toàn hoặc cracking tạo muội carbon."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:2803#1",
+          "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+          "vanTay": "b878b41ab56be9b99978eacb36954aa957dd43d79348a14b0afaad34e54d7dd8"
+        },
+        {
+          "idCau": "bieu:28030090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ]
+}

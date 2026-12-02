@@ -1,0 +1,596 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2828",
+    "nut": "bieu:2828",
+    "chuong": "28",
+    "ten": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "4cee5352fe1f1c16f55d3dd3a761ae1cd47b79478fda0f8ec719246563313546",
+    "canCu": [
+      {
+        "idCau": "bieu:2828#1",
+        "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+        "vanTay": "4e794c000e0b4530a3495f6f2427899b762c8794586d3eaec65ac9a2f5b5b57c"
+      },
+      {
+        "idCau": "nhom:2828:ct:1#1",
+        "trich": "Ngoài những loại trừ đã được nêu trong phần giới thiệu của Phân Chương này, nhóm này bao gồm hypoclorit, clorit và hyopbromit của các kim loại và canxi hypoclorua thương phẩm.",
+        "vanTay": "a9e010c6b0477d0853fc2b2b3755f4e47c15fd18cb2b03c1d61486ff3dbc285d"
+      },
+      {
+        "idCau": "nhom:2828:ct:8#1",
+        "trich": "Canxi hypoclorit. ",
+        "vanTay": "0997b051afee5736d037bce1a437c59aa09af3d7c28ff1069e41e27f7a7ec503"
+      },
+      {
+        "idCau": "nhom:2828:ct:11#1",
+        "trich": "Nhóm này bao gồm muối của axit clorous (HClO2) :",
+        "vanTay": "3b38f8cb51303f0fc5ba1ba0d2cba96ce0cafdbc00dcacf4f9a0018799370d31"
+      },
+      {
+        "idCau": "nhom:2828:ct:15#1",
+        "trich": "Nhóm này bao gồm muối của axit hypobromous (HBrO) (nhóm 28.11).",
+        "vanTay": "84baf515d99e3d4f1fdcfcdc68fb38fc7546935cb5a931c37e30ef2187a917a2"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là muối kim loại hoặc amoni của axit hypochlorous (hypoclorit, kể cả canxi hypoclorit thương phẩm), của axit clorous (clorit) hoặc của axit hypobromous (hypobromit).",
+        "canCu": [
+          {
+            "idCau": "bieu:2828#1",
+            "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+            "vanTay": "4e794c000e0b4530a3495f6f2427899b762c8794586d3eaec65ac9a2f5b5b57c"
+          },
+          {
+            "idCau": "nhom:2828:ct:1#1",
+            "trich": "Ngoài những loại trừ đã được nêu trong phần giới thiệu của Phân Chương này, nhóm này bao gồm hypoclorit, clorit và hyopbromit của các kim loại và canxi hypoclorua thương phẩm.",
+            "vanTay": "a9e010c6b0477d0853fc2b2b3755f4e47c15fd18cb2b03c1d61486ff3dbc285d"
+          },
+          {
+            "idCau": "nhom:2828:ct:8#1",
+            "trich": "Canxi hypoclorit. ",
+            "vanTay": "0997b051afee5736d037bce1a437c59aa09af3d7c28ff1069e41e27f7a7ec503"
+          },
+          {
+            "idCau": "nhom:2828:ct:11#1",
+            "trich": "Nhóm này bao gồm muối của axit clorous (HClO2) :",
+            "vanTay": "3b38f8cb51303f0fc5ba1ba0d2cba96ce0cafdbc00dcacf4f9a0018799370d31"
+          },
+          {
+            "idCau": "nhom:2828:ct:15#1",
+            "trich": "Nhóm này bao gồm muối của axit hypobromous (HBrO) (nhóm 28.11).",
+            "vanTay": "84baf515d99e3d4f1fdcfcdc68fb38fc7546935cb5a931c37e30ef2187a917a2"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Canxi clorua (CaCl2) thuộc nhóm 28.27.",
+        "dich": "bieu:2827",
+        "canCu": [
+          {
+            "idCau": "nhom:2828:ct:9#1",
+            "trich": "Canxi clorua (CaCl2) được loại trừ (nhóm 28.27).",
+            "vanTay": "0b6f47779faf9ce4665b9b7832ede65e7267891d03f11401aed66f9d670f566f"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2827",
+        "phepThu": "Phân biệt canxi hypoclorit thương phẩm (vôi clorua) với canxi clorua: canxi hypoclorit thương phẩm (gồm canxi hypoclorit trộn lẫn canxi clorua và canxi hydroxit) và canxi hypoclorit tinh khiết thuộc nhóm 28.28; còn canxi clorua riêng biệt (CaCl2) thuộc nhóm 28.27.",
+        "canCu": [
+          {
+            "idCau": "nhom:2828:ct:9#1",
+            "trich": "Canxi clorua (CaCl2) được loại trừ (nhóm 28.27).",
+            "vanTay": "0b6f47779faf9ce4665b9b7832ede65e7267891d03f11401aed66f9d670f566f"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2814",
+        "lyDo": "Nhóm 2814 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28.",
+        "canCu": [
+          {
+            "idCau": "bieu:2814#1",
+            "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+            "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:1401",
+        "lyDo": "Nhóm 1401 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28.",
+        "canCu": [
+          {
+            "idCau": "bieu:1401#1",
+            "trich": "Nguyên liệu thực vật chủ yếu dùng để tết bện (như: tre, song, mây, sậy, liễu gai, cây bấc, cọ sợi, các loại rơm, rạ ngũ cốc đã làm sạch, tẩy trắng hoặc đã nhuộm và vỏ cây đoạn)",
+            "vanTay": "6899ebe0c4d81a9a3d723ba5a1e8d73394016a7b5ccca9540d5944dfcb977990"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2815",
+        "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28.",
+        "canCu": [
+          {
+            "idCau": "bieu:2815#1",
+            "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+            "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3507",
+        "lyDo": "Nhóm 3507 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28.",
+        "canCu": [
+          {
+            "idCau": "bieu:3507#1",
+            "trich": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "6f1a2a389bfebdbc513279a1095efe295c130c0aad34a00269afd698073dae8f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8451",
+        "lyDo": "Nhóm 8451 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28.",
+        "canCu": [
+          {
+            "idCau": "bieu:8451#1",
+            "trich": "Các loại máy (trừ máy thuộc nhóm 84.50) dùng để giặt, làm sạch, vắt, sấy, là hơi, ép (kể cả ép mếch), tẩy trắng, nhuộm, hồ bóng, hoàn tất, tráng phủ hoặc ngâm tẩm sợi, vải dệt hoặc hàng dệt đã hoàn thiện và các máy dùng để phết hồ lên lớp vải đế hoặc lớp vải nền khác, dùng trong sản xuất hàng trải sàn như vải sơn lót sàn; máy để quấn, tở (xả), gấp, cắt hoặc cắt hình răng cưa vải dệt",
+            "vanTay": "6619743ef9936d7edf6d955799b7dd0b9c9e01c82e6f3bfba0a25970a0c2d581"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:0603",
+        "lyDo": "Nhóm 0603 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28.",
+        "canCu": [
+          {
+            "idCau": "bieu:0603#1",
+            "trich": "Cành hoa và nụ hoa dùng làm hoa bó hoặc để trang trí, tươi, khô, đã nhuộm, tẩy, thấm tẩm hoặc xử lý cách khác",
+            "vanTay": "9b9959649bc830d4e64c9967ac4b21baf98a12597dd8324782f6c425e3fe11a7"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:0604",
+        "lyDo": "Nhóm 0604 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28.",
+        "canCu": [
+          {
+            "idCau": "bieu:0604#1",
+            "trich": "Tán lá, cành và các phần khác của cây, không có hoa hoặc nụ hoa, các loại cỏ, rêu và địa y, phù hợp để bó hoa hoặc trang trí, tươi, khô, đã nhuộm, tẩy, thấm tẩm hoặc xử lý cách khác",
+            "vanTay": "717651b65f03dc498ef001ea53a93e74cd0fe126604d450ca1efbe8630fd9811"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:0501",
+        "lyDo": "Nhóm 0501 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28.",
+        "canCu": [
+          {
+            "idCau": "bieu:0501#1",
+            "trich": "Tóc người, chưa xử lý, đã hoặc chưa rửa sạch hoặc gột tẩy; phế liệu tóc người",
+            "vanTay": "0300ade96271a69b1397423709cda8b0340accd7616b53c8d36ad876d90e6644"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa canxi hypoclorit thương phẩm và canxi hypoclorit khác (2828.10) với các hypoclorit khác, clorit và hypobromit (2828.90: trong đó chia tiếp natri hypoclorit 2828.90.10 và loại khác 2828.90.90)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2828:8201",
+      "nut": "bieu:2828",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hypoclorit",
+        "canxi hypoclorit thương phẩm",
+        "clorit",
+        "hypobromit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2828#1",
+      "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+      "vanTay": "4e794c000e0b4530a3495f6f2427899b762c8794586d3eaec65ac9a2f5b5b57c",
+      "cauHoi": "Hàng hóa có phải là hypoclorit, canxi hypoclorit thương phẩm, clorit hoặc hypobromit không?",
+      "moNguon": "nhom:2828:ct:1#1",
+      "moNguonVanTay": "a9e010c6b0477d0853fc2b2b3755f4e47c15fd18cb2b03c1d61486ff3dbc285d"
+    },
+    {
+      "id": "hs:bieu:2828:8202",
+      "nut": "bieu:2828",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2828",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "canxi clorua (28.27)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2828:ct:9#1",
+      "trich": "Canxi clorua (CaCl2) được loại trừ (nhóm 28.27).",
+      "vanTay": "0b6f47779faf9ce4665b9b7832ede65e7267891d03f11401aed66f9d670f566f",
+      "cauHoi": "Hàng hóa có phải là canxi clorua (CaCl2) thuộc nhóm 28.27 bị loại trừ khỏi nhóm 28.28 không?",
+      "moNguon": "nhom:2828:ct:9#1",
+      "moNguonVanTay": "0b6f47779faf9ce4665b9b7832ede65e7267891d03f11401aed66f9d670f566f"
+    },
+    {
+      "id": "hs:bieu:2828:8203",
+      "nut": "bieu:2828",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2827"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2828:ct:9#1",
+          "trich": "Canxi clorua (CaCl2) được loại trừ (nhóm 28.27).",
+          "vanTay": "0b6f47779faf9ce4665b9b7832ede65e7267891d03f11401aed66f9d670f566f",
+          "nhom": "bieu:2827"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:2814",
+          "nguon": "bieu:2814#1",
+          "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+          "vanTay": "2ed58495318de513288e51b601580fe82007c161a3d6655b0c72e3673bfd2319",
+          "lyDo": "Nhóm 2814 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28."
+        },
+        {
+          "nhom": "bieu:1401",
+          "nguon": "bieu:1401#1",
+          "trich": "Nguyên liệu thực vật chủ yếu dùng để tết bện (như: tre, song, mây, sậy, liễu gai, cây bấc, cọ sợi, các loại rơm, rạ ngũ cốc đã làm sạch, tẩy trắng hoặc đã nhuộm và vỏ cây đoạn)",
+          "vanTay": "6899ebe0c4d81a9a3d723ba5a1e8d73394016a7b5ccca9540d5944dfcb977990",
+          "lyDo": "Nhóm 1401 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28."
+        },
+        {
+          "nhom": "bieu:2815",
+          "nguon": "bieu:2815#1",
+          "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
+          "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae",
+          "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28."
+        },
+        {
+          "nhom": "bieu:3507",
+          "nguon": "bieu:3507#1",
+          "trich": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+          "vanTay": "6f1a2a389bfebdbc513279a1095efe295c130c0aad34a00269afd698073dae8f",
+          "lyDo": "Nhóm 3507 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28."
+        },
+        {
+          "nhom": "bieu:8451",
+          "nguon": "bieu:8451#1",
+          "trich": "Các loại máy (trừ máy thuộc nhóm 84.50) dùng để giặt, làm sạch, vắt, sấy, là hơi, ép (kể cả ép mếch), tẩy trắng, nhuộm, hồ bóng, hoàn tất, tráng phủ hoặc ngâm tẩm sợi, vải dệt hoặc hàng dệt đã hoàn thiện và các máy dùng để phết hồ lên lớp vải đế hoặc lớp vải nền khác, dùng trong sản xuất hàng trải sàn như vải sơn lót sàn; máy để quấn, tở (xả), gấp, cắt hoặc cắt hình răng cưa vải dệt",
+          "vanTay": "6619743ef9936d7edf6d955799b7dd0b9c9e01c82e6f3bfba0a25970a0c2d581",
+          "lyDo": "Nhóm 8451 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28."
+        },
+        {
+          "nhom": "bieu:0603",
+          "nguon": "bieu:0603#1",
+          "trich": "Cành hoa và nụ hoa dùng làm hoa bó hoặc để trang trí, tươi, khô, đã nhuộm, tẩy, thấm tẩm hoặc xử lý cách khác",
+          "vanTay": "9b9959649bc830d4e64c9967ac4b21baf98a12597dd8324782f6c425e3fe11a7",
+          "lyDo": "Nhóm 0603 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28."
+        },
+        {
+          "nhom": "bieu:0604",
+          "nguon": "bieu:0604#1",
+          "trich": "Tán lá, cành và các phần khác của cây, không có hoa hoặc nụ hoa, các loại cỏ, rêu và địa y, phù hợp để bó hoa hoặc trang trí, tươi, khô, đã nhuộm, tẩy, thấm tẩm hoặc xử lý cách khác",
+          "vanTay": "717651b65f03dc498ef001ea53a93e74cd0fe126604d450ca1efbe8630fd9811",
+          "lyDo": "Nhóm 0604 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28."
+        },
+        {
+          "nhom": "bieu:0501",
+          "nguon": "bieu:0501#1",
+          "trich": "Tóc người, chưa xử lý, đã hoặc chưa rửa sạch hoặc gột tẩy; phế liệu tóc người",
+          "vanTay": "0300ade96271a69b1397423709cda8b0340accd7616b53c8d36ad876d90e6644",
+          "lyDo": "Nhóm 0501 không trùng phạm vi phân loại với hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit thuộc nhóm 28.28."
+        }
+      ],
+      "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+      "nguon": "bieu:2828#1",
+      "vanTay": "4e794c000e0b4530a3495f6f2427899b762c8794586d3eaec65ac9a2f5b5b57c"
+    },
+    {
+      "id": "hs:bieu:282810:8201",
+      "nut": "bieu:282810",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "canxi hypoclorit thương phẩm",
+        "canxi hypoclorit khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:282810#1",
+      "trich": "- Canxi hypoclorit thương phẩm và canxi hypoclorit khác",
+      "vanTay": "c7d7a7db2d6acfecdd9656c348a71529dba8a4e1aec35a9894da73507fdb452b",
+      "cauHoi": "Hàng hóa có phải là canxi hypoclorit thương phẩm hoặc canxi hypoclorit khác không?",
+      "moNguon": "nhom:2828:ct:8#1",
+      "moNguonVanTay": "0997b051afee5736d037bce1a437c59aa09af3d7c28ff1069e41e27f7a7ec503"
+    },
+    {
+      "id": "hs:bieu:28281000:8201",
+      "nut": "bieu:28281000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "canxi hypoclorit thương phẩm",
+        "canxi hypoclorit khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28281000#1",
+      "trich": "- Canxi hypoclorit thương phẩm và canxi hypoclorit khác",
+      "vanTay": "c7d7a7db2d6acfecdd9656c348a71529dba8a4e1aec35a9894da73507fdb452b",
+      "cauHoi": "Hàng hóa có phải là canxi hypoclorit thương phẩm hoặc canxi hypoclorit khác thuộc mã 2828.10.00 không?",
+      "moNguon": "nhom:2828:ct:8#1",
+      "moNguonVanTay": "0997b051afee5736d037bce1a437c59aa09af3d7c28ff1069e41e27f7a7ec503"
+    },
+    {
+      "id": "hs:bieu:282890:8201",
+      "nut": "bieu:282890",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "canxi hypoclorit thương phẩm",
+        "canxi hypoclorit khác"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:282890#1",
+      "trich": "- Loại khác:",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec",
+      "cauHoi": "Hàng hóa có phải là hypoclorit khác (trừ của canxi), clorit hoặc hypobromit không?",
+      "tapDu": [
+        "canxi hypoclorit thương phẩm",
+        "canxi hypoclorit khác",
+        "natri hypoclorit",
+        "kali hypoclorit",
+        "amoni hypoclorit",
+        "magie hypoclorit",
+        "kẽm hypoclorit",
+        "natri clorit",
+        "nhôm clorit",
+        "kali hypobromit"
+      ],
+      "moNguon": "nhom:2828:ct:4#1",
+      "moNguonVanTay": "1e0d00d13692a566c6961602e5215452494f57ca4b28b1c30e0e04447b87d071"
+    },
+    {
+      "id": "hs:bieu:28289010:8201",
+      "nut": "bieu:28289010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri hypoclorit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28289010#1",
+      "trich": "- - Natri hypoclorit",
+      "vanTay": "5607c01be2c0914bb61fe75b3811c4df52564363fb6b9c295ee60f6de1982071",
+      "cauHoi": "Hàng hóa có phải là natri hypoclorit (NaClO) không?",
+      "moNguon": "nhom:2828:ct:4#1",
+      "moNguonVanTay": "1e0d00d13692a566c6961602e5215452494f57ca4b28b1c30e0e04447b87d071"
+    },
+    {
+      "id": "hs:bieu:28289090:8201",
+      "nut": "bieu:28289090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri hypoclorit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28289090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
+      "cauHoi": "Hàng hóa có phải là hypoclorit khác (trừ của canxi và natri), clorit hoặc hypobromit không?",
+      "tapDu": [
+        "natri hypoclorit",
+        "kali hypoclorit",
+        "amoni hypoclorit",
+        "magie hypoclorit",
+        "kẽm hypoclorit",
+        "natri clorit",
+        "nhôm clorit",
+        "kali hypobromit"
+      ],
+      "moNguon": "nhom:2828:ct:5#1",
+      "moNguonVanTay": "9d742835f3229176085b57bb62339282844fe6198d424364fdec315b26f8c264"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:282810",
+      "ten": "- Canxi hypoclorit thương phẩm và canxi hypoclorit khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (B) nhóm 28.28 định nghĩa rõ canxi hypoclorit thương phẩm và canxi hypoclorit.",
+      "dieuKienIds": [
+        "hs:bieu:282810:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:282890"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:282810#1",
+          "trich": "- Canxi hypoclorit thương phẩm và canxi hypoclorit khác",
+          "vanTay": "c7d7a7db2d6acfecdd9656c348a71529dba8a4e1aec35a9894da73507fdb452b"
+        },
+        {
+          "idCau": "nhom:2828:ct:8#1",
+          "trich": "Canxi hypoclorit. ",
+          "vanTay": "0997b051afee5736d037bce1a437c59aa09af3d7c28ff1069e41e27f7a7ec503"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:282890",
+      "ten": "- Loại khác:",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm phần còn lại 2828.90 bao gồm các hypoclorit khác (như natri hypoclorit, kali hypoclorit), clorit và hypobromit.",
+      "dieuKienIds": [
+        "hs:bieu:282890:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:282810"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:282890#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        },
+        {
+          "idCau": "nhom:2828:ct:4#1",
+          "trich": "(1) Natri hypoclorit (NaClO.6H2O). ",
+          "vanTay": "1e0d00d13692a566c6961602e5215452494f57ca4b28b1c30e0e04447b87d071"
+        },
+        {
+          "idCau": "nhom:2828:ct:11#1",
+          "trich": "Nhóm này bao gồm muối của axit clorous (HClO2) :",
+          "vanTay": "3b38f8cb51303f0fc5ba1ba0d2cba96ce0cafdbc00dcacf4f9a0018799370d31"
+        },
+        {
+          "idCau": "nhom:2828:ct:15#1",
+          "trich": "Nhóm này bao gồm muối của axit hypobromous (HBrO) (nhóm 28.11).",
+          "vanTay": "84baf515d99e3d4f1fdcfcdc68fb38fc7546935cb5a931c37e30ef2187a917a2"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28281000",
+      "ten": "- Canxi hypoclorit thương phẩm và canxi hypoclorit khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2828.10.00 trùng hoàn toàn phạm vi phân nhóm 2828.10.",
+      "dieuKienIds": [
+        "hs:bieu:28281000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28281000#1",
+          "trich": "- Canxi hypoclorit thương phẩm và canxi hypoclorit khác",
+          "vanTay": "c7d7a7db2d6acfecdd9656c348a71529dba8a4e1aec35a9894da73507fdb452b"
+        },
+        {
+          "idCau": "nhom:2828:ct:8#1",
+          "trich": "Canxi hypoclorit. ",
+          "vanTay": "0997b051afee5736d037bce1a437c59aa09af3d7c28ff1069e41e27f7a7ec503"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28289010",
+      "ten": "- - Natri hypoclorit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải mục (A)(1) định nghĩa rõ natri hypoclorit.",
+      "dieuKienIds": [
+        "hs:bieu:282890:8201",
+        "hs:bieu:28289010:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28289090"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28289010#1",
+          "trich": "- - Natri hypoclorit",
+          "vanTay": "5607c01be2c0914bb61fe75b3811c4df52564363fb6b9c295ee60f6de1982071"
+        },
+        {
+          "idCau": "nhom:2828:ct:4#1",
+          "trich": "(1) Natri hypoclorit (NaClO.6H2O). ",
+          "vanTay": "1e0d00d13692a566c6961602e5215452494f57ca4b28b1c30e0e04447b87d071"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28289090",
+      "ten": "- - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phần còn lại của phân nhóm 2828.90: kali hypoclorit, các hypoclorit khác, các clorit và hypobromit.",
+      "dieuKienIds": [
+        "hs:bieu:282890:8201",
+        "hs:bieu:28289090:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28289010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28289090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "nhom:2828:ct:5#1",
+          "trich": "(2) Kali hypoclorit (KClO.6H2O). ",
+          "vanTay": "9d742835f3229176085b57bb62339282844fe6198d424364fdec315b26f8c264"
+        },
+        {
+          "idCau": "nhom:2828:ct:11#1",
+          "trich": "Nhóm này bao gồm muối của axit clorous (HClO2) :",
+          "vanTay": "3b38f8cb51303f0fc5ba1ba0d2cba96ce0cafdbc00dcacf4f9a0018799370d31"
+        },
+        {
+          "idCau": "nhom:2828:ct:15#1",
+          "trich": "Nhóm này bao gồm muối của axit hypobromous (HBrO) (nhóm 28.11).",
+          "vanTay": "84baf515d99e3d4f1fdcfcdc68fb38fc7546935cb5a931c37e30ef2187a917a2"
+        }
+      ]
+    }
+  ],
+  "tenKhac": [],
+  "diemMoHo": []
+}

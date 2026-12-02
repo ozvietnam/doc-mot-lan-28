@@ -1,0 +1,805 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2830",
+    "nut": "bieu:2830",
+    "chuong": "28",
+    "ten": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "465251e69fc17dc8faafaf720ff31b86bf9aefc54f3869d53b8c8904596b2cd3",
+    "canCu": [
+      {
+        "idCau": "bieu:2830#1",
+        "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+        "vanTay": "06fd6935027f5df573f416f242693a8ed5a29a324ae7278894f59414e58b7d69"
+      },
+      {
+        "idCau": "nhom:2830:ct:1#1",
+        "trich": "Theo các loại trừ đã đề cập trong phần giới thiệu của Phân Chương này, nhóm này bao gồm sulphua kim loại (muối của sulphua hydro (H2S) thuộc nhóm 28.11). ",
+        "vanTay": "0afe86349bfc743c6abec8b7b56b79473782f4df8bb6c34041942d437a6def35"
+      },
+      {
+        "idCau": "nhom:2830:ct:25#1",
+        "trich": "(12) Polysulphua, cũng được phân loại ở đây, là hỗn hợp của các sulphua của cùng một kim loại.",
+        "vanTay": "faa69dde89bd831910e3b72c7f73b73487e7bd30d5cde7473eec9304391fbff0"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là sulphua kim loại hoặc amoni (muối của hydro sulphua H2S, kể cả hydrosulphua) hoặc polysulphua (đã hoặc chưa xác định về mặt hóa học).",
+        "canCu": [
+          {
+            "idCau": "bieu:2830#1",
+            "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "06fd6935027f5df573f416f242693a8ed5a29a324ae7278894f59414e58b7d69"
+          },
+          {
+            "idCau": "nhom:2830:ct:1#1",
+            "trich": "Theo các loại trừ đã đề cập trong phần giới thiệu của Phân Chương này, nhóm này bao gồm sulphua kim loại (muối của sulphua hydro (H2S) thuộc nhóm 28.11). ",
+            "vanTay": "0afe86349bfc743c6abec8b7b56b79473782f4df8bb6c34041942d437a6def35"
+          },
+          {
+            "idCau": "nhom:2830:ct:25#1",
+            "trich": "(12) Polysulphua, cũng được phân loại ở đây, là hỗn hợp của các sulphua của cùng một kim loại.",
+            "vanTay": "faa69dde89bd831910e3b72c7f73b73487e7bd30d5cde7473eec9304391fbff0"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các sulphua của phi kim loại thuộc nhóm 28.13.",
+        "dich": "bieu:2813",
+        "canCu": [
+          {
+            "idCau": "nhom:2830:ct:1#3",
+            "trich": "Các sulphua của các phi kim được loại trừ (nhóm 28.13).",
+            "vanTay": "f0d303225a32a40450f96df3b69a8a5d7db9f525395e3a1d6a64b620b30b6582"
+          }
+        ]
+      },
+      {
+        "moTa": "Kẽm sulphua đã trộn lẫn với BaSO4 (lithopone) hoặc đã hoạt hóa làm chất phát quang, và cadimi sulphua kết tủa với bari sulphat làm chất màu thuộc nhóm 32.06.",
+        "dich": "bieu:3206",
+        "canCu": [
+          {
+            "idCau": "nhom:2830:ct:5#5",
+            "trich": "Cũng kết tủa với BaSO4 tạo dạng lithopone (nhóm 32.06). ",
+            "vanTay": "83d31cfb8d44c85d52bf4924ee31117c962392fc922d4e0e9d4930f1a33a5bc7"
+          },
+          {
+            "idCau": "nhom:2830:ct:5#6",
+            "trich": "Được hoạt hóa với bạc, đồng,... tạo thành chất phát quang thuộc nhóm 32.06. ",
+            "vanTay": "0a7b06bea123f14808a83a8b938d1fb331368697d50076a5ca90dea2f9903624"
+          },
+          {
+            "idCau": "nhom:2830:ct:7#4",
+            "trich": "cũng kết tủa với bari sulphat, nó ở dạng chất màu vàng sáng được sử dụng trong sơn hoặc trong gốm sứ (nhóm 32.06).",
+            "vanTay": "6d901bbc5e009d8417713454a1de35cc765b6f997a8b48c2e0b57202c9fe68ca"
+          }
+        ]
+      },
+      {
+        "moTa": "Các quặng sulphua tự nhiên: kẽm blende (26.08), wurzite, greenokite, millerite, mispickel (25.30), pyrite sắt không nung (25.02), stibnite, kermesite, bismuthinite (26.17), covellite, chalcoxite, bornite, chalcopyrite (26.03), galena (26.07), molybdenite (26.13), patronite (26.15).",
+        "dich": "bieu:2608",
+        "canCu": [
+          {
+            "idCau": "nhom:2830:ct:6#1",
+            "trich": "Nhóm này không bao gồm kẽm blende (một dạng ZnS tự nhiên) (nhóm 26.08) và wurzite (cũng là ZnS tự nhiên) (nhóm 25.30).",
+            "vanTay": "0505acd2d6bf8a5afa77e12f0aeeb42e3b55b62356c3878517dd16a09bf5a53d"
+          },
+          {
+            "idCau": "nhom:2830:ct:8#1",
+            "trich": "Nhóm này loại trừ cadimi sulphua tự nhiên (greenokite) (nhóm 25.30).",
+            "vanTay": "1b45c7b6db1cd5b6b946227ff240cf3926cadde3dd8f66a54f14c65165d8b3b8"
+          },
+          {
+            "idCau": "nhom:2830:ct:12#1",
+            "trich": "Dạng sắt sulphua tự nhiên được loại trừ - xem nhóm 25.02 (pyrite không nung), hoặc 71.03 hoặc 71.05 (marcasite). ",
+            "vanTay": "a53ed9473d1dd462560aaa546ceaad9d142851f463a181bbe888f712802ac741"
+          },
+          {
+            "idCau": "nhom:2830:ct:18#1",
+            "trich": "Sulphua antimon tự nhiên (stibnite) và oxysulphua (kermesite) được loại trừ (nhóm 26.17).",
+            "vanTay": "383cc5ea9c6d5cfbc783c7f816e98c0f0fa4579bf16427811220acdfcb2cdaa4"
+          },
+          {
+            "idCau": "nhom:2830:ct:22#2",
+            "trich": "đồng sulphua tự nhiên (covellite, chalcoxite) được loại trừ (nhóm 26.03).",
+            "vanTay": "b504daf0e2a150e2ee94d433568fece15d436e0b7cae891192e412adac50c62c"
+          },
+          {
+            "idCau": "nhom:2830:ct:23#2",
+            "trich": "chì sulphua tự nhiên (galena) được loại trừ (nhóm 26.07).",
+            "vanTay": "d1acbacf35871c87a0c2dcc45924928365b1f7653b65b9738f22c45f4eac7872"
+          },
+          {
+            "idCau": "nhom:2830:ct:29#1",
+            "trich": "(a) Nikel sulphua (millerite) (nhóm 25.30).",
+            "vanTay": "37bb0b4277884315310a78637a501bd518259b654e020900674ee5d7a0bbb174"
+          },
+          {
+            "idCau": "nhom:2830:ct:30#1",
+            "trich": "(b) Molipden sulphua (molybdenite) (nhóm 26.13).",
+            "vanTay": "8a7439892a8593ec300f8c6e3f459fe99b0b4435c7958362fa3a2ee1eb45786c"
+          }
+        ]
+      },
+      {
+        "moTa": "Thủy ngân sulphua tự nhiên (cinnabar) thuộc nhóm 26.17 và thủy ngân sulphua nhân tạo thuộc nhóm 28.52.",
+        "dich": "bieu:2852",
+        "canCu": [
+          {
+            "idCau": "nhom:2830:ct:24#1",
+            "trich": "Thủy ngân sulphua tự nhiên (cinnabar, vermilion tự nhiên) và thủy ngân sulphua nhân tạo được loại trừ và được phân loại trong nhóm 26.17 và 28.52 tương ứng.",
+            "vanTay": "9cf906b55e0963e8c7981bff36f1ff9e4a390333422684e83ba2ea8aff369158"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2613",
+        "phepThu": "Phân biệt quặng molipden sulphua tự nhiên với sulphua kim loại nhân tạo: molipden sulphua tự nhiên (molybdenite) thuộc nhóm 26.13; còn sulphua và polysulphua kim loại điều chế hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "nhom:2830:ct:30#1",
+            "trich": "(b) Molipden sulphua (molybdenite) (nhóm 26.13).",
+            "vanTay": "8a7439892a8593ec300f8c6e3f459fe99b0b4435c7958362fa3a2ee1eb45786c"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2813",
+        "phepThu": "Phân biệt theo bản chất nguyên tố liên kết với lưu huỳnh: sulphua của phi kim loại thuộc nhóm 28.13; còn sulphua và polysulphua của kim loại hoặc amoni thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "nhom:2830:ct:1#3",
+            "trich": "Các sulphua của các phi kim được loại trừ (nhóm 28.13).",
+            "vanTay": "f0d303225a32a40450f96df3b69a8a5d7db9f525395e3a1d6a64b620b30b6582"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:3204",
+        "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3307",
+        "lyDo": "Nhóm 3307 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:3307#1",
+            "trich": "Các chế phẩm dùng trước, trong hoặc sau khi cạo, các chất khử mùi cơ thể, các chế phẩm dùng để tắm, chế phẩm làm rụng lông và các chế phẩm nước hoa, mỹ phẩm hoặc vệ sinh khác, chưa được chi tiết hoặc ghi ở nơi khác; các chất khử mùi phòng đã được pha chế, có hoặc không có mùi thơm hoặc có đặc tính khử trùng",
+            "vanTay": "b521b48006f940f96670f9f275a48aeb2be154abfaa45af49be089194f65c5be"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:1302",
+        "lyDo": "Nhóm 1302 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:1302#1",
+            "trich": "Nhựa và các chiết xuất từ thực vật; chất pectic, muối của axit pectinic và muối của axit pectic; thạch rau câu (agar-agar) và các chất nhầy và các chất làm đặc, làm dày khác, đã hoặc chưa cải biến, thu được từ các sản phẩm thực vật",
+            "vanTay": "dbf169bfe185cdbb0e7c90ec8c4bdac313e1ba2c16f8f2e169f1ab8b1ff3bed9"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2833",
+        "lyDo": "Nhóm 2833 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:2833#1",
+            "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+            "vanTay": "439c8a1937f94b918e39678eaa9498261329a256b883537028927b400e1fb184"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2835",
+        "lyDo": "Nhóm 2835 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:2835#1",
+            "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "5722e99f144745d0af3a660144848dfff26192dbffdf6959fef9cdf129146e62"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2916",
+        "lyDo": "Nhóm 2916 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:2916#1",
+            "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "e55d4e3db1fce5ca59ade47389001b4a798a6b626db97e37cf50295c48f1990d"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3002",
+        "lyDo": "Nhóm 3002 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:3002#1",
+            "trich": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
+            "vanTay": "409b3ab546673e64346f5c14063ea56277bb346f90e4532b76ac316f0ec338fe"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3805",
+        "lyDo": "Nhóm 3805 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:3805#1",
+            "trich": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu",
+            "vanTay": "c250e005f0e8979a594556623525c66eba95afbe7b93beb7b23a2907edf1d98d"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4016",
+        "lyDo": "Nhóm 4016 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:4016#1",
+            "trich": "Các sản phẩm khác bằng cao su lưu hóa trừ cao su cứng",
+            "vanTay": "f29b36c7def6a32d1c67d6c309872343af38602174fe0250612405f70e3fb592"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2832",
+        "lyDo": "Nhóm 2832 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:2832#1",
+            "trich": "Sulphit; thiosulphat",
+            "vanTay": "36603289a83c64289931de80d67429a90c5fef670c0b7cd90e82d7c8d0cd7f73"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2917",
+        "lyDo": "Nhóm 2917 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:2917#1",
+            "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "5a107ce208a9be9dfdae4d7bd448ae2e406f8ee9bd230079a630a99059fbfb25"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2942",
+        "lyDo": "Nhóm 2942 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:2942#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2839",
+        "lyDo": "Nhóm 2839 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:2839#1",
+            "trich": "Silicat; silicat kim loại kiềm thương phẩm",
+            "vanTay": "f5a4c387c943308c1249954617d62453d2b47593324ba08f11c3ad8ef45e03c2"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3202",
+        "lyDo": "Nhóm 3202 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30.",
+        "canCu": [
+          {
+            "idCau": "bieu:3202#1",
+            "trich": "Chất thuộc da hữu cơ tổng hợp; chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa chất thuộc da tự nhiên; các chế phẩm chứa enzym dùng cho tiền thuộc da",
+            "vanTay": "bdc9c4a448d3739afda66a6fcb2eb256fb2ab57e6762b2600815a9e7e0488468"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa natri sulphua (2830.10) và các loại sulphua, polysulphua khác (2830.90: trong đó chia tiếp sulphua cađimi hoặc sulphua kẽm 2830.90.10 và loại khác 2830.90.90)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2830:8201",
+      "nut": "bieu:2830",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "sulphua kim loại hoặc amoni",
+        "polysulphua, đã hoặc chưa xác định về mặt hóa học"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2830#1",
+      "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+      "vanTay": "06fd6935027f5df573f416f242693a8ed5a29a324ae7278894f59414e58b7d69",
+      "cauHoi": "Hàng hóa có phải là sulphua hoặc polysulphua (đã hoặc chưa xác định về mặt hóa học) của kim loại hoặc amoni không?",
+      "moNguon": "nhom:2830:ct:1#1",
+      "moNguonVanTay": "0afe86349bfc743c6abec8b7b56b79473782f4df8bb6c34041942d437a6def35"
+    },
+    {
+      "id": "hs:bieu:2830:8202",
+      "nut": "bieu:2830",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2830",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "sulphua của phi kim (28.13)",
+        "quặng sulphua tự nhiên (Chương 25, 26)",
+        "kẽm sulphua đã trộn hoặc đã hoạt hóa làm chất phát quang (32.06)",
+        "thủy ngân sulphua nhân tạo (28.52)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2830:ct:1#3",
+      "trich": "Các sulphua của các phi kim được loại trừ (nhóm 28.13).",
+      "vanTay": "f0d303225a32a40450f96df3b69a8a5d7db9f525395e3a1d6a64b620b30b6582",
+      "cauHoi": "Hàng hóa có thuộc các trường hợp loại trừ khỏi nhóm 28.30 không?",
+      "moNguon": "nhom:2830:ct:1#3",
+      "moNguonVanTay": "f0d303225a32a40450f96df3b69a8a5d7db9f525395e3a1d6a64b620b30b6582"
+    },
+    {
+      "id": "hs:bieu:2830:8203",
+      "nut": "bieu:2830",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2613",
+        "bieu:2813"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2830:ct:30#1",
+          "trich": "(b) Molipden sulphua (molybdenite) (nhóm 26.13).",
+          "vanTay": "8a7439892a8593ec300f8c6e3f459fe99b0b4435c7958362fa3a2ee1eb45786c",
+          "nhom": "bieu:2613"
+        },
+        {
+          "nguon": "nhom:2830:ct:1#3",
+          "trich": "Các sulphua của các phi kim được loại trừ (nhóm 28.13).",
+          "vanTay": "f0d303225a32a40450f96df3b69a8a5d7db9f525395e3a1d6a64b620b30b6582",
+          "nhom": "bieu:2813"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:3204",
+          "nguon": "bieu:3204#1",
+          "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
+          "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:3307",
+          "nguon": "bieu:3307#1",
+          "trich": "Các chế phẩm dùng trước, trong hoặc sau khi cạo, các chất khử mùi cơ thể, các chế phẩm dùng để tắm, chế phẩm làm rụng lông và các chế phẩm nước hoa, mỹ phẩm hoặc vệ sinh khác, chưa được chi tiết hoặc ghi ở nơi khác; các chất khử mùi phòng đã được pha chế, có hoặc không có mùi thơm hoặc có đặc tính khử trùng",
+          "vanTay": "b521b48006f940f96670f9f275a48aeb2be154abfaa45af49be089194f65c5be",
+          "lyDo": "Nhóm 3307 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:1302",
+          "nguon": "bieu:1302#1",
+          "trich": "Nhựa và các chiết xuất từ thực vật; chất pectic, muối của axit pectinic và muối của axit pectic; thạch rau câu (agar-agar) và các chất nhầy và các chất làm đặc, làm dày khác, đã hoặc chưa cải biến, thu được từ các sản phẩm thực vật",
+          "vanTay": "dbf169bfe185cdbb0e7c90ec8c4bdac313e1ba2c16f8f2e169f1ab8b1ff3bed9",
+          "lyDo": "Nhóm 1302 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:2833",
+          "nguon": "bieu:2833#1",
+          "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+          "vanTay": "439c8a1937f94b918e39678eaa9498261329a256b883537028927b400e1fb184",
+          "lyDo": "Nhóm 2833 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:2835",
+          "nguon": "bieu:2835#1",
+          "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "5722e99f144745d0af3a660144848dfff26192dbffdf6959fef9cdf129146e62",
+          "lyDo": "Nhóm 2835 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:2916",
+          "nguon": "bieu:2916#1",
+          "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+          "vanTay": "e55d4e3db1fce5ca59ade47389001b4a798a6b626db97e37cf50295c48f1990d",
+          "lyDo": "Nhóm 2916 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:3002",
+          "nguon": "bieu:3002#1",
+          "trich": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
+          "vanTay": "409b3ab546673e64346f5c14063ea56277bb346f90e4532b76ac316f0ec338fe",
+          "lyDo": "Nhóm 3002 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:3805",
+          "nguon": "bieu:3805#1",
+          "trich": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu",
+          "vanTay": "c250e005f0e8979a594556623525c66eba95afbe7b93beb7b23a2907edf1d98d",
+          "lyDo": "Nhóm 3805 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:4016",
+          "nguon": "bieu:4016#1",
+          "trich": "Các sản phẩm khác bằng cao su lưu hóa trừ cao su cứng",
+          "vanTay": "f29b36c7def6a32d1c67d6c309872343af38602174fe0250612405f70e3fb592",
+          "lyDo": "Nhóm 4016 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:2832",
+          "nguon": "bieu:2832#1",
+          "trich": "Sulphit; thiosulphat",
+          "vanTay": "36603289a83c64289931de80d67429a90c5fef670c0b7cd90e82d7c8d0cd7f73",
+          "lyDo": "Nhóm 2832 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:2917",
+          "nguon": "bieu:2917#1",
+          "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+          "vanTay": "5a107ce208a9be9dfdae4d7bd448ae2e406f8ee9bd230079a630a99059fbfb25",
+          "lyDo": "Nhóm 2917 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:2942",
+          "nguon": "bieu:2942#1",
+          "trich": "Hợp chất hữu cơ khác",
+          "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc",
+          "lyDo": "Nhóm 2942 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:2839",
+          "nguon": "bieu:2839#1",
+          "trich": "Silicat; silicat kim loại kiềm thương phẩm",
+          "vanTay": "f5a4c387c943308c1249954617d62453d2b47593324ba08f11c3ad8ef45e03c2",
+          "lyDo": "Nhóm 2839 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        },
+        {
+          "nhom": "bieu:3202",
+          "nguon": "bieu:3202#1",
+          "trich": "Chất thuộc da hữu cơ tổng hợp; chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa chất thuộc da tự nhiên; các chế phẩm chứa enzym dùng cho tiền thuộc da",
+          "vanTay": "bdc9c4a448d3739afda66a6fcb2eb256fb2ab57e6762b2600815a9e7e0488468",
+          "lyDo": "Nhóm 3202 không trùng phạm vi phân loại với sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.30."
+        }
+      ],
+      "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+      "nguon": "bieu:2830#1",
+      "vanTay": "06fd6935027f5df573f416f242693a8ed5a29a324ae7278894f59414e58b7d69"
+    },
+    {
+      "id": "hs:bieu:283010:8201",
+      "nut": "bieu:283010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri sulphua",
+        "natri hydro sulphua",
+        "natri hydrosulphua"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283010#1",
+      "trich": "- Natri sulphua",
+      "vanTay": "30d8328dcb922d7c6ed148e49792552ee058ce6a7ce6462379db66b452995e96",
+      "cauHoi": "Hàng hóa có phải là natri sulphua (Na2S) hoặc natri hydro sulphua (NaHS) không?",
+      "moNguon": "nhom:2830:ct:2#1",
+      "moNguonVanTay": "03ea9285530b5978a83c11a3c3e6f7216d8d473ce65bf1aba96f13ebee99f0a5"
+    },
+    {
+      "id": "hs:bieu:28301000:8201",
+      "nut": "bieu:28301000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri sulphua",
+        "natri hydro sulphua",
+        "natri hydrosulphua"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28301000#1",
+      "trich": "- Natri sulphua",
+      "vanTay": "30d8328dcb922d7c6ed148e49792552ee058ce6a7ce6462379db66b452995e96",
+      "cauHoi": "Hàng hóa có phải là natri sulphua thuộc mã 2830.10.00 không?",
+      "moNguon": "nhom:2830:ct:2#1",
+      "moNguonVanTay": "03ea9285530b5978a83c11a3c3e6f7216d8d473ce65bf1aba96f13ebee99f0a5"
+    },
+    {
+      "id": "hs:bieu:283090:8201",
+      "nut": "bieu:283090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri sulphua",
+        "natri hydro sulphua",
+        "natri hydrosulphua"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283090#1",
+      "trich": "- Loại khác:",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec",
+      "cauHoi": "Hàng hóa có phải là sulphua khác (trừ natri sulphua) hoặc polysulphua không?",
+      "tapDu": [
+        "natri sulphua",
+        "natri hydro sulphua",
+        "natri hydrosulphua",
+        "kẽm sulphua",
+        "cadimi sulphua",
+        "amoni hydro sulphua",
+        "canxi sulphua",
+        "sắt sulphua",
+        "stronti sulphua",
+        "thiếc sulphua",
+        "antimon sulphua",
+        "bari sulphua",
+        "kali sulphua",
+        "đồng sulphua",
+        "chì sulphua",
+        "polysulphua"
+      ],
+      "moNguon": "nhom:2830:ct:5#1",
+      "moNguonVanTay": "347c15c73cf29138610df52a2ab5b9b234021a005fe9efcaa95d961845a57fb9"
+    },
+    {
+      "id": "hs:bieu:28309010:8201",
+      "nut": "bieu:28309010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "sulphua cađimi",
+        "cadimi sulphua",
+        "sulphua kẽm",
+        "kẽm sulphua"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28309010#1",
+      "trich": "- - Sulphua cađimi hoặc sulphua kẽm",
+      "vanTay": "2cc7fc5de7d5b5d7935e262d3a9e14882b934b878ceafc853f516b91b64efbfb",
+      "cauHoi": "Hàng hóa có phải là sulphua cađimi (CdS) hoặc sulphua kẽm (ZnS) chưa pha trộn và chưa hoạt hóa không?",
+      "moNguon": "nhom:2830:ct:5#1",
+      "moNguonVanTay": "347c15c73cf29138610df52a2ab5b9b234021a005fe9efcaa95d961845a57fb9"
+    },
+    {
+      "id": "hs:bieu:28309090:8201",
+      "nut": "bieu:28309090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "sulphua cađimi",
+        "cadimi sulphua",
+        "sulphua kẽm",
+        "kẽm sulphua"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28309090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
+      "cauHoi": "Hàng hóa có phải là sulphua khác (trừ của natri, cađimi, kẽm) hoặc polysulphua không?",
+      "tapDu": [
+        "sulphua cađimi",
+        "cadimi sulphua",
+        "sulphua kẽm",
+        "kẽm sulphua",
+        "amoni hydro sulphua",
+        "canxi sulphua",
+        "sắt sulphua",
+        "stronti sulphua",
+        "thiếc sulphua",
+        "antimon sulphua",
+        "bari sulphua",
+        "kali sulphua",
+        "đồng sulphua",
+        "chì sulphua",
+        "polysulphua"
+      ],
+      "moNguon": "nhom:2830:ct:9#1",
+      "moNguonVanTay": "d0ba27e236b2de78949e1b5e08e060a71844611eea5c71f396dc8ecfe0e97aef"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:283010",
+      "ten": "- Natri sulphua",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải mục (1) nhóm 28.30 định nghĩa rõ natri sulphua (Na2S) và natri hydro sulphua (NaHS).",
+      "dieuKienIds": [
+        "hs:bieu:283010:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283090"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283010#1",
+          "trich": "- Natri sulphua",
+          "vanTay": "30d8328dcb922d7c6ed148e49792552ee058ce6a7ce6462379db66b452995e96"
+        },
+        {
+          "idCau": "nhom:2830:ct:2#1",
+          "trich": "(1) Natri sulphua.",
+          "vanTay": "03ea9285530b5978a83c11a3c3e6f7216d8d473ce65bf1aba96f13ebee99f0a5"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:283090",
+      "ten": "- Loại khác:",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm phần còn lại 2830.90 bao gồm các sulphua kim loại/amoni khác và các polysulphua.",
+      "dieuKienIds": [
+        "hs:bieu:283090:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283090#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        },
+        {
+          "idCau": "nhom:2830:ct:5#1",
+          "trich": "(2) Kẽm sulphua (ZnS). ",
+          "vanTay": "347c15c73cf29138610df52a2ab5b9b234021a005fe9efcaa95d961845a57fb9"
+        },
+        {
+          "idCau": "nhom:2830:ct:25#1",
+          "trich": "(12) Polysulphua, cũng được phân loại ở đây, là hỗn hợp của các sulphua của cùng một kim loại.",
+          "vanTay": "faa69dde89bd831910e3b72c7f73b73487e7bd30d5cde7473eec9304391fbff0"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28301000",
+      "ten": "- Natri sulphua",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2830.10.00 trùng hoàn toàn phạm vi phân nhóm 2830.10.",
+      "dieuKienIds": [
+        "hs:bieu:28301000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28301000#1",
+          "trich": "- Natri sulphua",
+          "vanTay": "30d8328dcb922d7c6ed148e49792552ee058ce6a7ce6462379db66b452995e96"
+        },
+        {
+          "idCau": "nhom:2830:ct:2#1",
+          "trich": "(1) Natri sulphua.",
+          "vanTay": "03ea9285530b5978a83c11a3c3e6f7216d8d473ce65bf1aba96f13ebee99f0a5"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28309010",
+      "ten": "- - Sulphua cađimi hoặc sulphua kẽm",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải mục (2) và (3) định nghĩa rõ kẽm sulphua (ZnS) và cadimi sulphua (CdS).",
+      "dieuKienIds": [
+        "hs:bieu:283090:8201",
+        "hs:bieu:28309010:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28309090"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28309010#1",
+          "trich": "- - Sulphua cađimi hoặc sulphua kẽm",
+          "vanTay": "2cc7fc5de7d5b5d7935e262d3a9e14882b934b878ceafc853f516b91b64efbfb"
+        },
+        {
+          "idCau": "nhom:2830:ct:5#1",
+          "trich": "(2) Kẽm sulphua (ZnS). ",
+          "vanTay": "347c15c73cf29138610df52a2ab5b9b234021a005fe9efcaa95d961845a57fb9"
+        },
+        {
+          "idCau": "nhom:2830:ct:7#1",
+          "trich": "(3) Cadimi sulphua (CdS). ",
+          "vanTay": "0d7263e63e6d8e8862c2da5ce931c418879b9f63b4f6bff79f640601db6f3a89"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28309090",
+      "ten": "- - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phần còn lại của phân nhóm 2830.90: sulphua của amoni, canxi, sắt, stronti, thiếc, antimon, bari, kali, đồng, chì và các polysulphua.",
+      "dieuKienIds": [
+        "hs:bieu:283090:8201",
+        "hs:bieu:28309090:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28309010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28309090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        },
+        {
+          "idCau": "nhom:2830:ct:9#1",
+          "trich": "(4) Amoni hydro sulphua (amoni hydrosulphua) (NH4.HS). ",
+          "vanTay": "d0ba27e236b2de78949e1b5e08e060a71844611eea5c71f396dc8ecfe0e97aef"
+        },
+        {
+          "idCau": "nhom:2830:ct:25#1",
+          "trich": "(12) Polysulphua, cũng được phân loại ở đây, là hỗn hợp của các sulphua của cùng một kim loại.",
+          "vanTay": "faa69dde89bd831910e3b72c7f73b73487e7bd30d5cde7473eec9304391fbff0"
+        }
+      ]
+    }
+  ],
+  "tenKhac": [
+    {
+      "ma": "bieu:28309090",
+      "ten": "gan lưu huỳnh",
+      "canCu": "nhom:2830:ct:27#1",
+      "ghiChu": "Tên gọi của kali polysulphua nêu trong chú giải nhóm 28.30"
+    }
+  ],
+  "diemMoHo": []
+}

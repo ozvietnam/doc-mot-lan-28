@@ -1,0 +1,554 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2832",
+    "nut": "bieu:2832",
+    "chuong": "28",
+    "ten": "Sulphit; thiosulphat",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "18fa073da3fb2eca8f3ff0877193af65b4acfe0a89b0ec197f318240bfeee830",
+    "canCu": [
+      {
+        "idCau": "bieu:2832#1",
+        "trich": "Sulphit; thiosulphat",
+        "vanTay": "36603289a83c64289931de80d67429a90c5fef670c0b7cd90e82d7c8d0cd7f73"
+      },
+      {
+        "idCau": "nhom:2832:ct:2#1",
+        "trich": "(A) Sulphit kim loại - dạng muối của axit sulphurous (H2SO3) (nó chỉ tồn tại trong dung dịch nước và tương ứng với lưu huỳnh dioxit (SO2) thuộc nhóm 28.11).",
+        "vanTay": "d8ab27091cd94d35db3d1fb1adf200834d29a7b200565b55187758bdd8f5cb19"
+      },
+      {
+        "idCau": "nhom:2832:ct:3#1",
+        "trich": "(B) Thiosulphat kim loại - dạng muối của axit thiosulphuric (H2S2O3) nó không tồn tại ở trạng thái tinh khiết.",
+        "vanTay": "3b635f1fb9b5559b4391a898f4884ed93b743f9f58bf6681f287e38881466d90"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là muối sulphit kim loại hoặc amoni (trung tính, axit/bisulphit hoặc disulphit/metabisulphit) hoặc muối thiosulphat.",
+        "canCu": [
+          {
+            "idCau": "bieu:2832#1",
+            "trich": "Sulphit; thiosulphat",
+            "vanTay": "36603289a83c64289931de80d67429a90c5fef670c0b7cd90e82d7c8d0cd7f73"
+          },
+          {
+            "idCau": "nhom:2832:ct:2#1",
+            "trich": "(A) Sulphit kim loại - dạng muối của axit sulphurous (H2SO3) (nó chỉ tồn tại trong dung dịch nước và tương ứng với lưu huỳnh dioxit (SO2) thuộc nhóm 28.11).",
+            "vanTay": "d8ab27091cd94d35db3d1fb1adf200834d29a7b200565b55187758bdd8f5cb19"
+          },
+          {
+            "idCau": "nhom:2832:ct:3#1",
+            "trich": "(B) Thiosulphat kim loại - dạng muối của axit thiosulphuric (H2S2O3) nó không tồn tại ở trạng thái tinh khiết.",
+            "vanTay": "3b635f1fb9b5559b4391a898f4884ed93b743f9f58bf6681f287e38881466d90"
+          },
+          {
+            "idCau": "nhom:2832:ct:6#1",
+            "trich": "Nhóm này bao gồm cả hai dạng sulphit trung tính và axit.",
+            "vanTay": "92cccfa6711fb93f4c881c509092782ffaff297488f563dc6ef6fc9ce5d9204c"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Sulphit kiềm đậm đặc thuộc nhóm 38.04 và hydrosulphit (dithionit) ổn định bằng chất hữu cơ thuộc nhóm 28.31.",
+        "dich": "bieu:3804",
+        "canCu": [
+          {
+            "idCau": "nhom:2832:ct:4#1",
+            "trich": "Nhóm này loại trừ sulphit kiềm đậm đặc (nhóm 38.04), và sản phẩm công nghiệp được hiểu như \"hydrosulphit\" được ổn định bằng các chất hữu cơ (nhóm 28.31).",
+            "vanTay": "1328a8d38e8c3b758844650c825807a9866be7f5011232b0212ed3d1bd5dff02"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2831",
+        "phepThu": "Phân biệt sulphit và thiosulphat với dithionit (hydrosulphit) và sulphoxylat: sulphit (muối của H2SO3) và thiosulphat (muối của H2S2O3) thuộc nhóm 28.32; còn sản phẩm công nghiệp gọi là hydrosulphit (dithionit) ổn định bằng chất hữu cơ thuộc nhóm 28.31.",
+        "canCu": [
+          {
+            "idCau": "nhom:2832:ct:4#1",
+            "trich": "Nhóm này loại trừ sulphit kiềm đậm đặc (nhóm 38.04), và sản phẩm công nghiệp được hiểu như \"hydrosulphit\" được ổn định bằng các chất hữu cơ (nhóm 28.31).",
+            "vanTay": "1328a8d38e8c3b758844650c825807a9866be7f5011232b0212ed3d1bd5dff02"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3804",
+        "phepThu": "Phân biệt muối sulphit hóa học với nước kiềm sulphit đậm đặc: các muối sulphit xác định về mặt hóa học thuộc nhóm 28.32; còn sulphit kiềm đậm đặc từ sản xuất bột giấy thuộc nhóm 38.04.",
+        "canCu": [
+          {
+            "idCau": "nhom:2832:ct:4#1",
+            "trich": "Nhóm này loại trừ sulphit kiềm đậm đặc (nhóm 38.04), và sản phẩm công nghiệp được hiểu như \"hydrosulphit\" được ổn định bằng các chất hữu cơ (nhóm 28.31).",
+            "vanTay": "1328a8d38e8c3b758844650c825807a9866be7f5011232b0212ed3d1bd5dff02"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:3204",
+        "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32.",
+        "canCu": [
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3809",
+        "lyDo": "Nhóm 3809 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32.",
+        "canCu": [
+          {
+            "idCau": "bieu:3809#1",
+            "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4702",
+        "lyDo": "Nhóm 4702 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32.",
+        "canCu": [
+          {
+            "idCau": "bieu:4702#1",
+            "trich": "Bột giấy hóa học từ gỗ, loại hòa tan",
+            "vanTay": "ae2478a5ac16cb2637da15254f9d4fa5042339b136bb2479da30ec8beb727737"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa natri sulphit (2832.10), sulphit khác (2832.20) và thiosulphat (2832.30)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2832:8201",
+      "nut": "bieu:2832",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "sulphit",
+        "thiosulphat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2832#1",
+      "trich": "Sulphit; thiosulphat",
+      "vanTay": "36603289a83c64289931de80d67429a90c5fef670c0b7cd90e82d7c8d0cd7f73",
+      "cauHoi": "Hàng hóa có phải là muối sulphit hoặc thiosulphat không?",
+      "moNguon": "nhom:2832:ct:2#1",
+      "moNguonVanTay": "d8ab27091cd94d35db3d1fb1adf200834d29a7b200565b55187758bdd8f5cb19"
+    },
+    {
+      "id": "hs:bieu:2832:8202",
+      "nut": "bieu:2832",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2832",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "sulphit kiềm đậm đặc (38.04)",
+        "hydrosulphit / dithionit (28.31)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2832:ct:4#1",
+      "trich": "Nhóm này loại trừ sulphit kiềm đậm đặc (nhóm 38.04), và sản phẩm công nghiệp được hiểu như \"hydrosulphit\" được ổn định bằng các chất hữu cơ (nhóm 28.31).",
+      "vanTay": "1328a8d38e8c3b758844650c825807a9866be7f5011232b0212ed3d1bd5dff02",
+      "cauHoi": "Hàng hóa có phải là sulphit kiềm đậm đặc (38.04) hoặc hydrosulphit/dithionit (28.31) bị loại trừ khỏi nhóm 28.32 không?",
+      "moNguon": "nhom:2832:ct:4#1",
+      "moNguonVanTay": "1328a8d38e8c3b758844650c825807a9866be7f5011232b0212ed3d1bd5dff02"
+    },
+    {
+      "id": "hs:bieu:2832:8203",
+      "nut": "bieu:2832",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2831",
+        "bieu:3804"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2832:ct:4#1",
+          "trich": "Nhóm này loại trừ sulphit kiềm đậm đặc (nhóm 38.04), và sản phẩm công nghiệp được hiểu như \"hydrosulphit\" được ổn định bằng các chất hữu cơ (nhóm 28.31).",
+          "vanTay": "1328a8d38e8c3b758844650c825807a9866be7f5011232b0212ed3d1bd5dff02",
+          "nhom": "bieu:2831"
+        },
+        {
+          "nguon": "nhom:2832:ct:4#1",
+          "trich": "Nhóm này loại trừ sulphit kiềm đậm đặc (nhóm 38.04), và sản phẩm công nghiệp được hiểu như \"hydrosulphit\" được ổn định bằng các chất hữu cơ (nhóm 28.31).",
+          "vanTay": "1328a8d38e8c3b758844650c825807a9866be7f5011232b0212ed3d1bd5dff02",
+          "nhom": "bieu:3804"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:3204",
+          "nguon": "bieu:3204#1",
+          "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
+          "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32."
+        },
+        {
+          "nhom": "bieu:3809",
+          "nguon": "bieu:3809#1",
+          "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+          "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57",
+          "lyDo": "Nhóm 3809 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32."
+        },
+        {
+          "nhom": "bieu:4702",
+          "nguon": "bieu:4702#1",
+          "trich": "Bột giấy hóa học từ gỗ, loại hòa tan",
+          "vanTay": "ae2478a5ac16cb2637da15254f9d4fa5042339b136bb2479da30ec8beb727737",
+          "lyDo": "Nhóm 4702 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32."
+        }
+      ],
+      "trich": "Sulphit; thiosulphat",
+      "nguon": "bieu:2832#1",
+      "vanTay": "36603289a83c64289931de80d67429a90c5fef670c0b7cd90e82d7c8d0cd7f73"
+    },
+    {
+      "id": "hs:bieu:283210:8201",
+      "nut": "bieu:283210",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri sulphit",
+        "natri hydro sulphit",
+        "natri bisulphit",
+        "dinatri disulphit",
+        "natri metabisulphit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283210#1",
+      "trich": "- Natri sulphit",
+      "vanTay": "f749e6e86e3720ed971d16472c5933d470638f73bcadb07b93b2b8eadf823bd2",
+      "cauHoi": "Hàng hóa có phải là natri sulphit (kể cả natri hydro sulphit/bisulphit và dinatri disulphit/metabisulphit) không?",
+      "moNguon": "nhom:2832:ct:7#1",
+      "moNguonVanTay": "ed570a0d98cd8c4e5ddd52ae50ec756159f4c701aaa4cbee2b68649d9c241aa0"
+    },
+    {
+      "id": "hs:bieu:28321000:8201",
+      "nut": "bieu:28321000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "natri sulphit",
+        "natri hydro sulphit",
+        "natri bisulphit",
+        "dinatri disulphit",
+        "natri metabisulphit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28321000#1",
+      "trich": "- Natri sulphit",
+      "vanTay": "f749e6e86e3720ed971d16472c5933d470638f73bcadb07b93b2b8eadf823bd2",
+      "cauHoi": "Hàng hóa có phải là natri sulphit thuộc mã 2832.10.00 không?",
+      "moNguon": "nhom:2832:ct:7#1",
+      "moNguonVanTay": "ed570a0d98cd8c4e5ddd52ae50ec756159f4c701aaa4cbee2b68649d9c241aa0"
+    },
+    {
+      "id": "hs:bieu:283220:8201",
+      "nut": "bieu:283220",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "sulphit khác (trừ natri sulphit)",
+        "amoni sulphit",
+        "kali sulphit",
+        "canxi sulphit",
+        "magie sulphit",
+        "kẽm sulphit",
+        "crom sulphit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283220#1",
+      "trich": "- Sulphit khác",
+      "vanTay": "9bfdac50ba7175d5868e7cf26c7dc7b89a60d65050903695b2138c3d9ab32b37",
+      "cauHoi": "Hàng hóa có phải là muối sulphit khác trừ natri sulphit (như của amoni, kali, canxi, magie, kẽm, crom) không?",
+      "moNguon": "nhom:2832:ct:11#1",
+      "moNguonVanTay": "22192307daa3b6fc1c8e3b84f58a146df6763d944e8f6fcc54093ad79f1b7093"
+    },
+    {
+      "id": "hs:bieu:28322000:8201",
+      "nut": "bieu:28322000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "sulphit khác (trừ natri sulphit)",
+        "amoni sulphit",
+        "kali sulphit",
+        "canxi sulphit",
+        "magie sulphit",
+        "kẽm sulphit",
+        "crom sulphit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28322000#1",
+      "trich": "- Sulphit khác",
+      "vanTay": "9bfdac50ba7175d5868e7cf26c7dc7b89a60d65050903695b2138c3d9ab32b37",
+      "cauHoi": "Hàng hóa có phải là muối sulphit khác thuộc mã 2832.20.00 không?",
+      "moNguon": "nhom:2832:ct:11#1",
+      "moNguonVanTay": "22192307daa3b6fc1c8e3b84f58a146df6763d944e8f6fcc54093ad79f1b7093"
+    },
+    {
+      "id": "hs:bieu:283230:8201",
+      "nut": "bieu:283230",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "thiosulphat",
+        "amoni thiosulphat",
+        "natri thiosulphat",
+        "canxi thiosulphat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:283230#1",
+      "trich": "- Thiosulphat",
+      "vanTay": "9bd4d1a2f3d79e65832dda210e16b349a8e7f8cf7f0ade59a4724a0fa10c8819",
+      "cauHoi": "Hàng hóa có phải là muối thiosulphat (như natri thiosulphat, amoni thiosulphat, canxi thiosulphat...) không?",
+      "moNguon": "nhom:2832:ct:20#1",
+      "moNguonVanTay": "0a906048fe332e3bcf20b526001129150cfaf4a92e2ef8549be4656cc4d42fa3"
+    },
+    {
+      "id": "hs:bieu:28323000:8201",
+      "nut": "bieu:28323000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "thiosulphat",
+        "amoni thiosulphat",
+        "natri thiosulphat",
+        "canxi thiosulphat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28323000#1",
+      "trich": "- Thiosulphat",
+      "vanTay": "9bd4d1a2f3d79e65832dda210e16b349a8e7f8cf7f0ade59a4724a0fa10c8819",
+      "cauHoi": "Hàng hóa có phải là muối thiosulphat thuộc mã 2832.30.00 không?",
+      "moNguon": "nhom:2832:ct:20#1",
+      "moNguonVanTay": "0a906048fe332e3bcf20b526001129150cfaf4a92e2ef8549be4656cc4d42fa3"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:283210",
+      "ten": "- Natri sulphit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải mục (A)(1) định nghĩa rõ các dạng natri sulphit (natri hydro sulphit, dinatri disulphit, natri sulphit trung tính).",
+      "dieuKienIds": [
+        "hs:bieu:283210:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283220",
+        "bieu:283230"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283210#1",
+          "trich": "- Natri sulphit",
+          "vanTay": "f749e6e86e3720ed971d16472c5933d470638f73bcadb07b93b2b8eadf823bd2"
+        },
+        {
+          "idCau": "nhom:2832:ct:7#1",
+          "trich": "(1) Natri sulphit. ",
+          "vanTay": "ed570a0d98cd8c4e5ddd52ae50ec756159f4c701aaa4cbee2b68649d9c241aa0"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:283220",
+      "ten": "- Sulphit khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải mục (A)(2) đến (5) định nghĩa rõ các muối sulphit khác của amoni, kali, canxi, magie, kẽm, crom.",
+      "dieuKienIds": [
+        "hs:bieu:283220:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283210",
+        "bieu:283230"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283220#1",
+          "trich": "- Sulphit khác",
+          "vanTay": "9bfdac50ba7175d5868e7cf26c7dc7b89a60d65050903695b2138c3d9ab32b37"
+        },
+        {
+          "idCau": "nhom:2832:ct:11#1",
+          "trich": "(2) Amoni sulphit ((NH4)2SO3.H2O). ",
+          "vanTay": "22192307daa3b6fc1c8e3b84f58a146df6763d944e8f6fcc54093ad79f1b7093"
+        },
+        {
+          "idCau": "nhom:2832:ct:12#1",
+          "trich": "(3) Kali sulphit. ",
+          "vanTay": "423df4edb291c2441bd3872556dd2f2e2c340ca32c89bddeb5cea013bd5ac74b"
+        },
+        {
+          "idCau": "nhom:2832:ct:16#1",
+          "trich": "(4) Canxi sulphit, bao gồm:",
+          "vanTay": "77d0a2f9b6075ddc89b19bffb7bb5c13c02adc526cf8bdcc9f3fd3e82f86a1f0"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:283230",
+      "ten": "- Thiosulphat",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải mục (B) định nghĩa rõ các muối thiosulphat.",
+      "dieuKienIds": [
+        "hs:bieu:283230:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:283210",
+        "bieu:283220"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:283230#1",
+          "trich": "- Thiosulphat",
+          "vanTay": "9bd4d1a2f3d79e65832dda210e16b349a8e7f8cf7f0ade59a4724a0fa10c8819"
+        },
+        {
+          "idCau": "nhom:2832:ct:20#1",
+          "trich": "(B) THIOSULPHAT",
+          "vanTay": "0a906048fe332e3bcf20b526001129150cfaf4a92e2ef8549be4656cc4d42fa3"
+        },
+        {
+          "idCau": "nhom:2832:ct:22#1",
+          "trich": "(2) Natri thiosulphat (Na2S2O3.5H2O). ",
+          "vanTay": "0f226cb4566a8787e0af870fea7f197df90f48a76daccbb87ee7d9d3ac858910"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28321000",
+      "ten": "- Natri sulphit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2832.10.00 trùng hoàn toàn phạm vi phân nhóm 2832.10.",
+      "dieuKienIds": [
+        "hs:bieu:28321000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28321000#1",
+          "trich": "- Natri sulphit",
+          "vanTay": "f749e6e86e3720ed971d16472c5933d470638f73bcadb07b93b2b8eadf823bd2"
+        },
+        {
+          "idCau": "nhom:2832:ct:7#1",
+          "trich": "(1) Natri sulphit. ",
+          "vanTay": "ed570a0d98cd8c4e5ddd52ae50ec756159f4c701aaa4cbee2b68649d9c241aa0"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28322000",
+      "ten": "- Sulphit khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2832.20.00 trùng hoàn toàn phạm vi phân nhóm 2832.20.",
+      "dieuKienIds": [
+        "hs:bieu:28322000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28322000#1",
+          "trich": "- Sulphit khác",
+          "vanTay": "9bfdac50ba7175d5868e7cf26c7dc7b89a60d65050903695b2138c3d9ab32b37"
+        },
+        {
+          "idCau": "nhom:2832:ct:11#1",
+          "trich": "(2) Amoni sulphit ((NH4)2SO3.H2O). ",
+          "vanTay": "22192307daa3b6fc1c8e3b84f58a146df6763d944e8f6fcc54093ad79f1b7093"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28323000",
+      "ten": "- Thiosulphat",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2832.30.00 trùng hoàn toàn phạm vi phân nhóm 2832.30.",
+      "dieuKienIds": [
+        "hs:bieu:28323000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28323000#1",
+          "trich": "- Thiosulphat",
+          "vanTay": "9bd4d1a2f3d79e65832dda210e16b349a8e7f8cf7f0ade59a4724a0fa10c8819"
+        },
+        {
+          "idCau": "nhom:2832:ct:20#1",
+          "trich": "(B) THIOSULPHAT",
+          "vanTay": "0a906048fe332e3bcf20b526001129150cfaf4a92e2ef8549be4656cc4d42fa3"
+        }
+      ]
+    }
+  ],
+  "tenKhac": [
+    {
+      "ma": "bieu:28321000",
+      "ten": "natri metabisulphit",
+      "canCu": "nhom:2832:ct:9#1",
+      "ghiChu": "Tên đồng nghĩa của dinatri disulphit nêu trong chú giải nhóm 28.32"
+    }
+  ],
+  "diemMoHo": []
+}

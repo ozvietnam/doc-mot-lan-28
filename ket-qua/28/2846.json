@@ -1,0 +1,356 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2846",
+    "nut": "bieu:2846",
+    "chuong": "28",
+    "ten": "Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "b011ac0a0ed96a5f4109aa6ddc64d0c528405e4f306ab1d76e58fe4a04923f47",
+    "canCu": [
+      {
+        "idCau": "bieu:2846#1",
+        "trich": "Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này",
+        "vanTay": "44e20fdd924d8a158aaeee7659a69a2020eb55be0c656c7c9a6d3105fcf47387"
+      },
+      {
+        "idCau": "chuong:28:cg:1:a#1",
+        "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+        "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+      },
+      {
+        "idCau": "chuong:28:cg:2#1",
+        "trich": "2. Ngoài các dithionit và sulphoxylat, đã được làm ổn định bằng các chất hữu cơ (nhóm 28.31), carbonat và peroxocarbonat của các bazơ vô cơ (nhóm 28.36), xyanua, oxit xyanua và xyanua phức của các bazơ vô cơ (nhóm 28.37), fulminat, xyanat và thioxyanat, của các bazơ vô cơ (nhóm 28.42), các sản phẩm hữu cơ thuộc các nhóm từ 28.43 đến 28.46 và 28.52 và carbua (nhóm 28.49), chỉ các hợp chất carbon sau đây là được xếp vào Chương này:",
+        "vanTay": "587f57a3b925ff6f9409b61edbfa34c115f71d12dd78a6eb30b2d9101d5b2e99"
+      },
+      {
+        "idCau": "nhom:2846:ct:1#1",
+        "trich": "Nhóm này bao gồm các hợp chất hữu cơ hay vô cơ của ytri, seandi hoặc của các kim loại đất hiếm thuộc nhóm 28.05 (lantha, xeri, praseodymi, neodymi, samari, curopi, gadolini, terbi, dysprosi, holmi, erbi, thuli, yttebri, luteti). ",
+        "vanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8"
+      },
+      {
+        "idCau": "nhom:2846:ct:1#2",
+        "trich": "Nhóm này cũng bao gồm các hợp chất từ nguồn trục tiếp thu được bằng cách xử lý hóa học hỗn hợp của các nguyên tố, có nghĩa là, nhóm này sẽ bao gồm hỗn hợp của oxit hoặc hydroxit của các nguyên tố này hoặc hỗn hợp của các muối có các anion giống nhau (ví dụ, clorua của các kim loại đất hiếm), nhưng không bao gồm hỗn hợp các muối có các anion khác nhau, dù có cation giống nhau hoặc khác nhau. ",
+        "vanTay": "2555d625963850b7357da88252545aba3620b761b2fd77a4f0df23fd63aed329"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "dieuKien": "Là hợp chất vô cơ hoặc hữu cơ của kim loại đất hiếm, của ytri hoặc của scandi, hoặc là hỗn hợp các hợp chất thu được trực tiếp bằng xử lý hóa học hỗn hợp các nguyên tố này (có cùng anion như hỗn hợp oxit, hydroxit hoặc muối cùng anion), kể cả muối kép hoặc phức của chúng với kim loại khác",
+        "canCu": [
+          {
+            "idCau": "bieu:2846#1",
+            "trich": "Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này",
+            "vanTay": "44e20fdd924d8a158aaeee7659a69a2020eb55be0c656c7c9a6d3105fcf47387"
+          },
+          {
+            "idCau": "nhom:2846:ct:1#1",
+            "trich": "Nhóm này bao gồm các hợp chất hữu cơ hay vô cơ của ytri, seandi hoặc của các kim loại đất hiếm thuộc nhóm 28.05 (lantha, xeri, praseodymi, neodymi, samari, curopi, gadolini, terbi, dysprosi, holmi, erbi, thuli, yttebri, luteti). ",
+            "vanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8"
+          },
+          {
+            "idCau": "nhom:2846:ct:1#2",
+            "trich": "Nhóm này cũng bao gồm các hợp chất từ nguồn trục tiếp thu được bằng cách xử lý hóa học hỗn hợp của các nguyên tố, có nghĩa là, nhóm này sẽ bao gồm hỗn hợp của oxit hoặc hydroxit của các nguyên tố này hoặc hỗn hợp của các muối có các anion giống nhau (ví dụ, clorua của các kim loại đất hiếm), nhưng không bao gồm hỗn hợp các muối có các anion khác nhau, dù có cation giống nhau hoặc khác nhau. ",
+            "vanTay": "2555d625963850b7357da88252545aba3620b761b2fd77a4f0df23fd63aed329"
+          },
+          {
+            "idCau": "nhom:2846:ct:2#1",
+            "trich": "Nhóm này cũng bao gồm các muối kép hoặc phức của chúng với các kim loại khác.",
+            "vanTay": "160cc160d198a26c86becf72c1f56e4133a621e5d86dd8bc6f9217887a64a14c"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Hỗn hợp các muối của kim loại đất hiếm có các anion khác nhau được pha trộn có chủ định (nhóm 38.24)",
+        "dich": "bieu:3824",
+        "canCu": [
+          {
+            "idCau": "nhom:2846:ct:1#3",
+            "trich": "Do đó, ví dụm nhóm này không bao gồm hỗn hợp của các nitrat europi và samari với muối oxalat hoặc một hồn hợp của clorua xeri và sunphat xeri vì những ví dụ này không phải là các hợp chất bắt nguồn trực tiếp từ hỗn hợp của các nguyên tố, nhưng chúng là hỗn hợp của các hợp chất, điều đó có thể xem là đủ được tạo ra có chủ định cho mục đích đặc biệt và vì vậy nó được xếp vào nhóm 38.24.",
+            "vanTay": "b73734ada77dbf736c6ab12fec5449a5d0654592d607503c898e42d189dd8902"
+          }
+        ]
+      },
+      {
+        "moTa": "Các hợp chất khoáng tự nhiên của kim loại đất hiếm như xenotim, gadolinit, xerit (nhóm 25.30) và monazit (nhóm 26.12)",
+        "dich": "bieu:2530",
+        "canCu": [
+          {
+            "idCau": "nhom:2846:ct:13#1",
+            "trich": "(a) Các hợp chất tự nhiên của kim loại đất hiếm, ví dụ, xenotim (photphat phức), gadolinit hoặc ytebit và xerit (silicat phức) (nhóm 25.30) và monazit (phosphat của thori và của kim loại đất hiếm) (nhóm 26.12).",
+            "vanTay": "cb09fc10cc27d17c00e201fb79bc5670a4f92e2d6cb5688f557e96dec454530f"
+          }
+        ]
+      },
+      {
+        "moTa": "Muối và các hợp chất khác của prometi (nguyên tố phóng xạ, nhóm 28.44); kim loại đất hiếm, ytri, scandi ở dạng đơn chất hoặc hợp kim (nhóm 28.05)",
+        "dich": "bieu:2844",
+        "canCu": [
+          {
+            "idCau": "nhom:2846:ct:14#1",
+            "trich": "(b) Muối và các hợp chất khác, hữu cơ hoặc vô cơ, của prometi (nhóm 28.44)",
+            "vanTay": "1302ea319c5dc6bedce4c61c0f63e850edac03d693fb81c3b1286f4841d959c1"
+          },
+          {
+            "idCau": "nhom:2846:ct:1#1",
+            "trich": "Nhóm này bao gồm các hợp chất hữu cơ hay vô cơ của ytri, seandi hoặc của các kim loại đất hiếm thuộc nhóm 28.05 (lantha, xeri, praseodymi, neodymi, samari, curopi, gadolini, terbi, dysprosi, holmi, erbi, thuli, yttebri, luteti). ",
+            "vanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:8401",
+        "lyDo": "Nhóm 8401 (Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2846 (Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này).",
+        "canCu": [
+          {
+            "idCau": "bieu:8401#1",
+            "trich": "Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị",
+            "vanTay": "e48b91024115cc0323b4adb7068d2b7bd84b621a3bc1f47aed97d58e2c61ec60"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "nguyen-to-dat-hiem",
+        "kieu": "GIA_TRI",
+        "moTa": "Hợp chất xeri (2846.10) hay loại khác (2846.90)"
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2846:8201",
+      "nut": "bieu:2846",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nhom-hop-chat-vo-co",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2846#1",
+      "trich": "Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này",
+      "vanTay": "44e20fdd924d8a158aaeee7659a69a2020eb55be0c656c7c9a6d3105fcf47387",
+      "cauHoi": "Mặt hàng có phải là hợp chất vô cơ hoặc hữu cơ của kim loại đất hiếm, của ytri, của scandi hoặc của hỗn hợp các kim loại này không?",
+      "moNguon": "nhom:2846:ct:1#1",
+      "moNguonVanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8"
+    },
+    {
+      "id": "hs:bieu:284610:8201",
+      "nut": "bieu:284610",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nguyen-to-dat-hiem",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hợp chất xeri"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:284610#1",
+      "trich": "- Hợp chất xeri",
+      "vanTay": "00183a0bc45f7781368e140148554b9946559af81f242e1694e6e139894298f2",
+      "cauHoi": "Mặt hàng có phải là hợp chất xeri không?",
+      "moNguon": "nhom:2846:ct:3#1",
+      "moNguonVanTay": "db453d5b1b5c43374a211be78555553aaf358442ceffbd6fe60a5bc71b0d864b",
+      "tapDu": [
+        "hợp chất xeri",
+        "hợp chất của kim loại đất hiếm khác, ytri, scandi hoặc hỗn hợp"
+      ]
+    },
+    {
+      "id": "hs:bieu:28461000:8201",
+      "nut": "bieu:28461000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nguyen-to-dat-hiem",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hợp chất xeri"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28461000#1",
+      "trich": "- Hợp chất xeri",
+      "vanTay": "00183a0bc45f7781368e140148554b9946559af81f242e1694e6e139894298f2",
+      "cauHoi": "Mặt hàng có phải là hợp chất xeri không?",
+      "moNguon": "nhom:2846:ct:3#1",
+      "moNguonVanTay": "db453d5b1b5c43374a211be78555553aaf358442ceffbd6fe60a5bc71b0d864b",
+      "tapDu": [
+        "hợp chất xeri",
+        "hợp chất của kim loại đất hiếm khác, ytri, scandi hoặc hỗn hợp"
+      ]
+    },
+    {
+      "id": "hs:bieu:284690:8201",
+      "nut": "bieu:284690",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "nguyen-to-dat-hiem",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hợp chất xeri"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:284690#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Mặt hàng có phải là hợp chất của kim loại đất hiếm khác, của ytri, của scandi hoặc của hỗn hợp các kim loại này (trừ hợp chất xeri) không?",
+      "moNguon": "nhom:2846:ct:1#1",
+      "moNguonVanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8",
+      "tapDu": [
+        "hợp chất xeri",
+        "hợp chất của kim loại đất hiếm khác, ytri, scandi hoặc hỗn hợp"
+      ]
+    },
+    {
+      "id": "hs:bieu:28469000:8201",
+      "nut": "bieu:28469000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "nguyen-to-dat-hiem",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hợp chất xeri"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28469000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Mặt hàng có phải là hợp chất của kim loại đất hiếm khác, của ytri, của scandi hoặc của hỗn hợp các kim loại này (trừ hợp chất xeri) không?",
+      "moNguon": "nhom:2846:ct:1#1",
+      "moNguonVanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8",
+      "tapDu": [
+        "hợp chất xeri",
+        "hợp chất của kim loại đất hiếm khác, ytri, scandi hoặc hỗn hợp"
+      ]
+    },
+    {
+      "id": "hs:bieu:2846:8203",
+      "nut": "bieu:2846",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [],
+      "phepThu": [],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:8401",
+          "nguon": "bieu:8401#1",
+          "trich": "Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị",
+          "vanTay": "e48b91024115cc0323b4adb7068d2b7bd84b621a3bc1f47aed97d58e2c61ec60",
+          "lyDo": "Nhóm 8401 (Lò phản ứng hạt nhân; các bộ phận chứa nhiên liệu (cartridges), không bị bức xạ, dùng cho các lò phản ứng hạt nhân; máy và thiết bị để tách chất đồng vị) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2846 (Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này)."
+        }
+      ],
+      "trich": "Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này",
+      "nguon": "bieu:2846#1",
+      "vanTay": "44e20fdd924d8a158aaeee7659a69a2020eb55be0c656c7c9a6d3105fcf47387"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:284610",
+      "ten": "- Hợp chất xeri",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Hợp chất xeri theo quy tắc 1 và 6.",
+      "dieuKienIds": [
+        "hs:bieu:2846:8201",
+        "hs:bieu:284610:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:284690"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:284610#1",
+          "trich": "- Hợp chất xeri",
+          "vanTay": "00183a0bc45f7781368e140148554b9946559af81f242e1694e6e139894298f2"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:284690",
+      "ten": "- Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Hợp chất của kim loại đất hiếm khác, của ytri, của scandi hoặc của hỗn hợp các kim loại này sau khi loại trừ hợp chất xeri (2846.10).",
+      "dieuKienIds": [
+        "hs:bieu:2846:8201",
+        "hs:bieu:284690:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:284610"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:284690#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "nhom:2846:ct:1#1",
+          "trich": "Nhóm này bao gồm các hợp chất hữu cơ hay vô cơ của ytri, seandi hoặc của các kim loại đất hiếm thuộc nhóm 28.05 (lantha, xeri, praseodymi, neodymi, samari, curopi, gadolini, terbi, dysprosi, holmi, erbi, thuli, yttebri, luteti). ",
+          "vanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28461000",
+      "ten": "- Hợp chất xeri",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số duy nhất của 2846.10.",
+      "dieuKienIds": [
+        "hs:bieu:28461000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28461000#1",
+          "trich": "- Hợp chất xeri",
+          "vanTay": "00183a0bc45f7781368e140148554b9946559af81f242e1694e6e139894298f2"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28469000",
+      "ten": "- Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số duy nhất của 2846.90.",
+      "dieuKienIds": [
+        "hs:bieu:28469000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28469000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [],
+  "tenKhac": []
+}

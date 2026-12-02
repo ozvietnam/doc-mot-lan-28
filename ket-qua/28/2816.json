@@ -1,0 +1,664 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2816",
+    "nut": "bieu:2816",
+    "chuong": "28",
+    "ten": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "618cf95fe50e5037407ba0a9e1745482534dd39bd6fb0fe4abfcd6cd2d2efd1c",
+    "canCu": [
+      {
+        "idCau": "bieu:2816#1",
+        "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+        "vanTay": "beba0924193e09512fe2acbe37025530886444555d922162ebed60502a556374"
+      },
+      {
+        "idCau": "nhom:2816:ct:1#1",
+        "trich": "(A) MAGIE HYDROXIT VÀ MAGIE PEROXIT",
+        "vanTay": "24e540c499c41fd8be98234e9a7a8a35d2a51153432962170228e1eb0eae18c1"
+      },
+      {
+        "idCau": "nhom:2816:ct:5#1",
+        "trich": "(B) STRONTI OXIT, HYDROXIT VÀ PEROXIT",
+        "vanTay": "4683d48377a4b7575b3e9ba92cf22af6a6e32093d5b68efdf11b6b7d335e069c"
+      },
+      {
+        "idCau": "nhom:2816:ct:9#1",
+        "trich": "(C) BARI OXIT, HYDROXIT VÀ PEROXIT",
+        "vanTay": "72149c4286b156f83efa693b6d7bfeca0bf82bffa1e00bdf51639769fb15e56d"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là hợp chất hóa học vô cơ được xác định riêng về mặt hóa học (kể cả hòa tan trong nước).",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:1:a#1",
+            "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+            "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+          },
+          {
+            "idCau": "chuong:28:cg:1:b#1",
+            "trich": "(b) Các sản phẩm được nêu ở mục (a) trên đây đã được hòa tan trong nước;",
+            "vanTay": "7a501b3c18ac463f42eeb242e1eee5277ad18bdcb2d68138f3c27b446ead5103"
+          }
+        ]
+      },
+      {
+        "moTa": "Là magie hydroxit (Mg(OH)2), magie peroxit (MgO2), hoặc oxit, hydroxit, peroxit của stronti (SrO, Sr(OH)2, SrO2) hoặc của bari (BaO, Ba(OH)2, BaO2).",
+        "canCu": [
+          {
+            "idCau": "bieu:2816#1",
+            "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+            "vanTay": "beba0924193e09512fe2acbe37025530886444555d922162ebed60502a556374"
+          },
+          {
+            "idCau": "nhom:2816:ct:2#1",
+            "trich": "(1) Magic hydroxit (Mg(OH)2). ",
+            "vanTay": "c4d5791ddab58be7b96e69f02280953a9141729503445d9e2b39df8c6b95451b"
+          },
+          {
+            "idCau": "nhom:2816:ct:3#1",
+            "trich": "(2) Magie peroxit (MgO2). ",
+            "vanTay": "910bf4715c03fb70c22e5bf0b0caad72c73d9508d649b080703442ccc6d22ed4"
+          },
+          {
+            "idCau": "nhom:2816:ct:6#1",
+            "trich": "(1) Stronti oxit (khan hoặc stronti ăn da) (SrO). ",
+            "vanTay": "a27b95e7ca26c16c3c211b9e8c44276d7437f9e70c9117cf41189d6192a02c3e"
+          },
+          {
+            "idCau": "nhom:2816:ct:10#1",
+            "trich": "(1) Bari oxit (baryta khan) (BaO). ",
+            "vanTay": "378043566b52fe38f50a039a559708317d992bd4845dabec17d3288045583041"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Magiê oxit thuộc nhóm 25.19 (hoặc nhóm 38.24 nếu ở dạng tinh thể nuôi cấy có trọng lượng không ít hơn 2,5g mỗi tinh thể).",
+        "dich": "bieu:2519",
+        "canCu": [
+          {
+            "idCau": "nhom:2816:ct:4#1",
+            "trich": "Magiê oxit được loại trừ (nhóm 25.19 hoặc nếu ở dạng tinh thể nuôi cấy, trọng lượng không ít hơn 2,5g mỗi tinh thể, nhóm 38.24).",
+            "vanTay": "790b581db801355b2a340277450c71fb6908e8b04526bf6a4275f0ca68c74f0e"
+          }
+        ]
+      },
+      {
+        "moTa": "Sản phẩm thô thu được bởi nung đơn thuần bari carbonat tự nhiên (whitherite) thuộc nhóm 25.11.",
+        "dich": "bieu:2511",
+        "canCu": [
+          {
+            "idCau": "nhom:2816:ct:11#1",
+            "trich": "Nhóm này loại trừ sản phẩm thô thu được bởi nung đơn thuần bari carbonat tự nhiên (whitherite) (nhóm 25.11).",
+            "vanTay": "7092e2ff3c3c1226ec2a64952e63bdaa8bc71976c905f29da32debea76b2fbf1"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2519",
+        "phepThu": "Phân biệt hợp chất của magie: magie hydroxit (Mg(OH)2) và magie peroxit (MgO2) thuộc nhóm 28.16; còn magie oxit (MgO) bị loại trừ khỏi Chương 28 và thuộc nhóm 25.19 (hoặc nhóm 38.24 nếu là tinh thể nuôi cấy từ 2,5g trở lên).",
+        "canCu": [
+          {
+            "idCau": "nhom:2816:ct:4#1",
+            "trich": "Magiê oxit được loại trừ (nhóm 25.19 hoặc nếu ở dạng tinh thể nuôi cấy, trọng lượng không ít hơn 2,5g mỗi tinh thể, nhóm 38.24).",
+            "vanTay": "790b581db801355b2a340277450c71fb6908e8b04526bf6a4275f0ca68c74f0e"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2836",
+        "lyDo": "Nhóm 2836 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:2836#1",
+            "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+            "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3207",
+        "lyDo": "Nhóm 3207 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3604",
+        "lyDo": "Nhóm 3604 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:3604#1",
+            "trich": "Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+            "vanTay": "d2da2fea8a887b676a157b15f2d730b91c1deae8ab0ee63e19c449085483cfe8"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:6909",
+        "lyDo": "Nhóm 6909 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:6909#1",
+            "trich": "Đồ gốm sứ dùng trong phòng thí nghiệm, dùng trong lĩnh vực hóa học hoặc kỹ thuật khác; máng, chậu và các vật chứa tương tự dùng trong nông nghiệp bằng gốm, sứ; bình, hũ, liễn và các sản phẩm tương tự bằng gốm, sứ dùng trong việc chuyên chở hoặc đóng hàng",
+            "vanTay": "e0b98bf1733a921fc1eae7da622aeb0c8dba95513289b1b21cbc587a8d32cd50"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8106",
+        "lyDo": "Nhóm 8106 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:8106#1",
+            "trich": "Bismut và các sản phẩm làm từ bismut, kể cả phế liệu và mảnh vụn",
+            "vanTay": "049f79a18ad55d9c25cb39c51067729a7e7f87416035ddf8ddac0b3e9cfcfda7"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8421",
+        "lyDo": "Nhóm 8421 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:8421#1",
+            "trich": "Máy ly tâm, kể cả máy làm khô bằng ly tâm; máy và thiết bị lọc hoặc tinh chế chất lỏng hoặc chất khí",
+            "vanTay": "d9b48cbb0da152de9793cadbbbba9ab13dc6d65219b7a6e33aac7b433264e65a"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2827",
+        "lyDo": "Nhóm 2827 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:2827#1",
+            "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+            "vanTay": "3f25132d4b4e3a4fa07a48d5f43f66bcca503e8e007a6d78c39cf8087fb8e5e1"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8104",
+        "lyDo": "Nhóm 8104 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:8104#1",
+            "trich": "Magiê và các sản phẩm của magiê, kể cả phế liệu và mảnh vụn",
+            "vanTay": "f8c49f4210793338572a5a13dace0fd960fb5a9719a906d9676fb0b993a9a1d7"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4823",
+        "lyDo": "Nhóm 4823 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:4823#1",
+            "trich": "Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo khác, đã cắt theo kích cỡ hoặc hình dạng; các vật phẩm khác bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo",
+            "vanTay": "c8dbc5531236abb9cd16cb7cdaf6b35e00c764f3c51405ff1022796894e9e038"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2829",
+        "lyDo": "Nhóm 2829 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:2829#1",
+            "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+            "vanTay": "8e769dc48b01be7613eb0654efb5d6d843d7c4f4ed8a4fa3840917fbde63a55b"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2834",
+        "lyDo": "Nhóm 2834 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:2834#1",
+            "trich": "Nitrit; nitrat",
+            "vanTay": "8fce02cfa3a5c8f8375527e0bd4d1d6514886c099a752d50824910ba063d7b3f"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2826",
+        "lyDo": "Nhóm 2826 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:2826#1",
+            "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+            "vanTay": "84f71c542a7679fed38446fc48d629260eb7531488cafbd197f0d5ae3f1730bd"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2841",
+        "lyDo": "Nhóm 2841 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:2841#1",
+            "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+            "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2804",
+        "lyDo": "Nhóm 2804 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16.",
+        "canCu": [
+          {
+            "idCau": "bieu:2804#1",
+            "trich": "Hydro, khí hiếm và các phi kim loại khác",
+            "vanTay": "ccb2eff9621e2edfe9ae5d5cdcf6e60cdb6abe35c708c51ac46b83b18ef7af5b"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa magie hydroxit và magie peroxit (2816.10) với oxit, hydroxit và peroxit của stronti hoặc bari (2816.40)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2816:8201",
+      "nut": "bieu:2816",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "magie hydroxit",
+        "magie peroxit",
+        "oxit, hydroxit và peroxit của stronti",
+        "oxit, hydroxit và peroxit của bari"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2816:ct:1#1",
+      "moNguonVanTay": "24e540c499c41fd8be98234e9a7a8a35d2a51153432962170228e1eb0eae18c1",
+      "nguon": "bieu:2816#1",
+      "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+      "vanTay": "beba0924193e09512fe2acbe37025530886444555d922162ebed60502a556374",
+      "cauHoi": "Hàng hóa có phải là magie hydroxit, magie peroxit, hoặc oxit, hydroxit, peroxit của stronti hoặc bari không?"
+    },
+    {
+      "id": "hs:bieu:2816:8202",
+      "nut": "bieu:2816",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2816",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "magie oxit (25.19 hoặc 38.24)",
+        "sản phẩm thô thu được bởi nung đơn thuần bari carbonat tự nhiên whitherite (25.11)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2816:ct:4#1",
+      "moNguonVanTay": "790b581db801355b2a340277450c71fb6908e8b04526bf6a4275f0ca68c74f0e",
+      "nguon": "nhom:2816:ct:4#1",
+      "trich": "Magiê oxit được loại trừ (nhóm 25.19 hoặc nếu ở dạng tinh thể nuôi cấy, trọng lượng không ít hơn 2,5g mỗi tinh thể, nhóm 38.24).",
+      "vanTay": "790b581db801355b2a340277450c71fb6908e8b04526bf6a4275f0ca68c74f0e",
+      "cauHoi": "Hàng hóa có phải là magie oxit hoặc sản phẩm thô từ nung đơn thuần bari carbonat tự nhiên không?"
+    },
+    {
+      "id": "hs:bieu:2816:8203",
+      "nut": "bieu:2816",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2519"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2816:ct:4#1",
+          "trich": "Magiê oxit được loại trừ (nhóm 25.19 hoặc nếu ở dạng tinh thể nuôi cấy, trọng lượng không ít hơn 2,5g mỗi tinh thể, nhóm 38.24).",
+          "vanTay": "790b581db801355b2a340277450c71fb6908e8b04526bf6a4275f0ca68c74f0e",
+          "nhom": "bieu:2519"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:2836",
+          "nguon": "bieu:2836#1",
+          "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+          "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a",
+          "lyDo": "Nhóm 2836 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:3207",
+          "nguon": "bieu:3207#1",
+          "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+          "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548",
+          "lyDo": "Nhóm 3207 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:3604",
+          "nguon": "bieu:3604#1",
+          "trich": "Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+          "vanTay": "d2da2fea8a887b676a157b15f2d730b91c1deae8ab0ee63e19c449085483cfe8",
+          "lyDo": "Nhóm 3604 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:6909",
+          "nguon": "bieu:6909#1",
+          "trich": "Đồ gốm sứ dùng trong phòng thí nghiệm, dùng trong lĩnh vực hóa học hoặc kỹ thuật khác; máng, chậu và các vật chứa tương tự dùng trong nông nghiệp bằng gốm, sứ; bình, hũ, liễn và các sản phẩm tương tự bằng gốm, sứ dùng trong việc chuyên chở hoặc đóng hàng",
+          "vanTay": "e0b98bf1733a921fc1eae7da622aeb0c8dba95513289b1b21cbc587a8d32cd50",
+          "lyDo": "Nhóm 6909 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:8106",
+          "nguon": "bieu:8106#1",
+          "trich": "Bismut và các sản phẩm làm từ bismut, kể cả phế liệu và mảnh vụn",
+          "vanTay": "049f79a18ad55d9c25cb39c51067729a7e7f87416035ddf8ddac0b3e9cfcfda7",
+          "lyDo": "Nhóm 8106 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:8421",
+          "nguon": "bieu:8421#1",
+          "trich": "Máy ly tâm, kể cả máy làm khô bằng ly tâm; máy và thiết bị lọc hoặc tinh chế chất lỏng hoặc chất khí",
+          "vanTay": "d9b48cbb0da152de9793cadbbbba9ab13dc6d65219b7a6e33aac7b433264e65a",
+          "lyDo": "Nhóm 8421 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:2827",
+          "nguon": "bieu:2827#1",
+          "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+          "vanTay": "3f25132d4b4e3a4fa07a48d5f43f66bcca503e8e007a6d78c39cf8087fb8e5e1",
+          "lyDo": "Nhóm 2827 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:8104",
+          "nguon": "bieu:8104#1",
+          "trich": "Magiê và các sản phẩm của magiê, kể cả phế liệu và mảnh vụn",
+          "vanTay": "f8c49f4210793338572a5a13dace0fd960fb5a9719a906d9676fb0b993a9a1d7",
+          "lyDo": "Nhóm 8104 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:4823",
+          "nguon": "bieu:4823#1",
+          "trich": "Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo khác, đã cắt theo kích cỡ hoặc hình dạng; các vật phẩm khác bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo",
+          "vanTay": "c8dbc5531236abb9cd16cb7cdaf6b35e00c764f3c51405ff1022796894e9e038",
+          "lyDo": "Nhóm 4823 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:2829",
+          "nguon": "bieu:2829#1",
+          "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+          "vanTay": "8e769dc48b01be7613eb0654efb5d6d843d7c4f4ed8a4fa3840917fbde63a55b",
+          "lyDo": "Nhóm 2829 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:2834",
+          "nguon": "bieu:2834#1",
+          "trich": "Nitrit; nitrat",
+          "vanTay": "8fce02cfa3a5c8f8375527e0bd4d1d6514886c099a752d50824910ba063d7b3f",
+          "lyDo": "Nhóm 2834 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:2826",
+          "nguon": "bieu:2826#1",
+          "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+          "vanTay": "84f71c542a7679fed38446fc48d629260eb7531488cafbd197f0d5ae3f1730bd",
+          "lyDo": "Nhóm 2826 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:2841",
+          "nguon": "bieu:2841#1",
+          "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+          "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665",
+          "lyDo": "Nhóm 2841 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        },
+        {
+          "nhom": "bieu:2804",
+          "nguon": "bieu:2804#1",
+          "trich": "Hydro, khí hiếm và các phi kim loại khác",
+          "vanTay": "ccb2eff9621e2edfe9ae5d5cdcf6e60cdb6abe35c708c51ac46b83b18ef7af5b",
+          "lyDo": "Nhóm 2804 chỉ được nhắc đến trong phần mô tả nguyên liệu hoặc ứng dụng, không trùng phạm vi pháp lý với nhóm 28.16."
+        }
+      ],
+      "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+      "nguon": "bieu:2816#1",
+      "vanTay": "beba0924193e09512fe2acbe37025530886444555d922162ebed60502a556374"
+    },
+    {
+      "id": "hs:bieu:281610:8201",
+      "nut": "bieu:281610",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "magie hydroxit",
+        "magie peroxit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2816:ct:2#1",
+      "moNguonVanTay": "c4d5791ddab58be7b96e69f02280953a9141729503445d9e2b39df8c6b95451b",
+      "nguon": "bieu:281610#1",
+      "trich": "- Magie hydroxit và magie peroxit",
+      "vanTay": "d1bb6d6ce00bde2e6bf60561d920025fd0ef3ae21b8073d4f47d2f229ee6ecf1",
+      "cauHoi": "Hàng hóa có phải là magie hydroxit (Mg(OH)2) hoặc magie peroxit (MgO2) không?"
+    },
+    {
+      "id": "hs:bieu:28161000:8201",
+      "nut": "bieu:28161000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "magie hydroxit",
+        "magie peroxit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2816:ct:2#1",
+      "moNguonVanTay": "c4d5791ddab58be7b96e69f02280953a9141729503445d9e2b39df8c6b95451b",
+      "nguon": "bieu:28161000#1",
+      "trich": "- Magie hydroxit và magie peroxit",
+      "vanTay": "d1bb6d6ce00bde2e6bf60561d920025fd0ef3ae21b8073d4f47d2f229ee6ecf1",
+      "cauHoi": "Hàng hóa có phải là magie hydroxit hoặc magie peroxit thuộc mã 2816.10.00 không?"
+    },
+    {
+      "id": "hs:bieu:281640:8201",
+      "nut": "bieu:281640",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "stronti oxit",
+        "stronti hydroxit",
+        "stronti peroxit",
+        "bari oxit",
+        "bari hydroxit",
+        "bari peroxit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2816:ct:5#1",
+      "moNguonVanTay": "4683d48377a4b7575b3e9ba92cf22af6a6e32093d5b68efdf11b6b7d335e069c",
+      "nguon": "bieu:281640#1",
+      "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+      "vanTay": "818dbc2021bef7a5b3118fa298211390ceadb6d13987a89498ae0098e00330c9",
+      "cauHoi": "Hàng hóa có phải là oxit, hydroxit hoặc peroxit của stronti hoặc bari không?"
+    },
+    {
+      "id": "hs:bieu:28164000:8201",
+      "nut": "bieu:28164000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "stronti oxit",
+        "stronti hydroxit",
+        "stronti peroxit",
+        "bari oxit",
+        "bari hydroxit",
+        "bari peroxit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2816:ct:5#1",
+      "moNguonVanTay": "4683d48377a4b7575b3e9ba92cf22af6a6e32093d5b68efdf11b6b7d335e069c",
+      "nguon": "bieu:28164000#1",
+      "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+      "vanTay": "818dbc2021bef7a5b3118fa298211390ceadb6d13987a89498ae0098e00330c9",
+      "cauHoi": "Hàng hóa có phải là oxit, hydroxit hoặc peroxit của stronti hoặc bari thuộc mã 2816.40.00 không?"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:281610",
+      "ten": "- Magie hydroxit và magie peroxit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (A) nhóm 28.16 định nghĩa rõ magie hydroxit (Mg(OH)2) và magie peroxit (MgO2).",
+      "dieuKienIds": [
+        "hs:bieu:281610:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281640"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281610#1",
+          "trich": "- Magie hydroxit và magie peroxit",
+          "vanTay": "d1bb6d6ce00bde2e6bf60561d920025fd0ef3ae21b8073d4f47d2f229ee6ecf1"
+        },
+        {
+          "idCau": "nhom:2816:ct:2#1",
+          "trich": "(1) Magic hydroxit (Mg(OH)2). ",
+          "vanTay": "c4d5791ddab58be7b96e69f02280953a9141729503445d9e2b39df8c6b95451b"
+        },
+        {
+          "idCau": "nhom:2816:ct:3#1",
+          "trich": "(2) Magie peroxit (MgO2). ",
+          "vanTay": "910bf4715c03fb70c22e5bf0b0caad72c73d9508d649b080703442ccc6d22ed4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:281640",
+      "ten": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (B) và (C) nhóm 28.16 định nghĩa rõ oxit, hydroxit và peroxit của stronti và của bari.",
+      "dieuKienIds": [
+        "hs:bieu:281640:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:281610"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:281640#1",
+          "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+          "vanTay": "818dbc2021bef7a5b3118fa298211390ceadb6d13987a89498ae0098e00330c9"
+        },
+        {
+          "idCau": "nhom:2816:ct:5#1",
+          "trich": "(B) STRONTI OXIT, HYDROXIT VÀ PEROXIT",
+          "vanTay": "4683d48377a4b7575b3e9ba92cf22af6a6e32093d5b68efdf11b6b7d335e069c"
+        },
+        {
+          "idCau": "nhom:2816:ct:9#1",
+          "trich": "(C) BARI OXIT, HYDROXIT VÀ PEROXIT",
+          "vanTay": "72149c4286b156f83efa693b6d7bfeca0bf82bffa1e00bdf51639769fb15e56d"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28161000",
+      "ten": "- Magie hydroxit và magie peroxit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số trùng hoàn toàn với phân nhóm 2816.10.",
+      "dieuKienIds": [
+        "hs:bieu:281610:8201",
+        "hs:bieu:28161000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28161000#1",
+          "trich": "- Magie hydroxit và magie peroxit",
+          "vanTay": "d1bb6d6ce00bde2e6bf60561d920025fd0ef3ae21b8073d4f47d2f229ee6ecf1"
+        },
+        {
+          "idCau": "nhom:2816:ct:2#1",
+          "trich": "(1) Magic hydroxit (Mg(OH)2). ",
+          "vanTay": "c4d5791ddab58be7b96e69f02280953a9141729503445d9e2b39df8c6b95451b"
+        },
+        {
+          "idCau": "nhom:2816:ct:3#1",
+          "trich": "(2) Magie peroxit (MgO2). ",
+          "vanTay": "910bf4715c03fb70c22e5bf0b0caad72c73d9508d649b080703442ccc6d22ed4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28164000",
+      "ten": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 8 số trùng hoàn toàn với phân nhóm 2816.40.",
+      "dieuKienIds": [
+        "hs:bieu:281640:8201",
+        "hs:bieu:28164000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28164000#1",
+          "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+          "vanTay": "818dbc2021bef7a5b3118fa298211390ceadb6d13987a89498ae0098e00330c9"
+        },
+        {
+          "idCau": "nhom:2816:ct:5#1",
+          "trich": "(B) STRONTI OXIT, HYDROXIT VÀ PEROXIT",
+          "vanTay": "4683d48377a4b7575b3e9ba92cf22af6a6e32093d5b68efdf11b6b7d335e069c"
+        },
+        {
+          "idCau": "nhom:2816:ct:9#1",
+          "trich": "(C) BARI OXIT, HYDROXIT VÀ PEROXIT",
+          "vanTay": "72149c4286b156f83efa693b6d7bfeca0bf82bffa1e00bdf51639769fb15e56d"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

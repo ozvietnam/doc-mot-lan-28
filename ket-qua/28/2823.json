@@ -1,0 +1,318 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2823",
+    "nut": "bieu:2823",
+    "chuong": "28",
+    "ten": "Titan oxit",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "d70d90febe4191b75e9952ad470826a1ab30a8709a1599a632c96c9958ea4491",
+    "canCu": [
+      {
+        "idCau": "bieu:2823#1",
+        "trich": "Titan oxit",
+        "vanTay": "1332a7f1ab73a0d8dfc996589e7326b867889f70f610f28495be1031d415cd6e"
+      },
+      {
+        "idCau": "nhom:2823:ct:1#1",
+        "trich": "Titan oxit chỉ mang lợi ích thương mại là titan dioxit hoặc titan anhydrit (TiO2), loại này tạo ra titanat thuộc nhóm 28.41.",
+        "vanTay": "871da6c24ec4d59b4d7fe544668fc38853370296b8cfb75d96d5be5f0570f0b5"
+      },
+      {
+        "idCau": "nhom:2823:ct:3#1",
+        "trich": "Nhóm này bao gồm titan dioxit khi không có sự pha trộn hoặc không xử lý bề mặt, nhưng nhóm này loại trừ titan dioxit loại đã được cố ý thêm vào một số chất trong quá trình sản xuất để có một số đặc tính vật lý phù hợp sử dụng như chất màu (nhóm 32.06) hoặc cho mục đích khác (ví dụ., nhóm 38.15, 38.24).",
+        "vanTay": "b68875d28dd45517213bf0fc8029253fb735cbb8ae55000f6b6de117b9e61c37"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là titan oxit (titan dioxit hoặc titan anhydrit TiO2) chưa có sự pha trộn và chưa xử lý bề mặt.",
+        "canCu": [
+          {
+            "idCau": "bieu:2823#1",
+            "trich": "Titan oxit",
+            "vanTay": "1332a7f1ab73a0d8dfc996589e7326b867889f70f610f28495be1031d415cd6e"
+          },
+          {
+            "idCau": "nhom:2823:ct:1#1",
+            "trich": "Titan oxit chỉ mang lợi ích thương mại là titan dioxit hoặc titan anhydrit (TiO2), loại này tạo ra titanat thuộc nhóm 28.41.",
+            "vanTay": "871da6c24ec4d59b4d7fe544668fc38853370296b8cfb75d96d5be5f0570f0b5"
+          },
+          {
+            "idCau": "nhom:2823:ct:3#1",
+            "trich": "Nhóm này bao gồm titan dioxit khi không có sự pha trộn hoặc không xử lý bề mặt, nhưng nhóm này loại trừ titan dioxit loại đã được cố ý thêm vào một số chất trong quá trình sản xuất để có một số đặc tính vật lý phù hợp sử dụng như chất màu (nhóm 32.06) hoặc cho mục đích khác (ví dụ., nhóm 38.15, 38.24).",
+            "vanTay": "b68875d28dd45517213bf0fc8029253fb735cbb8ae55000f6b6de117b9e61c37"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Titan dioxit đã pha trộn hoặc đã xử lý bề mặt dùng làm chất màu thuộc nhóm 32.06.",
+        "dich": "bieu:3206",
+        "canCu": [
+          {
+            "idCau": "nhom:2823:ct:3#1",
+            "trich": "Nhóm này bao gồm titan dioxit khi không có sự pha trộn hoặc không xử lý bề mặt, nhưng nhóm này loại trừ titan dioxit loại đã được cố ý thêm vào một số chất trong quá trình sản xuất để có một số đặc tính vật lý phù hợp sử dụng như chất màu (nhóm 32.06) hoặc cho mục đích khác (ví dụ., nhóm 38.15, 38.24).",
+            "vanTay": "b68875d28dd45517213bf0fc8029253fb735cbb8ae55000f6b6de117b9e61c37"
+          }
+        ]
+      },
+      {
+        "moTa": "Titan dioxit tự nhiên (rutile, anatase, brookite) là quặng thuộc nhóm 26.14.",
+        "dich": "bieu:2614",
+        "canCu": [
+          {
+            "idCau": "nhom:2823:ct:5#1",
+            "trich": "(a) Titan dioxit tự nhiên (rutile, anatase, brookik), một loại quặng (nhóm 26.14).",
+            "vanTay": "1487fb569fb162d0dd2c10fb1a8e8edad4e020d794b305e00869008e10e8d54d"
+          }
+        ]
+      },
+      {
+        "moTa": "Orthotitanic axit (Ti(OH)4) và metatitanic axit (TiO(OH)2) thuộc nhóm 28.25.",
+        "dich": "bieu:2825",
+        "canCu": [
+          {
+            "idCau": "nhom:2823:ct:6#1",
+            "trich": "(b) Orthotitanic axit (Ti(OH)4) và metatitanic axit (TiO(OH)2) (nhóm 28.25).",
+            "vanTay": "99bd109bcf4e34df4f7d127c9d1e74aebff972af75412452278c861ed497ae11"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2614",
+        "phepThu": "Phân biệt quặng titan dioxit tự nhiên với titan oxit hóa chất: titan dioxit tự nhiên (rutile, anatase, brookite) thuộc nhóm 26.14; titan oxit nhân tạo chưa pha trộn thuộc nhóm 28.23.",
+        "canCu": [
+          {
+            "idCau": "nhom:2823:ct:5#1",
+            "trich": "(a) Titan dioxit tự nhiên (rutile, anatase, brookik), một loại quặng (nhóm 26.14).",
+            "vanTay": "1487fb569fb162d0dd2c10fb1a8e8edad4e020d794b305e00869008e10e8d54d"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2825",
+        "phepThu": "Phân biệt titan oxit khan với titan hydroxit (axit titanic): titan oxit (TiO2) thuộc nhóm 28.23; còn orthotitanic axit (Ti(OH)4) và metatitanic axit (TiO(OH)2) thuộc nhóm 28.25.",
+        "canCu": [
+          {
+            "idCau": "nhom:2823:ct:6#1",
+            "trich": "(b) Orthotitanic axit (Ti(OH)4) và metatitanic axit (TiO(OH)2) (nhóm 28.25).",
+            "vanTay": "99bd109bcf4e34df4f7d127c9d1e74aebff972af75412452278c861ed497ae11"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3206",
+        "phepThu": "Phân biệt titan dioxit chưa pha trộn/chưa xử lý bề mặt với chất màu titan dioxit: titan dioxit khi không có sự pha trộn hoặc không xử lý bề mặt thuộc nhóm 28.23; còn titan dioxit đã pha trộn hoặc đã xử lý bề mặt làm bột màu thuộc nhóm 32.06.",
+        "canCu": [
+          {
+            "idCau": "nhom:2823:ct:3#1",
+            "trich": "Nhóm này bao gồm titan dioxit khi không có sự pha trộn hoặc không xử lý bề mặt, nhưng nhóm này loại trừ titan dioxit loại đã được cố ý thêm vào một số chất trong quá trình sản xuất để có một số đặc tính vật lý phù hợp sử dụng như chất màu (nhóm 32.06) hoặc cho mục đích khác (ví dụ., nhóm 38.15, 38.24).",
+            "vanTay": "b68875d28dd45517213bf0fc8029253fb735cbb8ae55000f6b6de117b9e61c37"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Nhóm 28.23 không chia nhánh phân nhóm, chỉ gồm titan oxit chưa pha trộn và chưa xử lý bề mặt."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2823:8201",
+      "nut": "bieu:2823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "titan oxit",
+        "titan dioxit",
+        "titan anhydrit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2823#1",
+      "trich": "Titan oxit",
+      "vanTay": "1332a7f1ab73a0d8dfc996589e7326b867889f70f610f28495be1031d415cd6e",
+      "cauHoi": "Hàng hóa có phải là titan oxit (TiO2) chưa pha trộn và chưa xử lý bề mặt không?",
+      "moNguon": "nhom:2823:ct:1#1",
+      "moNguonVanTay": "871da6c24ec4d59b4d7fe544668fc38853370296b8cfb75d96d5be5f0570f0b5"
+    },
+    {
+      "id": "hs:bieu:2823:8202",
+      "nut": "bieu:2823",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2823",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "titan dioxit đã pha trộn hoặc đã xử lý bề mặt (32.06)",
+        "quặng titan dioxit tự nhiên rutile, anatase, brookite (26.14)",
+        "orthotitanic axit và metatitanic axit (28.25)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2823:ct:3#1",
+      "trich": "Nhóm này bao gồm titan dioxit khi không có sự pha trộn hoặc không xử lý bề mặt, nhưng nhóm này loại trừ titan dioxit loại đã được cố ý thêm vào một số chất trong quá trình sản xuất để có một số đặc tính vật lý phù hợp sử dụng như chất màu (nhóm 32.06) hoặc cho mục đích khác (ví dụ., nhóm 38.15, 38.24).",
+      "vanTay": "b68875d28dd45517213bf0fc8029253fb735cbb8ae55000f6b6de117b9e61c37",
+      "cauHoi": "Hàng hóa có thuộc các trường hợp loại trừ khỏi nhóm 28.23 không?",
+      "moNguon": "nhom:2823:ct:3#1",
+      "moNguonVanTay": "b68875d28dd45517213bf0fc8029253fb735cbb8ae55000f6b6de117b9e61c37"
+    },
+    {
+      "id": "hs:bieu:2823:8203",
+      "nut": "bieu:2823",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2614",
+        "bieu:2825",
+        "bieu:3206"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2823:ct:5#1",
+          "trich": "(a) Titan dioxit tự nhiên (rutile, anatase, brookik), một loại quặng (nhóm 26.14).",
+          "vanTay": "1487fb569fb162d0dd2c10fb1a8e8edad4e020d794b305e00869008e10e8d54d",
+          "nhom": "bieu:2614"
+        },
+        {
+          "nguon": "nhom:2823:ct:6#1",
+          "trich": "(b) Orthotitanic axit (Ti(OH)4) và metatitanic axit (TiO(OH)2) (nhóm 28.25).",
+          "vanTay": "99bd109bcf4e34df4f7d127c9d1e74aebff972af75412452278c861ed497ae11",
+          "nhom": "bieu:2825"
+        },
+        {
+          "nguon": "nhom:2823:ct:3#1",
+          "trich": "Nhóm này bao gồm titan dioxit khi không có sự pha trộn hoặc không xử lý bề mặt, nhưng nhóm này loại trừ titan dioxit loại đã được cố ý thêm vào một số chất trong quá trình sản xuất để có một số đặc tính vật lý phù hợp sử dụng như chất màu (nhóm 32.06) hoặc cho mục đích khác (ví dụ., nhóm 38.15, 38.24).",
+          "vanTay": "b68875d28dd45517213bf0fc8029253fb735cbb8ae55000f6b6de117b9e61c37",
+          "nhom": "bieu:3206"
+        }
+      ],
+      "khongCanhTranh": [],
+      "trich": "Titan oxit",
+      "nguon": "bieu:2823#1",
+      "vanTay": "1332a7f1ab73a0d8dfc996589e7326b867889f70f610f28495be1031d415cd6e"
+    },
+    {
+      "id": "hs:bieu:282300:8201",
+      "nut": "bieu:282300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "titan oxit",
+        "titan dioxit",
+        "titan anhydrit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:282300#1",
+      "trich": "Titan oxit",
+      "vanTay": "1332a7f1ab73a0d8dfc996589e7326b867889f70f610f28495be1031d415cd6e",
+      "cauHoi": "Hàng hóa có phải là titan oxit thuộc phân nhóm 2823.00 không?",
+      "moNguon": "nhom:2823:ct:1#1",
+      "moNguonVanTay": "871da6c24ec4d59b4d7fe544668fc38853370296b8cfb75d96d5be5f0570f0b5"
+    },
+    {
+      "id": "hs:bieu:28230000:8201",
+      "nut": "bieu:28230000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "titan oxit",
+        "titan dioxit",
+        "titan anhydrit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28230000#1",
+      "trich": "Titan oxit",
+      "vanTay": "1332a7f1ab73a0d8dfc996589e7326b867889f70f610f28495be1031d415cd6e",
+      "cauHoi": "Hàng hóa có phải là titan oxit thuộc mã 2823.00.00 không?",
+      "moNguon": "nhom:2823:ct:1#1",
+      "moNguonVanTay": "871da6c24ec4d59b4d7fe544668fc38853370296b8cfb75d96d5be5f0570f0b5"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:282300",
+      "ten": "Titan oxit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 2823.00 trùng hoàn toàn phạm vi nhóm 28.23.",
+      "dieuKienIds": [
+        "hs:bieu:282300:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:282300#1",
+          "trich": "Titan oxit",
+          "vanTay": "1332a7f1ab73a0d8dfc996589e7326b867889f70f610f28495be1031d415cd6e"
+        },
+        {
+          "idCau": "nhom:2823:ct:1#1",
+          "trich": "Titan oxit chỉ mang lợi ích thương mại là titan dioxit hoặc titan anhydrit (TiO2), loại này tạo ra titanat thuộc nhóm 28.41.",
+          "vanTay": "871da6c24ec4d59b4d7fe544668fc38853370296b8cfb75d96d5be5f0570f0b5"
+        },
+        {
+          "idCau": "nhom:2823:ct:3#1",
+          "trich": "Nhóm này bao gồm titan dioxit khi không có sự pha trộn hoặc không xử lý bề mặt, nhưng nhóm này loại trừ titan dioxit loại đã được cố ý thêm vào một số chất trong quá trình sản xuất để có một số đặc tính vật lý phù hợp sử dụng như chất màu (nhóm 32.06) hoặc cho mục đích khác (ví dụ., nhóm 38.15, 38.24).",
+          "vanTay": "b68875d28dd45517213bf0fc8029253fb735cbb8ae55000f6b6de117b9e61c37"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28230000",
+      "ten": "Titan oxit",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2823.00.00 trùng hoàn toàn phạm vi phân nhóm 2823.00.",
+      "dieuKienIds": [
+        "hs:bieu:28230000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28230000#1",
+          "trich": "Titan oxit",
+          "vanTay": "1332a7f1ab73a0d8dfc996589e7326b867889f70f610f28495be1031d415cd6e"
+        },
+        {
+          "idCau": "nhom:2823:ct:1#1",
+          "trich": "Titan oxit chỉ mang lợi ích thương mại là titan dioxit hoặc titan anhydrit (TiO2), loại này tạo ra titanat thuộc nhóm 28.41.",
+          "vanTay": "871da6c24ec4d59b4d7fe544668fc38853370296b8cfb75d96d5be5f0570f0b5"
+        }
+      ]
+    }
+  ],
+  "tenKhac": [
+    {
+      "ma": "bieu:28230000",
+      "ten": "titan anhydrit",
+      "canCu": "nhom:2823:ct:1#1",
+      "ghiChu": "Tên đồng nghĩa của titan dioxit (TiO2) nêu trong chú giải nhóm 28.23"
+    }
+  ],
+  "diemMoHo": []
+}

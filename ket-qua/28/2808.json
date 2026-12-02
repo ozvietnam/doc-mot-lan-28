@@ -1,0 +1,335 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2808",
+    "nut": "bieu:2808",
+    "chuong": "28",
+    "ten": "Axit nitric; axit sulphonitric.",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "9c8f982221b79483c6179b244c5f463ecd3f7cee64c434838d0e56c0bc6b92dc",
+    "canCu": [
+      {
+        "idCau": "bieu:2808#1",
+        "trich": "Axit nitric; axit sulphonitric.",
+        "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc"
+      },
+      {
+        "idCau": "nhom:2808:ct:3#1",
+        "trich": "Axit nitric (HNO3) là chất lỏng, độc, không màu hoặc màu hơi vàng.",
+        "vanTay": "08285a060536b44935847287de555a29bda00c09fd97d978bf648cb380fcb9f2"
+      },
+      {
+        "idCau": "nhom:2808:ct:6#1",
+        "trich": "Axit sulphonitric là hỗn hợp có thành phần tỷ lệ xác định (ví dụ, các phần cân bằng) của axit nitric và axit sulphuric đậm đặc.",
+        "vanTay": "72b061c00f6b697a74b7cced3a3a475e2eb11c464af928b9e0bc587e4285b616"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hàng hóa là axit nitric (HNO3, kể cả axit nitric bốc khói) hoặc axit sulphonitric (hỗn hợp có thành phần tỷ lệ xác định của axit nitric và axit sulphuric đậm đặc).",
+        "canCu": [
+          {
+            "idCau": "bieu:2808#1",
+            "trich": "Axit nitric; axit sulphonitric.",
+            "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc"
+          },
+          {
+            "idCau": "nhom:2808:ct:3#2",
+            "trich": "Ở dạng đậm đặc (axit nitric bốc khói), nó thoát ra các đám khói màu vàng.",
+            "vanTay": "626188be32f81e1c0e942734fe2298bbdf67af74080420e50232110d2e3fcdfa"
+          },
+          {
+            "idCau": "nhom:2808:ct:6#1",
+            "trich": "Axit sulphonitric là hỗn hợp có thành phần tỷ lệ xác định (ví dụ, các phần cân bằng) của axit nitric và axit sulphuric đậm đặc.",
+            "vanTay": "72b061c00f6b697a74b7cced3a3a475e2eb11c464af928b9e0bc587e4285b616"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Axit aminosulphonic (axit sulphamic) thuộc nhóm 28.11",
+        "dich": "bieu:2811",
+        "canCu": [
+          {
+            "idCau": "nhom:2808:ct:9#1",
+            "trich": "(a) Axit aminosulphonic (axit sulphamic) (nhóm 28.11) (không nhầm lẫn với các axit sulphonitric ở trên).",
+            "vanTay": "a83c4240ee3ece175ef215388357182dd16a98bd4aaf240a05bdc221f00566bf"
+          }
+        ]
+      },
+      {
+        "moTa": "Hydro azid, các axit khác của nitơ và các dạng oxit nitơ khác nhau thuộc nhóm 28.11",
+        "dich": "bieu:2811",
+        "canCu": [
+          {
+            "idCau": "nhom:2808:ct:10#1",
+            "trich": "(b) Hydro azid, các axit của nitơ và các dạng oxit nitơ khác nhau (nhóm 28.11).",
+            "vanTay": "206aeac1490173fccab457c85ba268ae0a9eba158e0148493fdf36132f16ae72"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2811",
+        "phepThu": "Nhóm 28.08 chỉ bao gồm axit nitric (HNO3) và axit sulphonitric (hỗn hợp của axit nitric và axit sulphuric đậm đặc); còn axit aminosulphonic (axit sulphamic), hydro azid, các axit khác của nitơ (như axit nitrơ) và các oxit nitơ thuộc nhóm 28.11.",
+        "canCu": [
+          {
+            "idCau": "nhom:2808:ct:9#1",
+            "trich": "(a) Axit aminosulphonic (axit sulphamic) (nhóm 28.11) (không nhầm lẫn với các axit sulphonitric ở trên).",
+            "vanTay": "a83c4240ee3ece175ef215388357182dd16a98bd4aaf240a05bdc221f00566bf"
+          },
+          {
+            "idCau": "nhom:2808:ct:10#1",
+            "trich": "(b) Hydro azid, các axit của nitơ và các dạng oxit nitơ khác nhau (nhóm 28.11).",
+            "vanTay": "206aeac1490173fccab457c85ba268ae0a9eba158e0148493fdf36132f16ae72"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2828",
+        "lyDo": "Nhóm 28.28 là muối hypoclorit, canxi hypoclorit thương phẩm, clorit và hypobromit, không phải axit nitric hay axit sulphonitric thuộc nhóm 28.08.",
+        "canCu": [
+          {
+            "idCau": "bieu:2828#1",
+            "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+            "vanTay": "4e794c000e0b4530a3495f6f2427899b762c8794586d3eaec65ac9a2f5b5b57c"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2836",
+        "lyDo": "Nhóm 28.36 là các muối carbonat và peroxocarbonat, không phải axit nitric hay axit sulphonitric thuộc nhóm 28.08.",
+        "canCu": [
+          {
+            "idCau": "bieu:2836#1",
+            "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+            "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7114",
+        "lyDo": "Nhóm 71.14 là đồ kỹ nghệ vàng hoặc bạc; chỉ trùng từ khóa với ứng dụng tinh chế vàng hoặc bạc của axit nitric.",
+        "canCu": [
+          {
+            "idCau": "bieu:7114#1",
+            "trich": "Đồ kỹ nghệ vàng hoặc bạc và các bộ phận của đồ kỹ nghệ vàng bạc, bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+            "vanTay": "a55280284b837fc44f7341ab82e54c2814ccc55384869859e64ef85dbdf50196"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8442",
+        "lyDo": "Nhóm 84.42 là máy, thiết bị và khuôn in dùng để chế bản; chỉ trùng từ khóa với công dụng chế bản đồng của axit nitric.",
+        "canCu": [
+          {
+            "idCau": "bieu:8442#1",
+            "trich": "Máy, thiết bị và dụng cụ (trừ loại máy thuộc các nhóm từ 84.56 đến 84.65) dùng để đúc chữ hoặc chế bản, làm khuôn in (bát chữ), ống in và các bộ phận in ấn khác; khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)",
+            "vanTay": "bb1047b5866bfe347d3b25aef636fbe21b3f53773e0dfa1e558759ca7e8b31ff"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "hopChatAxit2808",
+        "kieu": "GIA_TRI",
+        "moTa": "Nhóm 28.08 không chia phân nhóm 6 số và dòng 8 số (chỉ có một mã duy nhất 2808.00.00 cho cả axit nitric và axit sulphonitric)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2808:8201",
+      "nut": "bieu:2808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2808",
+      "daTri": false,
+      "tap": [
+        "axit nitric",
+        "axit sulphonitric"
+      ],
+      "tapDu": [
+        "axit nitric",
+        "axit sulphonitric"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2808:ct:3#1",
+      "moNguonVanTay": "08285a060536b44935847287de555a29bda00c09fd97d978bf648cb380fcb9f2",
+      "nguon": "bieu:2808#1",
+      "trich": "Axit nitric; axit sulphonitric.",
+      "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc",
+      "cauHoi": "Hàng hóa có phải là axit nitric (HNO3) hoặc axit sulphonitric (hỗn hợp có tỷ lệ xác định của axit nitric và axit sulphuric đậm đặc) không?"
+    },
+    {
+      "id": "hs:bieu:2808:8202",
+      "nut": "bieu:2808",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loaiHangBiLoaiKhoi2808",
+      "daTri": false,
+      "tap": [
+        "axit aminosulphonic (axit sulphamic) thuộc nhóm 28.11",
+        "hydro azid, các axit khác của nitơ và các dạng oxit nitơ khác nhau thuộc nhóm 28.11"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2808:ct:9#1",
+      "moNguonVanTay": "a83c4240ee3ece175ef215388357182dd16a98bd4aaf240a05bdc221f00566bf",
+      "nguon": "nhom:2808:ct:10#1",
+      "trich": "(b) Hydro azid, các axit của nitơ và các dạng oxit nitơ khác nhau (nhóm 28.11).",
+      "vanTay": "206aeac1490173fccab457c85ba268ae0a9eba158e0148493fdf36132f16ae72",
+      "cauHoi": "Hàng hóa có phải là axit aminosulphonic (axit sulphamic), hydro azid, các axit khác của nitơ hoặc oxit nitơ thuộc nhóm 28.11 không?"
+    },
+    {
+      "id": "hs:bieu:280800:8201",
+      "nut": "bieu:280800",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2808",
+      "daTri": false,
+      "tap": [
+        "axit nitric",
+        "axit sulphonitric"
+      ],
+      "tapDu": [
+        "axit nitric",
+        "axit sulphonitric"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2808:ct:3#1",
+      "moNguonVanTay": "08285a060536b44935847287de555a29bda00c09fd97d978bf648cb380fcb9f2",
+      "nguon": "bieu:280800#1",
+      "trich": "Axit nitric; axit sulphonitric.",
+      "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc",
+      "cauHoi": "Hàng hóa có phải là axit nitric hoặc axit sulphonitric không?"
+    },
+    {
+      "id": "hs:bieu:28080000:8201",
+      "nut": "bieu:28080000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "hopChatAxit2808",
+      "daTri": false,
+      "tap": [
+        "axit nitric",
+        "axit sulphonitric"
+      ],
+      "tapDu": [
+        "axit nitric",
+        "axit sulphonitric"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "nhom:2808:ct:3#1",
+      "moNguonVanTay": "08285a060536b44935847287de555a29bda00c09fd97d978bf648cb380fcb9f2",
+      "nguon": "bieu:28080000#1",
+      "trich": "Axit nitric; axit sulphonitric.",
+      "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc",
+      "cauHoi": "Hàng hóa có phải là axit nitric hoặc axit sulphonitric không?"
+    },
+    {
+      "id": "hs:bieu:2808:8203",
+      "nut": "bieu:2808",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2811"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2808:ct:9#1",
+          "trich": "(a) Axit aminosulphonic (axit sulphamic) (nhóm 28.11) (không nhầm lẫn với các axit sulphonitric ở trên).",
+          "vanTay": "a83c4240ee3ece175ef215388357182dd16a98bd4aaf240a05bdc221f00566bf",
+          "nhom": "bieu:2811"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:2828",
+          "nguon": "bieu:2828#1",
+          "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+          "vanTay": "4e794c000e0b4530a3495f6f2427899b762c8794586d3eaec65ac9a2f5b5b57c",
+          "lyDo": "Nhóm 28.28 là muối hypoclorit, clorit và hypobromit."
+        },
+        {
+          "nhom": "bieu:2836",
+          "nguon": "bieu:2836#1",
+          "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+          "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a",
+          "lyDo": "Nhóm 28.36 là muối carbonat và peroxocarbonat."
+        },
+        {
+          "nhom": "bieu:7114",
+          "nguon": "bieu:7114#1",
+          "trich": "Đồ kỹ nghệ vàng hoặc bạc và các bộ phận của đồ kỹ nghệ vàng bạc, bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
+          "vanTay": "a55280284b837fc44f7341ab82e54c2814ccc55384869859e64ef85dbdf50196",
+          "lyDo": "Nhóm 71.14 là đồ kỹ nghệ vàng hoặc bạc."
+        },
+        {
+          "nhom": "bieu:8442",
+          "nguon": "bieu:8442#1",
+          "trich": "Máy, thiết bị và dụng cụ (trừ loại máy thuộc các nhóm từ 84.56 đến 84.65) dùng để đúc chữ hoặc chế bản, làm khuôn in (bát chữ), ống in và các bộ phận in ấn khác; khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)",
+          "vanTay": "bb1047b5866bfe347d3b25aef636fbe21b3f53773e0dfa1e558759ca7e8b31ff",
+          "lyDo": "Nhóm 84.42 là máy, thiết bị và khuôn in."
+        }
+      ],
+      "trich": "Axit nitric; axit sulphonitric.",
+      "nguon": "bieu:2808#1",
+      "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:280800",
+      "ten": "Axit nitric; axit sulphonitric.",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Nhóm 28.08 không chia phân nhóm 6 số, toàn bộ phạm vi nhóm thuộc 2808.00.",
+      "dieuKienIds": [
+        "hs:bieu:280800:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:280800#1",
+          "trich": "Axit nitric; axit sulphonitric.",
+          "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28080000",
+      "ten": "Axit nitric; axit sulphonitric.",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Dòng 2808.00.00 trùng phạm vi nhóm 28.08 (axit nitric và axit sulphonitric).",
+      "dieuKienIds": [
+        "hs:bieu:28080000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28080000#1",
+          "trich": "Axit nitric; axit sulphonitric.",
+          "vanTay": "b15a9aa6c8255a0aba49f2090c1f536720d979ff122dcb736c35dffc164aa4bc"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

@@ -1,0 +1,471 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2847",
+    "nut": "bieu:2847",
+    "chuong": "28",
+    "ten": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "febf89f627788ec9d49b4ee31ae459de0ba44e6768daf47d0157885431b35cb4",
+    "canCu": [
+      {
+        "idCau": "bieu:2847#1",
+        "trich": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+        "vanTay": "aa7f8d2de9777b6f6e7bfca9939ce2d83897e9fde603e8518a2f2d2da49d8489"
+      },
+      {
+        "idCau": "chuong:28:cg:1:a#1",
+        "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+        "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+      },
+      {
+        "idCau": "chuong:28:cg:2:e#1",
+        "trich": "(e) Hydro peoxit, được làm rắn bằng urê (nhóm 28.47), oxysulphua carbon, halogenua thiocarbonyl, xyanogen, halogenua xyanogen và xyanamit và các dẫn xuất kim loại của chúng (nhóm 28.53) trừ xyanamit canxi, dạng tinh khiết hoặc không tinh khiết (Chương 31).",
+        "vanTay": "da7eda0e61d04e68c4d6ee65c5872f1104507f71cc1f09a3094b3d4ca2c0ed92"
+      },
+      {
+        "idCau": "nhom:2847:ct:1#1",
+        "trich": "Hydro peroxit (H2O2) được tạo ra bằng cách điện phân oxy hóa axit H2SO4 tiếp theo là chưng cất, hoặc bằng cách xử lý bari hoặc natri pcroxit hoặc kali persunphat với 1 axit. ",
+        "vanTay": "1c3d1b14dd0accbd272fcac157fb61c76c62a40690c0730e6acc1c3a598dfd95"
+      },
+      {
+        "idCau": "nhom:2847:ct:2#3",
+        "trich": "hỗn hợp như vậy vẫn nằm trong nhóm này.",
+        "vanTay": "fea7a6cdaa7ac06be8308e8714a1875ed5664a5b07e27b1276b1eb1c2888a6cf"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "dieuKien": "Là hydro peroxit (H2O2), đã hoặc chưa làm rắn bằng urê, có hoặc không chứa chất ổn định để chống phân hủy",
+        "canCu": [
+          {
+            "idCau": "bieu:2847#1",
+            "trich": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+            "vanTay": "aa7f8d2de9777b6f6e7bfca9939ce2d83897e9fde603e8518a2f2d2da49d8489"
+          },
+          {
+            "idCau": "chuong:28:cg:2:e#1",
+            "trich": "(e) Hydro peoxit, được làm rắn bằng urê (nhóm 28.47), oxysulphua carbon, halogenua thiocarbonyl, xyanogen, halogenua xyanogen và xyanamit và các dẫn xuất kim loại của chúng (nhóm 28.53) trừ xyanamit canxi, dạng tinh khiết hoặc không tinh khiết (Chương 31).",
+            "vanTay": "da7eda0e61d04e68c4d6ee65c5872f1104507f71cc1f09a3094b3d4ca2c0ed92"
+          },
+          {
+            "idCau": "nhom:2847:ct:1#1",
+            "trich": "Hydro peroxit (H2O2) được tạo ra bằng cách điện phân oxy hóa axit H2SO4 tiếp theo là chưng cất, hoặc bằng cách xử lý bari hoặc natri pcroxit hoặc kali persunphat với 1 axit. ",
+            "vanTay": "1c3d1b14dd0accbd272fcac157fb61c76c62a40690c0730e6acc1c3a598dfd95"
+          },
+          {
+            "idCau": "nhom:2847:ct:2#3",
+            "trich": "hỗn hợp như vậy vẫn nằm trong nhóm này.",
+            "vanTay": "fea7a6cdaa7ac06be8308e8714a1875ed5664a5b07e27b1276b1eb1c2888a6cf"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Hydro peroxit được trình bày như một loại thuốc theo liều lượng hoặc được định hình hoặc ở dạng đóng gói để bán lẻ (nhóm 30.04)",
+        "dich": "bieu:3004",
+        "canCu": [
+          {
+            "idCau": "nhom:2847:ct:5#1",
+            "trich": "Được trình bày như một loại thuốc theo liều lượng hoặc được định hình hoặc ở dạng đóng gói để bán lẻ, hydro peroxit xếp vào nhóm 30.04.",
+            "vanTay": "f75e682dd275c3b0c68d000572e5adbca3afc7d861ff7374eb442ef96e2c2fb4"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:3004",
+        "phepThu": "Hydro peroxit đóng gói như thuốc theo liều lượng hoặc đóng gói để bán lẻ dùng làm thuốc thuộc nhóm 30.04; hydro peroxit dạng hóa chất cơ bản (đã hoặc chưa làm rắn bằng urê) thuộc nhóm 28.47.",
+        "canCu": [
+          {
+            "idCau": "nhom:2847:ct:5#1",
+            "trich": "Được trình bày như một loại thuốc theo liều lượng hoặc được định hình hoặc ở dạng đóng gói để bán lẻ, hydro peroxit xếp vào nhóm 30.04.",
+            "vanTay": "f75e682dd275c3b0c68d000572e5adbca3afc7d861ff7374eb442ef96e2c2fb4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3707",
+        "phepThu": "Chế phẩm hóa chất để tạo ảnh hoặc sản phẩm chưa pha trộn dùng để tạo ảnh đã đóng gói theo định lượng/bán lẻ thuộc nhóm 37.07.",
+        "canCu": [
+          {
+            "idCau": "bieu:3707#1",
+            "trich": "Chế phẩm hóa chất để tạo ảnh (trừ vecni, keo, chất kết dính và các chế phẩm tương tự); các sản phẩm chưa pha trộn dùng để tạo ảnh, đã đóng gói theo định lượng hoặc đóng gói để bán lẻ ở dạng sử dụng được ngay",
+            "vanTay": "a236e08a6ecbec5c7224f894b3607096467bf1f4acf476a841ffab4d3c291149"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:3003",
+        "lyDo": "Nhóm 3003 (Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm từ hai hoặc nhiều thành phần trở lên đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa được đóng gói theo liều lượng hoặc làm thành hình dạng nhất định hoặc đóng gói để bán lẻ) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.).",
+        "canCu": [
+          {
+            "idCau": "bieu:3003#1",
+            "trich": "Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm từ hai hoặc nhiều thành phần trở lên đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa được đóng gói theo liều lượng hoặc làm thành hình dạng nhất định hoặc đóng gói để bán lẻ",
+            "vanTay": "c3e73ccf246d704af4ac292d25a28c8b081e204f4c85ecb72172190f38d39d39"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3212",
+        "lyDo": "Nhóm 3212 (Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.).",
+        "canCu": [
+          {
+            "idCau": "bieu:3212#1",
+            "trich": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+            "vanTay": "3cdb573df2c557f08db3dafe048fbfccc8892c3574c86a654b680414a1f6dc5d"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7010",
+        "lyDo": "Nhóm 7010 (Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.).",
+        "canCu": [
+          {
+            "idCau": "bieu:7010#1",
+            "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+            "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3401",
+        "lyDo": "Nhóm 3401 (Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.).",
+        "canCu": [
+          {
+            "idCau": "bieu:3401#1",
+            "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+            "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3207",
+        "lyDo": "Nhóm 3207 (Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.).",
+        "canCu": [
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3902",
+        "lyDo": "Nhóm 3902 (Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.).",
+        "canCu": [
+          {
+            "idCau": "bieu:3902#1",
+            "trich": "Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh",
+            "vanTay": "755e1efd17a779e8404f946d23b54f72b187b470e1fdbcb743d3e420856bff30"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3907",
+        "lyDo": "Nhóm 3907 (Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.).",
+        "canCu": [
+          {
+            "idCau": "bieu:3907#1",
+            "trich": "Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh",
+            "vanTay": "414433e1a9bf5776b485e4e66581e4c87c7905096e3ed1f6884e3094aaa88032"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3905",
+        "lyDo": "Nhóm 3905 (Các polyme từ vinyl axetat hoặc từ các vinyl este khác, dạng nguyên sinh; các polyme vinyl khác ở dạng nguyên sinh) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.).",
+        "canCu": [
+          {
+            "idCau": "bieu:3905#1",
+            "trich": "Các polyme từ vinyl axetat hoặc từ các vinyl este khác, dạng nguyên sinh; các polyme vinyl khác ở dạng nguyên sinh",
+            "vanTay": "473ec3a917501f3d6796c75ba3d8a3a9250b4945fc633d8050fa078393671a5c"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:0401",
+        "lyDo": "Nhóm 0401 (Sữa và kem, chưa cô đặc và chưa pha thêm đường hoặc chất tạo ngọt khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.).",
+        "canCu": [
+          {
+            "idCau": "bieu:0401#1",
+            "trich": "Sữa và kem, chưa cô đặc và chưa pha thêm đường hoặc chất tạo ngọt khác",
+            "vanTay": "04bd02798a78eaa7e297ab3172f71a0c7231fe490cbeda057ebe044d610a0646"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "trang-thai-vat-ly",
+        "kieu": "GIA_TRI",
+        "moTa": "Dạng lỏng (2847.00.10) hay loại khác (như đã làm rắn bằng urê, 2847.00.90)"
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2847:8201",
+      "nut": "bieu:2847",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nhom-hop-chat-vo-co",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hydro peroxit, đã hoặc chưa làm rắn bằng ure"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:2847#1",
+      "trich": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+      "vanTay": "aa7f8d2de9777b6f6e7bfca9939ce2d83897e9fde603e8518a2f2d2da49d8489",
+      "cauHoi": "Mặt hàng có phải là hydro peroxit (H2O2), đã hoặc chưa làm rắn bằng urê không?",
+      "moNguon": "chuong:28:cg:2:e#1",
+      "moNguonVanTay": "da7eda0e61d04e68c4d6ee65c5872f1104507f71cc1f09a3094b3d4ca2c0ed92"
+    },
+    {
+      "id": "hs:bieu:284700:8201",
+      "nut": "bieu:284700",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nhom-hop-chat-vo-co",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "hydro peroxit, đã hoặc chưa làm rắn bằng ure"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:284700#1",
+      "trich": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+      "vanTay": "aa7f8d2de9777b6f6e7bfca9939ce2d83897e9fde603e8518a2f2d2da49d8489",
+      "cauHoi": "Mặt hàng có phải là hydro peroxit, đã hoặc chưa làm rắn bằng urê không?",
+      "moNguon": "chuong:28:cg:2:e#1",
+      "moNguonVanTay": "da7eda0e61d04e68c4d6ee65c5872f1104507f71cc1f09a3094b3d4ca2c0ed92"
+    },
+    {
+      "id": "hs:bieu:28470010:8201",
+      "nut": "bieu:28470010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "trang-thai-vat-ly",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng lỏng"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28470010#1",
+      "trich": "- Dạng lỏng",
+      "vanTay": "8ef7d0ea3a3ef74d114da7a8582ec7bcae79e16516ba57f18716884ac3eff5ef",
+      "cauHoi": "Hydro peroxit có ở dạng lỏng không?",
+      "moNguon": "nhom:2847:ct:1#2",
+      "moNguonVanTay": "f5bb64aaf5378be59fa8e3c3e9f19bb9fed72e1600e915dfc4987aca2e55c340",
+      "tapDu": [
+        "dạng lỏng",
+        "dạng rắn (đã làm rắn bằng ure)"
+      ]
+    },
+    {
+      "id": "hs:bieu:28470090:8201",
+      "nut": "bieu:28470090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "trang-thai-vat-ly",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "dạng lỏng"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:28470090#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Hydro peroxit có ở dạng khác (trừ dạng lỏng, ví dụ dạng rắn đã làm rắn bằng urê) không?",
+      "moNguon": "chuong:28:cg:2:e#1",
+      "moNguonVanTay": "da7eda0e61d04e68c4d6ee65c5872f1104507f71cc1f09a3094b3d4ca2c0ed92",
+      "tapDu": [
+        "dạng lỏng",
+        "dạng rắn (đã làm rắn bằng ure)"
+      ]
+    },
+    {
+      "id": "hs:bieu:2847:8203",
+      "nut": "bieu:2847",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:3004",
+        "bieu:3707"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2847:ct:5#1",
+          "trich": "Được trình bày như một loại thuốc theo liều lượng hoặc được định hình hoặc ở dạng đóng gói để bán lẻ, hydro peroxit xếp vào nhóm 30.04.",
+          "vanTay": "f75e682dd275c3b0c68d000572e5adbca3afc7d861ff7374eb442ef96e2c2fb4",
+          "nhom": "bieu:3004"
+        },
+        {
+          "nguon": "bieu:3707#1",
+          "trich": "Chế phẩm hóa chất để tạo ảnh (trừ vecni, keo, chất kết dính và các chế phẩm tương tự); các sản phẩm chưa pha trộn dùng để tạo ảnh, đã đóng gói theo định lượng hoặc đóng gói để bán lẻ ở dạng sử dụng được ngay",
+          "vanTay": "a236e08a6ecbec5c7224f894b3607096467bf1f4acf476a841ffab4d3c291149",
+          "nhom": "bieu:3707"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:3003",
+          "nguon": "bieu:3003#1",
+          "trich": "Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm từ hai hoặc nhiều thành phần trở lên đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa được đóng gói theo liều lượng hoặc làm thành hình dạng nhất định hoặc đóng gói để bán lẻ",
+          "vanTay": "c3e73ccf246d704af4ac292d25a28c8b081e204f4c85ecb72172190f38d39d39",
+          "lyDo": "Nhóm 3003 (Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm từ hai hoặc nhiều thành phần trở lên đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa được đóng gói theo liều lượng hoặc làm thành hình dạng nhất định hoặc đóng gói để bán lẻ) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.)."
+        },
+        {
+          "nhom": "bieu:3212",
+          "nguon": "bieu:3212#1",
+          "trich": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+          "vanTay": "3cdb573df2c557f08db3dafe048fbfccc8892c3574c86a654b680414a1f6dc5d",
+          "lyDo": "Nhóm 3212 (Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.)."
+        },
+        {
+          "nhom": "bieu:7010",
+          "nguon": "bieu:7010#1",
+          "trich": "Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh",
+          "vanTay": "6ea5e70417766a254c821d2720e129a01e0a07828ae39d7807f72f389d0f352e",
+          "lyDo": "Nhóm 7010 (Bình lớn có vỏ bọc ngoài, chai, bình thót cổ, lọ, ống, ống dạng phial, ống dạng ampoule và các loại đồ chứa khác, bằng thủy tinh, dùng trong vận chuyển hoặc đóng hàng; lọ, bình bảo quản bằng thủy tinh; nút chai, nắp đậy và các loại nắp khác, bằng thủy tinh) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.)."
+        },
+        {
+          "nhom": "bieu:3401",
+          "nguon": "bieu:3401#1",
+          "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+          "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66",
+          "lyDo": "Nhóm 3401 (Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.)."
+        },
+        {
+          "nhom": "bieu:3207",
+          "nguon": "bieu:3207#1",
+          "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+          "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548",
+          "lyDo": "Nhóm 3207 (Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.)."
+        },
+        {
+          "nhom": "bieu:3902",
+          "nguon": "bieu:3902#1",
+          "trich": "Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh",
+          "vanTay": "755e1efd17a779e8404f946d23b54f72b187b470e1fdbcb743d3e420856bff30",
+          "lyDo": "Nhóm 3902 (Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.)."
+        },
+        {
+          "nhom": "bieu:3907",
+          "nguon": "bieu:3907#1",
+          "trich": "Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh",
+          "vanTay": "414433e1a9bf5776b485e4e66581e4c87c7905096e3ed1f6884e3094aaa88032",
+          "lyDo": "Nhóm 3907 (Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.)."
+        },
+        {
+          "nhom": "bieu:3905",
+          "nguon": "bieu:3905#1",
+          "trich": "Các polyme từ vinyl axetat hoặc từ các vinyl este khác, dạng nguyên sinh; các polyme vinyl khác ở dạng nguyên sinh",
+          "vanTay": "473ec3a917501f3d6796c75ba3d8a3a9250b4945fc633d8050fa078393671a5c",
+          "lyDo": "Nhóm 3905 (Các polyme từ vinyl axetat hoặc từ các vinyl este khác, dạng nguyên sinh; các polyme vinyl khác ở dạng nguyên sinh) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.)."
+        },
+        {
+          "nhom": "bieu:0401",
+          "nguon": "bieu:0401#1",
+          "trich": "Sữa và kem, chưa cô đặc và chưa pha thêm đường hoặc chất tạo ngọt khác",
+          "vanTay": "04bd02798a78eaa7e297ab3172f71a0c7231fe490cbeda057ebe044d610a0646",
+          "lyDo": "Nhóm 0401 (Sữa và kem, chưa cô đặc và chưa pha thêm đường hoặc chất tạo ngọt khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2847 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.)."
+        }
+      ],
+      "trich": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+      "nguon": "bieu:2847#1",
+      "vanTay": "aa7f8d2de9777b6f6e7bfca9939ce2d83897e9fde603e8518a2f2d2da49d8489"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:284700",
+      "ten": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm 6 số duy nhất của nhóm 28.47.",
+      "dieuKienIds": [
+        "hs:bieu:2847:8201",
+        "hs:bieu:284700:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:284700#1",
+          "trich": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+          "vanTay": "aa7f8d2de9777b6f6e7bfca9939ce2d83897e9fde603e8518a2f2d2da49d8489"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28470010",
+      "ten": "- Dạng lỏng",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Hydro peroxit dạng lỏng.",
+      "dieuKienIds": [
+        "hs:bieu:284700:8201",
+        "hs:bieu:28470010:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28470090"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28470010#1",
+          "trich": "- Dạng lỏng",
+          "vanTay": "8ef7d0ea3a3ef74d114da7a8582ec7bcae79e16516ba57f18716884ac3eff5ef"
+        },
+        {
+          "idCau": "nhom:2847:ct:1#2",
+          "trich": "Nó là dạng chất lỏng không màu với dạng bề ngoài giống nước thường. ",
+          "vanTay": "f5bb64aaf5378be59fa8e3c3e9f19bb9fed72e1600e915dfc4987aca2e55c340"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28470090",
+      "ten": "- Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Hydro peroxit loại khác (như dạng rắn đã làm rắn bằng urê) sau khi loại trừ dạng lỏng (2847.00.10).",
+      "dieuKienIds": [
+        "hs:bieu:284700:8201",
+        "hs:bieu:28470090:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28470010"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28470090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "chuong:28:cg:2:e#1",
+          "trich": "(e) Hydro peoxit, được làm rắn bằng urê (nhóm 28.47), oxysulphua carbon, halogenua thiocarbonyl, xyanogen, halogenua xyanogen và xyanamit và các dẫn xuất kim loại của chúng (nhóm 28.53) trừ xyanamit canxi, dạng tinh khiết hoặc không tinh khiết (Chương 31).",
+          "vanTay": "da7eda0e61d04e68c4d6ee65c5872f1104507f71cc1f09a3094b3d4ca2c0ed92"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [],
+  "tenKhac": []
+}

@@ -1,0 +1,399 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2824",
+    "nut": "bieu:2824",
+    "chuong": "28",
+    "ten": "Chì oxit; chì đỏ và chì da cam",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "7eea8afb55f8d9e228aedcc88949fe6677d0860bea719d8cfd6529ba878b1499",
+    "canCu": [
+      {
+        "idCau": "bieu:2824#1",
+        "trich": "Chì oxit; chì đỏ và chì da cam",
+        "vanTay": "1a2ccc9e4b184dfe2ce1cb72c6191f2fa42d9ab8dcc97cfc81ea64ff3c8eb1c8"
+      },
+      {
+        "idCau": "nhom:2824:ct:1#1",
+        "trich": "(1) Chì oxit (chì monoxit, dạng màu đỏ - litharge, dạng màu vàng - massicot) (PbO). ",
+        "vanTay": "622a0b215acfbb370dc0a5d2fdd720a0c5ad203d27a44f0a3b59b338909501b1"
+      },
+      {
+        "idCau": "nhom:2824:ct:2#1",
+        "trich": "(2) Trilead tetraoxit (oxit saline chì, chì đỏ, minium) (công thức gần đúng Pb3O4). ",
+        "vanTay": "bbc077f0de3cc2d75dcae791906c2f869a006615f8f90cdd138df64740dc7f34"
+      },
+      {
+        "idCau": "nhom:2824:ct:3#1",
+        "trich": "(3) Chì dioxit (oxit chì màu xám, anhydrit chì) (PbO2). ",
+        "vanTay": "601eec92ac56553973ebf17f7fbb23ce60dcbbd3a8f4a5fff34b289fe54344d7"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Là chì oxit (chì monoxit PbO - litharge, massicot; chì dioxit PbO2) hoặc chì đỏ (minium Pb3O4) và chì da cam.",
+        "canCu": [
+          {
+            "idCau": "bieu:2824#1",
+            "trich": "Chì oxit; chì đỏ và chì da cam",
+            "vanTay": "1a2ccc9e4b184dfe2ce1cb72c6191f2fa42d9ab8dcc97cfc81ea64ff3c8eb1c8"
+          },
+          {
+            "idCau": "nhom:2824:ct:1#1",
+            "trich": "(1) Chì oxit (chì monoxit, dạng màu đỏ - litharge, dạng màu vàng - massicot) (PbO). ",
+            "vanTay": "622a0b215acfbb370dc0a5d2fdd720a0c5ad203d27a44f0a3b59b338909501b1"
+          },
+          {
+            "idCau": "nhom:2824:ct:2#1",
+            "trich": "(2) Trilead tetraoxit (oxit saline chì, chì đỏ, minium) (công thức gần đúng Pb3O4). ",
+            "vanTay": "bbc077f0de3cc2d75dcae791906c2f869a006615f8f90cdd138df64740dc7f34"
+          },
+          {
+            "idCau": "nhom:2824:ct:3#1",
+            "trich": "(3) Chì dioxit (oxit chì màu xám, anhydrit chì) (PbO2). ",
+            "vanTay": "601eec92ac56553973ebf17f7fbb23ce60dcbbd3a8f4a5fff34b289fe54344d7"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các muối plumbat thuộc nhóm 28.41.",
+        "dich": "bieu:2841",
+        "canCu": [
+          {
+            "idCau": "nhom:2824:ct:4#1",
+            "trich": "Loại oxit lưỡng tính này tạo ra plumbates thuộc nhóm 28.41.",
+            "vanTay": "56744d344f55b1631019d15b391ad433db43139b7ddc206d3534fecc96db2435"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2841",
+        "phepThu": "Phân biệt chì oxit lưỡng tính với muối plumbat: các chì oxit (PbO, Pb3O4, PbO2) thuộc nhóm 28.24; còn các muối plumbat do chì dioxit tạo ra thuộc nhóm 28.41.",
+        "canCu": [
+          {
+            "idCau": "nhom:2824:ct:4#1",
+            "trich": "Loại oxit lưỡng tính này tạo ra plumbates thuộc nhóm 28.41.",
+            "vanTay": "56744d344f55b1631019d15b391ad433db43139b7ddc206d3534fecc96db2435"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "truc": "ban-chat-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Phân biệt giữa chì monoxit (litharge, maxicot) (2824.10) và các loại chì oxit khác, chì đỏ, chì da cam (2824.90)."
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2824:8201",
+      "nut": "bieu:2824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chì oxit",
+        "chì monoxit",
+        "chì đỏ",
+        "chì da cam",
+        "chì dioxit"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2824#1",
+      "trich": "Chì oxit; chì đỏ và chì da cam",
+      "vanTay": "1a2ccc9e4b184dfe2ce1cb72c6191f2fa42d9ab8dcc97cfc81ea64ff3c8eb1c8",
+      "cauHoi": "Hàng hóa có phải là chì oxit, chì đỏ hoặc chì da cam không?",
+      "moNguon": "nhom:2824:ct:1#1",
+      "moNguonVanTay": "622a0b215acfbb370dc0a5d2fdd720a0c5ad203d27a44f0a3b59b338909501b1"
+    },
+    {
+      "id": "hs:bieu:2824:8202",
+      "nut": "bieu:2824",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-tru-nhom-2824",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "muối plumbat (28.41)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2824:ct:4#1",
+      "trich": "Loại oxit lưỡng tính này tạo ra plumbates thuộc nhóm 28.41.",
+      "vanTay": "56744d344f55b1631019d15b391ad433db43139b7ddc206d3534fecc96db2435",
+      "cauHoi": "Hàng hóa có phải là muối plumbat thuộc nhóm 28.41 bị loại trừ khỏi nhóm 28.24 không?",
+      "moNguon": "nhom:2824:ct:4#1",
+      "moNguonVanTay": "56744d344f55b1631019d15b391ad433db43139b7ddc206d3534fecc96db2435"
+    },
+    {
+      "id": "hs:bieu:2824:8203",
+      "nut": "bieu:2824",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2841"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2824:ct:4#1",
+          "trich": "Loại oxit lưỡng tính này tạo ra plumbates thuộc nhóm 28.41.",
+          "vanTay": "56744d344f55b1631019d15b391ad433db43139b7ddc206d3534fecc96db2435",
+          "nhom": "bieu:2841"
+        }
+      ],
+      "khongCanhTranh": [],
+      "trich": "Chì oxit; chì đỏ và chì da cam",
+      "nguon": "bieu:2824#1",
+      "vanTay": "1a2ccc9e4b184dfe2ce1cb72c6191f2fa42d9ab8dcc97cfc81ea64ff3c8eb1c8"
+    },
+    {
+      "id": "hs:bieu:282410:8201",
+      "nut": "bieu:282410",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chì monoxit",
+        "litharge",
+        "maxicot",
+        "massicot"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:282410#1",
+      "trich": "- Chì monoxit (litharge, maxicot)",
+      "vanTay": "40448117487e965217924b423ebb6b7f78bd6493cf5e64364137b9b9e6c3a721",
+      "cauHoi": "Hàng hóa có phải là chì monoxit (litharge, maxicot, PbO) không?",
+      "moNguon": "nhom:2824:ct:1#1",
+      "moNguonVanTay": "622a0b215acfbb370dc0a5d2fdd720a0c5ad203d27a44f0a3b59b338909501b1"
+    },
+    {
+      "id": "hs:bieu:28241000:8201",
+      "nut": "bieu:28241000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chì monoxit",
+        "litharge",
+        "maxicot",
+        "massicot"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28241000#1",
+      "trich": "- Chì monoxit (litharge, maxicot)",
+      "vanTay": "40448117487e965217924b423ebb6b7f78bd6493cf5e64364137b9b9e6c3a721",
+      "cauHoi": "Hàng hóa có phải là chì monoxit (litharge, maxicot) thuộc mã 2824.10.00 không?",
+      "moNguon": "nhom:2824:ct:1#1",
+      "moNguonVanTay": "622a0b215acfbb370dc0a5d2fdd720a0c5ad203d27a44f0a3b59b338909501b1"
+    },
+    {
+      "id": "hs:bieu:282490:8201",
+      "nut": "bieu:282490",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chì monoxit",
+        "litharge",
+        "maxicot",
+        "massicot"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:282490#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Hàng hóa có phải là chì oxit khác, chì đỏ hoặc chì da cam (như Pb3O4, PbO2) trừ chì monoxit không?",
+      "tapDu": [
+        "chì monoxit",
+        "litharge",
+        "maxicot",
+        "massicot",
+        "chì đỏ (minium, Pb3O4)",
+        "chì da cam",
+        "chì dioxit (PbO2)"
+      ],
+      "moNguon": "nhom:2824:ct:2#1",
+      "moNguonVanTay": "bbc077f0de3cc2d75dcae791906c2f869a006615f8f90cdd138df64740dc7f34"
+    },
+    {
+      "id": "hs:bieu:28249000:8201",
+      "nut": "bieu:28249000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "ban-chat-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "chì monoxit",
+        "litharge",
+        "maxicot",
+        "massicot"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28249000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
+      "cauHoi": "Hàng hóa có phải là chì oxit khác, chì đỏ hoặc chì da cam trừ chì monoxit thuộc mã 2824.90.00 không?",
+      "tapDu": [
+        "chì monoxit",
+        "litharge",
+        "maxicot",
+        "massicot",
+        "chì đỏ (minium, Pb3O4)",
+        "chì da cam",
+        "chì dioxit (PbO2)"
+      ],
+      "moNguon": "nhom:2824:ct:2#1",
+      "moNguonVanTay": "bbc077f0de3cc2d75dcae791906c2f869a006615f8f90cdd138df64740dc7f34"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:282410",
+      "ten": "- Chì monoxit (litharge, maxicot)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Chú giải chi tiết mục (1) nhóm 28.24 định nghĩa rõ chì monoxit (litharge, massicot, PbO).",
+      "dieuKienIds": [
+        "hs:bieu:282410:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:282490"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:282410#1",
+          "trich": "- Chì monoxit (litharge, maxicot)",
+          "vanTay": "40448117487e965217924b423ebb6b7f78bd6493cf5e64364137b9b9e6c3a721"
+        },
+        {
+          "idCau": "nhom:2824:ct:1#1",
+          "trich": "(1) Chì oxit (chì monoxit, dạng màu đỏ - litharge, dạng màu vàng - massicot) (PbO). ",
+          "vanTay": "622a0b215acfbb370dc0a5d2fdd720a0c5ad203d27a44f0a3b59b338909501b1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:282490",
+      "ten": "- Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Phân nhóm phần còn lại 2824.90 bao gồm chì đỏ (minium Pb3O4), chì da cam và chì dioxit (PbO2) theo chú giải chi tiết mục (2) và (3).",
+      "dieuKienIds": [
+        "hs:bieu:282490:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:282410"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:282490#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "nhom:2824:ct:2#1",
+          "trich": "(2) Trilead tetraoxit (oxit saline chì, chì đỏ, minium) (công thức gần đúng Pb3O4). ",
+          "vanTay": "bbc077f0de3cc2d75dcae791906c2f869a006615f8f90cdd138df64740dc7f34"
+        },
+        {
+          "idCau": "nhom:2824:ct:3#1",
+          "trich": "(3) Chì dioxit (oxit chì màu xám, anhydrit chì) (PbO2). ",
+          "vanTay": "601eec92ac56553973ebf17f7fbb23ce60dcbbd3a8f4a5fff34b289fe54344d7"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28241000",
+      "ten": "- Chì monoxit (litharge, maxicot)",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2824.10.00 trùng hoàn toàn phạm vi phân nhóm 2824.10.",
+      "dieuKienIds": [
+        "hs:bieu:28241000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28241000#1",
+          "trich": "- Chì monoxit (litharge, maxicot)",
+          "vanTay": "40448117487e965217924b423ebb6b7f78bd6493cf5e64364137b9b9e6c3a721"
+        },
+        {
+          "idCau": "nhom:2824:ct:1#1",
+          "trich": "(1) Chì oxit (chì monoxit, dạng màu đỏ - litharge, dạng màu vàng - massicot) (PbO). ",
+          "vanTay": "622a0b215acfbb370dc0a5d2fdd720a0c5ad203d27a44f0a3b59b338909501b1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28249000",
+      "ten": "- Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Mã 8 số 2824.90.00 trùng hoàn toàn phạm vi phân nhóm 2824.90.",
+      "dieuKienIds": [
+        "hs:bieu:28249000:8201"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:28249000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        },
+        {
+          "idCau": "nhom:2824:ct:2#1",
+          "trich": "(2) Trilead tetraoxit (oxit saline chì, chì đỏ, minium) (công thức gần đúng Pb3O4). ",
+          "vanTay": "bbc077f0de3cc2d75dcae791906c2f869a006615f8f90cdd138df64740dc7f34"
+        },
+        {
+          "idCau": "nhom:2824:ct:3#1",
+          "trich": "(3) Chì dioxit (oxit chì màu xám, anhydrit chì) (PbO2). ",
+          "vanTay": "601eec92ac56553973ebf17f7fbb23ce60dcbbd3a8f4a5fff34b289fe54344d7"
+        }
+      ]
+    }
+  ],
+  "tenKhac": [
+    {
+      "ma": "bieu:28249000",
+      "ten": "minium",
+      "canCu": "nhom:2824:ct:2#1",
+      "ghiChu": "Tên đồng nghĩa của chì đỏ (trilead tetraoxit Pb3O4) nêu trong chú giải nhóm 28.24"
+    },
+    {
+      "ma": "bieu:28249000",
+      "ten": "anhydrit chì",
+      "canCu": "nhom:2824:ct:3#1",
+      "ghiChu": "Tên đồng nghĩa của chì dioxit (PbO2) nêu trong chú giải nhóm 28.24"
+    }
+  ],
+  "diemMoHo": []
+}

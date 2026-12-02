@@ -1,0 +1,1143 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2852",
+    "nut": "bieu:2852",
+    "chuong": "28",
+    "ten": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "c0f96e94fbd6295e440cc7b158b0a656e6f8b9180f534abc1ea5c04bf09b3f23",
+    "canCu": [
+      {
+        "idCau": "bieu:2852#1",
+        "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+        "vanTay": "366a62e891c784dc2cd0f4f20f70e90aea2ef3982ab40a189ede04a1cde0c279"
+      },
+      {
+        "idCau": "chuong:28:cg:1:a#1",
+        "trich": "(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hóa học riêng biệt, có hoặc không chứa tạp chất:",
+        "vanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d"
+      },
+      {
+        "idCau": "chuong:28:cg:2#1",
+        "trich": "2. Ngoài các dithionit và sulphoxylat, đã được làm ổn định bằng các chất hữu cơ (nhóm 28.31), carbonat và peroxocarbonat của các bazơ vô cơ (nhóm 28.36), xyanua, oxit xyanua và xyanua phức của các bazơ vô cơ (nhóm 28.37), fulminat, xyanat và thioxyanat, của các bazơ vô cơ (nhóm 28.42), các sản phẩm hữu cơ thuộc các nhóm từ 28.43 đến 28.46 và 28.52 và carbua (nhóm 28.49), chỉ các hợp chất carbon sau đây là được xếp vào Chương này:",
+        "vanTay": "587f57a3b925ff6f9409b61edbfa34c115f71d12dd78a6eb30b2d9101d5b2e99"
+      },
+      {
+        "idCau": "nhom:2852:ct:1#1",
+        "trich": "Nhóm này bao gồm các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống.",
+        "vanTay": "4bbf3df53278607ef58c7032bd095eb6e35a57fddf72e4c1dad063a9fe2859b9"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "dieuKien": "Là hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+        "canCu": [
+          {
+            "idCau": "bieu:2852#1",
+            "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+            "vanTay": "366a62e891c784dc2cd0f4f20f70e90aea2ef3982ab40a189ede04a1cde0c279"
+          },
+          {
+            "idCau": "nhom:2852:ct:1#1",
+            "trich": "Nhóm này bao gồm các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống.",
+            "vanTay": "4bbf3df53278607ef58c7032bd095eb6e35a57fddf72e4c1dad063a9fe2859b9"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Thủy ngân nguyên tố (nhóm 28.05) hoặc chế phẩm thuốc chứa thủy ngân (Chương 30); quặng thần sa tự nhiên (nhóm 26.17)",
+        "dich": "bieu:2805",
+        "canCu": [
+          {
+            "idCau": "nhom:2852:ct:39#1",
+            "trich": "(a) Thủy ngân (nhóm 28.05 hoặc Chương 30).",
+            "vanTay": "48ec7c6063079893854fd8e227e0ba3e5ce5e1e23119f2d09a89cc24ce53326a"
+          },
+          {
+            "idCau": "nhom:2852:ct:11#1",
+            "trich": "Thủy ngân sunphua tự nhiên (sunphua thủy ngân, thần sa tự nhiên) bị loại trừ (nhóm 26.17).",
+            "vanTay": "d96d626d269cbbf03dc6f78abb33c579c09e66cf1078aa9a755ca1fa2a9f3695"
+          }
+        ]
+      },
+      {
+        "moTa": "Hỗn hống của kim loại quý (nhóm 28.43) và hỗn hống của kim loại cơ bản (nhóm 28.53)",
+        "dich": "bieu:2843",
+        "canCu": [
+          {
+            "idCau": "nhom:2852:ct:40#1",
+            "trich": "(b) Những hỗn hống của kim loại quý, những hỗn hống chứa đồng thời kim loại quý và các kim loại cơ bản (nhóm 28.43) và những hỗn hống của toàn bộ kim loại cơ bản (nhóm 28.53).",
+            "vanTay": "bd76f2234f260e8aec26a88fdff4944562e16112c2889911788dfdcba954ede0"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "bieu:2843",
+        "phepThu": "Hỗn hống chứa kim loại quý thuộc nhóm 28.43; hợp chất vô cơ hoặc hữu cơ của thủy ngân (trừ hỗn hống) thuộc nhóm 28.52.",
+        "canCu": [
+          {
+            "idCau": "nhom:2852:ct:40#1",
+            "trich": "(b) Những hỗn hống của kim loại quý, những hỗn hống chứa đồng thời kim loại quý và các kim loại cơ bản (nhóm 28.43) và những hỗn hống của toàn bộ kim loại cơ bản (nhóm 28.53).",
+            "vanTay": "bd76f2234f260e8aec26a88fdff4944562e16112c2889911788dfdcba954ede0"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "bieu:2841",
+        "lyDo": "Nhóm 2841 (Muối của axit oxometalic hoặc axit peroxometalic) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2841#1",
+            "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+            "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2938",
+        "lyDo": "Nhóm 2938 (Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2938#1",
+            "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2842",
+        "lyDo": "Nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2842#1",
+            "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+            "vanTay": "b5275b389a94a4a0f5c17bd8057cf7ef9de0769a879504056d571556188eddbd"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3002",
+        "lyDo": "Nhóm 3002 (Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:3002#1",
+            "trich": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
+            "vanTay": "409b3ab546673e64346f5c14063ea56277bb346f90e4532b76ac316f0ec338fe"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3604",
+        "lyDo": "Nhóm 3604 (Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:3604#1",
+            "trich": "Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+            "vanTay": "d2da2fea8a887b676a157b15f2d730b91c1deae8ab0ee63e19c449085483cfe8"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:0601",
+        "lyDo": "Nhóm 0601 (Củ, thân củ, rễ củ, thân ống và thân rễ, ở dạng ngủ, dạng sinh trưởng hoặc ở dạng hoa; cây và rễ rau diếp xoăn, trừ các loại rễ thuộc nhóm 12.12) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:0601#1",
+            "trich": "Củ, thân củ, rễ củ, thân ống và thân rễ, ở dạng ngủ, dạng sinh trưởng hoặc ở dạng hoa; cây và rễ rau diếp xoăn, trừ các loại rễ thuộc nhóm 12.12",
+            "vanTay": "1c497d3172c06ed4e56dd4154419f5306139e89b2803071ca0e243bd4178df8b"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2825",
+        "lyDo": "Nhóm 2825 (Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2825#1",
+            "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+            "vanTay": "2917b3203071292174cfd232bf1399648462f44f4f4ab59207940d4321f03460"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2830",
+        "lyDo": "Nhóm 2830 (Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2830#1",
+            "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "06fd6935027f5df573f416f242693a8ed5a29a324ae7278894f59414e58b7d69"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2939",
+        "lyDo": "Nhóm 2939 (Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2939#1",
+            "trich": "Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "28bade17c4617bc1290c6b51006183a090f9335a6611532ce2e47169515bdf58"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3204",
+        "lyDo": "Nhóm 3204 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3208",
+        "lyDo": "Nhóm 3208 (Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:3208#1",
+            "trich": "Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này",
+            "vanTay": "8963c0539aed3d3a7f0ecedd42166a9eb0f7d334a1f2e01086e8200a0a0066e4"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7106",
+        "lyDo": "Nhóm 7106 (Bạc (kể cả bạc được mạ vàng hoặc bạch kim), chưa gia công hoặc ở dạng bán thành phẩm, hoặc dạng bột) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:7106#1",
+            "trich": "Bạc (kể cả bạc được mạ vàng hoặc bạch kim), chưa gia công hoặc ở dạng bán thành phẩm, hoặc dạng bột",
+            "vanTay": "724f679bef29a4fd53f5ced2d9c14e7bde80d51d45724547b103baac83794847"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8506",
+        "lyDo": "Nhóm 8506 (Pin và bộ pin) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:8506#1",
+            "trich": "Pin và bộ pin",
+            "vanTay": "7467aa9d804e3f3242d0e4f24485c1248d73a1319ed901a5ff46a9c798b3c905"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9015",
+        "lyDo": "Nhóm 9015 (Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:9015#1",
+            "trich": "Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa",
+            "vanTay": "1d6008365cd376652d686d2d9d98a07cf50f57336e22ac02a22e1134f7466635"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:4823",
+        "lyDo": "Nhóm 4823 (Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo khác, đã cắt theo kích cỡ hoặc hình dạng; các vật phẩm khác bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:4823#1",
+            "trich": "Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo khác, đã cắt theo kích cỡ hoặc hình dạng; các vật phẩm khác bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo",
+            "vanTay": "c8dbc5531236abb9cd16cb7cdaf6b35e00c764f3c51405ff1022796894e9e038"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9403",
+        "lyDo": "Nhóm 9403 (Đồ nội thất khác và các bộ phận của chúng) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:9403#1",
+            "trich": "Đồ nội thất khác và các bộ phận của chúng",
+            "vanTay": "e8d540a364dfa1155e26c611abe4f0c7c0d73c6a779c4b0cebe0d457fe194894"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2833",
+        "lyDo": "Nhóm 2833 (Sulphat; phèn (alums); peroxosulphat (persulphat)) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2833#1",
+            "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+            "vanTay": "439c8a1937f94b918e39678eaa9498261329a256b883537028927b400e1fb184"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2942",
+        "lyDo": "Nhóm 2942 (Hợp chất hữu cơ khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2942#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3402",
+        "lyDo": "Nhóm 3402 (Chất hữu cơ hoạt động bề mặt (trừ xà phòng); các chế phẩm hoạt động bề mặt, các chế phẩm dùng để giặt, rửa (kể cả các chế phẩm dùng để giặt, rửa phụ trợ) và các chế phẩm làm sạch, có hoặc không chứa xà phòng, trừ các loại thuộc nhóm 34.01) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:3402#1",
+            "trich": "Chất hữu cơ hoạt động bề mặt (trừ xà phòng); các chế phẩm hoạt động bề mặt, các chế phẩm dùng để giặt, rửa (kể cả các chế phẩm dùng để giặt, rửa phụ trợ) và các chế phẩm làm sạch, có hoặc không chứa xà phòng, trừ các loại thuộc nhóm 34.01",
+            "vanTay": "c3d4efd295e4fc04a5df2abb694da4d5a25843693dd59450676b2ef528250a55"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:7108",
+        "lyDo": "Nhóm 7108 (Vàng (kể cả vàng mạ bạch kim) chưa gia công hoặc ở dạng bán thành phẩm, hoặc ở dạng bột) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:7108#1",
+            "trich": "Vàng (kể cả vàng mạ bạch kim) chưa gia công hoặc ở dạng bán thành phẩm, hoặc ở dạng bột",
+            "vanTay": "09957fae18f16f380a3f4bfb690730f686334c25897719a653fe8331c48d3d96"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3808",
+        "lyDo": "Nhóm 3808 (Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:3808#1",
+            "trich": "Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)",
+            "vanTay": "0b3f8a69b196788ab5e66554436363635facad4e4bb32948aa1340f2a8439327"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2915",
+        "lyDo": "Nhóm 2915 (Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2915#1",
+            "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "6ead780e63c2d44eab514bf675549c1f6a538f7c26d0eaa643c04a4dc66da910"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3202",
+        "lyDo": "Nhóm 3202 (Chất thuộc da hữu cơ tổng hợp; chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa chất thuộc da tự nhiên; các chế phẩm chứa enzym dùng cho tiền thuộc da) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:3202#1",
+            "trich": "Chất thuộc da hữu cơ tổng hợp; chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa chất thuộc da tự nhiên; các chế phẩm chứa enzym dùng cho tiền thuộc da",
+            "vanTay": "bdc9c4a448d3739afda66a6fcb2eb256fb2ab57e6762b2600815a9e7e0488468"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3401",
+        "lyDo": "Nhóm 3401 (Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:3401#1",
+            "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+            "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9608",
+        "lyDo": "Nhóm 9608 (Bút bi; bút phớt và bút phớt có ruột khác và bút đánh dấu; bút máy, bút máy ngòi ống và các loại bút khác; bút viết giấy nhân bản (duplicating stylos); các loại bút chì bấm hoặc bút chì đẩy; quản bút mực, quản bút chì và các loại quản bút tương tự; bộ phận (kể cả nắp và kẹp bút) của các loại bút kể trên, trừ các loại thuộc nhóm 96.09) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:9608#1",
+            "trich": "Bút bi; bút phớt và bút phớt có ruột khác và bút đánh dấu; bút máy, bút máy ngòi ống và các loại bút khác; bút viết giấy nhân bản (duplicating stylos); các loại bút chì bấm hoặc bút chì đẩy; quản bút mực, quản bút chì và các loại quản bút tương tự; bộ phận (kể cả nắp và kẹp bút) của các loại bút kể trên, trừ các loại thuộc nhóm 96.09",
+            "vanTay": "b8f219a42bc87c740cc7436c8793964ad8d4c518c940ecc95f5d90d0f28e6688"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2829",
+        "lyDo": "Nhóm 2829 (Clorat và perclorat; bromat và perbromat; iodat và periodat) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2829#1",
+            "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+            "vanTay": "8e769dc48b01be7613eb0654efb5d6d843d7c4f4ed8a4fa3840917fbde63a55b"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2936",
+        "lyDo": "Nhóm 2936 (Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2936#1",
+            "trich": "Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào",
+            "vanTay": "e67302bfb6004514eea981199105a51cfbd1589e2c71b8351384ecf60fbb1baf"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9111",
+        "lyDo": "Nhóm 9111 (Vỏ đồng hồ cá nhân và các bộ phận của nó) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:9111#1",
+            "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó",
+            "vanTay": "a18fef073c2095580875ff7bdc2da683011cd233716cb32a2e86889f6c6c7744"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2836",
+        "lyDo": "Nhóm 2836 (Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2836#1",
+            "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+            "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9020",
+        "lyDo": "Nhóm 9020 (Thiết bị thở và mặt nạ phòng khí khác, trừ các mặt nạ bảo hộ mà không có bộ phận cơ khí hoặc không có phin lọc có thể thay thế được) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:9020#1",
+            "trich": "Thiết bị thở và mặt nạ phòng khí khác, trừ các mặt nạ bảo hộ mà không có bộ phận cơ khí hoặc không có phin lọc có thể thay thế được",
+            "vanTay": "e194f31eb78b724dbe6e167e76e522f554786d9b8dba3fa5d2048e60e1eeeace"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9507",
+        "lyDo": "Nhóm 9507 (Cần câu, lưỡi câu và các loại dây câu khác; vợt lưới bắt cá, vợt lưới bắt bướm và các loại lưới tương tự; chim giả làm mồi (trừ các loại thuộc nhóm 92.08 hoặc 97.05) và các dụng cụ cần thiết dùng cho săn hoặc bắn tương tự) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:9507#1",
+            "trich": "Cần câu, lưỡi câu và các loại dây câu khác; vợt lưới bắt cá, vợt lưới bắt bướm và các loại lưới tương tự; chim giả làm mồi (trừ các loại thuộc nhóm 92.08 hoặc 97.05) và các dụng cụ cần thiết dùng cho săn hoặc bắn tương tự",
+            "vanTay": "79a8337db6c6992d2a8cc1c974ace5bb28852d3c9061349fed039b98034094bd"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2812",
+        "lyDo": "Nhóm 2812 (Halogenua và oxit halogenua của phi kim loại) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:2812#1",
+            "trich": "Halogenua và oxit halogenua của phi kim loại",
+            "vanTay": "c2f0b74af8c5d6e7ce2ac6084028cc50e75ce6e453734446bb21f01d3b20ae44"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9114",
+        "lyDo": "Nhóm 9114 (Các bộ phận khác của đồng hồ thời gian hoặc đồng hồ cá nhân) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:9114#1",
+            "trich": "Các bộ phận khác của đồng hồ thời gian hoặc đồng hồ cá nhân",
+            "vanTay": "837d05f1a279858c71c597bd457c63d2de86cde89ae72effec8883476e5b1cc0"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:8479",
+        "lyDo": "Nhóm 8479 (Máy và thiết bị cơ khí có chức năng riêng biệt, chưa được chi tiết hoặc ghi ở nơi khác thuộc Chương này) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:8479#1",
+            "trich": "Máy và thiết bị cơ khí có chức năng riêng biệt, chưa được chi tiết hoặc ghi ở nơi khác thuộc Chương này",
+            "vanTay": "fabb06215dc9c18b8c615d2c11fb7e29ad24345689850c9a4285a9f1e3223406"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:9108",
+        "lyDo": "Nhóm 9108 (Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:9108#1",
+            "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+            "vanTay": "10a259579c7b84fa29aea925bb8638ec416d2c875ad03ff7a04e48dd9e4963c0"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3001",
+        "lyDo": "Nhóm 3001 (Các tuyến và các bộ phận cơ thể khác dùng để chữa bệnh, ở dạng khô, đã hoặc chưa làm thành dạng bột; chiết xuất từ các tuyến hoặc các bộ phận cơ thể khác hoặc từ các dịch tiết của chúng dùng để chữa bệnh; heparin và các muối của nó; các chất khác từ người hoặc động vật được điều chế dùng cho phòng bệnh hoặc chữa bệnh, chưa được chi tiết hoặc ghi ở nơi khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống).",
+        "canCu": [
+          {
+            "idCau": "bieu:3001#1",
+            "trich": "Các tuyến và các bộ phận cơ thể khác dùng để chữa bệnh, ở dạng khô, đã hoặc chưa làm thành dạng bột; chiết xuất từ các tuyến hoặc các bộ phận cơ thể khác hoặc từ các dịch tiết của chúng dùng để chữa bệnh; heparin và các muối của nó; các chất khác từ người hoặc động vật được điều chế dùng cho phòng bệnh hoặc chữa bệnh, chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "596561129155d138b458d15501760540284d166798f1095dd4766ae4a250bbda"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "truc": "muc-do-xac-dinh-hoa-hoc",
+        "kieu": "GIA_TRI",
+        "moTa": "Được xác định về mặt hóa học (2852.10) hay loại khác / chưa xác định về mặt hóa học (2852.90)"
+      },
+      {
+        "truc": "loai-hop-chat-thuy-ngan",
+        "kieu": "GIA_TRI",
+        "moTa": "Trong 2852.10: Thủy ngân sulphat (2852.10.10), hợp chất thủy ngân dùng như chất phát quang (2852.10.20), hay loại khác (2852.10.90). Trong 2852.90: Thủy ngân tanat (2852.90.10), thủy ngân sulphua/polysulphua/polyphosphat/carbua/dị vòng/pepton/protein (2852.90.20), hay loại khác (2852.90.90)"
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2852:8201",
+      "nut": "bieu:2852",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "nhom-hop-chat-vo-co",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:2852#1",
+      "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+      "vanTay": "366a62e891c784dc2cd0f4f20f70e90aea2ef3982ab40a189ede04a1cde0c279",
+      "cauHoi": "Mặt hàng có phải là hợp chất vô cơ hoặc hữu cơ của thủy ngân (đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống) không?",
+      "moNguon": "nhom:2852:ct:1#1",
+      "moNguonVanTay": "4bbf3df53278607ef58c7032bd095eb6e35a57fddf72e4c1dad063a9fe2859b9"
+    },
+    {
+      "id": "hs:bieu:285210:8201",
+      "nut": "bieu:285210",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "muc-do-xac-dinh-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "được xác định về mặt hóa học"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:285210#1",
+      "trich": "- Được xác định về mặt hóa học:",
+      "vanTay": "b94bd846a85ee3aca93b2507a4fd15e864ebdb68abadaaf482e7a8e05c98d3cf",
+      "cauHoi": "Hợp chất của thủy ngân có được xác định về mặt hóa học không?",
+      "tapDu": [
+        "được xác định về mặt hóa học",
+        "chưa xác định về mặt hóa học"
+      ]
+    },
+    {
+      "id": "hs:bieu:28521010:8201",
+      "nut": "bieu:28521010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-hop-chat-thuy-ngan",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "thủy ngân sulphat"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:28521010#1",
+      "trich": "- - Thủy ngân sulphat",
+      "vanTay": "264a78cd3a2b6bf18c384ae0b3932389a83f3851d9843622c42b612d579b2e2a",
+      "cauHoi": "Mặt hàng có phải là thủy ngân sulphat không?"
+    },
+    {
+      "id": "hs:bieu:28521020:8201",
+      "nut": "bieu:28521020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-hop-chat-thuy-ngan",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "các hợp chất của thủy ngân được dùng như chất phát quang"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:28521020#1",
+      "trich": "- - Các hợp chất của thủy ngân được dùng như chất phát quang",
+      "vanTay": "5be1d6c5e02a39791d79f899de1d38179ce86e7666af2c53b06d77c410abbe1d",
+      "cauHoi": "Mặt hàng có phải là hợp chất của thủy ngân được dùng như chất phát quang (đã xác định về mặt hóa học) không?"
+    },
+    {
+      "id": "hs:bieu:28521090:8201",
+      "nut": "bieu:28521090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-hop-chat-thuy-ngan",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "thủy ngân sulphat",
+        "các hợp chất của thủy ngân được dùng như chất phát quang"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28521090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
+      "cauHoi": "Mặt hàng có phải là hợp chất thủy ngân khác đã xác định về mặt hóa học (trừ thủy ngân sulphat và hợp chất thủy ngân dùng như chất phát quang) không?",
+      "moNguon": "nhom:2852:ct:2#1",
+      "moNguonVanTay": "62f32bda6e6f68cc476182ea90942d29748e3f55d3859173d9fb757a9c09f91a"
+    },
+    {
+      "id": "hs:bieu:285290:8201",
+      "nut": "bieu:285290",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "muc-do-xac-dinh-hoa-hoc",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "được xác định về mặt hóa học"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:285290#1",
+      "trich": "- Loại khác:",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec",
+      "cauHoi": "Hợp chất của thủy ngân có thuộc loại chưa xác định về mặt hóa học không?",
+      "tapDu": [
+        "được xác định về mặt hóa học",
+        "chưa xác định về mặt hóa học"
+      ]
+    },
+    {
+      "id": "hs:bieu:28529010:8201",
+      "nut": "bieu:28529010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-hop-chat-thuy-ngan",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "thủy ngân tanat"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:28529010#1",
+      "trich": "- - Thủy ngân tanat",
+      "vanTay": "1691a8b0fd0ba22bd4e00f845bbe76afeaadbdafc0c90e501d3e9355918e9f49",
+      "cauHoi": "Mặt hàng có phải là thủy ngân tanat không?"
+    },
+    {
+      "id": "hs:bieu:28529020:8201",
+      "nut": "bieu:28529020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "truc": "loai-hop-chat-thuy-ngan",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "thủy ngân sulphua; thủy ngân polysulphua; thủy ngân polyphosphat; thủy ngân carbua; hợp chất thủy ngân dị vòng thuộc 2934.99.90; dẫn xuất của pepton thủy ngân; các dẫn xuất protein khác của thủy ngân"
+      ],
+      "mo": "NGHIA_THUONG",
+      "nguon": "bieu:28529020#1",
+      "trich": "- - Thủy ngân sulphua; thủy ngân polysulphua; thủy ngân polyphosphat; thủy ngân carbua; hợp chất thủy ngân dị vòng thuộc 2934.99.90; dẫn xuất của pepton thủy ngân; các dẫn xuất protein khác của thủy ngân",
+      "vanTay": "98a371f0ea18c850e82f8a3abd4f34d253b0f4c72d86a624bac5b2deb5691245",
+      "cauHoi": "Mặt hàng có phải là một trong các hợp chất nêu tại 2852.90.20 (thủy ngân sulphua, polysulphua, polyphosphat, carbua, hợp chất dị vòng, dẫn xuất pepton/protein của thủy ngân) không?"
+    },
+    {
+      "id": "hs:bieu:28529090:8201",
+      "nut": "bieu:28529090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "truc": "loai-hop-chat-thuy-ngan",
+      "kieu": "GIA_TRI",
+      "daTri": false,
+      "tap": [
+        "thủy ngân tanat",
+        "thủy ngân sulphua; thủy ngân polysulphua; thủy ngân polyphosphat; thủy ngân carbua; hợp chất thủy ngân dị vòng thuộc 2934.99.90; dẫn xuất của pepton thủy ngân; các dẫn xuất protein khác của thủy ngân"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28529090#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
+      "cauHoi": "Mặt hàng có phải là hợp chất thủy ngân chưa xác định về mặt hóa học khác (trừ 2852.90.10 và 2852.90.20) không?",
+      "moNguon": "nhom:2852:ct:1#1",
+      "moNguonVanTay": "4bbf3df53278607ef58c7032bd095eb6e35a57fddf72e4c1dad063a9fe2859b9"
+    },
+    {
+      "id": "hs:bieu:2852:8203",
+      "nut": "bieu:2852",
+      "loai": "CANH_TRANH",
+      "nhomCanhTranh": [
+        "bieu:2843"
+      ],
+      "phepThu": [
+        {
+          "nguon": "nhom:2852:ct:40#1",
+          "trich": "(b) Những hỗn hống của kim loại quý, những hỗn hống chứa đồng thời kim loại quý và các kim loại cơ bản (nhóm 28.43) và những hỗn hống của toàn bộ kim loại cơ bản (nhóm 28.53).",
+          "vanTay": "bd76f2234f260e8aec26a88fdff4944562e16112c2889911788dfdcba954ede0",
+          "nhom": "bieu:2843"
+        }
+      ],
+      "khongCanhTranh": [
+        {
+          "nhom": "bieu:2841",
+          "nguon": "bieu:2841#1",
+          "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+          "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665",
+          "lyDo": "Nhóm 2841 (Muối của axit oxometalic hoặc axit peroxometalic) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2938",
+          "nguon": "bieu:2938#1",
+          "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+          "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4",
+          "lyDo": "Nhóm 2938 (Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2842",
+          "nguon": "bieu:2842#1",
+          "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+          "vanTay": "b5275b389a94a4a0f5c17bd8057cf7ef9de0769a879504056d571556188eddbd",
+          "lyDo": "Nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:3002",
+          "nguon": "bieu:3002#1",
+          "trich": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
+          "vanTay": "409b3ab546673e64346f5c14063ea56277bb346f90e4532b76ac316f0ec338fe",
+          "lyDo": "Nhóm 3002 (Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:3604",
+          "nguon": "bieu:3604#1",
+          "trich": "Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+          "vanTay": "d2da2fea8a887b676a157b15f2d730b91c1deae8ab0ee63e19c449085483cfe8",
+          "lyDo": "Nhóm 3604 (Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:0601",
+          "nguon": "bieu:0601#1",
+          "trich": "Củ, thân củ, rễ củ, thân ống và thân rễ, ở dạng ngủ, dạng sinh trưởng hoặc ở dạng hoa; cây và rễ rau diếp xoăn, trừ các loại rễ thuộc nhóm 12.12",
+          "vanTay": "1c497d3172c06ed4e56dd4154419f5306139e89b2803071ca0e243bd4178df8b",
+          "lyDo": "Nhóm 0601 (Củ, thân củ, rễ củ, thân ống và thân rễ, ở dạng ngủ, dạng sinh trưởng hoặc ở dạng hoa; cây và rễ rau diếp xoăn, trừ các loại rễ thuộc nhóm 12.12) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2825",
+          "nguon": "bieu:2825#1",
+          "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+          "vanTay": "2917b3203071292174cfd232bf1399648462f44f4f4ab59207940d4321f03460",
+          "lyDo": "Nhóm 2825 (Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2830",
+          "nguon": "bieu:2830#1",
+          "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "06fd6935027f5df573f416f242693a8ed5a29a324ae7278894f59414e58b7d69",
+          "lyDo": "Nhóm 2830 (Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2939",
+          "nguon": "bieu:2939#1",
+          "trich": "Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+          "vanTay": "28bade17c4617bc1290c6b51006183a090f9335a6611532ce2e47169515bdf58",
+          "lyDo": "Nhóm 2939 (Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:3204",
+          "nguon": "bieu:3204#1",
+          "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+          "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
+          "lyDo": "Nhóm 3204 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:3208",
+          "nguon": "bieu:3208#1",
+          "trich": "Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này",
+          "vanTay": "8963c0539aed3d3a7f0ecedd42166a9eb0f7d334a1f2e01086e8200a0a0066e4",
+          "lyDo": "Nhóm 3208 (Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:7106",
+          "nguon": "bieu:7106#1",
+          "trich": "Bạc (kể cả bạc được mạ vàng hoặc bạch kim), chưa gia công hoặc ở dạng bán thành phẩm, hoặc dạng bột",
+          "vanTay": "724f679bef29a4fd53f5ced2d9c14e7bde80d51d45724547b103baac83794847",
+          "lyDo": "Nhóm 7106 (Bạc (kể cả bạc được mạ vàng hoặc bạch kim), chưa gia công hoặc ở dạng bán thành phẩm, hoặc dạng bột) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:8506",
+          "nguon": "bieu:8506#1",
+          "trich": "Pin và bộ pin",
+          "vanTay": "7467aa9d804e3f3242d0e4f24485c1248d73a1319ed901a5ff46a9c798b3c905",
+          "lyDo": "Nhóm 8506 (Pin và bộ pin) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:9015",
+          "nguon": "bieu:9015#1",
+          "trich": "Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa",
+          "vanTay": "1d6008365cd376652d686d2d9d98a07cf50f57336e22ac02a22e1134f7466635",
+          "lyDo": "Nhóm 9015 (Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:4823",
+          "nguon": "bieu:4823#1",
+          "trich": "Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo khác, đã cắt theo kích cỡ hoặc hình dạng; các vật phẩm khác bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo",
+          "vanTay": "c8dbc5531236abb9cd16cb7cdaf6b35e00c764f3c51405ff1022796894e9e038",
+          "lyDo": "Nhóm 4823 (Giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo khác, đã cắt theo kích cỡ hoặc hình dạng; các vật phẩm khác bằng bột giấy, giấy, bìa, tấm xenlulo hoặc màng xơ sợi xenlulo) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:9403",
+          "nguon": "bieu:9403#1",
+          "trich": "Đồ nội thất khác và các bộ phận của chúng",
+          "vanTay": "e8d540a364dfa1155e26c611abe4f0c7c0d73c6a779c4b0cebe0d457fe194894",
+          "lyDo": "Nhóm 9403 (Đồ nội thất khác và các bộ phận của chúng) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2833",
+          "nguon": "bieu:2833#1",
+          "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+          "vanTay": "439c8a1937f94b918e39678eaa9498261329a256b883537028927b400e1fb184",
+          "lyDo": "Nhóm 2833 (Sulphat; phèn (alums); peroxosulphat (persulphat)) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2942",
+          "nguon": "bieu:2942#1",
+          "trich": "Hợp chất hữu cơ khác",
+          "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc",
+          "lyDo": "Nhóm 2942 (Hợp chất hữu cơ khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:3402",
+          "nguon": "bieu:3402#1",
+          "trich": "Chất hữu cơ hoạt động bề mặt (trừ xà phòng); các chế phẩm hoạt động bề mặt, các chế phẩm dùng để giặt, rửa (kể cả các chế phẩm dùng để giặt, rửa phụ trợ) và các chế phẩm làm sạch, có hoặc không chứa xà phòng, trừ các loại thuộc nhóm 34.01",
+          "vanTay": "c3d4efd295e4fc04a5df2abb694da4d5a25843693dd59450676b2ef528250a55",
+          "lyDo": "Nhóm 3402 (Chất hữu cơ hoạt động bề mặt (trừ xà phòng); các chế phẩm hoạt động bề mặt, các chế phẩm dùng để giặt, rửa (kể cả các chế phẩm dùng để giặt, rửa phụ trợ) và các chế phẩm làm sạch, có hoặc không chứa xà phòng, trừ các loại thuộc nhóm 34.01) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:7108",
+          "nguon": "bieu:7108#1",
+          "trich": "Vàng (kể cả vàng mạ bạch kim) chưa gia công hoặc ở dạng bán thành phẩm, hoặc ở dạng bột",
+          "vanTay": "09957fae18f16f380a3f4bfb690730f686334c25897719a653fe8331c48d3d96",
+          "lyDo": "Nhóm 7108 (Vàng (kể cả vàng mạ bạch kim) chưa gia công hoặc ở dạng bán thành phẩm, hoặc ở dạng bột) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:3808",
+          "nguon": "bieu:3808#1",
+          "trich": "Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)",
+          "vanTay": "0b3f8a69b196788ab5e66554436363635facad4e4bb32948aa1340f2a8439327",
+          "lyDo": "Nhóm 3808 (Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2915",
+          "nguon": "bieu:2915#1",
+          "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+          "vanTay": "6ead780e63c2d44eab514bf675549c1f6a538f7c26d0eaa643c04a4dc66da910",
+          "lyDo": "Nhóm 2915 (Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:3202",
+          "nguon": "bieu:3202#1",
+          "trich": "Chất thuộc da hữu cơ tổng hợp; chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa chất thuộc da tự nhiên; các chế phẩm chứa enzym dùng cho tiền thuộc da",
+          "vanTay": "bdc9c4a448d3739afda66a6fcb2eb256fb2ab57e6762b2600815a9e7e0488468",
+          "lyDo": "Nhóm 3202 (Chất thuộc da hữu cơ tổng hợp; chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa chất thuộc da tự nhiên; các chế phẩm chứa enzym dùng cho tiền thuộc da) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:3401",
+          "nguon": "bieu:3401#1",
+          "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+          "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66",
+          "lyDo": "Nhóm 3401 (Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:9608",
+          "nguon": "bieu:9608#1",
+          "trich": "Bút bi; bút phớt và bút phớt có ruột khác và bút đánh dấu; bút máy, bút máy ngòi ống và các loại bút khác; bút viết giấy nhân bản (duplicating stylos); các loại bút chì bấm hoặc bút chì đẩy; quản bút mực, quản bút chì và các loại quản bút tương tự; bộ phận (kể cả nắp và kẹp bút) của các loại bút kể trên, trừ các loại thuộc nhóm 96.09",
+          "vanTay": "b8f219a42bc87c740cc7436c8793964ad8d4c518c940ecc95f5d90d0f28e6688",
+          "lyDo": "Nhóm 9608 (Bút bi; bút phớt và bút phớt có ruột khác và bút đánh dấu; bút máy, bút máy ngòi ống và các loại bút khác; bút viết giấy nhân bản (duplicating stylos); các loại bút chì bấm hoặc bút chì đẩy; quản bút mực, quản bút chì và các loại quản bút tương tự; bộ phận (kể cả nắp và kẹp bút) của các loại bút kể trên, trừ các loại thuộc nhóm 96.09) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2829",
+          "nguon": "bieu:2829#1",
+          "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+          "vanTay": "8e769dc48b01be7613eb0654efb5d6d843d7c4f4ed8a4fa3840917fbde63a55b",
+          "lyDo": "Nhóm 2829 (Clorat và perclorat; bromat và perbromat; iodat và periodat) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2936",
+          "nguon": "bieu:2936#1",
+          "trich": "Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào",
+          "vanTay": "e67302bfb6004514eea981199105a51cfbd1589e2c71b8351384ecf60fbb1baf",
+          "lyDo": "Nhóm 2936 (Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:9111",
+          "nguon": "bieu:9111#1",
+          "trich": "Vỏ đồng hồ cá nhân và các bộ phận của nó",
+          "vanTay": "a18fef073c2095580875ff7bdc2da683011cd233716cb32a2e86889f6c6c7744",
+          "lyDo": "Nhóm 9111 (Vỏ đồng hồ cá nhân và các bộ phận của nó) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2836",
+          "nguon": "bieu:2836#1",
+          "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+          "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a",
+          "lyDo": "Nhóm 2836 (Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:9020",
+          "nguon": "bieu:9020#1",
+          "trich": "Thiết bị thở và mặt nạ phòng khí khác, trừ các mặt nạ bảo hộ mà không có bộ phận cơ khí hoặc không có phin lọc có thể thay thế được",
+          "vanTay": "e194f31eb78b724dbe6e167e76e522f554786d9b8dba3fa5d2048e60e1eeeace",
+          "lyDo": "Nhóm 9020 (Thiết bị thở và mặt nạ phòng khí khác, trừ các mặt nạ bảo hộ mà không có bộ phận cơ khí hoặc không có phin lọc có thể thay thế được) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:9507",
+          "nguon": "bieu:9507#1",
+          "trich": "Cần câu, lưỡi câu và các loại dây câu khác; vợt lưới bắt cá, vợt lưới bắt bướm và các loại lưới tương tự; chim giả làm mồi (trừ các loại thuộc nhóm 92.08 hoặc 97.05) và các dụng cụ cần thiết dùng cho săn hoặc bắn tương tự",
+          "vanTay": "79a8337db6c6992d2a8cc1c974ace5bb28852d3c9061349fed039b98034094bd",
+          "lyDo": "Nhóm 9507 (Cần câu, lưỡi câu và các loại dây câu khác; vợt lưới bắt cá, vợt lưới bắt bướm và các loại lưới tương tự; chim giả làm mồi (trừ các loại thuộc nhóm 92.08 hoặc 97.05) và các dụng cụ cần thiết dùng cho săn hoặc bắn tương tự) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:2812",
+          "nguon": "bieu:2812#1",
+          "trich": "Halogenua và oxit halogenua của phi kim loại",
+          "vanTay": "c2f0b74af8c5d6e7ce2ac6084028cc50e75ce6e453734446bb21f01d3b20ae44",
+          "lyDo": "Nhóm 2812 (Halogenua và oxit halogenua của phi kim loại) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:9114",
+          "nguon": "bieu:9114#1",
+          "trich": "Các bộ phận khác của đồng hồ thời gian hoặc đồng hồ cá nhân",
+          "vanTay": "837d05f1a279858c71c597bd457c63d2de86cde89ae72effec8883476e5b1cc0",
+          "lyDo": "Nhóm 9114 (Các bộ phận khác của đồng hồ thời gian hoặc đồng hồ cá nhân) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:8479",
+          "nguon": "bieu:8479#1",
+          "trich": "Máy và thiết bị cơ khí có chức năng riêng biệt, chưa được chi tiết hoặc ghi ở nơi khác thuộc Chương này",
+          "vanTay": "fabb06215dc9c18b8c615d2c11fb7e29ad24345689850c9a4285a9f1e3223406",
+          "lyDo": "Nhóm 8479 (Máy và thiết bị cơ khí có chức năng riêng biệt, chưa được chi tiết hoặc ghi ở nơi khác thuộc Chương này) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:9108",
+          "nguon": "bieu:9108#1",
+          "trich": "Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp",
+          "vanTay": "10a259579c7b84fa29aea925bb8638ec416d2c875ad03ff7a04e48dd9e4963c0",
+          "lyDo": "Nhóm 9108 (Máy đồng hồ cá nhân, hoàn chỉnh và đã lắp ráp) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        },
+        {
+          "nhom": "bieu:3001",
+          "nguon": "bieu:3001#1",
+          "trich": "Các tuyến và các bộ phận cơ thể khác dùng để chữa bệnh, ở dạng khô, đã hoặc chưa làm thành dạng bột; chiết xuất từ các tuyến hoặc các bộ phận cơ thể khác hoặc từ các dịch tiết của chúng dùng để chữa bệnh; heparin và các muối của nó; các chất khác từ người hoặc động vật được điều chế dùng cho phòng bệnh hoặc chữa bệnh, chưa được chi tiết hoặc ghi ở nơi khác",
+          "vanTay": "596561129155d138b458d15501760540284d166798f1095dd4766ae4a250bbda",
+          "lyDo": "Nhóm 3001 (Các tuyến và các bộ phận cơ thể khác dùng để chữa bệnh, ở dạng khô, đã hoặc chưa làm thành dạng bột; chiết xuất từ các tuyến hoặc các bộ phận cơ thể khác hoặc từ các dịch tiết của chúng dùng để chữa bệnh; heparin và các muối của nó; các chất khác từ người hoặc động vật được điều chế dùng cho phòng bệnh hoặc chữa bệnh, chưa được chi tiết hoặc ghi ở nơi khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2852 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống)."
+        }
+      ],
+      "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+      "nguon": "bieu:2852#1",
+      "vanTay": "366a62e891c784dc2cd0f4f20f70e90aea2ef3982ab40a189ede04a1cde0c279"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:285210",
+      "ten": "- Được xác định về mặt hóa học:",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân đã được xác định về mặt hóa học.",
+      "dieuKienIds": [
+        "hs:bieu:2852:8201",
+        "hs:bieu:285210:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:285290"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:285210#1",
+          "trich": "- Được xác định về mặt hóa học:",
+          "vanTay": "b94bd846a85ee3aca93b2507a4fd15e864ebdb68abadaaf482e7a8e05c98d3cf"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:285290",
+      "ten": "- Loại khác:",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân chưa xác định về mặt hóa học (sau khi loại trừ 2852.10).",
+      "dieuKienIds": [
+        "hs:bieu:2852:8201",
+        "hs:bieu:285290:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:285210"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:285290#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:28521010",
+      "ten": "- - Thủy ngân sulphat",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Thủy ngân sulphat.",
+      "dieuKienIds": [
+        "hs:bieu:285210:8201",
+        "hs:bieu:28521010:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28521020",
+        "bieu:28521090"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28521010#1",
+          "trich": "- - Thủy ngân sulphat",
+          "vanTay": "264a78cd3a2b6bf18c384ae0b3932389a83f3851d9843622c42b612d579b2e2a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28521020",
+      "ten": "- - Các hợp chất của thủy ngân được dùng như chất phát quang",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Các hợp chất của thủy ngân (đã xác định hóa học) được dùng như chất phát quang.",
+      "dieuKienIds": [
+        "hs:bieu:285210:8201",
+        "hs:bieu:28521020:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28521010",
+        "bieu:28521090"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28521020#1",
+          "trich": "- - Các hợp chất của thủy ngân được dùng như chất phát quang",
+          "vanTay": "5be1d6c5e02a39791d79f899de1d38179ce86e7666af2c53b06d77c410abbe1d"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28521090",
+      "ten": "- - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Hợp chất thủy ngân đã xác định về mặt hóa học khác sau khi loại trừ 2852.10.10 và 2852.10.20.",
+      "dieuKienIds": [
+        "hs:bieu:285210:8201",
+        "hs:bieu:28521090:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28521010",
+        "bieu:28521020"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28521090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28529010",
+      "ten": "- - Thủy ngân tanat",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Thủy ngân tanat.",
+      "dieuKienIds": [
+        "hs:bieu:285290:8201",
+        "hs:bieu:28529010:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28529020",
+        "bieu:28529090"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28529010#1",
+          "trich": "- - Thủy ngân tanat",
+          "vanTay": "1691a8b0fd0ba22bd4e00f845bbe76afeaadbdafc0c90e501d3e9355918e9f49"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28529020",
+      "ten": "- - Thủy ngân sulphua; thủy ngân polysulphua; thủy ngân polyphosphat; thủy ngân carbua; hợp chất thủy ngân dị vòng thuộc 2934.99.90; dẫn xuất của pepton thủy ngân; các dẫn xuất protein khác của thủy ngân",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Các hợp chất thủy ngân liệt kê cụ thể tại 2852.90.20.",
+      "dieuKienIds": [
+        "hs:bieu:285290:8201",
+        "hs:bieu:28529020:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28529010",
+        "bieu:28529090"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28529020#1",
+          "trich": "- - Thủy ngân sulphua; thủy ngân polysulphua; thủy ngân polyphosphat; thủy ngân carbua; hợp chất thủy ngân dị vòng thuộc 2934.99.90; dẫn xuất của pepton thủy ngân; các dẫn xuất protein khác của thủy ngân",
+          "vanTay": "98a371f0ea18c850e82f8a3abd4f34d253b0f4c72d86a624bac5b2deb5691245"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:28529090",
+      "ten": "- - Loại khác",
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "cauHoi": null,
+      "lyDo": "Hợp chất thủy ngân chưa xác định hóa học khác sau khi loại trừ 2852.90.10 và 2852.90.20.",
+      "dieuKienIds": [
+        "hs:bieu:285290:8201",
+        "hs:bieu:28529090:8201"
+      ],
+      "loaiAnhEm": [
+        "bieu:28529010",
+        "bieu:28529020"
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:28529090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": [],
+  "tenKhac": []
+}
