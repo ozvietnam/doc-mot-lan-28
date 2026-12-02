@@ -596,7 +596,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác"
       ],
@@ -614,7 +614,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2934",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất có chứa 1 vòng thiazol chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc"
       ],
@@ -632,7 +632,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293410",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất có chứa 1 vòng thiazol chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc"
       ],
@@ -650,7 +650,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2934",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất có chứa trong cấu trúc 1 hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm"
       ],
@@ -668,7 +668,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293420",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất có chứa trong cấu trúc 1 hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm"
       ],
@@ -686,7 +686,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2934",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất có chứa trong cấu trúc 1 hệ vòng phenothiazin (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm"
       ],
@@ -704,7 +704,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293430",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất có chứa trong cấu trúc 1 hệ vòng phenothiazin (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm"
       ],
@@ -722,7 +722,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2934",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất có chứa 1 vòng thiazol chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc"
       ],
@@ -740,7 +740,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2934",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất có chứa trong cấu trúc 1 hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm"
       ],
@@ -758,7 +758,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2934",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất có chứa trong cấu trúc 1 hệ vòng phenothiazin (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm"
       ],
@@ -776,7 +776,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29349",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Aminorex (INN), brotizolam (INN), clotiazepam (INN), cloxazolam (INN), dextromoramide (INN), haloxazolam (INN), ketazolam (INN), mesocarb (INN), oxazolam (INN), pemoline (INN), phendimetrazine (INN), phenmetrazine (INN) và sufentanil (INN); muối của chúng"
       ],
@@ -794,7 +794,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293491",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Aminorex (INN), brotizolam (INN), clotiazepam (INN), cloxazolam (INN), dextromoramide (INN), haloxazolam (INN), ketazolam (INN), mesocarb (INN), oxazolam (INN), pemoline (INN), phendimetrazine (INN), phenmetrazine (INN) và sufentanil (INN); muối của chúng"
       ],
@@ -812,7 +812,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29349",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các fentanyl khác và các dẫn xuất của chúng"
       ],
@@ -830,7 +830,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293492",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các fentanyl khác và các dẫn xuất của chúng"
       ],
@@ -848,7 +848,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29349",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Aminorex (INN), brotizolam (INN), clotiazepam (INN), cloxazolam (INN), dextromoramide (INN), haloxazolam (INN), ketazolam (INN), mesocarb (INN), oxazolam (INN), pemoline (INN), phendimetrazine (INN), phenmetrazine (INN) và sufentanil (INN); muối của chúng"
       ],
@@ -866,7 +866,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29349",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các fentanyl khác và các dẫn xuất của chúng"
       ],
@@ -884,7 +884,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các axit nucleic và muối của chúng"
       ],
@@ -902,7 +902,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Sultones; sultams; diltiazem"
       ],
@@ -920,7 +920,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit 6-Aminopenicillanic"
       ],
@@ -938,7 +938,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "3-Azido-3-deoxythymidine"
       ],
@@ -970,7 +970,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Oxadiazon, với độ tinh khiết tối thiểu là 94%"
       ],
@@ -988,7 +988,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các axit nucleic và muối của chúng"
       ],
@@ -1006,7 +1006,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Sultones; sultams; diltiazem"
       ],
@@ -1024,7 +1024,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit 6-Aminopenicillanic"
       ],
@@ -1042,7 +1042,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "3-Azido-3-deoxythymidine"
       ],
@@ -1060,7 +1060,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293499",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Oxadiazon, với độ tinh khiết tối thiểu là 94%"
       ],
@@ -1069,6 +1069,323 @@
       "nguon": "bieu:29349950#1",
       "trich": "- - - Oxadiazon, với độ tinh khiết tối thiểu là 94%",
       "vanTay": "76c7d9d6c90db9a8827c58a97cebb9b9ef08b80635de92424b0c1707b5d495cf"
+    },
+    {
+      "id": "hs:bieu:2934:8102",
+      "nut": "bieu:2934",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2934:ct:30#1",
+      "moNguonVanTay": "85d0258d6805d991d1ea918fd558a88ed44e4a35dd0162d16f8188fe3affbf1a",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2934 (theo chú giải loại trừ) không?",
+      "trich": "Các dẫn xuất của fentanyl chứa trong cấu trúc của chúng các hợp chất dị vòng chỉ có dị tố nitơ, bị loại trừ (nhóm 2933).",
+      "nguon": "nhom:2934:ct:30#1",
+      "vanTay": "85d0258d6805d991d1ea918fd558a88ed44e4a35dd0162d16f8188fe3affbf1a"
+    },
+    {
+      "id": "hs:bieu:2934:8103",
+      "nut": "bieu:2934",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2934:ct:31#1",
+      "moNguonVanTay": "3709135a1bd4540ea0468c60421364c57bec156493b6eb1a5df738e7be1f3f1d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2934 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này loại trừ thủy ngân nucleat thỏa mãn mô tả trong nhóm 28.52 và polymer mạch vòng của thioaldehyt (nhóm 29.30).\n",
+      "nguon": "nhom:2934:ct:31#1",
+      "vanTay": "3709135a1bd4540ea0468c60421364c57bec156493b6eb1a5df738e7be1f3f1d"
+    },
+    {
+      "id": "hs:bieu:2934:8104",
+      "nut": "bieu:2934",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2934 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2934:8105",
+      "nut": "bieu:2934",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2934 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2934:8106",
+      "nut": "bieu:2934",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2934 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2934:8107",
+      "nut": "bieu:2934",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2934 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2934:8108",
+      "nut": "bieu:2934",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2934 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2934:8109",
+      "nut": "bieu:2934",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2934 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2934:8110",
+      "nut": "bieu:2934",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2934 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:2934:8201",
+      "nut": "bieu:2934",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293410",
+        "bieu:29349"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:29349#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2934:8202",
+      "nut": "bieu:2934",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293420",
+        "bieu:29349"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:29349#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2934:8203",
+      "nut": "bieu:2934",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293430",
+        "bieu:29349"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:29349#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:293492:8102",
+      "nut": "bieu:293492",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (293491) không?",
+      "trich": "- - Các fentanyl khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293492#1",
+      "vanTay": "28ea98a6a64f46bbf721c13a51327f6b21574ed14c9703e5c2a8dab458dde463"
+    },
+    {
+      "id": "hs:bieu:29349:8201",
+      "nut": "bieu:29349",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293491",
+        "bieu:293492"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các fentanyl khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293492#1",
+      "vanTay": "28ea98a6a64f46bbf721c13a51327f6b21574ed14c9703e5c2a8dab458dde463"
+    },
+    {
+      "id": "hs:bieu:29349:8202",
+      "nut": "bieu:29349",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293491",
+        "bieu:293499"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:293499#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29349:8203",
+      "nut": "bieu:29349",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293492",
+        "bieu:293499"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:293499#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:293499:8201",
+      "nut": "bieu:293499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29349910",
+        "bieu:29349990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29349990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:293499:8202",
+      "nut": "bieu:293499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29349920",
+        "bieu:29349990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29349990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:293499:8203",
+      "nut": "bieu:293499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29349930",
+        "bieu:29349990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29349990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:293499:8204",
+      "nut": "bieu:293499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29349940",
+        "bieu:29349990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29349990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:293499:8205",
+      "nut": "bieu:293499",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29349950",
+        "bieu:29349990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29349990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:2934:8204",
+      "nut": "bieu:2934",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:2934",
+        "bieu:2930"
+      ],
+      "cach": "CHU_GIAI",
+      "trich": "Tuy nhiên, nếu hai hoặc nhiều vòng dị vòng được định danh đặc biệt ở cấp phân nhóm, thì hợp chất này sẽ được phân loại vào phân nhóm cụ thể cuối cùng theo số thứ tự đánh số.",
+      "nguon": "chuong:29:pc:X:kq:48#1",
+      "vanTay": "1bffe3bfbbcd1d56158c0fea9e4ec0640a79268df8fdc1fb7d25400fe6e51e65"
+    },
+    {
+      "id": "hs:bieu:2934:8205",
+      "nut": "bieu:2934",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:2934",
+        "bieu:2931"
+      ],
+      "cach": "CHU_GIAI",
+      "trich": "Tuy nhiên, nếu hai hoặc nhiều vòng dị vòng được định danh đặc biệt ở cấp phân nhóm, thì hợp chất này sẽ được phân loại vào phân nhóm cụ thể cuối cùng theo số thứ tự đánh số.",
+      "nguon": "chuong:29:pc:X:kq:48#1",
+      "vanTay": "1bffe3bfbbcd1d56158c0fea9e4ec0640a79268df8fdc1fb7d25400fe6e51e65"
     }
   ],
   "ma6": [

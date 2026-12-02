@@ -585,7 +585,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên"
       ],
@@ -603,7 +603,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2917",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit carboxylic đa chức mạch hở, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên"
       ],
@@ -621,7 +621,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29171",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit oxalic, muối và este của nó"
       ],
@@ -639,7 +639,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291711",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit oxalic, muối và este của nó"
       ],
@@ -657,7 +657,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29171",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit adipic, muối và este của nó"
       ],
@@ -675,7 +675,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291712",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dioctyl adipat"
       ],
@@ -693,7 +693,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291712",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dioctyl adipat"
       ],
@@ -711,7 +711,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29171",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit azelaic, axit sebacic, muối và este của chúng"
       ],
@@ -729,7 +729,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291713",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit azelaic, axit sebacic, muối và este của chúng"
       ],
@@ -747,7 +747,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29171",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Anhydrit maleic"
       ],
@@ -765,7 +765,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291714",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Anhydrit maleic"
       ],
@@ -783,7 +783,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29171",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit oxalic, muối và este của nó"
       ],
@@ -801,7 +801,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29171",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit adipic, muối và este của nó"
       ],
@@ -819,7 +819,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29171",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit azelaic, axit sebacic, muối và este của chúng"
       ],
@@ -837,7 +837,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29171",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Anhydrit maleic"
       ],
@@ -868,7 +868,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2917",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit carboxylic đa chức của cyclanic, cyclenic hoặc cycloterpenic, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên"
       ],
@@ -886,7 +886,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291720",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit carboxylic đa chức của cyclanic, cyclenic hoặc cycloterpenic, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên"
       ],
@@ -904,7 +904,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2917",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit carboxylic thơm đa chức, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên"
       ],
@@ -922,7 +922,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dioctyl orthophthalates"
       ],
@@ -940,7 +940,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291732",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dioctyl orthophthalates"
       ],
@@ -958,7 +958,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dinonyl hoặc didecyl orthophthalates"
       ],
@@ -976,7 +976,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291733",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dinonyl hoặc didecyl orthophthalates"
       ],
@@ -994,7 +994,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các este khác của axit orthophthalic"
       ],
@@ -1012,7 +1012,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291734",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dibutyl orthophthalates"
       ],
@@ -1030,7 +1030,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291734",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dibutyl orthophthalates"
       ],
@@ -1048,7 +1048,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Phthalic anhydrit"
       ],
@@ -1066,7 +1066,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291735",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Phthalic anhydrit"
       ],
@@ -1084,7 +1084,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit terephthalic và muối của nó"
       ],
@@ -1102,7 +1102,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291736",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit terephthalic và muối của nó"
       ],
@@ -1120,7 +1120,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dimetyl terephthalat"
       ],
@@ -1138,7 +1138,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291737",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dimetyl terephthalat"
       ],
@@ -1156,7 +1156,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dioctyl orthophthalates"
       ],
@@ -1174,7 +1174,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dinonyl hoặc didecyl orthophthalates"
       ],
@@ -1192,7 +1192,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các este khác của axit orthophthalic"
       ],
@@ -1210,7 +1210,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Phthalic anhydrit"
       ],
@@ -1228,7 +1228,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit terephthalic và muối của nó"
       ],
@@ -1246,7 +1246,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29173",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dimetyl terephthalat"
       ],
@@ -1264,7 +1264,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291739",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Trioctyltrimellitate"
       ],
@@ -1282,7 +1282,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291739",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các hợp chất phthalic khác của loại được sử dụng như chất hóa dẻo và este của anhydrit phthalic (SEN)"
       ],
@@ -1300,7 +1300,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291739",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Trioctyltrimellitate"
       ],
@@ -1318,7 +1318,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291739",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các hợp chất phthalic khác của loại được sử dụng như chất hóa dẻo và este của anhydrit phthalic (SEN)"
       ],
@@ -1327,6 +1327,373 @@
       "nguon": "bieu:29173920#1",
       "trich": "- - - Các hợp chất phthalic khác của loại được sử dụng như chất hóa dẻo và este của anhydrit phthalic (SEN)",
       "vanTay": "ee5d200ec1bfd1c59da12545002d23a49f77c41c6ac7134ac1e325763722fa82"
+    },
+    {
+      "id": "hs:bieu:2917:8102",
+      "nut": "bieu:2917",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:a#1",
+      "moNguonVanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2917 (theo chú giải loại trừ) không?",
+      "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+      "nguon": "chuong:29:cg:1:a#1",
+      "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+    },
+    {
+      "id": "hs:bieu:2917:8103",
+      "nut": "bieu:2917",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2917 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2917:8104",
+      "nut": "bieu:2917",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2917 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2917:8105",
+      "nut": "bieu:2917",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2917 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2917:8106",
+      "nut": "bieu:2917",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2917 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2917:8107",
+      "nut": "bieu:2917",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2917 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2917:8108",
+      "nut": "bieu:2917",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2917 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2917:8109",
+      "nut": "bieu:2917",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2917 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:29171:8201",
+      "nut": "bieu:29171",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291711",
+        "bieu:291719"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:291719#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29171:8202",
+      "nut": "bieu:29171",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291712",
+        "bieu:291719"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:291719#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29171:8203",
+      "nut": "bieu:29171",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291713",
+        "bieu:291719"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:291719#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29171:8204",
+      "nut": "bieu:29171",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291714",
+        "bieu:291719"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:291719#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:291712:8201",
+      "nut": "bieu:291712",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29171210",
+        "bieu:29171290"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29171290#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:291734:8102",
+      "nut": "bieu:291734",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (291732, 291733) không?",
+      "trich": "- - Các este khác của axit orthophthalic:",
+      "nguon": "bieu:291734#1",
+      "vanTay": "55279ae490393f765a31011bd54d6850f28839ca6a5f80cac9e6e1d235950501"
+    },
+    {
+      "id": "hs:bieu:29173:8201",
+      "nut": "bieu:29173",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291732",
+        "bieu:291734"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các este khác của axit orthophthalic:",
+      "nguon": "bieu:291734#1",
+      "vanTay": "55279ae490393f765a31011bd54d6850f28839ca6a5f80cac9e6e1d235950501"
+    },
+    {
+      "id": "hs:bieu:29173:8202",
+      "nut": "bieu:29173",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291733",
+        "bieu:291734"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các este khác của axit orthophthalic:",
+      "nguon": "bieu:291734#1",
+      "vanTay": "55279ae490393f765a31011bd54d6850f28839ca6a5f80cac9e6e1d235950501"
+    },
+    {
+      "id": "hs:bieu:29173:8203",
+      "nut": "bieu:29173",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291732",
+        "bieu:291739"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291739#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29173:8204",
+      "nut": "bieu:29173",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291733",
+        "bieu:291739"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291739#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29173:8205",
+      "nut": "bieu:29173",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291734",
+        "bieu:291739"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291739#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29173:8206",
+      "nut": "bieu:29173",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291735",
+        "bieu:291739"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291739#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29173:8207",
+      "nut": "bieu:29173",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291736",
+        "bieu:291739"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291739#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29173:8208",
+      "nut": "bieu:29173",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291737",
+        "bieu:291739"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291739#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:291734:8201",
+      "nut": "bieu:291734",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29173410",
+        "bieu:29173490"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29173490#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:29173920:8102",
+      "nut": "bieu:29173920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (29173910) không?",
+      "trich": "- - - Các hợp chất phthalic khác của loại được sử dụng như chất hóa dẻo và este của anhydrit phthalic (SEN)",
+      "nguon": "bieu:29173920#1",
+      "vanTay": "ee5d200ec1bfd1c59da12545002d23a49f77c41c6ac7134ac1e325763722fa82"
+    },
+    {
+      "id": "hs:bieu:291739:8201",
+      "nut": "bieu:291739",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29173910",
+        "bieu:29173920"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Các hợp chất phthalic khác của loại được sử dụng như chất hóa dẻo và este của anhydrit phthalic (SEN)",
+      "nguon": "bieu:29173920#1",
+      "vanTay": "ee5d200ec1bfd1c59da12545002d23a49f77c41c6ac7134ac1e325763722fa82"
+    },
+    {
+      "id": "hs:bieu:291739:8202",
+      "nut": "bieu:291739",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29173910",
+        "bieu:29173990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29173990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:291739:8203",
+      "nut": "bieu:291739",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29173920",
+        "bieu:29173990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29173990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
     }
   ],
   "ma6": [

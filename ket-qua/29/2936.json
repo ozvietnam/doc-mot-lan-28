@@ -748,7 +748,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào"
       ],
@@ -766,7 +766,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2936",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin và các dẫn xuất của chúng, chưa pha trộn"
       ],
@@ -784,7 +784,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin A và các dẫn xuất của chúng"
       ],
@@ -802,7 +802,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293621",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin A và các dẫn xuất của chúng"
       ],
@@ -820,7 +820,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin B1 và các dẫn xuất của nó"
       ],
@@ -838,7 +838,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293622",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin B1 và các dẫn xuất của nó"
       ],
@@ -856,7 +856,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin B2 và các dẫn xuất của nó"
       ],
@@ -874,7 +874,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293623",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin B2 và các dẫn xuất của nó"
       ],
@@ -892,7 +892,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó"
       ],
@@ -910,7 +910,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293624",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó"
       ],
@@ -928,7 +928,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin B6 và các dẫn xuất của nó"
       ],
@@ -946,7 +946,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293625",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin B6 và các dẫn xuất của nó"
       ],
@@ -964,7 +964,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin B12 và các dẫn xuất của nó"
       ],
@@ -982,7 +982,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293626",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin B12 và các dẫn xuất của nó"
       ],
@@ -1000,7 +1000,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin C và các dẫn xuất của nó"
       ],
@@ -1018,7 +1018,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293627",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin C và các dẫn xuất của nó"
       ],
@@ -1036,7 +1036,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin E và các dẫn xuất của nó"
       ],
@@ -1054,7 +1054,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293628",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin E và các dẫn xuất của nó"
       ],
@@ -1072,7 +1072,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin khác và các dẫn xuất của chúng"
       ],
@@ -1090,7 +1090,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293629",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vitamin khác và các dẫn xuất của chúng"
       ],
@@ -1108,7 +1108,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2936",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, kể cả các chất cô đặc tự nhiên"
       ],
@@ -1126,7 +1126,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293690",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, kể cả các chất cô đặc tự nhiên"
       ],
@@ -1135,6 +1135,284 @@
       "nguon": "bieu:29369000#1",
       "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên",
       "vanTay": "61629e57f1cbd5eeee40279ec3ec8d22e4e44a4ff910b787e395be44de6a2795"
+    },
+    {
+      "id": "hs:bieu:2936:8102",
+      "nut": "bieu:2936",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2936:ct:128#1",
+      "moNguonVanTay": "3f5c782761c11e9549744fa690a44dd907b4a8427e272bb086e46ce40b8ec737",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2936 (theo chú giải loại trừ) không?",
+      "trich": "LOẠI TRỪ",
+      "nguon": "nhom:2936:ct:128#1",
+      "vanTay": "3f5c782761c11e9549744fa690a44dd907b4a8427e272bb086e46ce40b8ec737"
+    },
+    {
+      "id": "hs:bieu:2936:8103",
+      "nut": "bieu:2936",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2936:ct:129#1",
+      "moNguonVanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2936 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm:",
+      "nguon": "nhom:2936:ct:129#1",
+      "vanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2"
+    },
+    {
+      "id": "hs:bieu:2936:8104",
+      "nut": "bieu:2936",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2936 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2936:8105",
+      "nut": "bieu:2936",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2936 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2936:8106",
+      "nut": "bieu:2936",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2936 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2936:8107",
+      "nut": "bieu:2936",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2936 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2936:8108",
+      "nut": "bieu:2936",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2936 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2936:8109",
+      "nut": "bieu:2936",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2936 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2936:8110",
+      "nut": "bieu:2936",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2936 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:293690:8102",
+      "nut": "bieu:293690",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (29362) không?",
+      "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên",
+      "nguon": "bieu:293690#1",
+      "vanTay": "61629e57f1cbd5eeee40279ec3ec8d22e4e44a4ff910b787e395be44de6a2795"
+    },
+    {
+      "id": "hs:bieu:2936:8201",
+      "nut": "bieu:2936",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29362",
+        "bieu:293690"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên",
+      "nguon": "bieu:293690#1",
+      "vanTay": "61629e57f1cbd5eeee40279ec3ec8d22e4e44a4ff910b787e395be44de6a2795"
+    },
+    {
+      "id": "hs:bieu:293629:8102",
+      "nut": "bieu:293629",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (293621, 293622, 293623, 293624, 293625, 293626, 293627, 293628) không?",
+      "trich": "- - Vitamin khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293629#1",
+      "vanTay": "23adb5c48be4db5fef7cda668cf15dd052fd5a217c6be36ce53d9d2b22686526"
+    },
+    {
+      "id": "hs:bieu:29362:8201",
+      "nut": "bieu:29362",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293621",
+        "bieu:293629"
+      ],
+      "cach": "TRU",
+      "trich": "- - Vitamin khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293629#1",
+      "vanTay": "23adb5c48be4db5fef7cda668cf15dd052fd5a217c6be36ce53d9d2b22686526"
+    },
+    {
+      "id": "hs:bieu:29362:8202",
+      "nut": "bieu:29362",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293622",
+        "bieu:293629"
+      ],
+      "cach": "TRU",
+      "trich": "- - Vitamin khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293629#1",
+      "vanTay": "23adb5c48be4db5fef7cda668cf15dd052fd5a217c6be36ce53d9d2b22686526"
+    },
+    {
+      "id": "hs:bieu:29362:8203",
+      "nut": "bieu:29362",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293623",
+        "bieu:293629"
+      ],
+      "cach": "TRU",
+      "trich": "- - Vitamin khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293629#1",
+      "vanTay": "23adb5c48be4db5fef7cda668cf15dd052fd5a217c6be36ce53d9d2b22686526"
+    },
+    {
+      "id": "hs:bieu:29362:8204",
+      "nut": "bieu:29362",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293624",
+        "bieu:293629"
+      ],
+      "cach": "TRU",
+      "trich": "- - Vitamin khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293629#1",
+      "vanTay": "23adb5c48be4db5fef7cda668cf15dd052fd5a217c6be36ce53d9d2b22686526"
+    },
+    {
+      "id": "hs:bieu:29362:8205",
+      "nut": "bieu:29362",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293625",
+        "bieu:293629"
+      ],
+      "cach": "TRU",
+      "trich": "- - Vitamin khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293629#1",
+      "vanTay": "23adb5c48be4db5fef7cda668cf15dd052fd5a217c6be36ce53d9d2b22686526"
+    },
+    {
+      "id": "hs:bieu:29362:8206",
+      "nut": "bieu:29362",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293626",
+        "bieu:293629"
+      ],
+      "cach": "TRU",
+      "trich": "- - Vitamin khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293629#1",
+      "vanTay": "23adb5c48be4db5fef7cda668cf15dd052fd5a217c6be36ce53d9d2b22686526"
+    },
+    {
+      "id": "hs:bieu:29362:8207",
+      "nut": "bieu:29362",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293627",
+        "bieu:293629"
+      ],
+      "cach": "TRU",
+      "trich": "- - Vitamin khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293629#1",
+      "vanTay": "23adb5c48be4db5fef7cda668cf15dd052fd5a217c6be36ce53d9d2b22686526"
+    },
+    {
+      "id": "hs:bieu:29362:8208",
+      "nut": "bieu:29362",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293628",
+        "bieu:293629"
+      ],
+      "cach": "TRU",
+      "trich": "- - Vitamin khác và các dẫn xuất của chúng",
+      "nguon": "bieu:293629#1",
+      "vanTay": "23adb5c48be4db5fef7cda668cf15dd052fd5a217c6be36ce53d9d2b22686526"
     }
   ],
   "ma6": [

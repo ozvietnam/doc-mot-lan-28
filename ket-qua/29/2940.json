@@ -283,6 +283,17 @@
             "vanTay": "65bd5eed8cf505eba1716d72f6c109ba27bd6d94faa9b574d47250dc1db09f81"
           }
         ]
+      },
+      {
+        "nhom": "1701",
+        "tieuChiTach": "Nhóm 29.40 chỉ gồm đường tinh khiết về mặt hóa học trừ đường sacaroza (sucrose thuộc nhóm 17.01 kể cả khi tinh khiết về mặt hóa học), lactoza, mantoza, glucoza và fructoza.",
+        "cauHoiPhu": "Đường tinh khiết về mặt hóa học của khách có phải là đường sacaroza (nhóm 17.01) không?",
+        "canCu": [
+          {
+            "idCau": "bieu:2940#1",
+            "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39"
+          }
+        ]
       }
     ],
     "khongCanhTranh": [
@@ -387,23 +398,6 @@
             "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40"
           }
         ]
-      },
-      {
-        "nhom": "1701",
-        "tenNhom": "Đường mía hoặc đường củ cải và đường sucroza tinh khiết về mặt hóa học, ở thể rắn",
-        "lyDo": "Nhóm 1701 (Đường mía hoặc đường củ cải và đường sucroza tinh khiết về mặt hóa học, ở thể rắn) thuộc Chương 17 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2940 (Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39), chỉ trùng từ khóa trong tài liệu tra cứu.",
-        "canCu": [
-          {
-            "idCau": "bieu:2940#1",
-            "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39",
-            "vanTay": "6f48c40589e66be46484cef65f817e46653eb9da599f7d95322f5cbd75a56a28"
-          },
-          {
-            "idCau": "bieu:1701#1",
-            "trich": "Đường mía hoặc đường củ cải và đường sucroza tinh khiết về mặt hóa học, ở thể rắn",
-            "vanTay": "e5115eb02de8f7201d531a67a9c81fac4dbea816e1a64bd7469fc51d460d3194"
-          }
-        ]
       }
     ],
     "trucPhanNhom": [
@@ -446,7 +440,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39"
       ],
@@ -464,7 +458,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2940",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39"
       ],
@@ -482,7 +476,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_294000",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39"
       ],
@@ -491,6 +485,156 @@
       "nguon": "bieu:29400000#1",
       "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39",
       "vanTay": "6f48c40589e66be46484cef65f817e46653eb9da599f7d95322f5cbd75a56a28"
+    },
+    {
+      "id": "hs:bieu:2940:8102",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2940:ct:16#3",
+      "moNguonVanTay": "094d6d2ce3f00657fc2f02eca28c8294e2021355c308d94d235042540e16fa68",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "Tuy nhiên, glycosit tự nhiên thì bị loại trừ (nhóm 29.38). ",
+      "nguon": "nhom:2940:ct:16#3",
+      "vanTay": "094d6d2ce3f00657fc2f02eca28c8294e2021355c308d94d235042540e16fa68"
+    },
+    {
+      "id": "hs:bieu:2940:8103",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2940:ct:16#4",
+      "moNguonVanTay": "b604cac4cbfa253a02e115beb06116198ed46b5b4f8563d25133c5b9fa5d1e5f",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "Ete, axetal và este đường là thành phần của sản phẩm thuộc các nhóm 29.37, 29.38, 29.39 hoặc bất kỳ nhóm nào đứng sau nhóm 29.40 thì cũng bị loại trừ (xem Chú giải Chi tiết Khái quát chung của Chương này, phần (E).",
+      "nguon": "nhom:2940:ct:16#4",
+      "vanTay": "b604cac4cbfa253a02e115beb06116198ed46b5b4f8563d25133c5b9fa5d1e5f"
+    },
+    {
+      "id": "hs:bieu:2940:8104",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2940:ct:25#1",
+      "moNguonVanTay": "f765dac4c5d817dae3d365ce3b1857c5a6f3ddc8cf3a747603326fb8aafd70d8",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "Tuy nhiên, nhóm này không bao gồm các hỗn hợp ete đường, axetal đường, este đường hoặc muối của chúng được trộn theo tỉ lệ chủ định, cũng không bao gồm các sản phẩm đã cố tình chế biến hoặc sản xuất từ nguyên liệu ban đầu trong đó các thành phần không đường là hỗn hợp, ví dụ như, este đường làm từ axit béo thuộc nhóm 38.23. ",
+      "nguon": "nhom:2940:ct:25#1",
+      "vanTay": "f765dac4c5d817dae3d365ce3b1857c5a6f3ddc8cf3a747603326fb8aafd70d8"
+    },
+    {
+      "id": "hs:bieu:2940:8105",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2940:8106",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2940:8107",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2940:8108",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2940:8109",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2940:8110",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2940:8111",
+      "nut": "bieu:2940",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2940 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
     }
   ],
   "ma6": [

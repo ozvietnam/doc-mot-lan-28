@@ -1526,7 +1526,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dẫn xuất halogen hóa của hydrocarbon"
       ],
@@ -1544,7 +1544,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2903",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất clo hóa của hydrocarbon mạch hở, no"
       ],
@@ -1562,7 +1562,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorometan (clorua metyl) và cloroetan (clorua etyl)"
       ],
@@ -1580,7 +1580,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290311",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorometan (clorua metyl)"
       ],
@@ -1598,7 +1598,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290311",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorometan (clorua metyl)"
       ],
@@ -1616,7 +1616,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diclorometan (metylen clorua)"
       ],
@@ -1634,7 +1634,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290312",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diclorometan (metylen clorua)"
       ],
@@ -1652,7 +1652,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cloroform (triclorometan)"
       ],
@@ -1670,7 +1670,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290313",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cloroform (triclorometan)"
       ],
@@ -1688,7 +1688,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Carbon tetraclorua"
       ],
@@ -1706,7 +1706,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290314",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Carbon tetraclorua"
       ],
@@ -1724,7 +1724,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylen diclorua (ISO) (1,2-dicloroetan)"
       ],
@@ -1742,7 +1742,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290315",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylen diclorua (ISO) (1,2-dicloroetan)"
       ],
@@ -1760,7 +1760,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorometan (clorua metyl) và cloroetan (clorua etyl)"
       ],
@@ -1778,7 +1778,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diclorometan (metylen clorua)"
       ],
@@ -1796,7 +1796,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cloroform (triclorometan)"
       ],
@@ -1814,7 +1814,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Carbon tetraclorua"
       ],
@@ -1832,7 +1832,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29031",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylen diclorua (ISO) (1,2-dicloroetan)"
       ],
@@ -1850,7 +1850,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290319",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1-Tricloroetan (metyl cloroform)"
       ],
@@ -1868,7 +1868,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290319",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1-Tricloroetan (metyl cloroform)"
       ],
@@ -1886,7 +1886,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2903",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất clo hóa của hydrocarbon mạch hở, chưa no"
       ],
@@ -1904,7 +1904,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29032",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vinyl clorua (cloroetylen)"
       ],
@@ -1922,7 +1922,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290321",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vinyl clorua (cloroetylen)"
       ],
@@ -1940,7 +1940,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29032",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tricloroetylen"
       ],
@@ -1958,7 +1958,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290322",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tricloroetylen"
       ],
@@ -1976,7 +1976,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29032",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tetracloroetylen (percloroetylen)"
       ],
@@ -1994,7 +1994,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290323",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tetracloroetylen (percloroetylen)"
       ],
@@ -2012,7 +2012,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29032",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vinyl clorua (cloroetylen)"
       ],
@@ -2030,7 +2030,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29032",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tricloroetylen"
       ],
@@ -2048,7 +2048,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29032",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Tetracloroetylen (percloroetylen)"
       ],
@@ -2079,7 +2079,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2903",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất flo hóa của hydrocarbon mạch hở, no"
       ],
@@ -2097,7 +2097,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Triflorometan (HFC-23)"
       ],
@@ -2115,7 +2115,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290341",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Triflorometan (HFC-23)"
       ],
@@ -2133,7 +2133,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diflorometan (HFC-32)"
       ],
@@ -2151,7 +2151,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290342",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diflorometan (HFC-32)"
       ],
@@ -2169,7 +2169,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Florometan (HFC-41), 1,2-difloroetan (HFC-152) và 1,1-difloroetan (HFC-152a)"
       ],
@@ -2187,7 +2187,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290343",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Florometan (HFC-41), 1,2-difloroetan (HFC-152) và 1,1-difloroetan (HFC-152a)"
       ],
@@ -2205,7 +2205,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pentafloroetan (HFC-125), 1,1,1-trifloroetan (HFC-143a) và 1,1,2-trifloroetan (HFC-143)"
       ],
@@ -2223,7 +2223,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290344",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pentafloroetan (HFC-125), 1,1,1-trifloroetan (HFC-143a) và 1,1,2-trifloroetan (HFC-143)"
       ],
@@ -2241,7 +2241,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,2-Tetrafloroetan (HFC-134a) và 1,1,2,2-tetrafloroetan (HFC-134)"
       ],
@@ -2259,7 +2259,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290345",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,2-Tetrafloroetan (HFC-134a) và 1,1,2,2-tetrafloroetan (HFC-134)"
       ],
@@ -2277,7 +2277,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,2,3,3,3-Heptafloropropan (HFC-227ea), 1,1,1,2,2,3-hexafloropropan (HFC-236cb), 1,1,1,2,3,3-hexafloropropan (HFC-236ea) và 1,1,1,3,3,3-hexafloropropan (HFC-236fa)"
       ],
@@ -2295,7 +2295,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290346",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,2,3,3,3-Heptafloropropan (HFC-227ea), 1,1,1,2,2,3-hexafloropropan (HFC-236cb), 1,1,1,2,3,3-hexafloropropan (HFC-236ea) và 1,1,1,3,3,3-hexafloropropan (HFC-236fa)"
       ],
@@ -2313,7 +2313,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,3,3-Pentafloropropan (HFC-245fa) và 1,1,2,2,3-pentafloropropan (HFC-245ca)"
       ],
@@ -2331,7 +2331,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290347",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,3,3-Pentafloropropan (HFC-245fa) và 1,1,2,2,3-pentafloropropan (HFC-245ca)"
       ],
@@ -2349,7 +2349,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,3,3-Pentaflorobutan (HFC-365mfc) và 1,1,1,2,2,3,4,5,5,5-decafloropentan (HFC-43-10mee)"
       ],
@@ -2367,7 +2367,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290348",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,3,3-Pentaflorobutan (HFC-365mfc) và 1,1,1,2,2,3,4,5,5,5-decafloropentan (HFC-43-10mee)"
       ],
@@ -2385,7 +2385,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Triflorometan (HFC-23)"
       ],
@@ -2403,7 +2403,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diflorometan (HFC-32)"
       ],
@@ -2421,7 +2421,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Florometan (HFC-41), 1,2-difloroetan (HFC-152) và 1,1-difloroetan (HFC-152a)"
       ],
@@ -2439,7 +2439,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pentafloroetan (HFC-125), 1,1,1-trifloroetan (HFC-143a) và 1,1,2-trifloroetan (HFC-143)"
       ],
@@ -2457,7 +2457,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,2-Tetrafloroetan (HFC-134a) và 1,1,2,2-tetrafloroetan (HFC-134)"
       ],
@@ -2475,7 +2475,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,2,3,3,3-Heptafloropropan (HFC-227ea), 1,1,1,2,2,3-hexafloropropan (HFC-236cb), 1,1,1,2,3,3-hexafloropropan (HFC-236ea) và 1,1,1,3,3,3-hexafloropropan (HFC-236fa)"
       ],
@@ -2493,7 +2493,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,3,3-Pentafloropropan (HFC-245fa) và 1,1,2,2,3-pentafloropropan (HFC-245ca)"
       ],
@@ -2511,7 +2511,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29034",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,1,1,3,3-Pentaflorobutan (HFC-365mfc) và 1,1,1,2,2,3,4,5,5,5-decafloropentan (HFC-43-10mee)"
       ],
@@ -2542,7 +2542,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2903",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất flo hóa của hydrocarbon mạch hở, chưa no"
       ],
@@ -2560,7 +2560,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29035",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2,3,3,3-Tetrafloropropen (HFO-1234yf), 1,3,3,3-tetrafloropropen (HFO-1234ze) và (Z)-1,1,1,4,4,4-hexafloro-2-buten (HFO-1336mzz)"
       ],
@@ -2578,7 +2578,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290351",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2,3,3,3-Tetrafloropropen (HFO-1234yf), 1,3,3,3-tetrafloropropen (HFO-1234ze) và (Z)-1,1,1,4,4,4-hexafloro-2-buten (HFO-1336mzz)"
       ],
@@ -2596,7 +2596,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29035",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2,3,3,3-Tetrafloropropen (HFO-1234yf), 1,3,3,3-tetrafloropropen (HFO-1234ze) và (Z)-1,1,1,4,4,4-hexafloro-2-buten (HFO-1336mzz)"
       ],
@@ -2627,7 +2627,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2903",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất brom hóa hoặc iot hóa của hydrocarbon mạch hở"
       ],
@@ -2645,7 +2645,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29036",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Metyl bromua (bromometan)"
       ],
@@ -2663,7 +2663,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290361",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Metyl bromua (bromometan)"
       ],
@@ -2681,7 +2681,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29036",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylen dibromua (ISO) (1,2- dibromoetan)"
       ],
@@ -2699,7 +2699,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290362",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylen dibromua (ISO) (1,2- dibromoetan)"
       ],
@@ -2717,7 +2717,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29036",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Metyl bromua (bromometan)"
       ],
@@ -2735,7 +2735,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29036",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylen dibromua (ISO) (1,2- dibromoetan)"
       ],
@@ -2766,7 +2766,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2903",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất halogen hóa của hydrocarbon mạch hở chứa hai hoặc nhiều halogen khác nhau"
       ],
@@ -2784,7 +2784,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorodiflorometan (HCFC-22)"
       ],
@@ -2802,7 +2802,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290371",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorodiflorometan (HCFC-22)"
       ],
@@ -2820,7 +2820,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diclorotrifloroetan (HCFC-123)"
       ],
@@ -2838,7 +2838,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290372",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diclorotrifloroetan (HCFC-123)"
       ],
@@ -2856,7 +2856,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diclorofloroetan (HCFC-141, 141b)"
       ],
@@ -2874,7 +2874,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290373",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diclorofloroetan (HCFC-141, 141b)"
       ],
@@ -2892,7 +2892,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorodifloroetan (HCFC-142, 142b)"
       ],
@@ -2910,7 +2910,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290374",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorodifloroetan (HCFC-142, 142b)"
       ],
@@ -2928,7 +2928,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dicloropentafloropropan (HCFC-225, 225ca, 225cb)"
       ],
@@ -2946,7 +2946,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290375",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dicloropentafloropropan (HCFC-225, 225ca, 225cb)"
       ],
@@ -2964,7 +2964,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Bromoclorodiflorometan (Halon-1211), bromotriflorometan (Halon-1301) và dibromotetrafloroetan (Halon-2402)"
       ],
@@ -2982,7 +2982,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290376",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Bromoclorodiflorometan (Halon-1211), bromotriflorometan (Halon-1301) và dibromotetrafloroetan (Halon-2402)"
       ],
@@ -3000,7 +3000,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, perhalogen hóa chỉ với flo và clo"
       ],
@@ -3018,7 +3018,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290377",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, perhalogen hóa chỉ với flo và clo"
       ],
@@ -3036,7 +3036,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất perhalogen hóa khác"
       ],
@@ -3054,7 +3054,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290378",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất perhalogen hóa khác"
       ],
@@ -3072,7 +3072,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorodiflorometan (HCFC-22)"
       ],
@@ -3090,7 +3090,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diclorotrifloroetan (HCFC-123)"
       ],
@@ -3108,7 +3108,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diclorofloroetan (HCFC-141, 141b)"
       ],
@@ -3126,7 +3126,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Clorodifloroetan (HCFC-142, 142b)"
       ],
@@ -3144,7 +3144,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dicloropentafloropropan (HCFC-225, 225ca, 225cb)"
       ],
@@ -3162,7 +3162,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Bromoclorodiflorometan (Halon-1211), bromotriflorometan (Halon-1301) và dibromotetrafloroetan (Halon-2402)"
       ],
@@ -3180,7 +3180,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, perhalogen hóa chỉ với flo và clo"
       ],
@@ -3198,7 +3198,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29037",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất perhalogen hóa khác"
       ],
@@ -3229,7 +3229,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2903",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất halogen hóa của hydrocarbon cyclanic, cyclenic hoặc cycloterpenic"
       ],
@@ -3247,7 +3247,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29038",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,2,3,4,5,6-Hexachlorocyclohexane (HCH (ISO)), kể cả lindane (ISO, INN)"
       ],
@@ -3265,7 +3265,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290381",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,2,3,4,5,6-Hexachlorocyclohexane (HCH (ISO)), kể cả lindane (ISO, INN)"
       ],
@@ -3283,7 +3283,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29038",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Aldrin (ISO), chlordane (ISO) và heptachlor (ISO)"
       ],
@@ -3301,7 +3301,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290382",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Aldrin (ISO), chlordane (ISO) và heptachlor (ISO)"
       ],
@@ -3319,7 +3319,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29038",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Mirex (ISO)"
       ],
@@ -3337,7 +3337,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290383",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Mirex (ISO)"
       ],
@@ -3355,7 +3355,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29038",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1,2,3,4,5,6-Hexachlorocyclohexane (HCH (ISO)), kể cả lindane (ISO, INN)"
       ],
@@ -3373,7 +3373,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29038",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Aldrin (ISO), chlordane (ISO) và heptachlor (ISO)"
       ],
@@ -3391,7 +3391,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29038",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Mirex (ISO)"
       ],
@@ -3422,7 +3422,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2903",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất halogen hóa của hydrocarbon thơm"
       ],
@@ -3440,7 +3440,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29039",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chlorobenzene, o-dichlorobenzene và p-dichlorobenzene"
       ],
@@ -3458,7 +3458,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290391",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chlorobenzene, o-dichlorobenzene và p-dichlorobenzene"
       ],
@@ -3476,7 +3476,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29039",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hexachlorobenzene (ISO) và DDT (ISO) (clofenotane (INN),1,1,1-trichloro-2,2-bis(p-chlorophenyl)ethane)"
       ],
@@ -3494,7 +3494,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290392",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hexachlorobenzene (ISO) và DDT (ISO) (clofenotane (INN),1,1,1-trichloro-2,2-bis(p-chlorophenyl)ethane)"
       ],
@@ -3512,7 +3512,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29039",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pentachlorobenzene (ISO)"
       ],
@@ -3530,7 +3530,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290393",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pentachlorobenzene (ISO)"
       ],
@@ -3548,7 +3548,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29039",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hexabromobiphenyls"
       ],
@@ -3566,7 +3566,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hexabromobiphenyls"
       ],
@@ -3584,7 +3584,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29039",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Chlorobenzene, o-dichlorobenzene và p-dichlorobenzene"
       ],
@@ -3602,7 +3602,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29039",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hexachlorobenzene (ISO) và DDT (ISO) (clofenotane (INN),1,1,1-trichloro-2,2-bis(p-chlorophenyl)ethane)"
       ],
@@ -3620,7 +3620,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29039",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pentachlorobenzene (ISO)"
       ],
@@ -3638,7 +3638,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29039",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hexabromobiphenyls"
       ],
@@ -3659,6 +3659,897 @@
       "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29039900 không?",
       "nguon": "bieu:29039900#1",
       "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:2903:8102",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2903:ct:11#1",
+      "moNguonVanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm:",
+      "nguon": "nhom:2903:ct:11#1",
+      "vanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2"
+    },
+    {
+      "id": "hs:bieu:2903:8103",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2903:ct:32#1",
+      "moNguonVanTay": "1032b3b62fdc0fe77dcf253d03f336325709132ff047b3fed185f430235b8032",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm những sản phẩm nạp bình chữa cháy hoặc lựu đạn chữa cháy của nhóm 38.13.",
+      "nguon": "nhom:2903:ct:32#1",
+      "vanTay": "1032b3b62fdc0fe77dcf253d03f336325709132ff047b3fed185f430235b8032"
+    },
+    {
+      "id": "hs:bieu:2903:8104",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2903:ct:35#1",
+      "moNguonVanTay": "d04ec51bf1fd71fd227d1d2c1d6e27c6fc2a222955cac2862c2612dab550ebf4",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm những sản phẩm nạp cho bình chữa cháy hoặc lựu đạn chữa cháy, của nhóm 38.13.",
+      "nguon": "nhom:2903:ct:35#1",
+      "vanTay": "d04ec51bf1fd71fd227d1d2c1d6e27c6fc2a222955cac2862c2612dab550ebf4"
+    },
+    {
+      "id": "hs:bieu:2903:8105",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2903:8106",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2903:8107",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2903:8108",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2903:8109",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2903:8110",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2903:8111",
+      "nut": "bieu:2903",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2903 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:29037:8102",
+      "nut": "bieu:29037",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (29031, 29032, 29034, 29035, 29036) không?",
+      "trich": "- Các dẫn xuất halogen hóa của hydrocarbon mạch hở chứa hai hoặc nhiều halogen khác nhau:",
+      "nguon": "bieu:29037#1",
+      "vanTay": "71a56aa5f94e528469401a51885cf6fb1686076a07260bae6bd66c212481e1e2"
+    },
+    {
+      "id": "hs:bieu:2903:8201",
+      "nut": "bieu:2903",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29031",
+        "bieu:29037"
+      ],
+      "cach": "TRU",
+      "trich": "- Các dẫn xuất halogen hóa của hydrocarbon mạch hở chứa hai hoặc nhiều halogen khác nhau:",
+      "nguon": "bieu:29037#1",
+      "vanTay": "71a56aa5f94e528469401a51885cf6fb1686076a07260bae6bd66c212481e1e2"
+    },
+    {
+      "id": "hs:bieu:2903:8202",
+      "nut": "bieu:2903",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29032",
+        "bieu:29037"
+      ],
+      "cach": "TRU",
+      "trich": "- Các dẫn xuất halogen hóa của hydrocarbon mạch hở chứa hai hoặc nhiều halogen khác nhau:",
+      "nguon": "bieu:29037#1",
+      "vanTay": "71a56aa5f94e528469401a51885cf6fb1686076a07260bae6bd66c212481e1e2"
+    },
+    {
+      "id": "hs:bieu:2903:8203",
+      "nut": "bieu:2903",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29034",
+        "bieu:29037"
+      ],
+      "cach": "TRU",
+      "trich": "- Các dẫn xuất halogen hóa của hydrocarbon mạch hở chứa hai hoặc nhiều halogen khác nhau:",
+      "nguon": "bieu:29037#1",
+      "vanTay": "71a56aa5f94e528469401a51885cf6fb1686076a07260bae6bd66c212481e1e2"
+    },
+    {
+      "id": "hs:bieu:2903:8204",
+      "nut": "bieu:2903",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29035",
+        "bieu:29037"
+      ],
+      "cach": "TRU",
+      "trich": "- Các dẫn xuất halogen hóa của hydrocarbon mạch hở chứa hai hoặc nhiều halogen khác nhau:",
+      "nguon": "bieu:29037#1",
+      "vanTay": "71a56aa5f94e528469401a51885cf6fb1686076a07260bae6bd66c212481e1e2"
+    },
+    {
+      "id": "hs:bieu:2903:8205",
+      "nut": "bieu:2903",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29036",
+        "bieu:29037"
+      ],
+      "cach": "TRU",
+      "trich": "- Các dẫn xuất halogen hóa của hydrocarbon mạch hở chứa hai hoặc nhiều halogen khác nhau:",
+      "nguon": "bieu:29037#1",
+      "vanTay": "71a56aa5f94e528469401a51885cf6fb1686076a07260bae6bd66c212481e1e2"
+    },
+    {
+      "id": "hs:bieu:29031:8201",
+      "nut": "bieu:29031",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290311",
+        "bieu:290319"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:290319#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29031:8202",
+      "nut": "bieu:29031",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290312",
+        "bieu:290319"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:290319#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29031:8203",
+      "nut": "bieu:29031",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290313",
+        "bieu:290319"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:290319#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29031:8204",
+      "nut": "bieu:29031",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290314",
+        "bieu:290319"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:290319#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29031:8205",
+      "nut": "bieu:29031",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290315",
+        "bieu:290319"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:290319#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:290311:8201",
+      "nut": "bieu:290311",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29031110",
+        "bieu:29031190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29031190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:290319:8201",
+      "nut": "bieu:290319",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29031920",
+        "bieu:29031990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29031990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:29032:8201",
+      "nut": "bieu:29032",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290321",
+        "bieu:290329"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290329#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29032:8202",
+      "nut": "bieu:29032",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290322",
+        "bieu:290329"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290329#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29032:8203",
+      "nut": "bieu:29032",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290323",
+        "bieu:290329"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290329#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29034:8201",
+      "nut": "bieu:29034",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290341",
+        "bieu:290349"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290349#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29034:8202",
+      "nut": "bieu:29034",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290342",
+        "bieu:290349"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290349#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29034:8203",
+      "nut": "bieu:29034",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290343",
+        "bieu:290349"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290349#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29034:8204",
+      "nut": "bieu:29034",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290344",
+        "bieu:290349"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290349#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29034:8205",
+      "nut": "bieu:29034",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290345",
+        "bieu:290349"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290349#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29034:8206",
+      "nut": "bieu:29034",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290346",
+        "bieu:290349"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290349#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29034:8207",
+      "nut": "bieu:29034",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290347",
+        "bieu:290349"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290349#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29034:8208",
+      "nut": "bieu:29034",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290348",
+        "bieu:290349"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290349#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29035:8201",
+      "nut": "bieu:29035",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290351",
+        "bieu:290359"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290359#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29036:8201",
+      "nut": "bieu:29036",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290361",
+        "bieu:290369"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290369#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29036:8202",
+      "nut": "bieu:29036",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290362",
+        "bieu:290369"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290369#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:290377:8102",
+      "nut": "bieu:290377",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (290371, 290372, 290373, 290374, 290375, 290376) không?",
+      "trich": "- - Loại khác, perhalogen hóa chỉ với flo và clo",
+      "nguon": "bieu:290377#1",
+      "vanTay": "71f39411f7f58dde339e0596fa31caf2cd417ae4795e2cad1b153eaa7767a23a"
+    },
+    {
+      "id": "hs:bieu:29037:8201",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290371",
+        "bieu:290377"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, perhalogen hóa chỉ với flo và clo",
+      "nguon": "bieu:290377#1",
+      "vanTay": "71f39411f7f58dde339e0596fa31caf2cd417ae4795e2cad1b153eaa7767a23a"
+    },
+    {
+      "id": "hs:bieu:29037:8202",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290372",
+        "bieu:290377"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, perhalogen hóa chỉ với flo và clo",
+      "nguon": "bieu:290377#1",
+      "vanTay": "71f39411f7f58dde339e0596fa31caf2cd417ae4795e2cad1b153eaa7767a23a"
+    },
+    {
+      "id": "hs:bieu:29037:8203",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290373",
+        "bieu:290377"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, perhalogen hóa chỉ với flo và clo",
+      "nguon": "bieu:290377#1",
+      "vanTay": "71f39411f7f58dde339e0596fa31caf2cd417ae4795e2cad1b153eaa7767a23a"
+    },
+    {
+      "id": "hs:bieu:29037:8204",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290374",
+        "bieu:290377"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, perhalogen hóa chỉ với flo và clo",
+      "nguon": "bieu:290377#1",
+      "vanTay": "71f39411f7f58dde339e0596fa31caf2cd417ae4795e2cad1b153eaa7767a23a"
+    },
+    {
+      "id": "hs:bieu:29037:8205",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290375",
+        "bieu:290377"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, perhalogen hóa chỉ với flo và clo",
+      "nguon": "bieu:290377#1",
+      "vanTay": "71f39411f7f58dde339e0596fa31caf2cd417ae4795e2cad1b153eaa7767a23a"
+    },
+    {
+      "id": "hs:bieu:29037:8206",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290376",
+        "bieu:290377"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác, perhalogen hóa chỉ với flo và clo",
+      "nguon": "bieu:290377#1",
+      "vanTay": "71f39411f7f58dde339e0596fa31caf2cd417ae4795e2cad1b153eaa7767a23a"
+    },
+    {
+      "id": "hs:bieu:290378:8102",
+      "nut": "bieu:290378",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (290371, 290372, 290373, 290374, 290375, 290376, 290377) không?",
+      "trich": "- - Các dẫn xuất perhalogen hóa khác",
+      "nguon": "bieu:290378#1",
+      "vanTay": "adafc52746927ff71e79f69b0eff23ab6bb1009aa199f673a4abfa5c17903f33"
+    },
+    {
+      "id": "hs:bieu:29037:8207",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290371",
+        "bieu:290378"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các dẫn xuất perhalogen hóa khác",
+      "nguon": "bieu:290378#1",
+      "vanTay": "adafc52746927ff71e79f69b0eff23ab6bb1009aa199f673a4abfa5c17903f33"
+    },
+    {
+      "id": "hs:bieu:29037:8208",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290372",
+        "bieu:290378"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các dẫn xuất perhalogen hóa khác",
+      "nguon": "bieu:290378#1",
+      "vanTay": "adafc52746927ff71e79f69b0eff23ab6bb1009aa199f673a4abfa5c17903f33"
+    },
+    {
+      "id": "hs:bieu:29037:8209",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290373",
+        "bieu:290378"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các dẫn xuất perhalogen hóa khác",
+      "nguon": "bieu:290378#1",
+      "vanTay": "adafc52746927ff71e79f69b0eff23ab6bb1009aa199f673a4abfa5c17903f33"
+    },
+    {
+      "id": "hs:bieu:29037:8210",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290374",
+        "bieu:290378"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các dẫn xuất perhalogen hóa khác",
+      "nguon": "bieu:290378#1",
+      "vanTay": "adafc52746927ff71e79f69b0eff23ab6bb1009aa199f673a4abfa5c17903f33"
+    },
+    {
+      "id": "hs:bieu:29037:8211",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290375",
+        "bieu:290378"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các dẫn xuất perhalogen hóa khác",
+      "nguon": "bieu:290378#1",
+      "vanTay": "adafc52746927ff71e79f69b0eff23ab6bb1009aa199f673a4abfa5c17903f33"
+    },
+    {
+      "id": "hs:bieu:29037:8212",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290376",
+        "bieu:290378"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các dẫn xuất perhalogen hóa khác",
+      "nguon": "bieu:290378#1",
+      "vanTay": "adafc52746927ff71e79f69b0eff23ab6bb1009aa199f673a4abfa5c17903f33"
+    },
+    {
+      "id": "hs:bieu:29037:8213",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290377",
+        "bieu:290378"
+      ],
+      "cach": "TRU",
+      "trich": "- - Các dẫn xuất perhalogen hóa khác",
+      "nguon": "bieu:290378#1",
+      "vanTay": "adafc52746927ff71e79f69b0eff23ab6bb1009aa199f673a4abfa5c17903f33"
+    },
+    {
+      "id": "hs:bieu:29037:8214",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290371",
+        "bieu:290379"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290379#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29037:8215",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290372",
+        "bieu:290379"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290379#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29037:8216",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290373",
+        "bieu:290379"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290379#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29037:8217",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290374",
+        "bieu:290379"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290379#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29037:8218",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290375",
+        "bieu:290379"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290379#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29037:8219",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290376",
+        "bieu:290379"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290379#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29037:8220",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290377",
+        "bieu:290379"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290379#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29037:8221",
+      "nut": "bieu:29037",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290378",
+        "bieu:290379"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290379#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29038:8201",
+      "nut": "bieu:29038",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290381",
+        "bieu:290389"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290389#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29038:8202",
+      "nut": "bieu:29038",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290382",
+        "bieu:290389"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290389#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29038:8203",
+      "nut": "bieu:29038",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290383",
+        "bieu:290389"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290389#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29039:8201",
+      "nut": "bieu:29039",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290391",
+        "bieu:290399"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290399#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29039:8202",
+      "nut": "bieu:29039",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290392",
+        "bieu:290399"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290399#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29039:8203",
+      "nut": "bieu:29039",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290393",
+        "bieu:290399"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290399#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29039:8204",
+      "nut": "bieu:29039",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290394",
+        "bieu:290399"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290399#1",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],

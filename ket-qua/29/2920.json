@@ -480,7 +480,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên"
       ],
@@ -498,7 +498,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2920",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Este thiophosphoric (phosphorothioates) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
       ],
@@ -516,7 +516,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29201",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)"
       ],
@@ -534,7 +534,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292011",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)"
       ],
@@ -552,7 +552,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29201",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)"
       ],
@@ -583,7 +583,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2920",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Phosphite este và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
       ],
@@ -601,7 +601,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29202",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dimethyl phosphite"
       ],
@@ -619,7 +619,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292021",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dimethyl phosphite"
       ],
@@ -637,7 +637,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29202",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diethyl phosphite"
       ],
@@ -655,7 +655,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292022",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diethyl phosphite"
       ],
@@ -673,7 +673,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29202",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Trimethyl phosphite"
       ],
@@ -691,7 +691,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292023",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Trimethyl phosphite"
       ],
@@ -709,7 +709,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29202",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Triethyl phosphite"
       ],
@@ -727,7 +727,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292024",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Triethyl phosphite"
       ],
@@ -745,7 +745,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29202",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dimethyl phosphite"
       ],
@@ -763,7 +763,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29202",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diethyl phosphite"
       ],
@@ -781,7 +781,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29202",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Trimethyl phosphite"
       ],
@@ -799,7 +799,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29202",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Triethyl phosphite"
       ],
@@ -830,7 +830,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2920",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Endosulfan (ISO)"
       ],
@@ -848,7 +848,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292030",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Endosulfan (ISO)"
       ],
@@ -866,7 +866,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2920",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Este thiophosphoric (phosphorothioates) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
       ],
@@ -884,7 +884,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2920",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Phosphite este và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
       ],
@@ -902,7 +902,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2920",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Endosulfan (ISO)"
       ],
@@ -924,6 +924,260 @@
       "nguon": "bieu:29209000#1",
       "trich": "- Loại khác",
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2920:8102",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2920:ct:17#2",
+      "moNguonVanTay": "2700912a8e856d38ab622eb787ce190546b53c4e90e1018e93cacf3c6dde9b0c",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "khi chúng ở dạng thuốc nổ đã được điều chế thì bị loại trừ (nhóm 36.02).",
+      "nguon": "nhom:2920:ct:17#2",
+      "vanTay": "2700912a8e856d38ab622eb787ce190546b53c4e90e1018e93cacf3c6dde9b0c"
+    },
+    {
+      "id": "hs:bieu:2920:8103",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2920:ct:2#1",
+      "moNguonVanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm:",
+      "nguon": "nhom:2920:ct:2#1",
+      "vanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2"
+    },
+    {
+      "id": "hs:bieu:2920:8104",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2920:ct:25#1",
+      "moNguonVanTay": "8487f050b909ea1b51125238a3be1bf7a5a7a2a50bbd8abab8403a62e6c3f4b6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "Ethyl chlorocarbonate (hoặc ethyl chloroformate) được loại trừ (nhóm 29.15).",
+      "nguon": "nhom:2920:ct:25#1",
+      "vanTay": "8487f050b909ea1b51125238a3be1bf7a5a7a2a50bbd8abab8403a62e6c3f4b6"
+    },
+    {
+      "id": "hs:bieu:2920:8105",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2920:8106",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2920:8107",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2920:8108",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2920:8109",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2920:8110",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2920:8111",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2920 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:2920:8201",
+      "nut": "bieu:2920",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29201",
+        "bieu:292090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:292090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2920:8202",
+      "nut": "bieu:2920",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29202",
+        "bieu:292090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:292090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2920:8203",
+      "nut": "bieu:2920",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292030",
+        "bieu:292090"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:292090#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:29201:8201",
+      "nut": "bieu:29201",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292011",
+        "bieu:292019"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292019#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29202:8201",
+      "nut": "bieu:29202",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292021",
+        "bieu:292029"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292029#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29202:8202",
+      "nut": "bieu:29202",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292022",
+        "bieu:292029"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292029#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29202:8203",
+      "nut": "bieu:29202",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292023",
+        "bieu:292029"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292029#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29202:8204",
+      "nut": "bieu:29202",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292024",
+        "bieu:292029"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292029#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

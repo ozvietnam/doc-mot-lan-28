@@ -1207,7 +1207,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon"
       ],
@@ -1225,7 +1225,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2937",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các hormon polypeptit, các hormon protein và các hormon glycoprotein, các dẫn xuất và các chất có cấu trúc tương tự của chúng"
       ],
@@ -1243,7 +1243,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29371",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Somatotropin, các dẫn xuất và các chất có cấu trúc tương tự của nó"
       ],
@@ -1261,7 +1261,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293711",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Somatotropin, các dẫn xuất và các chất có cấu trúc tương tự của nó"
       ],
@@ -1279,7 +1279,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29371",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Insulin và muối của nó"
       ],
@@ -1297,7 +1297,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293712",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Insulin và muối của nó"
       ],
@@ -1315,7 +1315,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29371",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Somatotropin, các dẫn xuất và các chất có cấu trúc tương tự của nó"
       ],
@@ -1333,7 +1333,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29371",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Insulin và muối của nó"
       ],
@@ -1364,7 +1364,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2937",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các hormon steroit, các dẫn xuất và các chất có cấu trúc tương tự của chúng"
       ],
@@ -1382,7 +1382,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29372",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cortisone, hydrocortisone, prednisone (dehydrocortisone) và prednisolone (dehydrohydrocortisone)"
       ],
@@ -1400,7 +1400,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293721",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cortisone, hydrocortisone, prednisone (dehydrocortisone) và prednisolone (dehydrohydrocortisone)"
       ],
@@ -1418,7 +1418,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29372",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất halogen hóa của các hormon corticosteroit (corticosteroidal hormones)"
       ],
@@ -1436,7 +1436,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293722",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất halogen hóa của các hormon corticosteroit (corticosteroidal hormones)"
       ],
@@ -1454,7 +1454,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29372",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Oestrogens và progestogens"
       ],
@@ -1472,7 +1472,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293723",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Oestrogens và progestogens"
       ],
@@ -1490,7 +1490,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29372",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cortisone, hydrocortisone, prednisone (dehydrocortisone) và prednisolone (dehydrohydrocortisone)"
       ],
@@ -1508,7 +1508,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29372",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất halogen hóa của các hormon corticosteroit (corticosteroidal hormones)"
       ],
@@ -1526,7 +1526,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29372",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Oestrogens và progestogens"
       ],
@@ -1557,7 +1557,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2937",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng"
       ],
@@ -1575,7 +1575,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293750",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng"
       ],
@@ -1593,7 +1593,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2937",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các hormon polypeptit, các hormon protein và các hormon glycoprotein, các dẫn xuất và các chất có cấu trúc tương tự của chúng"
       ],
@@ -1611,7 +1611,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2937",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các hormon steroit, các dẫn xuất và các chất có cấu trúc tương tự của chúng"
       ],
@@ -1629,7 +1629,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2937",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng"
       ],
@@ -1647,7 +1647,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293790",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất amino chức oxy"
       ],
@@ -1665,7 +1665,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293790",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Epinephrine; các dẫn xuất của amino - axit"
       ],
@@ -1683,7 +1683,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293790",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất amino chức oxy"
       ],
@@ -1701,7 +1701,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293790",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Epinephrine; các dẫn xuất của amino - axit"
       ],
@@ -1710,6 +1710,286 @@
       "nguon": "bieu:29379020#1",
       "trich": "- - Epinephrine; các dẫn xuất của amino - axit",
       "vanTay": "ff6e27683c315f1f099999eeff48a262fda2104a6d8dd16114e4e366f265579b"
+    },
+    {
+      "id": "hs:bieu:2937:8102",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2937:ct:11#2",
+      "moNguonVanTay": "bc1ae8e5cd7f542d2fa2307a6f84a58f2a36bbfa49198dcd775134293c113f2c",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "Các hỗn hợp hoặc chế phẩm đã được pha trộn có chủ định thì bị loại trừ (thường vào nhóm 30.03 hoặc 30.04).",
+      "nguon": "nhom:2937:ct:11#2",
+      "vanTay": "bc1ae8e5cd7f542d2fa2307a6f84a58f2a36bbfa49198dcd775134293c113f2c"
+    },
+    {
+      "id": "hs:bieu:2937:8103",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2937:ct:85#1",
+      "moNguonVanTay": "3f5c782761c11e9549744fa690a44dd907b4a8427e272bb086e46ce40b8ec737",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "LOẠI TRỪ",
+      "nguon": "nhom:2937:ct:85#1",
+      "vanTay": "3f5c782761c11e9549744fa690a44dd907b4a8427e272bb086e46ce40b8ec737"
+    },
+    {
+      "id": "hs:bieu:2937:8104",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2937:ct:86#1",
+      "moNguonVanTay": "89858645568d1cdc1473ec3ca5aeac8441f0714a6fb08beb08228cbcbe43d876",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm :",
+      "nguon": "nhom:2937:ct:86#1",
+      "vanTay": "89858645568d1cdc1473ec3ca5aeac8441f0714a6fb08beb08228cbcbe43d876"
+    },
+    {
+      "id": "hs:bieu:2937:8105",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2937:8106",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2937:8107",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2937:8108",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2937:8109",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2937:8110",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2937:8111",
+      "nut": "bieu:2937",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2937 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:2937:8201",
+      "nut": "bieu:2937",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29371",
+        "bieu:293790"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:293790#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2937:8202",
+      "nut": "bieu:2937",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29372",
+        "bieu:293790"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:293790#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2937:8203",
+      "nut": "bieu:2937",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293750",
+        "bieu:293790"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:293790#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:29371:8201",
+      "nut": "bieu:29371",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293711",
+        "bieu:293719"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293719#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29371:8202",
+      "nut": "bieu:29371",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293712",
+        "bieu:293719"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293719#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29372:8201",
+      "nut": "bieu:29372",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293721",
+        "bieu:293729"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293729#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29372:8202",
+      "nut": "bieu:29372",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293722",
+        "bieu:293729"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293729#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29372:8203",
+      "nut": "bieu:29372",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293723",
+        "bieu:293729"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293729#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:293790:8201",
+      "nut": "bieu:293790",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29379010",
+        "bieu:29379090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:29379090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:293790:8202",
+      "nut": "bieu:293790",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29379020",
+        "bieu:29379090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:29379090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [
@@ -1719,10 +1999,10 @@
       "cap": 6,
       "ten": "- - Somatotropin, các dẫn xuất và các chất có cấu trúc tương tự của nó",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 293711: Somatotropin, các dẫn xuất và các chất có cấu trúc tương tự của nó.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29371:8101",
         "hs:bieu:293711:8101"
@@ -1742,10 +2022,10 @@
       "cap": 6,
       "ten": "- - Insulin và muối của nó",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 293712: Insulin và muối của nó.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29371:8101",
         "hs:bieu:293712:8101"
@@ -1765,10 +2045,10 @@
       "cap": 6,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (293719) cho các hợp chất thuộc bieu:29371 không thuộc các dòng cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29371:8101",
         "hs:bieu:293719:8101",
@@ -1814,10 +2094,10 @@
       "cap": 6,
       "ten": "- - Cortisone, hydrocortisone, prednisone (dehydrocortisone) và prednisolone (dehydrohydrocortisone)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 293721: Cortisone, hydrocortisone, prednisone (dehydrocortisone) và prednisolone (dehydrohydrocortisone).",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29372:8101",
         "hs:bieu:293721:8101"
@@ -1837,10 +2117,10 @@
       "cap": 6,
       "ten": "- - Các dẫn xuất halogen hóa của các hormon corticosteroit (corticosteroidal hormones)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 293722: Các dẫn xuất halogen hóa của các hormon corticosteroit (corticosteroidal hormones).",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29372:8101",
         "hs:bieu:293722:8101"
@@ -1860,10 +2140,10 @@
       "cap": 6,
       "ten": "- - Oestrogens và progestogens",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 293723: Oestrogens và progestogens.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29372:8101",
         "hs:bieu:293723:8101"
@@ -1883,10 +2163,10 @@
       "cap": 6,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (293729) cho các hợp chất thuộc bieu:29372 không thuộc các dòng cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29372:8101",
         "hs:bieu:293729:8101",
@@ -1945,10 +2225,10 @@
       "cap": 6,
       "ten": "- Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 293750: Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:293750:8101"
       ],
@@ -1967,10 +2247,10 @@
       "cap": 6,
       "ten": "- Loại khác:",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (293790) cho các hợp chất thuộc bieu:2937 không thuộc các dòng cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:293790:8101",
         "hs:bieu:293790:8102",
@@ -2006,10 +2286,10 @@
       "cap": 8,
       "ten": "- - Somatotropin, các dẫn xuất và các chất có cấu trúc tương tự của nó",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 29371100: Somatotropin, các dẫn xuất và các chất có cấu trúc tương tự của nó.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29371100:8101"
       ],
@@ -2028,10 +2308,10 @@
       "cap": 8,
       "ten": "- - Insulin và muối của nó",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 29371200: Insulin và muối của nó.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29371200:8101"
       ],
@@ -2050,10 +2330,10 @@
       "cap": 8,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (29371900) cho các hợp chất thuộc bieu:293719 không thuộc các dòng cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29371900:8101"
       ],
@@ -2072,10 +2352,10 @@
       "cap": 8,
       "ten": "- - Cortisone, hydrocortisone, prednisone (dehydrocortisone) và prednisolone (dehydrohydrocortisone)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 29372100: Cortisone, hydrocortisone, prednisone (dehydrocortisone) và prednisolone (dehydrohydrocortisone).",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29372100:8101"
       ],
@@ -2094,10 +2374,10 @@
       "cap": 8,
       "ten": "- - Các dẫn xuất halogen hóa của các hormon corticosteroit (corticosteroidal hormones)",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 29372200: Các dẫn xuất halogen hóa của các hormon corticosteroit (corticosteroidal hormones).",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29372200:8101"
       ],
@@ -2116,10 +2396,10 @@
       "cap": 8,
       "ten": "- - Oestrogens và progestogens",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 29372300: Oestrogens và progestogens.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29372300:8101"
       ],
@@ -2138,10 +2418,10 @@
       "cap": 8,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (29372900) cho các hợp chất thuộc bieu:293729 không thuộc các dòng cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29372900:8101"
       ],
@@ -2160,10 +2440,10 @@
       "cap": 8,
       "ten": "- Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 29375000: Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29375000:8101"
       ],
@@ -2182,10 +2462,10 @@
       "cap": 8,
       "ten": "- - Hợp chất amino chức oxy",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 29379010: Hợp chất amino chức oxy.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29379010:8101"
       ],
@@ -2204,10 +2484,10 @@
       "cap": 8,
       "ten": "- - Epinephrine; các dẫn xuất của amino - axit",
       "laLoaiKhac": false,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Hợp chất thuộc nhóm 2937 thỏa mãn trực tiếp mô tả của mã 29379020: Epinephrine; các dẫn xuất của amino - axit.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29379020:8101"
       ],
@@ -2226,10 +2506,10 @@
       "cap": 8,
       "ten": "- - Loại khác",
       "laLoaiKhac": true,
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
       "lyDo": "Phân nhóm phần bù (29379090) cho các hợp chất thuộc bieu:293790 không thuộc các dòng cụ thể cùng cấp.",
-      "cauHoi": null,
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chấ",
       "dieuKienIds": [
         "hs:bieu:29379090:8101",
         "hs:bieu:29379090:8102"
@@ -2269,5 +2549,32 @@
       ]
     }
   ],
-  "diemMoHo": []
+  "diemMoHo": [
+    {
+      "id": "mo-ho:2937:1",
+      "nut": "bieu:2937",
+      "cauHoi": "Chú giải 8(b) Chương 29 mở rộng khái niệm \"được sử dụng chủ yếu như hormon\" trong nhóm 29.37 sang cả dẫn xuất hormon và chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm 29.37. Khi một hợp chất hữu cơ (như tiền chất steroid, dẫn xuất dị vòng hoặc chất kháng hormon) vừa có thể dùng làm trung gian tổng hợp hormon vừa có ứng dụng hóa học/dược phẩm khác, tiêu chí nào phân định giữa nhóm 29.37 với các nhóm cấu trúc hóa học khác trong Chương 29 (như 29.14, 29.32–29.34) hoặc nhóm 30.03–30.04?",
+      "cachHieu": [
+        "Cách hiểu 1: Chỉ xếp vào nhóm 29.37 khi hợp chất là hormon/prostaglandin/thromboxane/leukotriene (kể cả yếu tố kích thích, chất ức chế, kháng hormon theo Chú giải 8(a)) hoặc là dẫn xuất/chất tương tự cấu trúc có bằng chứng kỹ thuật được sử dụng chủ yếu vì tác dụng hormon hoặc chủ yếu làm chất trung gian tổng hợp sản phẩm nhóm 29.37 (và chưa phối trộn/đóng liều thành dược phẩm 30.03–30.04).",
+        "Cách hiểu 2: Mọi hợp chất có khung cấu trúc steroid/polypeptit hoặc có khả năng làm nguyên liệu đầu vào cho tổng hợp hormon đều xếp vào nhóm 29.37 bất kể công dụng sử dụng chủ yếu trên thực tế."
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:2937#1",
+          "trich": "Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon",
+          "vanTay": "e0d7a623951c43ed6ae37707ebf491141d9fc48ac25adec204b712136888beea"
+        },
+        {
+          "idCau": "chuong:29:cg:8:a#1",
+          "trich": "(a) thuật ngữ “hormon” bao gồm các yếu tố làm tiết hormon hoặc kích thích hormon, các chất ức chế và kháng hormon (anti- hormon);",
+          "vanTay": "9a21e53770fa41a8eb36d99d1b05e8804f2c18df99b3cb75a245bc79382ddd35"
+        },
+        {
+          "idCau": "chuong:29:cg:8:b#1",
+          "trich": "(b) khái niệm \"được sử dụng chủ yếu như hormon\" không chỉ bao gồm những dẫn xuất hormon và những chất có cấu trúc tương tự được sử dụng chủ yếu vì tác dụng hormon của chúng, mà còn bao gồm những dẫn xuất hormon và những chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm này.",
+          "vanTay": "8dad997c2fb435975141b44dd59b5311f43c1a28d605540dedaa947ab3f29724"
+        }
+      ]
+    }
+  ]
 }

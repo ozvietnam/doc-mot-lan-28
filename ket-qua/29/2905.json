@@ -811,7 +811,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
       ],
@@ -829,7 +829,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2905",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Rượu no đơn chức"
       ],
@@ -847,7 +847,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Metanol (rượu metylic)"
       ],
@@ -865,7 +865,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290511",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Metanol (rượu metylic)"
       ],
@@ -883,7 +883,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)"
       ],
@@ -901,7 +901,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290512",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)"
       ],
@@ -919,7 +919,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Butan-1-ol (rượu n-butylic)"
       ],
@@ -937,7 +937,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290513",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Butan-1-ol (rượu n-butylic)"
       ],
@@ -955,7 +955,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Butanol khác"
       ],
@@ -973,7 +973,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290514",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Butanol khác"
       ],
@@ -991,7 +991,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Octanol (rượu octylic) và đồng phân của nó"
       ],
@@ -1009,7 +1009,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290516",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Octanol (rượu octylic) và đồng phân của nó"
       ],
@@ -1027,7 +1027,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)"
       ],
@@ -1045,7 +1045,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290517",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)"
       ],
@@ -1063,7 +1063,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Metanol (rượu metylic)"
       ],
@@ -1081,7 +1081,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)"
       ],
@@ -1099,7 +1099,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Butan-1-ol (rượu n-butylic)"
       ],
@@ -1117,7 +1117,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Butanol khác"
       ],
@@ -1135,7 +1135,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Octanol (rượu octylic) và đồng phân của nó"
       ],
@@ -1153,7 +1153,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29051",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)"
       ],
@@ -1184,7 +1184,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2905",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Rượu đơn chức chưa no"
       ],
@@ -1202,7 +1202,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29052",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Rượu tecpen mạch hở"
       ],
@@ -1220,7 +1220,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290522",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Rượu tecpen mạch hở"
       ],
@@ -1238,7 +1238,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29052",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Rượu tecpen mạch hở"
       ],
@@ -1269,7 +1269,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2905",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Rượu hai chức"
       ],
@@ -1287,7 +1287,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29053",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylen glycol (ethanediol)"
       ],
@@ -1305,7 +1305,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290531",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylen glycol (ethanediol)"
       ],
@@ -1323,7 +1323,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29053",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Propylen glycol (propan-1,2-diol)"
       ],
@@ -1341,7 +1341,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290532",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Propylen glycol (propan-1,2-diol)"
       ],
@@ -1359,7 +1359,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29053",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylen glycol (ethanediol)"
       ],
@@ -1377,7 +1377,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29053",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Propylen glycol (propan-1,2-diol)"
       ],
@@ -1408,7 +1408,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2905",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Rượu đa chức khác"
       ],
@@ -1426,7 +1426,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)"
       ],
@@ -1444,7 +1444,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290541",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)"
       ],
@@ -1462,7 +1462,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pentaerythritol"
       ],
@@ -1480,7 +1480,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290542",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pentaerythritol"
       ],
@@ -1498,7 +1498,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Mannitol"
       ],
@@ -1516,7 +1516,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290543",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Mannitol"
       ],
@@ -1534,7 +1534,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "D-glucitol (sorbitol)"
       ],
@@ -1552,7 +1552,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290544",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "D-glucitol (sorbitol)"
       ],
@@ -1570,7 +1570,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Glyxerin"
       ],
@@ -1588,7 +1588,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290545",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Glyxerin"
       ],
@@ -1606,7 +1606,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)"
       ],
@@ -1624,7 +1624,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pentaerythritol"
       ],
@@ -1642,7 +1642,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Mannitol"
       ],
@@ -1660,7 +1660,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "D-glucitol (sorbitol)"
       ],
@@ -1678,7 +1678,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29054",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Glyxerin"
       ],
@@ -1709,7 +1709,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2905",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của rượu mạch hở"
       ],
@@ -1727,7 +1727,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29055",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ethchlorvynol (INN)"
       ],
@@ -1745,7 +1745,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_290551",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ethchlorvynol (INN)"
       ],
@@ -1763,7 +1763,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29055",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ethchlorvynol (INN)"
       ],
@@ -1784,6 +1784,455 @@
       "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29055900 không?",
       "nguon": "bieu:29055900#1",
       "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:2905:8102",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2905:ct:13#1",
+      "moNguonVanTay": "3fbb299bc26aa0136d3015a6ba7cdee3f4efe13f5b34e5ecc0134c171068d98d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm các rượu béo có độ tinh khiết dưới 90% (tính theo trọng lượng của sản phẩm khô) (nhóm 38.23).",
+      "nguon": "nhom:2905:ct:13#1",
+      "vanTay": "3fbb299bc26aa0136d3015a6ba7cdee3f4efe13f5b34e5ecc0134c171068d98d"
+    },
+    {
+      "id": "hs:bieu:2905:8103",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2905:ct:26#2",
+      "moNguonVanTay": "7f65d5c121e412d1bf612cd657a62f1b603f71837d9276b493a1862ea42604e0",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "Glyxerin có độ tinh khiết thấp hơn (glyxerin thô) bị loại trừ (nhóm 15.20).",
+      "nguon": "nhom:2905:ct:26#2",
+      "vanTay": "7f65d5c121e412d1bf612cd657a62f1b603f71837d9276b493a1862ea42604e0"
+    },
+    {
+      "id": "hs:bieu:2905:8104",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2905:ct:32#1",
+      "moNguonVanTay": "0285a4af30859b30b7b4d44ac1aba97c0ff6c5bbd265f116292220cc03f490c3",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này loại trừ sorbitol của nhóm 38.24.",
+      "nguon": "nhom:2905:ct:32#1",
+      "vanTay": "0285a4af30859b30b7b4d44ac1aba97c0ff6c5bbd265f116292220cc03f490c3"
+    },
+    {
+      "id": "hs:bieu:2905:8105",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2905:8106",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2905:8107",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2905:8108",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2905:8109",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2905:8110",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2905:8111",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2905 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:29054:8102",
+      "nut": "bieu:29054",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (29051, 29052, 29053) không?",
+      "trich": "- Rượu đa chức khác:",
+      "nguon": "bieu:29054#1",
+      "vanTay": "6e95fa3a4f1dfc7b0721218adec66abeb86df19f8680a8fefbdf4521c6e0c61d"
+    },
+    {
+      "id": "hs:bieu:2905:8201",
+      "nut": "bieu:2905",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29051",
+        "bieu:29054"
+      ],
+      "cach": "TRU",
+      "trich": "- Rượu đa chức khác:",
+      "nguon": "bieu:29054#1",
+      "vanTay": "6e95fa3a4f1dfc7b0721218adec66abeb86df19f8680a8fefbdf4521c6e0c61d"
+    },
+    {
+      "id": "hs:bieu:2905:8202",
+      "nut": "bieu:2905",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29052",
+        "bieu:29054"
+      ],
+      "cach": "TRU",
+      "trich": "- Rượu đa chức khác:",
+      "nguon": "bieu:29054#1",
+      "vanTay": "6e95fa3a4f1dfc7b0721218adec66abeb86df19f8680a8fefbdf4521c6e0c61d"
+    },
+    {
+      "id": "hs:bieu:2905:8203",
+      "nut": "bieu:2905",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29053",
+        "bieu:29054"
+      ],
+      "cach": "TRU",
+      "trich": "- Rượu đa chức khác:",
+      "nguon": "bieu:29054#1",
+      "vanTay": "6e95fa3a4f1dfc7b0721218adec66abeb86df19f8680a8fefbdf4521c6e0c61d"
+    },
+    {
+      "id": "hs:bieu:290514:8102",
+      "nut": "bieu:290514",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (290511, 290512, 290513) không?",
+      "trich": "- - Butanol khác",
+      "nguon": "bieu:290514#1",
+      "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+    },
+    {
+      "id": "hs:bieu:29051:8201",
+      "nut": "bieu:29051",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290511",
+        "bieu:290514"
+      ],
+      "cach": "TRU",
+      "trich": "- - Butanol khác",
+      "nguon": "bieu:290514#1",
+      "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+    },
+    {
+      "id": "hs:bieu:29051:8202",
+      "nut": "bieu:29051",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290512",
+        "bieu:290514"
+      ],
+      "cach": "TRU",
+      "trich": "- - Butanol khác",
+      "nguon": "bieu:290514#1",
+      "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+    },
+    {
+      "id": "hs:bieu:29051:8203",
+      "nut": "bieu:29051",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290513",
+        "bieu:290514"
+      ],
+      "cach": "TRU",
+      "trich": "- - Butanol khác",
+      "nguon": "bieu:290514#1",
+      "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+    },
+    {
+      "id": "hs:bieu:29051:8204",
+      "nut": "bieu:29051",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290511",
+        "bieu:290519"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290519#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29051:8205",
+      "nut": "bieu:29051",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290512",
+        "bieu:290519"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290519#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29051:8206",
+      "nut": "bieu:29051",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290513",
+        "bieu:290519"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290519#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29051:8207",
+      "nut": "bieu:29051",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290514",
+        "bieu:290519"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290519#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29051:8208",
+      "nut": "bieu:29051",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290516",
+        "bieu:290519"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290519#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29051:8209",
+      "nut": "bieu:29051",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290517",
+        "bieu:290519"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290519#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29052:8201",
+      "nut": "bieu:29052",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290522",
+        "bieu:290529"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290529#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29053:8201",
+      "nut": "bieu:29053",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290531",
+        "bieu:290539"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290539#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29053:8202",
+      "nut": "bieu:29053",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290532",
+        "bieu:290539"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290539#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29054:8201",
+      "nut": "bieu:29054",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290541",
+        "bieu:290549"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290549#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29054:8202",
+      "nut": "bieu:29054",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290542",
+        "bieu:290549"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290549#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29054:8203",
+      "nut": "bieu:29054",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290543",
+        "bieu:290549"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290549#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29054:8204",
+      "nut": "bieu:29054",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290544",
+        "bieu:290549"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290549#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29054:8205",
+      "nut": "bieu:29054",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290545",
+        "bieu:290549"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290549#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29055:8201",
+      "nut": "bieu:29055",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:290551",
+        "bieu:290559"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:290559#1",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],

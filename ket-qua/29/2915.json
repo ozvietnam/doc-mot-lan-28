@@ -1290,7 +1290,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên"
       ],
@@ -1308,7 +1308,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit formic, muối và este của nó"
       ],
@@ -1326,7 +1326,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29151",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit formic"
       ],
@@ -1344,7 +1344,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291511",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit formic"
       ],
@@ -1362,7 +1362,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29151",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Muối của axit formic"
       ],
@@ -1380,7 +1380,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291512",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Muối của axit formic"
       ],
@@ -1398,7 +1398,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29151",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Este của axit formic"
       ],
@@ -1416,7 +1416,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291513",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Este của axit formic"
       ],
@@ -1434,7 +1434,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit axetic và muối của nó; anhydrit axetic"
       ],
@@ -1452,7 +1452,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29152",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit axetic"
       ],
@@ -1470,7 +1470,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291521",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit axetic"
       ],
@@ -1488,7 +1488,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29152",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Anhydrit axetic"
       ],
@@ -1506,7 +1506,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291524",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Anhydrit axetic"
       ],
@@ -1524,7 +1524,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29152",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit axetic"
       ],
@@ -1542,7 +1542,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29152",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Anhydrit axetic"
       ],
@@ -1560,7 +1560,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291529",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Natri axetat; các coban axetat"
       ],
@@ -1578,7 +1578,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291529",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Natri axetat; các coban axetat"
       ],
@@ -1596,7 +1596,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Este của axit axetic"
       ],
@@ -1614,7 +1614,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29153",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etyl axetat"
       ],
@@ -1632,7 +1632,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291531",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etyl axetat"
       ],
@@ -1650,7 +1650,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29153",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vinyl axetat"
       ],
@@ -1668,7 +1668,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291532",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vinyl axetat"
       ],
@@ -1686,7 +1686,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29153",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "n-Butyl axetat"
       ],
@@ -1704,7 +1704,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291533",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "n-Butyl axetat"
       ],
@@ -1722,7 +1722,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29153",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dinoseb(ISO) axetat"
       ],
@@ -1740,7 +1740,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291536",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dinoseb(ISO) axetat"
       ],
@@ -1758,7 +1758,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29153",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etyl axetat"
       ],
@@ -1776,7 +1776,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29153",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Vinyl axetat"
       ],
@@ -1794,7 +1794,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29153",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "n-Butyl axetat"
       ],
@@ -1812,7 +1812,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29153",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Dinoseb(ISO) axetat"
       ],
@@ -1830,7 +1830,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291539",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Isobutyl axetat"
       ],
@@ -1848,7 +1848,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291539",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2- Ethoxyetyl axetat"
       ],
@@ -1866,7 +1866,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291539",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Isobutyl axetat"
       ],
@@ -1884,7 +1884,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291539",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2- Ethoxyetyl axetat"
       ],
@@ -1902,7 +1902,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit mono-, di- hoặc tricloroaxetic, muối và este của chúng"
       ],
@@ -1920,7 +1920,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291540",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit mono-, di- hoặc tricloroaxetic, muối và este của chúng"
       ],
@@ -1938,7 +1938,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit propionic, muối và este của nó"
       ],
@@ -1956,7 +1956,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291550",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit propionic, muối và este của nó"
       ],
@@ -1974,7 +1974,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit butanoic, axit pentanoic, muối và este của chúng"
       ],
@@ -1992,7 +1992,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291560",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit butanoic, axit pentanoic, muối và este của chúng"
       ],
@@ -2010,7 +2010,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit palmitic, axit stearic, muối và este của chúng"
       ],
@@ -2028,7 +2028,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291570",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit palmitic, muối và este của nó"
       ],
@@ -2046,7 +2046,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291570",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit stearic"
       ],
@@ -2064,7 +2064,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291570",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Muối và este của axit stearic"
       ],
@@ -2082,7 +2082,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit formic, muối và este của nó"
       ],
@@ -2100,7 +2100,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit axetic và muối của nó; anhydrit axetic"
       ],
@@ -2118,7 +2118,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Este của axit axetic"
       ],
@@ -2136,7 +2136,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit mono-, di- hoặc tricloroaxetic, muối và este của chúng"
       ],
@@ -2154,7 +2154,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit propionic, muối và este của nó"
       ],
@@ -2172,7 +2172,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit butanoic, axit pentanoic, muối và este của chúng"
       ],
@@ -2190,7 +2190,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2915",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit palmitic, axit stearic, muối và este của chúng"
       ],
@@ -2208,7 +2208,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291590",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit lauric, axit myristic, muối và este của chúng"
       ],
@@ -2226,7 +2226,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291590",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit caprylic, muối và este của nó"
       ],
@@ -2244,7 +2244,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291590",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit capric, muối và este của nó"
       ],
@@ -2262,7 +2262,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291590",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit lauric, axit myristic, muối và este của chúng"
       ],
@@ -2280,7 +2280,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291590",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit caprylic, muối và este của nó"
       ],
@@ -2298,7 +2298,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_291590",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit capric, muối và este của nó"
       ],
@@ -2307,6 +2307,373 @@
       "nguon": "bieu:29159040#1",
       "trich": "- - Axit capric, muối và este của nó",
       "vanTay": "7e2a6432efdf3634eac1fca2d504ea87cd3234d3ec2c58f0ba10e4d54cfbe4f3"
+    },
+    {
+      "id": "hs:bieu:2915:8102",
+      "nut": "bieu:2915",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2915:ct:73#1",
+      "moNguonVanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2915 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này không bao gồm:",
+      "nguon": "nhom:2915:ct:73#1",
+      "vanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2"
+    },
+    {
+      "id": "hs:bieu:2915:8103",
+      "nut": "bieu:2915",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2915 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2915:8104",
+      "nut": "bieu:2915",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2915 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2915:8105",
+      "nut": "bieu:2915",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2915 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2915:8106",
+      "nut": "bieu:2915",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2915 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2915:8107",
+      "nut": "bieu:2915",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2915 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2915:8108",
+      "nut": "bieu:2915",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2915 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2915:8109",
+      "nut": "bieu:2915",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2915 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:2915:8201",
+      "nut": "bieu:2915",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29151",
+        "bieu:291590"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:291590#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2915:8202",
+      "nut": "bieu:2915",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29152",
+        "bieu:291590"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:291590#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2915:8203",
+      "nut": "bieu:2915",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29153",
+        "bieu:291590"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:291590#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2915:8204",
+      "nut": "bieu:2915",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291540",
+        "bieu:291590"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:291590#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2915:8205",
+      "nut": "bieu:2915",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291550",
+        "bieu:291590"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:291590#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2915:8206",
+      "nut": "bieu:2915",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291560",
+        "bieu:291590"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:291590#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:2915:8207",
+      "nut": "bieu:2915",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291570",
+        "bieu:291590"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác:",
+      "nguon": "bieu:291590#1",
+      "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+    },
+    {
+      "id": "hs:bieu:29152:8201",
+      "nut": "bieu:29152",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291521",
+        "bieu:291529"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291529#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29152:8202",
+      "nut": "bieu:29152",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291524",
+        "bieu:291529"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291529#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:291529:8201",
+      "nut": "bieu:291529",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29152910",
+        "bieu:29152990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29152990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:29153:8201",
+      "nut": "bieu:29153",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291531",
+        "bieu:291539"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291539#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29153:8202",
+      "nut": "bieu:29153",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291532",
+        "bieu:291539"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291539#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29153:8203",
+      "nut": "bieu:29153",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291533",
+        "bieu:291539"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291539#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:29153:8204",
+      "nut": "bieu:29153",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:291536",
+        "bieu:291539"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác:",
+      "nguon": "bieu:291539#1",
+      "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+    },
+    {
+      "id": "hs:bieu:291539:8201",
+      "nut": "bieu:291539",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29153910",
+        "bieu:29153990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29153990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:291539:8202",
+      "nut": "bieu:291539",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29153920",
+        "bieu:29153990"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29153990#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:291590:8201",
+      "nut": "bieu:291590",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29159020",
+        "bieu:29159090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:29159090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:291590:8202",
+      "nut": "bieu:291590",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29159030",
+        "bieu:29159090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:29159090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:291590:8203",
+      "nut": "bieu:291590",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29159040",
+        "bieu:29159090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:29159090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

@@ -966,7 +966,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hợp chất chức amin"
       ],
@@ -984,7 +984,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2921",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Amin đơn chức mạch hở và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1002,7 +1002,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29211",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Metylamin, di- hoặc trimetylamin và muối của chúng"
       ],
@@ -1020,7 +1020,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292111",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Metylamin, di- hoặc trimetylamin và muối của chúng"
       ],
@@ -1038,7 +1038,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29211",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-(N,N-Dimethylamino) ethylchloride hydrochloride"
       ],
@@ -1056,7 +1056,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292112",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-(N,N-Dimethylamino) ethylchloride hydrochloride"
       ],
@@ -1074,7 +1074,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29211",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-(N,N-Diethylamino)ethylchloride hydrochloride"
       ],
@@ -1092,7 +1092,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292113",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-(N,N-Diethylamino)ethylchloride hydrochloride"
       ],
@@ -1110,7 +1110,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29211",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-(N,N-Diisopropylamino) ethylchloride hydrochloride"
       ],
@@ -1128,7 +1128,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292114",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-(N,N-Diisopropylamino) ethylchloride hydrochloride"
       ],
@@ -1146,7 +1146,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29211",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Metylamin, di- hoặc trimetylamin và muối của chúng"
       ],
@@ -1164,7 +1164,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29211",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-(N,N-Dimethylamino) ethylchloride hydrochloride"
       ],
@@ -1182,7 +1182,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29211",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-(N,N-Diethylamino)ethylchloride hydrochloride"
       ],
@@ -1200,7 +1200,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29211",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "2-(N,N-Diisopropylamino) ethylchloride hydrochloride"
       ],
@@ -1231,7 +1231,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2921",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Amin đa chức mạch hở và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1249,7 +1249,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29212",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylendiamin và muối của nó"
       ],
@@ -1267,7 +1267,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292121",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylendiamin và muối của nó"
       ],
@@ -1285,7 +1285,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29212",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hexametylendiamin và muối của nó"
       ],
@@ -1303,7 +1303,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292122",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hexametylendiamin và muối của nó"
       ],
@@ -1321,7 +1321,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29212",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Etylendiamin và muối của nó"
       ],
@@ -1339,7 +1339,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29212",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Hexametylendiamin và muối của nó"
       ],
@@ -1370,7 +1370,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2921",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Amin đơn hoặc đa chức của cyclanic, cyclenic hoặc cycloterpenic, và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1388,7 +1388,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292130",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Amin đơn hoặc đa chức của cyclanic, cyclenic hoặc cycloterpenic, và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1406,7 +1406,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2921",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Amin thơm đơn chức và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1424,7 +1424,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Anilin và muối của nó"
       ],
@@ -1442,7 +1442,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292141",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Anilin và muối của nó"
       ],
@@ -1460,7 +1460,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất anilin và muối của chúng"
       ],
@@ -1478,7 +1478,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292142",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất anilin và muối của chúng"
       ],
@@ -1496,7 +1496,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Toluidines và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1514,7 +1514,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292143",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Toluidines và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1532,7 +1532,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diphenylamin và các dẫn xuất của nó; muối của chúng"
       ],
@@ -1550,7 +1550,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292144",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diphenylamin và các dẫn xuất của nó; muối của chúng"
       ],
@@ -1568,7 +1568,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1- Naphthylamine (alpha-naphthylamine), 2-naphthylamine (beta-naphthylamine) và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1586,7 +1586,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292145",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1- Naphthylamine (alpha-naphthylamine), 2-naphthylamine (beta-naphthylamine) và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1604,7 +1604,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Amfetamine (INN), benzfetamine (INN), dexamfetamine (INN), etilamfetamine (INN), fencamfamin (INN), lefetamine (INN), levamfetamine (INN), mefenorex (INN) và phentermine (INN); muối của chúng"
       ],
@@ -1622,7 +1622,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292146",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Amfetamine (INN), benzfetamine (INN), dexamfetamine (INN), etilamfetamine (INN), fencamfamin (INN), lefetamine (INN), levamfetamine (INN), mefenorex (INN) và phentermine (INN); muối của chúng"
       ],
@@ -1640,7 +1640,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Anilin và muối của nó"
       ],
@@ -1658,7 +1658,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Các dẫn xuất anilin và muối của chúng"
       ],
@@ -1676,7 +1676,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Toluidines và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1694,7 +1694,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Diphenylamin và các dẫn xuất của nó; muối của chúng"
       ],
@@ -1712,7 +1712,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "1- Naphthylamine (alpha-naphthylamine), 2-naphthylamine (beta-naphthylamine) và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1730,7 +1730,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29214",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Amfetamine (INN), benzfetamine (INN), dexamfetamine (INN), etilamfetamine (INN), fencamfamin (INN), lefetamine (INN), levamfetamine (INN), mefenorex (INN) và phentermine (INN); muối của chúng"
       ],
@@ -1761,7 +1761,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2921",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Amin thơm đa chức và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1779,7 +1779,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29215",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1797,7 +1797,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_292151",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1815,7 +1815,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29215",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1836,6 +1836,310 @@
       "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29215900 không?",
       "nguon": "bieu:29215900#1",
       "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:2921:8102",
+      "nut": "bieu:2921",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2921:ct:4#2",
+      "moNguonVanTay": "ca7426c07a87215189f1f834482dd579665bc1666d1c1859c352384eabbcc0ad",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2921 (theo chú giải loại trừ) không?",
+      "trich": "nhưng loại trừ các dẫn xuất thay thế có chứa nhóm chức có oxy của các nhóm từ 29.05 đến 29.20, và các dạng muối của nó (nhóm 29.22). ",
+      "nguon": "nhom:2921:ct:4#2",
+      "vanTay": "ca7426c07a87215189f1f834482dd579665bc1666d1c1859c352384eabbcc0ad"
+    },
+    {
+      "id": "hs:bieu:2921:8103",
+      "nut": "bieu:2921",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2921:ct:4#3",
+      "moNguonVanTay": "42760ba7dd5ec65110001328d388ce38d7754f7f3ec893d11e9d1726eea32ba0",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2921 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này cũng không bao gồm các dẫn xuất thay thế có một hoặc nhiều nguyên tử hydro của chức amin đã được thay thế bởi một hoặc nhiều nhóm halogen, sulfo (-SO3H), nitro (-NO2) hoặc nitroso (-NO) hoặc bất kỳ sự kết hợp nào của chúng.",
+      "nguon": "nhom:2921:ct:4#3",
+      "vanTay": "42760ba7dd5ec65110001328d388ce38d7754f7f3ec893d11e9d1726eea32ba0"
+    },
+    {
+      "id": "hs:bieu:2921:8104",
+      "nut": "bieu:2921",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2921 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2921:8105",
+      "nut": "bieu:2921",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2921 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2921:8106",
+      "nut": "bieu:2921",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2921 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2921:8107",
+      "nut": "bieu:2921",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2921 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2921:8108",
+      "nut": "bieu:2921",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2921 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2921:8109",
+      "nut": "bieu:2921",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2921 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2921:8110",
+      "nut": "bieu:2921",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2921 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:29211:8201",
+      "nut": "bieu:29211",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292111",
+        "bieu:292119"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292119#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29211:8202",
+      "nut": "bieu:29211",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292112",
+        "bieu:292119"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292119#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29211:8203",
+      "nut": "bieu:29211",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292113",
+        "bieu:292119"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292119#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29211:8204",
+      "nut": "bieu:29211",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292114",
+        "bieu:292119"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292119#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29212:8201",
+      "nut": "bieu:29212",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292121",
+        "bieu:292129"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292129#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29212:8202",
+      "nut": "bieu:29212",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292122",
+        "bieu:292129"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292129#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29214:8201",
+      "nut": "bieu:29214",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292141",
+        "bieu:292149"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292149#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29214:8202",
+      "nut": "bieu:29214",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292142",
+        "bieu:292149"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292149#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29214:8203",
+      "nut": "bieu:29214",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292143",
+        "bieu:292149"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292149#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29214:8204",
+      "nut": "bieu:29214",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292144",
+        "bieu:292149"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292149#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29214:8205",
+      "nut": "bieu:29214",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292145",
+        "bieu:292149"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292149#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29214:8206",
+      "nut": "bieu:29214",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292146",
+        "bieu:292149"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292149#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29215:8201",
+      "nut": "bieu:29215",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:292151",
+        "bieu:292159"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:292159#1",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],

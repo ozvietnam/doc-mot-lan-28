@@ -1455,7 +1455,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng"
       ],
@@ -1473,7 +1473,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Alkaloit từ thuốc phiện và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1491,7 +1491,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29391",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cao thuốc phiện; buprenorphine (INN), codeine, dihydrocodeine (INN), ethylmorphine, etorphine (INN), heroin, hydrocodone (INN), hydromorphone (INN), morphine, nicomorphine (INN), oxycodone (INN), oxymorphone (INN), pholcodine (INN), thebacon (INN) và thebaine; các muối của chúng"
       ],
@@ -1509,7 +1509,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293911",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cao thuốc phiện và muối của chúng"
       ],
@@ -1527,7 +1527,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293911",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cao thuốc phiện và muối của chúng"
       ],
@@ -1545,7 +1545,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29391",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cao thuốc phiện; buprenorphine (INN), codeine, dihydrocodeine (INN), ethylmorphine, etorphine (INN), heroin, hydrocodone (INN), hydromorphone (INN), morphine, nicomorphine (INN), oxycodone (INN), oxymorphone (INN), pholcodine (INN), thebacon (INN) và thebaine; các muối của chúng"
       ],
@@ -1576,7 +1576,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Alkaloit của cây canh-ki-na và dẫn xuất của chúng; muối của chúng"
       ],
@@ -1594,7 +1594,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293920",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Quinine và các muối của nó"
       ],
@@ -1612,7 +1612,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293920",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Quinine và các muối của nó"
       ],
@@ -1630,7 +1630,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cafein và các muối của nó"
       ],
@@ -1648,7 +1648,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293930",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cafein và các muối của nó"
       ],
@@ -1666,7 +1666,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Alkaloit của ephedra và dẫn xuất của chúng; muối của chúng"
       ],
@@ -1684,7 +1684,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ephedrine và muối của nó"
       ],
@@ -1702,7 +1702,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293941",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ephedrine và muối của nó"
       ],
@@ -1720,7 +1720,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pseudoephedrine (INN) và muối của nó"
       ],
@@ -1738,7 +1738,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293942",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pseudoephedrine (INN) và muối của nó"
       ],
@@ -1756,7 +1756,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cathine (INN) và muối của nó"
       ],
@@ -1774,7 +1774,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293943",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cathine (INN) và muối của nó"
       ],
@@ -1792,7 +1792,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Norephedrine và muối của nó"
       ],
@@ -1810,7 +1810,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293944",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Norephedrine và muối của nó"
       ],
@@ -1828,7 +1828,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Levometamfetamine, metamfetamine (INN), metamfetamine racemate và muối của chúng"
       ],
@@ -1846,7 +1846,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293945",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Levometamfetamine, metamfetamine (INN), metamfetamine racemate và muối của chúng"
       ],
@@ -1864,7 +1864,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ephedrine và muối của nó"
       ],
@@ -1882,7 +1882,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Pseudoephedrine (INN) và muối của nó"
       ],
@@ -1900,7 +1900,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cathine (INN) và muối của nó"
       ],
@@ -1918,7 +1918,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Norephedrine và muối của nó"
       ],
@@ -1936,7 +1936,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29394",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Levometamfetamine, metamfetamine (INN), metamfetamine racemate và muối của chúng"
       ],
@@ -1967,7 +1967,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Theophylline và aminophylline (theophylline- ethylenediamine) và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -1985,7 +1985,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29395",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Fenetylline (INN) và muối của nó"
       ],
@@ -2003,7 +2003,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293951",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Fenetylline (INN) và muối của nó"
       ],
@@ -2021,7 +2021,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29395",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Fenetylline (INN) và muối của nó"
       ],
@@ -2052,7 +2052,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Alkaloit của hạt cựa (mầm) lúa mạch (alkaloids of rye ergot) và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -2070,7 +2070,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29396",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ergometrine (INN) và các muối của nó"
       ],
@@ -2088,7 +2088,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293961",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ergometrine (INN) và các muối của nó"
       ],
@@ -2106,7 +2106,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29396",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ergotamine (INN) và các muối của nó"
       ],
@@ -2124,7 +2124,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293962",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ergotamine (INN) và các muối của nó"
       ],
@@ -2142,7 +2142,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29396",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit lysergic và các muối của nó"
       ],
@@ -2160,7 +2160,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293963",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit lysergic và các muối của nó"
       ],
@@ -2178,7 +2178,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29396",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ergometrine (INN) và các muối của nó"
       ],
@@ -2196,7 +2196,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29396",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Ergotamine (INN) và các muối của nó"
       ],
@@ -2214,7 +2214,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29396",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Axit lysergic và các muối của nó"
       ],
@@ -2245,7 +2245,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, có nguồn gốc thực vật"
       ],
@@ -2263,7 +2263,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29397",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cocaine, ecgonine; các muối, este và các dẫn xuất khác của chúng"
       ],
@@ -2281,7 +2281,7 @@
       "phu": false,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_293972",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cocaine, ecgonine; các muối, este và các dẫn xuất khác của chúng"
       ],
@@ -2299,7 +2299,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_29397",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cocaine, ecgonine; các muối, este và các dẫn xuất khác của chúng"
       ],
@@ -2330,7 +2330,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Alkaloit từ thuốc phiện và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -2348,7 +2348,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Alkaloit của cây canh-ki-na và dẫn xuất của chúng; muối của chúng"
       ],
@@ -2366,7 +2366,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Cafein và các muối của nó"
       ],
@@ -2384,7 +2384,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Alkaloit của ephedra và dẫn xuất của chúng; muối của chúng"
       ],
@@ -2402,7 +2402,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Theophylline và aminophylline (theophylline- ethylenediamine) và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -2420,7 +2420,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Alkaloit của hạt cựa (mầm) lúa mạch (alkaloids of rye ergot) và các dẫn xuất của chúng; muối của chúng"
       ],
@@ -2438,7 +2438,7 @@
       "phu": true,
       "kieu": "GIA_TRI",
       "truc": "phan_nhanh_bieu_2939",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "Loại khác, có nguồn gốc thực vật"
       ],
@@ -2460,6 +2460,492 @@
       "nguon": "bieu:29398000#1",
       "trich": "- Loại khác",
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2939:8102",
+      "nut": "bieu:2939",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2939:ct:2#2",
+      "moNguonVanTay": "0b901030516577e6c40a15a8d3e893ae04ed26044c4e5ecff5c8ec12523469bf",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2939 (theo chú giải loại trừ) không?",
+      "trich": "nhưng hỗn hợp pha trộn theo tỉ lệ chủ định hoặc các chế phẩm thì bị loại trừ. ",
+      "nguon": "nhom:2939:ct:2#2",
+      "vanTay": "0b901030516577e6c40a15a8d3e893ae04ed26044c4e5ecff5c8ec12523469bf"
+    },
+    {
+      "id": "hs:bieu:2939:8103",
+      "nut": "bieu:2939",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "MO_TA_HUONG_DAN",
+      "moNguon": "nhom:2939:ct:2#3",
+      "moNguonVanTay": "8bb7382a8bdbc33cf4cb1656f5138a8206384aaa6bce77ad4a7e5c400bcc7cca",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2939 (theo chú giải loại trừ) không?",
+      "trich": "Nhóm này cũng không bao gồm sáp và chiết xuất thực vật, như sáp khô của thuốc phiện (nhóm 13.02).",
+      "nguon": "nhom:2939:ct:2#3",
+      "vanTay": "8bb7382a8bdbc33cf4cb1656f5138a8206384aaa6bce77ad4a7e5c400bcc7cca"
+    },
+    {
+      "id": "hs:bieu:2939:8104",
+      "nut": "bieu:2939",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:1:b#1",
+      "moNguonVanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2939 (theo chú giải loại trừ) không?",
+      "trich": "(b) Các hỗn hợp của hai hoặc nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);",
+      "nguon": "chuong:29:cg:1:b#1",
+      "vanTay": "3b9b9d676df4c3c541e252157459cb1365570fa638872db80ab5c5413d44e01e"
+    },
+    {
+      "id": "hs:bieu:2939:8105",
+      "nut": "bieu:2939",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:a#1",
+      "moNguonVanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2939 (theo chú giải loại trừ) không?",
+      "trich": "(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerol thô thuộc nhóm 15.20;",
+      "nguon": "chuong:29:cg:2:a#1",
+      "vanTay": "bc1a37ec85455cab214adf969fe84a14d6523a01436317d8a88e7b42e9ef85d7"
+    },
+    {
+      "id": "hs:bieu:2939:8106",
+      "nut": "bieu:2939",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:d#1",
+      "moNguonVanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2939 (theo chú giải loại trừ) không?",
+      "trich": "(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;",
+      "nguon": "chuong:29:cg:2:d#1",
+      "vanTay": "d45e619b8a0a89f908ab25fab9b1eef0990d41a6f39bed160dfde27968c52f3d"
+    },
+    {
+      "id": "hs:bieu:2939:8107",
+      "nut": "bieu:2939",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:e#1",
+      "moNguonVanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2939 (theo chú giải loại trừ) không?",
+      "trich": "(e) Sản phẩm miễn dịch thuộc nhóm 30.02;",
+      "nguon": "chuong:29:cg:2:e#1",
+      "vanTay": "9682bafd2bcbf8fcdbd629e46ab71b6d3af6d6bbbbd0aba789eb603af68bf157"
+    },
+    {
+      "id": "hs:bieu:2939:8108",
+      "nut": "bieu:2939",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:g#1",
+      "moNguonVanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2939 (theo chú giải loại trừ) không?",
+      "trich": "(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hoặc chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hoặc chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);",
+      "nguon": "chuong:29:cg:2:g#1",
+      "vanTay": "f74ba673b8bd71287ec845a5d7cc8e62517d7c2e620e64fa773af95fc63b5053"
+    },
+    {
+      "id": "hs:bieu:2939:8109",
+      "nut": "bieu:2939",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:ij#1",
+      "moNguonVanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2939 (theo chú giải loại trừ) không?",
+      "trich": "(ij) Metaldehyt, hexamethylenetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hoặc khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300 cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);",
+      "nguon": "chuong:29:cg:2:ij#1",
+      "vanTay": "e1527d0025889095d3784681e37b7df0bd29e73537448a37c5b698702fce64ae"
+    },
+    {
+      "id": "hs:bieu:2939:8110",
+      "nut": "bieu:2939",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "DINH_NGHIA_LUAT",
+      "moNguon": "chuong:29:cg:2:k#1",
+      "moNguonVanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6",
+      "cauHoi": "Hàng hóa có thuộc diện loại trừ khỏi nhóm 2939 (theo chú giải loại trừ) không?",
+      "trich": "(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hỏa hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; ",
+      "nguon": "chuong:29:cg:2:k#1",
+      "vanTay": "af205b6054d9b8852fa7c00ecc20720fa2b19a7979d181fcd28a9074e59301c6"
+    },
+    {
+      "id": "hs:bieu:29397:8102",
+      "nut": "bieu:29397",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc các phân nhóm cụ thể đứng trước cùng cấp (29391, 293920, 293930, 29394, 29395, 29396) không?",
+      "trich": "- Loại khác, có nguồn gốc thực vật:",
+      "nguon": "bieu:29397#1",
+      "vanTay": "ce5cfb24be1ceb9aeed30d1a9f73d5a4ea24b19a9170b7e8a82f8393ace3a169"
+    },
+    {
+      "id": "hs:bieu:2939:8201",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29391",
+        "bieu:29397"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác, có nguồn gốc thực vật:",
+      "nguon": "bieu:29397#1",
+      "vanTay": "ce5cfb24be1ceb9aeed30d1a9f73d5a4ea24b19a9170b7e8a82f8393ace3a169"
+    },
+    {
+      "id": "hs:bieu:2939:8202",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293920",
+        "bieu:29397"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác, có nguồn gốc thực vật:",
+      "nguon": "bieu:29397#1",
+      "vanTay": "ce5cfb24be1ceb9aeed30d1a9f73d5a4ea24b19a9170b7e8a82f8393ace3a169"
+    },
+    {
+      "id": "hs:bieu:2939:8203",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293930",
+        "bieu:29397"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác, có nguồn gốc thực vật:",
+      "nguon": "bieu:29397#1",
+      "vanTay": "ce5cfb24be1ceb9aeed30d1a9f73d5a4ea24b19a9170b7e8a82f8393ace3a169"
+    },
+    {
+      "id": "hs:bieu:2939:8204",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29394",
+        "bieu:29397"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác, có nguồn gốc thực vật:",
+      "nguon": "bieu:29397#1",
+      "vanTay": "ce5cfb24be1ceb9aeed30d1a9f73d5a4ea24b19a9170b7e8a82f8393ace3a169"
+    },
+    {
+      "id": "hs:bieu:2939:8205",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29395",
+        "bieu:29397"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác, có nguồn gốc thực vật:",
+      "nguon": "bieu:29397#1",
+      "vanTay": "ce5cfb24be1ceb9aeed30d1a9f73d5a4ea24b19a9170b7e8a82f8393ace3a169"
+    },
+    {
+      "id": "hs:bieu:2939:8206",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29396",
+        "bieu:29397"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác, có nguồn gốc thực vật:",
+      "nguon": "bieu:29397#1",
+      "vanTay": "ce5cfb24be1ceb9aeed30d1a9f73d5a4ea24b19a9170b7e8a82f8393ace3a169"
+    },
+    {
+      "id": "hs:bieu:2939:8207",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29391",
+        "bieu:293980"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:293980#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2939:8208",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293920",
+        "bieu:293980"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:293980#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2939:8209",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293930",
+        "bieu:293980"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:293980#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2939:8210",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29394",
+        "bieu:293980"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:293980#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2939:8211",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29395",
+        "bieu:293980"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:293980#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2939:8212",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29396",
+        "bieu:293980"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:293980#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:2939:8213",
+      "nut": "bieu:2939",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29397",
+        "bieu:293980"
+      ],
+      "cach": "TRU",
+      "trich": "- Loại khác",
+      "nguon": "bieu:293980#1",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    },
+    {
+      "id": "hs:bieu:29391:8201",
+      "nut": "bieu:29391",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293911",
+        "bieu:293919"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293919#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:293911:8201",
+      "nut": "bieu:293911",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29391110",
+        "bieu:29391190"
+      ],
+      "cach": "TRU",
+      "trich": "- - - Loại khác",
+      "nguon": "bieu:29391190#1",
+      "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+    },
+    {
+      "id": "hs:bieu:293920:8201",
+      "nut": "bieu:293920",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:29392010",
+        "bieu:29392090"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:29392090#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29394:8201",
+      "nut": "bieu:29394",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293941",
+        "bieu:293949"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293949#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29394:8202",
+      "nut": "bieu:29394",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293942",
+        "bieu:293949"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293949#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29394:8203",
+      "nut": "bieu:29394",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293943",
+        "bieu:293949"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293949#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29394:8204",
+      "nut": "bieu:29394",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293944",
+        "bieu:293949"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293949#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29394:8205",
+      "nut": "bieu:29394",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293945",
+        "bieu:293949"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293949#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29395:8201",
+      "nut": "bieu:29395",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293951",
+        "bieu:293959"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293959#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29396:8201",
+      "nut": "bieu:29396",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293961",
+        "bieu:293969"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293969#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29396:8202",
+      "nut": "bieu:29396",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293962",
+        "bieu:293969"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293969#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29396:8203",
+      "nut": "bieu:29396",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293963",
+        "bieu:293969"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293969#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29397:8201",
+      "nut": "bieu:29397",
+      "loai": "GIAI_CHONG",
+      "cap": [
+        "bieu:293972",
+        "bieu:293979"
+      ],
+      "cach": "TRU",
+      "trich": "- - Loại khác",
+      "nguon": "bieu:293979#1",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
     }
   ],
   "ma6": [

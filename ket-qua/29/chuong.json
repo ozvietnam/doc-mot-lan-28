@@ -677,5 +677,115 @@
       ]
     }
   ],
-  "diemMoHo": []
+  "diemMoHo": [
+    {
+      "id": "mo-ho:chuong:29:1",
+      "nut": "chuong:29",
+      "cauHoi": "Ranh giới giữa hợp chất hữu cơ có thành phần hóa học xác định riêng biệt (có tạp chất, dung môi bảo quản/vận chuyển, chất ổn định, chất chống bụi/tạo màu/tạo mùi) thuộc Chương 29 theo Chú giải 1(a)–(g) với sản phẩm có chất cố ý thêm vào hoặc dung môi tạo công dụng đặc biệt bị loại sang Chương 27, Chương 30 hoặc nhóm 38.24 được xác định như thế nào?",
+      "cachHieu": [
+        "Cách hiểu 1: Sản phẩm thuộc Chương 29 nếu là hợp chất hữu cơ xác định về mặt hóa học riêng biệt chỉ chứa tạp chất phát sinh trực tiếp từ quá trình sản xuất/tinh chế (Chú giải 1(a), Chú giải tổng quát (A)), hòa tan trong nước (1(d)), hòa tan trong dung môi khác chỉ để bảo đảm an toàn hoặc vận chuyển (1(e)), hoặc có thêm chất ổn định/chống bụi/màu/mùi/gây nôn mà không làm sản phẩm có công dụng đặc biệt ngoài công dụng thông thường (1(f)–(g)).",
+        "Cách hiểu 2: Nếu chất pha thêm được cố ý bổ sung không vì mục đích bảo quản/vận chuyển/nhận biết an toàn, hoặc dung môi/phụ gia làm sản phẩm thích hợp riêng cho một công dụng đặc biệt ngoài công dụng thông thường (hoặc là hỗn hợp đồng phân hydrocarbon mạch hở không phải đồng phân lập thể), hàng bị loại khỏi Chương 29 sang Chương 27, 30, 32 hoặc 38.24."
+      ],
+      "canCu": [
+        {
+          "idCau": "chuong:29:cg:1:a#1",
+          "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+          "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+        },
+        {
+          "idCau": "chuong:29:cg:1:e#1",
+          "trich": "(e) Các sản phẩm được nêu ở (a), (b) hoặc (c) trên đây đã hoà tan trong các dung môi khác nhưng sự hoà tan chỉ là một phương pháp thông thường và cần thiết để đóng gói những sản phẩm nhằm mục đích duy nhất là bảo đảm an toàn hoặc để vận chuyển và dung môi này không tạo cho sản phẩm một công dụng đặc biệt nào khác ngoài công dụng thông thường của chúng;",
+          "vanTay": "9b5087d24941689dbea64db8546ef99d36e20b19247a6566508477205620e15a"
+        },
+        {
+          "idCau": "chuong:29:cg:1:g#1",
+          "trich": "(g) Các sản phẩm được nêu ở (a), (b), (c), (d), (e) hoặc (f) trên đây đã pha thêm tác nhân chống bụi hoặc chất màu hoặc chất có mùi thơm hoặc chất gây nôn để dễ nhận biết hoặc vì lý do an toàn, với điều kiện là việc pha thêm đó không làm cho sản phẩm có công dụng đặc biệt ngoài công dụng thông thường của nó;",
+          "vanTay": "2bfdbb8f23482edfbbafc36475a05a54fe2f3652bf31a0d7695c2fe4572a77c2"
+        },
+        {
+          "idCau": "chuong:29:kq:6#1",
+          "trich": "Những hợp chất đã được xác định về mặt hoá học riêng biệt chứa những chất khác có thể được cố ý thêm vào trong hoặc sau khi sản xuất chúng (kể cả quá trình tinh chế) bị loại trừ khỏi chương này. ",
+          "vanTay": "0a8adaebca41894815f102a5bb5edd3e4c068eb93c813c7938b6867180835786"
+        }
+      ]
+    },
+    {
+      "id": "mo-ho:chuong:29:2",
+      "nut": "chuong:29",
+      "cauHoi": "Khi phân loại hợp chất hữu cơ đa chức hoặc dẫn xuất của hợp chất hóa học trong Chương 29, sự khác biệt giữa Chú giải 3 (số thứ tự sau cùng ở cấp nhóm 4 số), Chú giải phân nhóm 1 (phân loại dẫn xuất ở cấp phân nhóm 6 số) và Chú giải phân nhóm 2 (không áp dụng Chú giải 3 cho các phân nhóm) được áp dụng như thế nào?",
+      "cachHieu": [
+        "Cách hiểu 1: Ở cấp nhóm 4 số, hợp chất có thể xếp vào hai hay nhiều nhóm thuộc Chương 29 bắt buộc xếp vào nhóm có số thứ tự sau cùng theo Chú giải 3; còn ở cấp phân nhóm trong cùng một nhóm, Chú giải 3 không áp dụng (Chú giải phân nhóm 2), và dẫn xuất chỉ xếp cùng phân nhóm với hợp chất gốc khi không có mô tả đặc trưng hơn ở phân nhóm khác và không có phân nhóm mang tên \"Loại khác\" cùng cấp (Chú giải phân nhóm 1).",
+        "Cách hiểu 2: Dẫn xuất của một hợp chất cụ thể trong nhóm luôn đi theo phân nhóm của hợp chất gốc kể cả khi cùng cấp có phân nhóm \"Loại khác\", hoặc áp dụng nguyên tắc số thứ tự sau cùng của Chú giải 3 xuống thẳng cấp phân nhóm."
+      ],
+      "canCu": [
+        {
+          "idCau": "chuong:29:cg:3#1",
+          "trich": "3. Các mặt hàng có thể xếp vào hai hoặc nhiều nhóm thuộc Chương này phải xếp vào nhóm có số thứ tự sau cùng.",
+          "vanTay": "c4b7a5c8d54cd974c6a25a38f38d569a3e5ed3fd92f54f9aa8ce0c15a05c5439"
+        },
+        {
+          "idCau": "chuong:29:cgpn:1#1",
+          "trich": "1. Trong bất kỳ nhóm nào của Chương này, các dẫn xuất của một hợp chất hoá học (hoặc một nhóm các hợp chất hoá học) cần được xếp vào cùng một phân nhóm với hợp chất ấy (hoặc nhóm hợp chất) với điều kiện là không có sự miêu tả đặc trưng hơn trong các phân nhóm khác và không có phân nhóm nào mang tên “Loại khác” trong những phân nhóm có liên quan.",
+          "vanTay": "7c229d184235b330bb6f2862fac0b81836d05b68b94e21b3999aeb3d9150da27"
+        },
+        {
+          "idCau": "chuong:29:cgpn:2#1",
+          "trich": "2. Chú giải 3 Chương 29 không áp dụng cho các phân nhóm của Chương này.",
+          "vanTay": "76ab47425561ecb31160e1dd3c3964c7e72db659746b1fa1c9bf3ae10414804c"
+        }
+      ]
+    },
+    {
+      "id": "mo-ho:chuong:29:3",
+      "nut": "chuong:29",
+      "cauHoi": "Đối với este, muối hữu cơ–vô cơ, muối tạo từ hai hợp chất hữu cơ, hợp chất phối trí và alcoholate kim loại theo Chú giải 5(A)–(E) Chương 29, việc xác định đúng hợp chất thành phần quyết định nhóm có số thứ tự sau cùng hoặc quá trình \"bẻ gãy\" liên kết kim loại (trừ liên kết carbon–kim loại) được thực hiện như thế nào khi thiếu công thức cấu tạo đầy đủ?",
+      "cachHieu": [
+        "Cách hiểu 1: Este của axit phân chương I–VII với hợp chất hữu cơ phân chương I–VII xếp vào nhóm có số thứ tự sau cùng giữa axit và rượu/phenol (5(A)), trừ este với cồn etylic xếp theo axit (5(B)); muối giữa hai hợp chất hữu cơ phân chương I–X/29.42 xếp theo nhóm số thứ tự sau cùng (5(C)(2)); hợp chất phối trí (trừ phân chương XI và 29.41) xếp theo nhóm sau cùng trong các phân đoạn tạo bởi quá trình bẻ gãy mọi liên kết kim loại trừ liên kết carbon–kim loại (5(C)(3)).",
+        "Cách hiểu 2: Phân loại este hoặc muối hoặc hợp chất phối trí theo tên thương mại hoặc theo thành phần chiếm tỷ trọng khối lượng lớn nhất mà không xác định cấu trúc phân tử đầy đủ và các phân đoạn sau khi bẻ gãy liên kết kim loại."
+      ],
+      "canCu": [
+        {
+          "idCau": "chuong:29:cg:5:A#1",
+          "trich": "(A) Este của hợp chất hữu cơ chức axit thuộc phân Chương I đến VII với các hợp chất hữu cơ của các phân Chương này phải xếp cùng nhóm với các hợp chất ấy có nghĩa là được xếp vào nhóm có số thứ tự sau cùng trong các phân Chương này.",
+          "vanTay": "0dc296a6d78dc59bc0573b59b5f2538e66ebdf3140c7af64bc4841d40bdfb39e"
+        },
+        {
+          "idCau": "chuong:29:cg:5:C:2#1",
+          "trich": "(2) Các muối được tạo nên giữa các hợp chất hữu cơ của các phân Chương I đến X hoặc nhóm 29.42 phải được xếp vào nhóm tương ứng với bazơ hoặc axit (kể cả các hợp chất có chức phenol hoặc enol) mà chính từ đó chúng được tạo thành, phải xếp vào nhóm có số thứ tự sau cùng trong Chương; ",
+          "vanTay": "0296a6676c2b95c93debb4fc0bffefe43d57d9628237f841fb11f3a9ce938d26"
+        },
+        {
+          "idCau": "chuong:29:cg:5:C:3#1",
+          "trich": "(3) Hợp chất phối trí, trừ các sản phẩm có thể được phân loại trong phân Chương XI hoặc nhóm 29.41, được phân loại trong nhóm có thứ tự sau cùng trong Chương 29, trong số những phân đoạn phù hợp được tạo bởi “quá trình bẻ gãy” của tất cả các liên kết kim loại, trừ liên kết carbon- kim loại.",
+          "vanTay": "8e5a628b056770a8e109c025fe24548416f85b1481d158be552ae8d3f6ef8b8c"
+        }
+      ]
+    },
+    {
+      "id": "mo-ho:chuong:29:4",
+      "nut": "chuong:29",
+      "cauHoi": "Ranh giới giữa hợp chất dị vòng (nhóm 29.32–29.34) và hợp chất cơ kim/lưu huỳnh hữu cơ (nhóm 29.30–29.31) với các ngoại lệ tại Chú giải 6 và Chú giải 7 Chương 29 (dẫn xuất halogen hóa/sulphonat hóa, epoxit vòng 3 cạnh, xeton peroxit, polyme vòng của aldehyt, anhydrit/este vòng/imit của axit đa chức) được xác định như thế nào khi phân tử có thêm dị tố khác trên vòng?",
+      "cachHieu": [
+        "Cách hiểu 1: Theo Chú giải 7 Chương 29, các loại trừ (epoxit 3 cạnh, xeton peroxit, polyme vòng của aldehyt/thioaldehyt, anhydrit/este vòng/imit của axit đa chức) chỉ áp dụng khi các dị tố trên vòng là kết quả duy nhất của chức đóng vòng nêu trên; nếu trên vòng còn dị tố khác ngoài chức đóng vòng đó thì hợp chất vẫn thuộc nhóm dị vòng 29.32–29.34. Tương tự, theo Chú giải 6, nếu lưu huỳnh hoặc halogen gắn trực tiếp với carbon chỉ tạo thành chức dẫn xuất sulphonat hóa/halogen hóa thì không vào 29.30–29.31.",
+        "Cách hiểu 2: Mọi hợp chất có vòng epoxit 3 cạnh, vòng anhydrit, vòng este hoặc vòng imit đều bị loại khỏi 29.32–29.34 bất kể trên vòng có chứa thêm dị tố khác hay không; hoặc mọi hợp chất có liên kết C–S/C–halogen đều thuộc 29.30–29.31."
+      ],
+      "canCu": [
+        {
+          "idCau": "chuong:29:cg:6#2",
+          "trich": "Nhóm 29.30 (hợp chất lưu huỳnh hữu cơ) và nhóm 29.31 (hợp chất vô cơ – hữu cơ khác) không bao gồm các dẫn xuất đã sulphonat hóa hoặc halogen hóa (kể cả các dẫn xuất kết hợp), ngoài hydro, oxy và nitơ, chỉ có nguyên tử của lưu huỳnh hoặc halogen trực tiếp liên kết với carbon, điều này làm cho các hợp chất trên mang tính chất của dẫn xuất halogen hóa hoặc sulphonat hóa (hoặc các dẫn xuất kết hợp).",
+          "vanTay": "23ee3591c6d211dacf6fca382853a497bf79bbeb8e05210d3a36da7c7f84e0c2"
+        },
+        {
+          "idCau": "chuong:29:cg:7#1",
+          "trich": "7. Nhóm 29.32, 29.33 và 29.34 không bao gồm epoxit có vòng 3 cạnh (có 3 nguyên tử ở trên vòng), xeton peroxides, polyme vòng của aldehyt hoặc của thioaldehyt, anhydrit của các axit carboxilic polybasic, este vòng của rượu đa chức hoặc phenols đa chức với axit polybasic, hoặc imide của axit polybasic.\n",
+          "vanTay": "849f333f25cd171897c70a89ed1b914770b68b757de82e6e265bda46526e5001"
+        },
+        {
+          "idCau": "chuong:29:cg:7#2",
+          "trich": "Các quy định này chỉ áp dụng khi các dị tố loại ở trên vòng là kết quả duy nhất của chức năng đóng vòng hoặc các chức năng kể đến ở đây.",
+          "vanTay": "ed9043750c70b73517e002a721cfb2e0bdee29ddd7a4ff754e151a2f31cef830"
+        }
+      ]
+    }
+  ]
 }
