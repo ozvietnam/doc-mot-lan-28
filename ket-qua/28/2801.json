@@ -135,12 +135,6 @@
         "brom",
         "iot"
       ],
-      "tapDu": [
-        "flo",
-        "clo",
-        "brom",
-        "iot"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "chuong:28:cg:1:a#1",
       "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
@@ -241,12 +235,6 @@
       "tap": [
         "clo"
       ],
-      "tapDu": [
-        "flo",
-        "clo",
-        "brom",
-        "iot"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "chuong:28:cg:1:a#1",
       "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
@@ -266,12 +254,6 @@
       "daTri": false,
       "tap": [
         "clo"
-      ],
-      "tapDu": [
-        "flo",
-        "clo",
-        "brom",
-        "iot"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "chuong:28:cg:1:a#1",
@@ -293,12 +275,6 @@
       "tap": [
         "iot"
       ],
-      "tapDu": [
-        "flo",
-        "clo",
-        "brom",
-        "iot"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "chuong:28:cg:1:a#1",
       "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
@@ -317,12 +293,6 @@
       "truc": "nguyenToHalogen2801",
       "daTri": false,
       "tap": [
-        "iot"
-      ],
-      "tapDu": [
-        "flo",
-        "clo",
-        "brom",
         "iot"
       ],
       "mo": "DINH_NGHIA_LUAT",
@@ -346,12 +316,6 @@
         "flo",
         "brom"
       ],
-      "tapDu": [
-        "flo",
-        "clo",
-        "brom",
-        "iot"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "chuong:28:cg:1:a#1",
       "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
@@ -372,12 +336,6 @@
       "tap": [
         "flo",
         "brom"
-      ],
-      "tapDu": [
-        "flo",
-        "clo",
-        "brom",
-        "iot"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "chuong:28:cg:1:a#1",

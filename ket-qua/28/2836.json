@@ -128,6 +128,17 @@
             "vanTay": "0bb3bbde202232cc4559925730f28740d59bc355f8dbe92942ca81a9c49708c9"
           }
         ]
+      },
+      {
+        "moTa": "Canxi carbonat ở dạng bột, các hạt được bao với màng không thấm nước của các axit béo (ví dụ, axit stearic) (nhóm 38.24)",
+        "nhomDich": "bieu:3824",
+        "canCu": [
+          {
+            "idCau": "nhom:2836:ct:17#1",
+            "trich": "Nhóm này loại trừ đá vôi tự nhiên (Chương 25) và phấn (canxi carbonat tự nhiên), có hay không được rửa và có đất (nhóm 25.09) và canxi carbonat ở dạng bột, các hạt được bao với màng không thấm nước của các axit béo (ví dụ, axit steararic) (nhóm 38.24).",
+            "vanTay": "65be322310e30b3a9ba54ddb3b20cd44185ac3b3335569cfa714225ecbee1ea9"
+          }
+        ]
       }
     ],
     "canhTranh": [
@@ -152,12 +163,23 @@
             "vanTay": "64d36f9fb34d09c7cc20b2ca60449db8fb4d4b3b62acfc4c7534ce1dd3febc05"
           }
         ]
+      },
+      {
+        "nhom": "bieu:3824",
+        "phepThu": "Canxi carbonat ở dạng bột mà các hạt được bao với màng không thấm nước của các axit béo (ví dụ axit stearic) thuộc nhóm 38.24; canxi carbonat kết tủa chưa xử lý bao màng chống thấm thuộc nhóm 28.36.",
+        "canCu": [
+          {
+            "idCau": "nhom:2836:ct:17#1",
+            "trich": "Nhóm này loại trừ đá vôi tự nhiên (Chương 25) và phấn (canxi carbonat tự nhiên), có hay không được rửa và có đất (nhóm 25.09) và canxi carbonat ở dạng bột, các hạt được bao với màng không thấm nước của các axit béo (ví dụ, axit steararic) (nhóm 38.24).",
+            "vanTay": "65be322310e30b3a9ba54ddb3b20cd44185ac3b3335569cfa714225ecbee1ea9"
+          }
+        ]
       }
     ],
     "khongCanhTranh": [
       {
         "nhom": "bieu:2835",
-        "lyDo": "Nhóm 2835 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2835 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2835#1",
@@ -168,7 +190,7 @@
       },
       {
         "nhom": "bieu:2841",
-        "lyDo": "Nhóm 2841 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2841 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2841#1",
@@ -179,7 +201,7 @@
       },
       {
         "nhom": "bieu:3207",
-        "lyDo": "Nhóm 3207 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3207 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3207#1",
@@ -190,7 +212,7 @@
       },
       {
         "nhom": "bieu:1401",
-        "lyDo": "Nhóm 1401 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 1401 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:1401#1",
@@ -201,7 +223,7 @@
       },
       {
         "nhom": "bieu:2834",
-        "lyDo": "Nhóm 2834 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2834 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2834#1",
@@ -212,7 +234,7 @@
       },
       {
         "nhom": "bieu:2903",
-        "lyDo": "Nhóm 2903 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2903 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2903#1",
@@ -223,7 +245,7 @@
       },
       {
         "nhom": "bieu:3101",
-        "lyDo": "Nhóm 3101 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3101 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3101#1",
@@ -234,7 +256,7 @@
       },
       {
         "nhom": "bieu:3402",
-        "lyDo": "Nhóm 3402 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3402 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3402#1",
@@ -245,7 +267,7 @@
       },
       {
         "nhom": "bieu:3403",
-        "lyDo": "Nhóm 3403 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3403 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3403#1",
@@ -256,7 +278,7 @@
       },
       {
         "nhom": "bieu:3808",
-        "lyDo": "Nhóm 3808 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3808 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3808#1",
@@ -267,7 +289,7 @@
       },
       {
         "nhom": "bieu:3809",
-        "lyDo": "Nhóm 3809 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3809 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3809#1",
@@ -278,7 +300,7 @@
       },
       {
         "nhom": "bieu:3911",
-        "lyDo": "Nhóm 3911 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3911 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3911#1",
@@ -289,7 +311,7 @@
       },
       {
         "nhom": "bieu:4415",
-        "lyDo": "Nhóm 4415 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 4415 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:4415#1",
@@ -300,7 +322,7 @@
       },
       {
         "nhom": "bieu:4902",
-        "lyDo": "Nhóm 4902 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 4902 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:4902#1",
@@ -311,7 +333,7 @@
       },
       {
         "nhom": "bieu:7015",
-        "lyDo": "Nhóm 7015 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 7015 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:7015#1",
@@ -322,7 +344,7 @@
       },
       {
         "nhom": "bieu:7108",
-        "lyDo": "Nhóm 7108 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 7108 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:7108#1",
@@ -333,7 +355,7 @@
       },
       {
         "nhom": "bieu:7114",
-        "lyDo": "Nhóm 7114 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 7114 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:7114#1",
@@ -344,7 +366,7 @@
       },
       {
         "nhom": "bieu:8441",
-        "lyDo": "Nhóm 8441 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 8441 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:8441#1",
@@ -355,7 +377,7 @@
       },
       {
         "nhom": "bieu:2842",
-        "lyDo": "Nhóm 2842 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2842 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2842#1",
@@ -366,7 +388,7 @@
       },
       {
         "nhom": "bieu:1211",
-        "lyDo": "Nhóm 1211 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 1211 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:1211#1",
@@ -377,7 +399,7 @@
       },
       {
         "nhom": "bieu:2820",
-        "lyDo": "Nhóm 2820 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2820 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2820#1",
@@ -388,7 +410,7 @@
       },
       {
         "nhom": "bieu:2825",
-        "lyDo": "Nhóm 2825 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2825 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2825#1",
@@ -399,7 +421,7 @@
       },
       {
         "nhom": "bieu:2826",
-        "lyDo": "Nhóm 2826 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2826 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2826#1",
@@ -410,7 +432,7 @@
       },
       {
         "nhom": "bieu:2827",
-        "lyDo": "Nhóm 2827 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2827 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2827#1",
@@ -421,7 +443,7 @@
       },
       {
         "nhom": "bieu:3804",
-        "lyDo": "Nhóm 3804 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3804 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3804#1",
@@ -432,7 +454,7 @@
       },
       {
         "nhom": "bieu:3811",
-        "lyDo": "Nhóm 3811 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3811 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3811#1",
@@ -443,7 +465,7 @@
       },
       {
         "nhom": "bieu:3825",
-        "lyDo": "Nhóm 3825 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3825 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3825#1",
@@ -454,7 +476,7 @@
       },
       {
         "nhom": "bieu:8544",
-        "lyDo": "Nhóm 8544 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 8544 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:8544#1",
@@ -465,7 +487,7 @@
       },
       {
         "nhom": "bieu:8705",
-        "lyDo": "Nhóm 8705 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 8705 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:8705#1",
@@ -476,7 +498,7 @@
       },
       {
         "nhom": "bieu:3304",
-        "lyDo": "Nhóm 3304 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3304 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3304#1",
@@ -487,7 +509,7 @@
       },
       {
         "nhom": "bieu:7016",
-        "lyDo": "Nhóm 7016 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 7016 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:7016#1",
@@ -498,7 +520,7 @@
       },
       {
         "nhom": "bieu:8543",
-        "lyDo": "Nhóm 8543 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 8543 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:8543#1",
@@ -509,7 +531,7 @@
       },
       {
         "nhom": "bieu:2843",
-        "lyDo": "Nhóm 2843 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2843 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2843#1",
@@ -520,7 +542,7 @@
       },
       {
         "nhom": "bieu:3820",
-        "lyDo": "Nhóm 3820 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3820 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3820#1",
@@ -531,7 +553,7 @@
       },
       {
         "nhom": "bieu:7019",
-        "lyDo": "Nhóm 7019 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 7019 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:7019#1",
@@ -541,19 +563,8 @@
         ]
       },
       {
-        "nhom": "bieu:3824",
-        "lyDo": "Nhóm 3824 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
-        "canCu": [
-          {
-            "idCau": "bieu:3824#1",
-            "trich": "Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
-            "vanTay": "d690e4631a9845817b1b84cf289a9ce19d88c9d7bf7686e7282709d9f5bfc891"
-          }
-        ]
-      },
-      {
         "nhom": "bieu:7020",
-        "lyDo": "Nhóm 7020 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 7020 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:7020#1",
@@ -564,7 +575,7 @@
       },
       {
         "nhom": "bieu:3812",
-        "lyDo": "Nhóm 3812 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 3812 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:3812#1",
@@ -575,7 +586,7 @@
       },
       {
         "nhom": "bieu:2710",
-        "lyDo": "Nhóm 2710 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
+        "lyDo": "Nhóm 2710 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36.",
         "canCu": [
           {
             "idCau": "bieu:2710#1",
@@ -647,7 +658,8 @@
       "loai": "CANH_TRANH",
       "nhomCanhTranh": [
         "bieu:2511",
-        "bieu:2519"
+        "bieu:2519",
+        "bieu:3824"
       ],
       "phepThu": [
         {
@@ -661,6 +673,12 @@
           "trich": "Nhóm này loại trừ magie carbonat tự nhiên (magnesite) (nhóm 25.19).",
           "vanTay": "64d36f9fb34d09c7cc20b2ca60449db8fb4d4b3b62acfc4c7534ce1dd3febc05",
           "nhom": "bieu:2519"
+        },
+        {
+          "nguon": "nhom:2836:ct:17#1",
+          "trich": "Nhóm này loại trừ đá vôi tự nhiên (Chương 25) và phấn (canxi carbonat tự nhiên), có hay không được rửa và có đất (nhóm 25.09) và canxi carbonat ở dạng bột, các hạt được bao với màng không thấm nước của các axit béo (ví dụ, axit steararic) (nhóm 38.24).",
+          "vanTay": "65be322310e30b3a9ba54ddb3b20cd44185ac3b3335569cfa714225ecbee1ea9",
+          "nhom": "bieu:3824"
         }
       ],
       "khongCanhTranh": [
@@ -669,273 +687,266 @@
           "nguon": "bieu:2835#1",
           "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
           "vanTay": "5722e99f144745d0af3a660144848dfff26192dbffdf6959fef9cdf129146e62",
-          "lyDo": "Nhóm 2835 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2835 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2841",
           "nguon": "bieu:2841#1",
           "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
           "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665",
-          "lyDo": "Nhóm 2841 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2841 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3207",
           "nguon": "bieu:3207#1",
           "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
           "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548",
-          "lyDo": "Nhóm 3207 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3207 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:1401",
           "nguon": "bieu:1401#1",
           "trich": "Nguyên liệu thực vật chủ yếu dùng để tết bện (như: tre, song, mây, sậy, liễu gai, cây bấc, cọ sợi, các loại rơm, rạ ngũ cốc đã làm sạch, tẩy trắng hoặc đã nhuộm và vỏ cây đoạn)",
           "vanTay": "6899ebe0c4d81a9a3d723ba5a1e8d73394016a7b5ccca9540d5944dfcb977990",
-          "lyDo": "Nhóm 1401 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 1401 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2834",
           "nguon": "bieu:2834#1",
           "trich": "Nitrit; nitrat",
           "vanTay": "8fce02cfa3a5c8f8375527e0bd4d1d6514886c099a752d50824910ba063d7b3f",
-          "lyDo": "Nhóm 2834 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2834 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2903",
           "nguon": "bieu:2903#1",
           "trich": "Dẫn xuất halogen hóa của hydrocarbon",
           "vanTay": "35499520d361fd1113067925722852cfe21dd4f2d4bc6f350f3133888d7bf738",
-          "lyDo": "Nhóm 2903 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2903 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3101",
           "nguon": "bieu:3101#1",
           "trich": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật",
           "vanTay": "b80d3d903261ecdbe42d5af00ad9eefeba83447251af3ecb43146f694c4565fb",
-          "lyDo": "Nhóm 3101 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3101 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3402",
           "nguon": "bieu:3402#1",
           "trich": "Chất hữu cơ hoạt động bề mặt (trừ xà phòng); các chế phẩm hoạt động bề mặt, các chế phẩm dùng để giặt, rửa (kể cả các chế phẩm dùng để giặt, rửa phụ trợ) và các chế phẩm làm sạch, có hoặc không chứa xà phòng, trừ các loại thuộc nhóm 34.01",
           "vanTay": "c3d4efd295e4fc04a5df2abb694da4d5a25843693dd59450676b2ef528250a55",
-          "lyDo": "Nhóm 3402 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3402 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3403",
           "nguon": "bieu:3403#1",
           "trich": "Các chế phẩm bôi trơn (kể cả các chế phẩm dầu cắt, các chế phẩm dùng cho việc tháo bu lông hoặc đai ốc, các chế phẩm chống gỉ hoặc chống mài mòn và các chế phẩm dùng cho việc tách khuôn đúc, có thành phần cơ bản là dầu bôi trơn) và các chế phẩm dùng để xử lý bằng dầu hoặc mỡ cho các vật liệu dệt, da thuộc, da lông hoặc các vật liệu khác, nhưng trừ các chế phẩm có thành phần cơ bản chứa từ 70% trở lên tính theo trọng lượng là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ khoáng bi-tum",
           "vanTay": "8063479d747cf70f38eb7ff48f01542d83f11ad06564e70f5f36bf9ba2bb0b90",
-          "lyDo": "Nhóm 3403 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3403 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3808",
           "nguon": "bieu:3808#1",
           "trich": "Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)",
           "vanTay": "0b3f8a69b196788ab5e66554436363635facad4e4bb32948aa1340f2a8439327",
-          "lyDo": "Nhóm 3808 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3808 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3809",
           "nguon": "bieu:3809#1",
           "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
           "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57",
-          "lyDo": "Nhóm 3809 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3809 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3911",
           "nguon": "bieu:3911#1",
           "trich": "Nhựa từ dầu mỏ, nhựa cumaron-inden, polyterpen, polysulphua, polysulphon và các sản phẩm khác đã nêu trong Chú giải 3 của Chương này, chưa được chi tiết hoặc ghi ở nơi khác, dạng nguyên sinh",
           "vanTay": "0b4380bf9fca2d706d1798c0ef8bd90d85722b795c76741f7d58d28bc08a0be2",
-          "lyDo": "Nhóm 3911 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3911 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:4415",
           "nguon": "bieu:4415#1",
           "trich": "Hòm, hộp, thùng thưa, thùng hình trống và các loại bao bì tương tự, bằng gỗ; tang cuốn cáp bằng gỗ; giá kệ để kê hàng, giá để hàng kiểu thùng và các loại giá để hàng khác, bằng gỗ; kệ có thể tháo lắp linh hoạt (pallet collars) bằng gỗ",
           "vanTay": "bc19bf98e3aed6c0ecc40e0bbc380b5dfe9078dc0db8f74ab0357b16f5daf68f",
-          "lyDo": "Nhóm 4415 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 4415 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:4902",
           "nguon": "bieu:4902#1",
           "trich": "Báo, tạp chí chuyên ngành và các ấn phẩm định kỳ, có hoặc không có minh họa tranh ảnh hoặc chứa nội dung quảng cáo",
           "vanTay": "4801514a30c21df944e2d23230008193345accefd340b7171cec1ce6e4bb0792",
-          "lyDo": "Nhóm 4902 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 4902 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:7015",
           "nguon": "bieu:7015#1",
           "trich": "Kính đồng hồ thời gian hoặc kính đồng hồ cá nhân và các loại kính tương tự, các loại kính đeo để hiệu chỉnh hoặc không hiệu chỉnh, được uốn cong, làm lồi, lõm hoặc tương tự, chưa được gia công về mặt quang học; hạt cầu thủy tinh rỗng và mảnh của chúng, dùng để sản xuất các loại kính trên",
           "vanTay": "44075936340404bd095f266d1c654b3d8999e2c21ffdb472c9de4ab6dc1734e3",
-          "lyDo": "Nhóm 7015 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 7015 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:7108",
           "nguon": "bieu:7108#1",
           "trich": "Vàng (kể cả vàng mạ bạch kim) chưa gia công hoặc ở dạng bán thành phẩm, hoặc ở dạng bột",
           "vanTay": "09957fae18f16f380a3f4bfb690730f686334c25897719a653fe8331c48d3d96",
-          "lyDo": "Nhóm 7108 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 7108 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:7114",
           "nguon": "bieu:7114#1",
           "trich": "Đồ kỹ nghệ vàng hoặc bạc và các bộ phận của đồ kỹ nghệ vàng bạc, bằng kim loại quý hoặc kim loại dát phủ kim loại quý",
           "vanTay": "a55280284b837fc44f7341ab82e54c2814ccc55384869859e64ef85dbdf50196",
-          "lyDo": "Nhóm 7114 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 7114 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:8441",
           "nguon": "bieu:8441#1",
           "trich": "Các máy khác dùng để sản xuất bột giấy, giấy hoặc bìa, kể cả máy cắt xén các loại",
           "vanTay": "25da4f898f6c4a5dcfcab5ff97a1c13eb9bc8be5690523da0873dd0e549342c7",
-          "lyDo": "Nhóm 8441 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 8441 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2842",
           "nguon": "bieu:2842#1",
           "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
           "vanTay": "b5275b389a94a4a0f5c17bd8057cf7ef9de0769a879504056d571556188eddbd",
-          "lyDo": "Nhóm 2842 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2842 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:1211",
           "nguon": "bieu:1211#1",
           "trich": "Các loại cây và các bộ phận của cây (kể cả hạt và quả), chủ yếu dùng làm nước hoa, làm dược phẩm hoặc thuốc trừ sâu, thuốc diệt nấm hoặc các mục đích tương tự, tươi, ướp lạnh, đông lạnh hoặc khô, đã hoặc chưa cắt, nghiền hoặc xay thành bột",
           "vanTay": "01ef8601e812b73155845bed3360deed2bc13ae12366a234df406cfc2be6d497",
-          "lyDo": "Nhóm 1211 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 1211 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2820",
           "nguon": "bieu:2820#1",
           "trich": "Mangan oxit",
           "vanTay": "7071ecef86172c43049e2e62f9b20bfb99a8798d6e65778407f4104900095d63",
-          "lyDo": "Nhóm 2820 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2820 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2825",
           "nguon": "bieu:2825#1",
           "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
           "vanTay": "2917b3203071292174cfd232bf1399648462f44f4f4ab59207940d4321f03460",
-          "lyDo": "Nhóm 2825 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2825 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2826",
           "nguon": "bieu:2826#1",
           "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
           "vanTay": "84f71c542a7679fed38446fc48d629260eb7531488cafbd197f0d5ae3f1730bd",
-          "lyDo": "Nhóm 2826 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2826 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2827",
           "nguon": "bieu:2827#1",
           "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
           "vanTay": "3f25132d4b4e3a4fa07a48d5f43f66bcca503e8e007a6d78c39cf8087fb8e5e1",
-          "lyDo": "Nhóm 2827 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2827 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3804",
           "nguon": "bieu:3804#1",
           "trich": "Dung dịch kiềm thải ra trong quá trình sản xuất bột giấy từ gỗ, đã hoặc chưa cô đặc, khử đường hoặc xử lý hóa học, kể cả lignin sulphonates, nhưng trừ dầu tall thuộc nhóm 38.03",
           "vanTay": "77b4d8a95fd747f64641f85ec0fbdbb21aa141d7af108c37d24611de0da931d3",
-          "lyDo": "Nhóm 3804 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3804 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3811",
           "nguon": "bieu:3811#1",
           "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
           "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735",
-          "lyDo": "Nhóm 3811 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3811 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3825",
           "nguon": "bieu:3825#1",
           "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
           "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739",
-          "lyDo": "Nhóm 3825 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3825 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:8544",
           "nguon": "bieu:8544#1",
           "trich": "Dây điện, cáp điện (kể cả cáp đồng trục) có cách điện (kể cả loại đã tráng men cách điện hoặc mạ lớp cách điện) và các vật dẫn(*) có cách điện khác, đã hoặc chưa gắn với đầu nối; cáp sợi quang, làm bằng các bó sợi đơn có vỏ bọc riêng biệt từng sợi, có hoặc không gắn với dây dẫn điện hoặc gắn với đầu nối",
           "vanTay": "6164a9da48a25450ebfb4c446a1114d4ff1c70864698be6f0d8d0ee41f4ba7e0",
-          "lyDo": "Nhóm 8544 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 8544 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:8705",
           "nguon": "bieu:8705#1",
           "trich": "Xe chuyên dùng có động cơ, trừ các loại được thiết kế chủ yếu dùng để chở người hoặc hàng hóa (ví dụ, xe cứu hộ, xe cần cẩu, xe chữa cháy, xe trộn bê tông, xe quét đường, xe phun tưới, xe sửa chữa lưu động, xe chụp X-quang)",
           "vanTay": "7a06a6055461f951126565f2d9a60ed700e0578bcf3e47aff5d2de6c5e3bc66f",
-          "lyDo": "Nhóm 8705 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 8705 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3304",
           "nguon": "bieu:3304#1",
           "trich": "Mỹ phẩm hoặc các chế phẩm để trang điểm và các chế phẩm dưỡng da (trừ dược phẩm), kể cả các chế phẩm chống nắng hoặc bắt nắng; các chế phẩm dùng cho móng tay hoặc móng chân",
           "vanTay": "839b7b4bab566b4e9bb23dc708d39466956e155914313d45bb768cf1f5c27f95",
-          "lyDo": "Nhóm 3304 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3304 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:7016",
           "nguon": "bieu:7016#1",
           "trich": "Khối lát, tấm, gạch, tấm vuông, tấm lát (tiles) và các sản phẩm khác bằng thủy tinh ép hoặc thủy tinh đúc, có hoặc không có cốt lưới, thuộc loại được sử dụng trong xây dựng hoặc mục đích xây dựng; khối thủy tinh nhỏ và đồ thủy tinh nhỏ khác, có hoặc không có lớp lót nền, dùng để khảm hoặc cho các mục đích trang trí tương tự; đèn phủ chì và các loại tương tự; thủy tinh đa phân tử hoặc thủy tinh bọt dạng khối, panel, tấm, lớp, vỏ hoặc các dạng tương tự",
           "vanTay": "276cf4dd09060ddc351dcc02144014091cdcd936a7c270ece3338185e50c5c40",
-          "lyDo": "Nhóm 7016 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 7016 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:8543",
           "nguon": "bieu:8543#1",
           "trich": "Máy và thiết bị điện, có chức năng riêng, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này",
           "vanTay": "994dcd7ffbf32bca6f07778d5c13c692f9c745cdb3725c4b29c8177891c58168",
-          "lyDo": "Nhóm 8543 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 8543 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2843",
           "nguon": "bieu:2843#1",
           "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
           "vanTay": "343a6d428e8db7abd8383c5fb0f55644241de5470997b7c1423dcbb3ed49f50a",
-          "lyDo": "Nhóm 2843 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2843 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3820",
           "nguon": "bieu:3820#1",
           "trich": "Chế phẩm chống đông và chất lỏng khử đóng băng đã điều chế",
           "vanTay": "12927c27cbd1c18fe076f0b871280aaf2a6e2b976738ffdf9633ba416f5df921",
-          "lyDo": "Nhóm 3820 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3820 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:7019",
           "nguon": "bieu:7019#1",
           "trich": "Sợi thủy tinh (kể cả len thủy tinh) và các sản phẩm của nó (ví dụ, sợi xe (yarn), sợi thô, vải dệt thoi)",
           "vanTay": "26c209e9038cc1815137e70868c051f7ad33c201703ff874eef938c0bf58717f",
-          "lyDo": "Nhóm 7019 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
-        },
-        {
-          "nhom": "bieu:3824",
-          "nguon": "bieu:3824#1",
-          "trich": "Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
-          "vanTay": "d690e4631a9845817b1b84cf289a9ce19d88c9d7bf7686e7282709d9f5bfc891",
-          "lyDo": "Nhóm 3824 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 7019 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:7020",
           "nguon": "bieu:7020#1",
           "trich": "Các sản phẩm khác bằng thủy tinh",
           "vanTay": "645d630ceb7be8fe0f084e97514bdc6158126297b2cdfd5a3686396b89915ac6",
-          "lyDo": "Nhóm 7020 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 7020 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:3812",
           "nguon": "bieu:3812#1",
           "trich": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
           "vanTay": "c0914aa5a2c1d16c49f691673492f92dbb9f1777e6ebded4bd4d0732b64e9cad",
-          "lyDo": "Nhóm 3812 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 3812 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         },
         {
           "nhom": "bieu:2710",
           "nguon": "bieu:2710#1",
           "trich": "Dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, trừ dầu thô; các chế phẩm chưa được chi tiết hoặc ghi ở nơi khác, có chứa hàm lượng từ 70% trở lên là dầu có nguồn gốc từ dầu mỏ hoặc các loại dầu thu được từ các khoáng bi-tum, những loại dầu này là thành phần cơ bản của các chế phẩm đó; dầu thải. (SEN)",
           "vanTay": "752cab2783c64f0e5a5cacd57007cecdc5ca12b6d80de614e088c8d3c95c7c55",
-          "lyDo": "Nhóm 2710 không trùng phạm vi phân loại với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
+          "lyDo": "Nhóm 2710 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat thuộc nhóm 28.36."
         }
       ],
       "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
@@ -1147,10 +1158,6 @@
       "trich": "- - Loại khác",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
       "cauHoi": "Canxi carbonat kết tủa có phải là loại khác ngoài loại dùng cho thực phẩm hoặc dược phẩm không?",
-      "tapDu": [
-        "canxi carbonat loại dùng cho thực phẩm hoặc dược phẩm",
-        "canxi carbonat kết tủa loại công nghiệp / loại khác"
-      ],
       "moNguon": "nhom:2836:ct:16#2",
       "moNguonVanTay": "ae3f5cfca5f66c75971e28120f6e6a1a1f0241fed481ce0be539402f7e4eaa5d"
     },
@@ -1222,33 +1229,6 @@
       "trich": "- Loại khác:",
       "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec",
       "cauHoi": "Hàng hóa có phải là muối carbonat khác (trừ của natri, kali, canxi, bari), amoni carbonat thương phẩm hoặc peroxocarbonat không?",
-      "tapDu": [
-        "dinatri carbonat",
-        "natri carbonat trung tính",
-        "tinh thể soda",
-        "soda giặt",
-        "natri hydrocarbonat",
-        "natri bicarbonat",
-        "kali carbonat",
-        "dikali carbonat",
-        "kali hydrocarbonat",
-        "kali bicarbonat",
-        "canxi carbonat kết tủa",
-        "bari carbonat kết tủa",
-        "liti carbonat",
-        "stronti carbonat",
-        "amoni carbonat thương phẩm",
-        "chì carbonat",
-        "bismut carbonat",
-        "magie carbonat kết tủa",
-        "mangan carbonat",
-        "sắt carbonat",
-        "coban carbonat",
-        "niken carbonat",
-        "đồng carbonat",
-        "kẽm carbonat kết tủa",
-        "peroxocarbonat"
-      ],
       "moNguon": "nhom:2836:ct:25#1",
       "moNguonVanTay": "fb9659ab3a0670bf5f926e294abfbb804da989c283f296ba292239dc50f280e8"
     },
@@ -1350,21 +1330,6 @@
       "trich": "- - Loại khác:",
       "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9",
       "cauHoi": "Hàng hóa có phải là carbonat khác (trừ của natri, kali, canxi, bari, liti, stronti), amoni carbonat thương phẩm hoặc peroxocarbonat không?",
-      "tapDu": [
-        "liti carbonat",
-        "stronti carbonat kết tủa",
-        "amoni carbonat thương phẩm",
-        "chì carbonat",
-        "bismut carbonat",
-        "magie carbonat kết tủa",
-        "mangan carbonat",
-        "sắt carbonat",
-        "coban carbonat",
-        "niken carbonat",
-        "đồng carbonat",
-        "kẽm carbonat kết tủa",
-        "peroxocarbonat"
-      ],
       "moNguon": "nhom:2836:ct:5#1",
       "moNguonVanTay": "5f5b5a85af362cc9388c85dafedb946e9d5a6232fd4a708f7d3168ea900d7ab8"
     },
@@ -1429,25 +1394,29 @@
       "nguon": "bieu:28369990#1",
       "trich": "- - - Loại khác",
       "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f",
-      "cauHoi": "Hàng hóa có phải là carbonat khác thuộc phân nhóm 2836.99 (như của bismut, magie, mangan, sắt, coban, niken, đồng, kẽm) hoặc peroxocarbonat (percarbonat) trừ amoni carbonat thương phẩm và chì carbonat không?",
-      "tapDu": [
-        "amoni carbonat thương phẩm",
-        "chì carbonat",
-        "chì carbonat trung tính",
-        "chì carbonat bazơ",
-        "amoni carbonat tinh khiết",
-        "bismut carbonat",
-        "magie carbonat kết tủa",
-        "mangan carbonat",
-        "sắt carbonat",
-        "coban carbonat",
-        "niken carbonat",
-        "đồng carbonat",
-        "kẽm carbonat kết tủa",
-        "peroxocarbonat (percarbonat)"
-      ],
+      "cauHoi": "Hàng hóa có phải là carbonat khác thuộc phân nhóm 2836.99 hoặc peroxocarbonat (percarbonat) (trừ amoni carbonat thương phẩm và chì carbonat) không?",
       "moNguon": "nhom:2836:ct:28#1",
       "moNguonVanTay": "eeae4687acefb520b08db6acf04c4f41785e4d5318f0e31d894c3cc3ee587fde"
+    },
+    {
+      "id": "hs:bieu:2836:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2836",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2836",
+      "daTri": false,
+      "tap": [
+        "Canxi carbonat ở dạng bột, các hạt được bao với màng không thấm nước của các axit béo (ví dụ, axit stearic) (nhóm 38.24)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2836:ct:17#1",
+      "trich": "Nhóm này loại trừ đá vôi tự nhiên (Chương 25) và phấn (canxi carbonat tự nhiên), có hay không được rửa và có đất (nhóm 25.09) và canxi carbonat ở dạng bột, các hạt được bao với màng không thấm nước của các axit béo (ví dụ, axit steararic) (nhóm 38.24).",
+      "vanTay": "65be322310e30b3a9ba54ddb3b20cd44185ac3b3335569cfa714225ecbee1ea9",
+      "moNguon": "nhom:2836:ct:17#1",
+      "moNguonVanTay": "65be322310e30b3a9ba54ddb3b20cd44185ac3b3335569cfa714225ecbee1ea9",
+      "cauHoi": "Mặt hàng có phải là canxi carbonat ở dạng bột mà các hạt được bao với màng không thấm nước của các axit béo (ví dụ axit stearic, thuộc nhóm 38.24) không?"
     }
   ],
   "ma6": [
@@ -1777,9 +1746,9 @@
     {
       "ma": "bieu:28365010",
       "ten": "- - Loại dùng cho thực phẩm hoặc dược phẩm (SEN)",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Canxi carbonat của quý khách có đạt tiêu chuẩn loại thực phẩm hoặc dược phẩm (Food grade / Pharma grade) theo chứng thư phân tích (COA) không?",
       "lyDo": "Chú giải bổ sung SEN 2836.50.10 quy định rõ canxi carbonat dùng trong thực phẩm hoặc dược phẩm có hàm lượng tối thiểu 98,0% CaCO3 và giới hạn tạp chất cụ thể.",
       "dieuKienIds": [
         "hs:bieu:283650:8201",
@@ -1810,9 +1779,9 @@
     {
       "ma": "bieu:28365090",
       "ten": "- - Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Canxi carbonat của quý khách có phải là loại khác ngoài loại thực phẩm hoặc dược phẩm theo chứng thư phân tích (COA) không?",
       "lyDo": "Phần bù của 2836.50.10: canxi carbonat kết tủa loại khác.",
       "dieuKienIds": [
         "hs:bieu:283650:8201",

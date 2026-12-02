@@ -122,10 +122,6 @@
         "hydro clorua (axit hydrocloric)",
         "axit clorosulphuric"
       ],
-      "tapDu": [
-        "hydro clorua (axit hydrocloric)",
-        "axit clorosulphuric"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "chuong:28:cg:1:a#1",
       "moNguonVanTay": "7f6dcf60d5d1ee5ddb92de0383576516b61424e330fabb622dac9adb667b951d",
@@ -167,10 +163,6 @@
       "tap": [
         "hydro clorua (axit hydrocloric)"
       ],
-      "tapDu": [
-        "hydro clorua (axit hydrocloric)",
-        "axit clorosulphuric"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2806:ct:2#1",
       "moNguonVanTay": "58be9796e86f4a20ffa032981b97757412efd6a37a11091540c2a8213afed6e8",
@@ -190,10 +182,6 @@
       "daTri": false,
       "tap": [
         "hydro clorua (axit hydrocloric)"
-      ],
-      "tapDu": [
-        "hydro clorua (axit hydrocloric)",
-        "axit clorosulphuric"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2806:ct:2#1",
@@ -215,10 +203,6 @@
       "tap": [
         "axit clorosulphuric"
       ],
-      "tapDu": [
-        "hydro clorua (axit hydrocloric)",
-        "axit clorosulphuric"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2806:ct:6#1",
       "moNguonVanTay": "b25cbde536c6703aeae74a985d30c829156d933a1e2499f63dd7de9867d465e0",
@@ -237,10 +221,6 @@
       "truc": "hopChatAxit2806",
       "daTri": false,
       "tap": [
-        "axit clorosulphuric"
-      ],
-      "tapDu": [
-        "hydro clorua (axit hydrocloric)",
         "axit clorosulphuric"
       ],
       "mo": "DINH_NGHIA_LUAT",

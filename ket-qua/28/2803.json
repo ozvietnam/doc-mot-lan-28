@@ -236,11 +236,6 @@
         "muội carbon khác",
         "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
       ],
-      "tapDu": [
-        "muội axetylen",
-        "muội carbon khác",
-        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2803:ct:3#1",
       "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
@@ -289,11 +284,6 @@
         "muội carbon khác",
         "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
       ],
-      "tapDu": [
-        "muội axetylen",
-        "muội carbon khác",
-        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2803:ct:3#1",
       "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
@@ -313,11 +303,6 @@
       "daTri": false,
       "tap": [
         "muội axetylen"
-      ],
-      "tapDu": [
-        "muội axetylen",
-        "muội carbon khác",
-        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2803:ct:4#2",
@@ -339,11 +324,6 @@
       "tap": [
         "muội carbon khác"
       ],
-      "tapDu": [
-        "muội axetylen",
-        "muội carbon khác",
-        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2803:ct:3#1",
       "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
@@ -363,11 +343,6 @@
       "daTri": false,
       "tap": [
         "muội axetylen"
-      ],
-      "tapDu": [
-        "muội axetylen",
-        "muội carbon khác",
-        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2803:ct:4#2",
@@ -389,11 +364,6 @@
       "tap": [
         "muội carbon khác"
       ],
-      "tapDu": [
-        "muội axetylen",
-        "muội carbon khác",
-        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2803:ct:3#1",
       "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
@@ -413,10 +383,6 @@
       "daTri": false,
       "tap": [
         "loại sử dụng để sản xuất cao su"
-      ],
-      "tapDu": [
-        "loại sử dụng để sản xuất cao su",
-        "công dụng khác ngoài sản xuất cao su"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "sen:28030041:1#1",
@@ -438,11 +404,6 @@
       "tap": [
         "muội carbon khác"
       ],
-      "tapDu": [
-        "muội axetylen",
-        "muội carbon khác",
-        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2803:ct:3#1",
       "moNguonVanTay": "019ded9a0c7a9130731caa30577998f8c81135187ddd56c32bcf5d6d9962fcd5",
@@ -462,10 +423,6 @@
       "daTri": false,
       "tap": [
         "loại sử dụng để sản xuất cao su"
-      ],
-      "tapDu": [
-        "loại sử dụng để sản xuất cao su",
-        "công dụng khác ngoài sản xuất cao su"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "sen:28030041:1#1",
@@ -487,11 +444,6 @@
       "tap": [
         "muội axetylen",
         "muội carbon khác"
-      ],
-      "tapDu": [
-        "muội axetylen",
-        "muội carbon khác",
-        "các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2803:ct:3#1",
@@ -542,6 +494,19 @@
       "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
       "nguon": "bieu:2803#1",
       "vanTay": "b878b41ab56be9b99978eacb36954aa957dd43d79348a14b0afaad34e54d7dd8"
+    },
+    {
+      "id": "hs:bieu:280300:8301",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:280300",
+      "cap": [
+        "bieu:28030020",
+        "bieu:2803004"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:2803004#1",
+      "trich": "- Muội carbon khác:",
+      "vanTay": "97c3ae9513d82b9a0607057380e1945532ec3a3f1f7cd517bf111a34822de5a8"
     }
   ],
   "ma6": [

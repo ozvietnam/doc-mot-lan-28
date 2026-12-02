@@ -140,11 +140,13 @@
       "tap": [
         "nước nặng (deuterium oxide)"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284510#1",
       "trich": "- Nước nặng (deuterium oxide)",
       "vanTay": "494c1375bf5b780b13000d6121f3fd360bc6af269e2765896fc9f83e1fd8eb30",
-      "cauHoi": "Mặt hàng có phải là nước nặng (deuterium oxide) không?"
+      "cauHoi": "Mặt hàng có phải là nước nặng (deuterium oxide) không?",
+      "moNguon": "nhom:2845:ct:5#1",
+      "moNguonVanTay": "54f09dda18115a047a0e9ca4b6f03e80d3f3e761decfbaef01cffa72444f22ed"
     },
     {
       "id": "hs:bieu:28451000:8201",
@@ -158,11 +160,13 @@
       "tap": [
         "nước nặng (deuterium oxide)"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28451000#1",
       "trich": "- Nước nặng (deuterium oxide)",
       "vanTay": "494c1375bf5b780b13000d6121f3fd360bc6af269e2765896fc9f83e1fd8eb30",
-      "cauHoi": "Mặt hàng có phải là nước nặng (deuterium oxide) không?"
+      "cauHoi": "Mặt hàng có phải là nước nặng (deuterium oxide) không?",
+      "moNguon": "nhom:2845:ct:5#1",
+      "moNguonVanTay": "54f09dda18115a047a0e9ca4b6f03e80d3f3e761decfbaef01cffa72444f22ed"
     },
     {
       "id": "hs:bieu:284520:8201",
@@ -336,6 +340,46 @@
       "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
       "nguon": "bieu:2845#1",
       "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385"
+    },
+    {
+      "id": "hs:bieu:2845:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2845",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2845",
+      "daTri": false,
+      "tap": [
+        "Các đồng vị phóng xạ và hợp chất của chúng (nhóm 28.44)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:2845#1",
+      "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+      "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385",
+      "moNguon": "bieu:2845#1",
+      "moNguonVanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.45 (Các đồng vị phóng xạ và hợp chất của chúng (nhóm 28.44)) không?"
+    },
+    {
+      "id": "hs:bieu:2845:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2845",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2845",
+      "daTri": false,
+      "tap": [
+        "Những hạt nhân tồn tại trong thiên nhiên dưới dạng chất đồng vị đơn (phân loại vào nhóm nguyên tố hóa học tương ứng)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "chuong:28:cg:6:ket#2",
+      "trich": "- các hạt nhân riêng lẻ, không kể những hạt nhân tồn tại trong thiên nhiên dưới dạng chất đồng vị đơn;\n",
+      "vanTay": "e173327389404181b2fb1a93dacb3193fda70007b3f443c1a65f81c20a243b3f",
+      "moNguon": "chuong:28:cg:6:ket#2",
+      "moNguonVanTay": "e173327389404181b2fb1a93dacb3193fda70007b3f443c1a65f81c20a243b3f",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.45 (Những hạt nhân tồn tại trong thiên nhiên dưới dạng chất đồng vị đơn (phân loại vào nhóm nguyên tố hóa học tương ứng)) không?"
     }
   ],
   "ma6": [
@@ -367,9 +411,9 @@
     {
       "ma": "bieu:284520",
       "ten": "- Bo được làm giàu bo-10 và các hợp chất của nó",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.45 của quý khách có phải là bo được làm giàu bằng bo-10 và các hợp chất của chúng theo chứng thư phân tích (COA) không?",
       "lyDo": "Bo được làm giàu bo-10 và các hợp chất của nó.",
       "dieuKienIds": [
         "hs:bieu:2845:8201",
@@ -392,9 +436,9 @@
     {
       "ma": "bieu:284530",
       "ten": "- Liti được làm giàu liti-6 và các hợp chất của nó",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.45 của quý khách có phải là liti được làm giàu bằng liti-6 và các hợp chất của chúng theo chứng thư phân tích (COA) không?",
       "lyDo": "Liti được làm giàu liti-6 và các hợp chất của nó.",
       "dieuKienIds": [
         "hs:bieu:2845:8201",
@@ -417,9 +461,9 @@
     {
       "ma": "bieu:284540",
       "ten": "- Heli-3",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.45 của quý khách có phải là heli-3 theo chứng thư phân tích (COA) không?",
       "lyDo": "Heli-3 theo quy tắc 1 và 6.",
       "dieuKienIds": [
         "hs:bieu:2845:8201",
@@ -442,9 +486,9 @@
     {
       "ma": "bieu:284590",
       "ten": "- Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.45 của quý khách có phải là đồng vị khác (không phóng xạ) và các hợp chất vô cơ hoặc hữu cơ của chúng theo chứng thư phân tích (COA) không?",
       "lyDo": "Các đồng vị bền vững khác và hợp chất của chúng sau khi loại trừ 2845.10 đến 2845.40.",
       "dieuKienIds": [
         "hs:bieu:2845:8201",
@@ -493,9 +537,9 @@
     {
       "ma": "bieu:28452000",
       "ten": "- Bo được làm giàu bo-10 và các hợp chất của nó",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.45 của quý khách có phải là bo được làm giàu bằng bo-10 và các hợp chất của chúng theo chứng thư phân tích (COA) không?",
       "lyDo": "Dòng 8 số duy nhất của 2845.20.",
       "dieuKienIds": [
         "hs:bieu:28452000:8201"
@@ -512,9 +556,9 @@
     {
       "ma": "bieu:28453000",
       "ten": "- Liti được làm giàu liti-6 và các hợp chất của nó",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.45 của quý khách có phải là liti được làm giàu bằng liti-6 và các hợp chất của chúng theo chứng thư phân tích (COA) không?",
       "lyDo": "Dòng 8 số duy nhất của 2845.30.",
       "dieuKienIds": [
         "hs:bieu:28453000:8201"
@@ -531,9 +575,9 @@
     {
       "ma": "bieu:28454000",
       "ten": "- Heli-3",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.45 của quý khách có phải là heli-3 theo chứng thư phân tích (COA) không?",
       "lyDo": "Dòng 8 số duy nhất của 2845.40.",
       "dieuKienIds": [
         "hs:bieu:28454000:8201"
@@ -550,9 +594,9 @@
     {
       "ma": "bieu:28459000",
       "ten": "- Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.45 của quý khách có phải là đồng vị khác (không phóng xạ) và các hợp chất vô cơ hoặc hữu cơ của chúng theo chứng thư phân tích (COA) không?",
       "lyDo": "Dòng 8 số duy nhất của 2845.90.",
       "dieuKienIds": [
         "hs:bieu:28459000:8201"

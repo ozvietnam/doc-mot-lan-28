@@ -314,6 +314,66 @@
       "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
       "nguon": "bieu:2850#1",
       "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b"
+    },
+    {
+      "id": "hs:bieu:2850:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2850",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2850",
+      "daTri": false,
+      "tap": [
+        "Các hợp chất carbua như silic carbua, borocarbua, carbonitrua (nhóm 28.49)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:2850#1",
+      "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+      "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b",
+      "moNguon": "bieu:2850#1",
+      "moNguonVanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.50 (Các hợp chất carbua như silic carbua, borocarbua, carbonitrua (nhóm 28.49)) không?"
+    },
+    {
+      "id": "hs:bieu:2850:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2850",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2850",
+      "daTri": false,
+      "tap": [
+        "Hydrua, nitrua, azit, silicua, borua của kim loại quý (nhóm 28.43), của các nguyên tố phóng xạ như thori và urani nitrua (nhóm 28.44), của đất hiếm (nhóm 28.46), hoặc của thủy ngân (nhóm 28.52)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2850:ct:5#5",
+      "trich": "Paladi hydrua và các hydrua kim loại quý khác được xếp vào trong nhóm 28.43.",
+      "vanTay": "9acebf50f778331edf103f8362de24c92d8416cc42224c597a130f8b73213b90",
+      "moNguon": "nhom:2850:ct:5#5",
+      "moNguonVanTay": "9acebf50f778331edf103f8362de24c92d8416cc42224c597a130f8b73213b90",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.50 (Hydrua, nitrua, azit, silicua, borua của kim loại quý (nhóm 28.43), của các nguyên tố phóng xạ như thori và urani nitrua (nhóm 28.44), của đất hiếm (nhóm 28.46), hoặc của thủy ngân (nhóm 28.52)) không?"
+    },
+    {
+      "id": "hs:bieu:2850:8206",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2850",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2850",
+      "daTri": false,
+      "tap": [
+        "Hợp kim fero-silic (nhóm 72.02), hợp kim chủ đồng-silic hoặc đồng-bo (nhóm 74.05), hợp kim nhôm-silic (Chương 76)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2850:ct:17#1",
+      "trich": "(3) Đồng silicua (trừ hợp kim đồng silic chủ yếu của nhóm 74.05). ",
+      "vanTay": "4d76f2ac86c0d13fecda4bcb7e5718ad43275fd2a7c98d5da6636ae1c3ceea23",
+      "moNguon": "nhom:2850:ct:17#1",
+      "moNguonVanTay": "4d76f2ac86c0d13fecda4bcb7e5718ad43275fd2a7c98d5da6636ae1c3ceea23",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.50 (Hợp kim fero-silic (nhóm 72.02), hợp kim chủ đồng-silic hoặc đồng-bo (nhóm 74.05), hợp kim nhôm-silic (Chương 76)) không?"
     }
   ],
   "ma6": [

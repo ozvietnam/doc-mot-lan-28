@@ -488,14 +488,15 @@
       "kieu": "GIA_TRI",
       "daTri": false,
       "tap": [
-        "natri orthosilicat",
-        "natri pyrosilicat"
+        "natri orthosilicat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28391920#1",
       "trich": "- - - Natri orthosilicat; natri pyrosilicat",
       "vanTay": "51ee0bfe1ebbe132b913a3263315bee200eb2b911c6819c379d103165a460b5b",
-      "cauHoi": "Mặt hàng có phải là natri orthosilicat hoặc natri pyrosilicat không?"
+      "cauHoi": "Mặt hàng có phải là natri orthosilicat không?",
+      "moNguon": "nhom:2839:ct:2#1",
+      "moNguonVanTay": "a919776a67fb876d1f815235046cc12d3bbc3425c7bf70b8225ad08b79bd99ae"
     },
     {
       "id": "hs:bieu:28391990:8201",
@@ -746,6 +747,66 @@
       "trich": "Silicat; silicat kim loại kiềm thương phẩm",
       "nguon": "bieu:2839#1",
       "vanTay": "f5a4c387c943308c1249954617d62453d2b47593324ba08f11c3ad8ef45e03c2"
+    },
+    {
+      "id": "hs:bieu:2839:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2839",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2839",
+      "daTri": false,
+      "tap": [
+        "Các silicat tự nhiên như wollastonite, rhodonite, phenacite, titanite (nhóm 25.30), quặng silicat của Chương 26 (26.03, 26.08, 26.15), đá quý Chương 71"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2839:ct:10#1",
+      "trich": "(a) Wollastonite (canxi silicat), rhodonite (mangan silicat), phenacite (hoặc phenakite) (berili silicat), và titanite (titan silicat) (nhóm 25.30).",
+      "vanTay": "2c191b337febca5c0e5fe657f2196a2f2cf277688c4c9aec0ada1e0c52a0e818",
+      "moNguon": "nhom:2839:ct:10#1",
+      "moNguonVanTay": "2c191b337febca5c0e5fe657f2196a2f2cf277688c4c9aec0ada1e0c52a0e818",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.39 (Các silicat tự nhiên như wollastonite, rhodonite, phenacite, titanite (nhóm 25.30), quặng silicat của Chương 26 (26.03, 26.08, 26.15), đá quý Chương 71) không?"
+    },
+    {
+      "id": "hs:bieu:2839:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2839",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2839",
+      "daTri": false,
+      "tap": [
+        "Silicat kép hoặc phức, kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học (nhóm 28.42)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "chuong:28:cg:5#2",
+      "trich": "Loại trừ có yêu cầu khác, các muối kép hoặc phức được phân loại trong nhóm 28.42.",
+      "vanTay": "10b2853005f15326fbaf54dbbb03b8ff16d8b08b58dcc48b80c08505927fb4c3",
+      "moNguon": "chuong:28:cg:5#2",
+      "moNguonVanTay": "10b2853005f15326fbaf54dbbb03b8ff16d8b08b58dcc48b80c08505927fb4c3",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.39 (Silicat kép hoặc phức, kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học (nhóm 28.42)) không?"
+    },
+    {
+      "id": "hs:bieu:28391920:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28391920",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": false,
+      "tap": [
+        "natri pyrosilicat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28391920#1",
+      "trich": "- - - Natri orthosilicat; natri pyrosilicat",
+      "vanTay": "51ee0bfe1ebbe132b913a3263315bee200eb2b911c6819c379d103165a460b5b",
+      "moNguon": "nhom:2839:ct:2#1",
+      "moNguonVanTay": "a919776a67fb876d1f815235046cc12d3bbc3425c7bf70b8225ad08b79bd99ae",
+      "cauHoi": "Mặt hàng có phải là natri pyrosilicat không?"
     }
   ],
   "ma6": [
@@ -863,7 +924,8 @@
       "lyDo": "Natri orthosilicat; natri pyrosilicat.",
       "dieuKienIds": [
         "hs:bieu:283919:8201",
-        "hs:bieu:28391920:8201"
+        "hs:bieu:28391920:8201",
+        "hs:bieu:28391920:8202"
       ],
       "loaiAnhEm": [
         "bieu:28391990"

@@ -139,6 +139,17 @@
             "vanTay": "50c8e1d920410a003fdef37d1814c3635522af85e15826d48d554774e9e619ab"
           }
         ]
+      },
+      {
+        "nhom": "bieu:2850",
+        "phepThu": "Theo Chú giải 1(B) Phần VI và CGCT nhóm 28.43, các hợp chất (kể cả azit, hydrua, nitrua, silixua, borua) của kim loại quý thuộc nhóm 28.43, còn của kim loại khác/phi kim thuộc nhóm 28.50.",
+        "canCu": [
+          {
+            "idCau": "nhom:2843:ct:11#1",
+            "trich": "(III) Phosphua, cacbua, hydrua, nitrua, silicua và borua, tương tự như các hợp chất của các nhóm 28.49, 28.50 và 28.53 (như platin phosphua, paladi hydrua, bạc nitrua, platin silicua).",
+            "vanTay": "c0c5dae9268dc321efb13d6c6659352a759204f633ff17a989bd95911897b061"
+          }
+        ]
       }
     ],
     "khongCanhTranh": [
@@ -161,17 +172,6 @@
             "idCau": "bieu:7228#1",
             "trich": "Các dạng thanh và que khác bằng thép hợp kim khác; các dạng góc, khuôn và hình, bằng thép hợp kim khác; thanh và que rỗng, bằng thép hợp kim hoặc không hợp kim",
             "vanTay": "1252b9c3cac3f9525c76aa7a18575728408c6f415453f692384cb225ade9cea3"
-          }
-        ]
-      },
-      {
-        "nhom": "bieu:2850",
-        "lyDo": "Nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2843 (Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý).",
-        "canCu": [
-          {
-            "idCau": "bieu:2850#1",
-            "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
-            "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b"
           }
         ]
       },
@@ -445,7 +445,7 @@
       "phu": false,
       "truc": "loai-hop-chat",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "hợp chất bạc"
       ],
@@ -469,11 +469,13 @@
       "tap": [
         "nitrat bạc"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284321#1",
       "trich": "- - Nitrat bạc",
       "vanTay": "300bea4448c13873f91adfbc40490d0cbca501752fa8f9aa7480cd924c028014",
-      "cauHoi": "Mặt hàng có phải là nitrat bạc không?"
+      "cauHoi": "Mặt hàng có phải là nitrat bạc không?",
+      "moNguon": "nhom:2843:ct:24#1",
+      "moNguonVanTay": "ff6d266aa7a9ad270649b701f7df38c3c9978885be304ce54ec9d550c026d1ed"
     },
     {
       "id": "hs:bieu:28432100:8201",
@@ -487,11 +489,13 @@
       "tap": [
         "nitrat bạc"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28432100#1",
       "trich": "- - Nitrat bạc",
       "vanTay": "300bea4448c13873f91adfbc40490d0cbca501752fa8f9aa7480cd924c028014",
-      "cauHoi": "Mặt hàng có phải là nitrat bạc không?"
+      "cauHoi": "Mặt hàng có phải là nitrat bạc không?",
+      "moNguon": "nhom:2843:ct:24#1",
+      "moNguonVanTay": "ff6d266aa7a9ad270649b701f7df38c3c9978885be304ce54ec9d550c026d1ed"
     },
     {
       "id": "hs:bieu:284329:8201",
@@ -541,7 +545,7 @@
       "phu": false,
       "truc": "loai-hop-chat",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "hợp chất vàng"
       ],
@@ -581,15 +585,15 @@
       "phu": false,
       "truc": "loai-hop-chat",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
-        "hợp chất khác; hỗn hống"
+        "hợp chất khác của kim loại quý"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284390#1",
       "trich": "- Hợp chất khác; hỗn hống",
       "vanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471",
-      "cauHoi": "Mặt hàng có phải là hợp chất của kim loại quý khác (ruteni, rodi, paladi, osimi, iridi, platin) hoặc hỗn hống của kim loại quý không?",
+      "cauHoi": "Mặt hàng có phải là hợp chất khác của kim loại quý (ngoài hợp chất bạc và hợp chất vàng) không?",
       "moNguon": "nhom:2843:ct:60#1",
       "moNguonVanTay": "e2419686955eeef6a2f4ae0344db1d2af88b6b2a4d37d37cd07e3d37497b9de0"
     },
@@ -601,15 +605,15 @@
       "phu": false,
       "truc": "loai-hop-chat",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
-        "hợp chất khác; hỗn hống"
+        "hợp chất khác của kim loại quý"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28439000#1",
       "trich": "- Hợp chất khác; hỗn hống",
       "vanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471",
-      "cauHoi": "Mặt hàng có phải là hợp chất của kim loại quý khác hoặc hỗn hống của kim loại quý không?",
+      "cauHoi": "Mặt hàng có phải là hợp chất khác của kim loại quý (ngoài hợp chất bạc và hợp chất vàng) không?",
       "moNguon": "nhom:2843:ct:60#1",
       "moNguonVanTay": "e2419686955eeef6a2f4ae0344db1d2af88b6b2a4d37d37cd07e3d37497b9de0"
     },
@@ -620,7 +624,8 @@
       "nhomCanhTranh": [
         "bieu:2852",
         "bieu:9020",
-        "bieu:8506"
+        "bieu:8506",
+        "bieu:2850"
       ],
       "phepThu": [
         {
@@ -640,6 +645,12 @@
           "trich": "Bạc oxit được sử dụng trong sản xuất pin (ắc quy).",
           "vanTay": "50c8e1d920410a003fdef37d1814c3635522af85e15826d48d554774e9e619ab",
           "nhom": "bieu:8506"
+        },
+        {
+          "nguon": "nhom:2843:ct:11#1",
+          "trich": "(III) Phosphua, cacbua, hydrua, nitrua, silicua và borua, tương tự như các hợp chất của các nhóm 28.49, 28.50 và 28.53 (như platin phosphua, paladi hydrua, bạc nitrua, platin silicua).",
+          "vanTay": "c0c5dae9268dc321efb13d6c6659352a759204f633ff17a989bd95911897b061",
+          "nhom": "bieu:2850"
         }
       ],
       "khongCanhTranh": [
@@ -656,13 +667,6 @@
           "trich": "Các dạng thanh và que khác bằng thép hợp kim khác; các dạng góc, khuôn và hình, bằng thép hợp kim khác; thanh và que rỗng, bằng thép hợp kim hoặc không hợp kim",
           "vanTay": "1252b9c3cac3f9525c76aa7a18575728408c6f415453f692384cb225ade9cea3",
           "lyDo": "Nhóm 7228 (Các dạng thanh và que khác bằng thép hợp kim khác; các dạng góc, khuôn và hình, bằng thép hợp kim khác; thanh và que rỗng, bằng thép hợp kim hoặc không hợp kim) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2843 (Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý)."
-        },
-        {
-          "nhom": "bieu:2850",
-          "nguon": "bieu:2850#1",
-          "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
-          "vanTay": "8e5799fdbd7deab9ee3924c92f540e09ba020758ec7d49796d318a0a4e70bc9b",
-          "lyDo": "Nhóm 2850 (Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2843 (Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý)."
         },
         {
           "nhom": "bieu:2942",
@@ -787,6 +791,174 @@
       "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
       "nguon": "bieu:2843#1",
       "vanTay": "343a6d428e8db7abd8383c5fb0f55644241de5470997b7c1423dcbb3ed49f50a"
+    },
+    {
+      "id": "hs:bieu:2843:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2843",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2843",
+      "daTri": false,
+      "tap": [
+        "Hỗn hống hoàn toàn của kim loại cơ bản (nhóm 28.53); hợp chất thủy ngân trừ hỗn hống kim loại quý (nhóm 28.52)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2843:ct:62#2",
+      "trich": "nhưng nó loại trừ các hỗn hống hoàn toàn của kim loại cơ bản (nhóm 28.53).",
+      "vanTay": "7d0578221c5f86c10144453b32697bab3b0412a70b968bb999f8c3f89880fbe6",
+      "moNguon": "nhom:2843:ct:62#2",
+      "moNguonVanTay": "7d0578221c5f86c10144453b32697bab3b0412a70b968bb999f8c3f89880fbe6",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.43 (Hỗn hống hoàn toàn của kim loại cơ bản (nhóm 28.53); hợp chất thủy ngân trừ hỗn hống kim loại quý (nhóm 28.52)) không?"
+    },
+    {
+      "id": "hs:bieu:2843:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2843",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2843",
+      "daTri": false,
+      "tap": [
+        "Các đồng vị phóng xạ của kim loại quý và hợp chất của chúng (nhóm 28.44)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "chuong:28:cg:6:b#1",
+      "trich": "(b) Các chất đồng vị phóng xạ tự nhiên hoặc nhân tạo (kể cả các chất đồng vị phóng xạ của kim loại quý hoặc kim loại cơ bản thuộc Phần XIV và XV), đã hoặc chưa pha trộn với nhau;",
+      "vanTay": "7affb3307fbec66ec6a21d63be05ffc063f0ce269646fbe66406aec1763b4a8e",
+      "moNguon": "chuong:28:cg:6:b#1",
+      "moNguonVanTay": "7affb3307fbec66ec6a21d63be05ffc063f0ce269646fbe66406aec1763b4a8e",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.43 (Các đồng vị phóng xạ của kim loại quý và hợp chất của chúng (nhóm 28.44)) không?"
+    },
+    {
+      "id": "hs:bieu:2843:8206",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2843",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2843",
+      "daTri": false,
+      "tap": [
+        "Kim loại quý hoặc hợp kim kim loại quý không ở dạng keo/hỗn hống (Chương 71)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "chuong:28:cg:3:f#1",
+      "trich": "(f) Đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) hoặc bụi hoặc bột của các loại đá đó (nhóm 71.02 đến 71.05), hoặc kim loại quý hoặc hợp kim kim loại quý thuộc Chương 71;",
+      "vanTay": "b3d256deefdfa5f2f70c79629fa444c3712c0fafcb78368a3d9fdc3a24f4887a",
+      "moNguon": "chuong:28:cg:3:f#1",
+      "moNguonVanTay": "b3d256deefdfa5f2f70c79629fa444c3712c0fafcb78368a3d9fdc3a24f4887a",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.43 (Kim loại quý hoặc hợp kim kim loại quý không ở dạng keo/hỗn hống (Chương 71)) không?"
+    },
+    {
+      "id": "hs:bieu:284390:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:284390",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": true,
+      "tap": [
+        "hợp chất bạc",
+        "hợp chất vàng"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:284390#1",
+      "trich": "- Hợp chất khác; hỗn hống",
+      "vanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471",
+      "moNguon": "bieu:284390#1",
+      "moNguonVanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471",
+      "cauHoi": "Mặt hàng có phải là hợp chất bạc (2843.2) hoặc hợp chất vàng (2843.30) không?"
+    },
+    {
+      "id": "hs:bieu:284390:8203",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:284390",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": true,
+      "tap": [
+        "hỗn hống của kim loại quý"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:284390#1",
+      "trich": "- Hợp chất khác; hỗn hống",
+      "vanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471",
+      "moNguon": "nhom:2843:ct:30#1",
+      "moNguonVanTay": "8b7691c02b23e655f9a444adf9aab859eadf3227340f2eab2b83ef7f5a6728f1",
+      "cauHoi": "Mặt hàng có phải là hỗn hống của kim loại quý (amalgams of precious metals) không?"
+    },
+    {
+      "id": "hs:bieu:28439000:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28439000",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": true,
+      "tap": [
+        "hợp chất bạc",
+        "hợp chất vàng"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:28439000#1",
+      "trich": "- Hợp chất khác; hỗn hống",
+      "vanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471",
+      "moNguon": "bieu:28439000#1",
+      "moNguonVanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471",
+      "cauHoi": "Mặt hàng có phải là hợp chất bạc (2843.2) hoặc hợp chất vàng (2843.30) không?"
+    },
+    {
+      "id": "hs:bieu:28439000:8203",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28439000",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": true,
+      "tap": [
+        "hỗn hống của kim loại quý"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28439000#1",
+      "trich": "- Hợp chất khác; hỗn hống",
+      "vanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471",
+      "moNguon": "nhom:2843:ct:30#1",
+      "moNguonVanTay": "8b7691c02b23e655f9a444adf9aab859eadf3227340f2eab2b83ef7f5a6728f1",
+      "cauHoi": "Mặt hàng có phải là hỗn hống của kim loại quý (amalgams of precious metals) không?"
+    },
+    {
+      "id": "hs:bieu:2843:8301",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:2843",
+      "cap": [
+        "bieu:28432",
+        "bieu:284390"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:284390#1",
+      "trich": "- Hợp chất khác; hỗn hống",
+      "vanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471"
+    },
+    {
+      "id": "hs:bieu:2843:8302",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:2843",
+      "cap": [
+        "bieu:284330",
+        "bieu:284390"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:284390#1",
+      "trich": "- Hợp chất khác; hỗn hống",
+      "vanTay": "7c4f80e35c64496e659299dff885cb4632cb8577e7e2794ff7d8c19d8e212471"
     }
   ],
   "ma6": [
@@ -895,7 +1067,9 @@
       "lyDo": "Hợp chất của các kim loại quý khác (trừ bạc, vàng) và hỗn hống của kim loại quý.",
       "dieuKienIds": [
         "hs:bieu:2843:8201",
-        "hs:bieu:284390:8201"
+        "hs:bieu:284390:8201",
+        "hs:bieu:284390:8202",
+        "hs:bieu:284390:8203"
       ],
       "loaiAnhEm": [
         "bieu:284310",
@@ -1002,7 +1176,9 @@
       "cauHoi": null,
       "lyDo": "Dòng 8 số duy nhất của 2843.90.",
       "dieuKienIds": [
-        "hs:bieu:28439000:8201"
+        "hs:bieu:28439000:8201",
+        "hs:bieu:28439000:8202",
+        "hs:bieu:28439000:8203"
       ],
       "loaiAnhEm": [],
       "canCu": [

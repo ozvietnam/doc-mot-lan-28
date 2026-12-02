@@ -856,7 +856,7 @@
       "phu": false,
       "truc": "nhom-hop-chat",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "axit vô cơ khác"
       ],
@@ -971,14 +971,6 @@
         "hydro xyanua",
         "axit hydroxyanic"
       ],
-      "tapDu": [
-        "hydro florua",
-        "axit hydrofloric",
-        "hydro xyanua",
-        "axit hydroxyanic",
-        "axit vô cơ khác thuộc nhóm 28.11 trừ hydro florua và hydro xyanua",
-        "loại khác cùng phân nhóm"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2811:ct:1#1",
       "moNguonVanTay": "a9bce536ce9590fdf74cab850a07dcd34be3c182520e43213621372036cbe5d5",
@@ -1043,13 +1035,6 @@
         "axit aminosulphonic",
         "axit sulphamic"
       ],
-      "tapDu": [
-        "axit arsenic",
-        "axit aminosulphonic",
-        "axit sulphamic",
-        "axit vô cơ khác thuộc phân nhóm 2811.19 trừ axit arsenic và axit aminosulphonic",
-        "loại khác cùng phân nhóm"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2811:ct:1#1",
       "moNguonVanTay": "a9bce536ce9590fdf74cab850a07dcd34be3c182520e43213621372036cbe5d5",
@@ -1066,7 +1051,7 @@
       "phu": false,
       "truc": "nhom-hop-chat",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "hợp chất vô cơ chứa oxy khác của phi kim loại"
       ],
@@ -1170,11 +1155,6 @@
       "tap": [
         "dạng bột"
       ],
-      "tapDu": [
-        "dạng bột",
-        "dạng khác trừ dạng bột (như dạng hạt trong suốt, dạng keo tựa gelatin, dạng tinh thể hoặc khối nóng chảy)",
-        "loại khác cùng phân nhóm"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2811:ct:67#2",
       "moNguonVanTay": "b97abeb1884b500c1adbb445898ed8161648886ca783b961b091dec07802b1b7",
@@ -1195,12 +1175,6 @@
       "tap": [
         "carbon dioxit",
         "silic dioxit"
-      ],
-      "tapDu": [
-        "carbon dioxit",
-        "silic dioxit",
-        "hợp chất vô cơ chứa oxy khác của phi kim loại trừ carbon dioxit và silic dioxit",
-        "loại khác cùng phân nhóm"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2811:ct:1#1",
@@ -1264,12 +1238,6 @@
       "tap": [
         "diarsenic pentaoxit",
         "dioxit lưu huỳnh"
-      ],
-      "tapDu": [
-        "diarsenic pentaoxit",
-        "dioxit lưu huỳnh",
-        "hợp chất vô cơ chứa oxy khác của phi kim loại thuộc phân nhóm 2811.29 trừ diarsenic pentaoxit và dioxit lưu huỳnh",
-        "loại khác cùng phân nhóm"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2811:ct:1#1",
@@ -1657,9 +1625,9 @@
     {
       "ma": "bieu:28112290",
       "ten": "- - - Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Silic dioxit (SiO2) của quý khách ở dạng bột mịn hay ở dạng khác (như dạng hạt trong suốt, dạng keo, dạng gel, dạng tinh thể)?",
       "lyDo": "Dòng 8 số phần bù của phân nhóm 2811.22 bao gồm silic dioxit ở các dạng khác trừ dạng bột (như dạng hạt trong suốt, dạng keo tựa gelatin, dạng tinh thể tridymite, cristobalite).",
       "dieuKienIds": [
         "hs:bieu:28112:8201",

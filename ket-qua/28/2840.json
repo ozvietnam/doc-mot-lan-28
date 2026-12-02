@@ -300,11 +300,13 @@
       "tap": [
         "dinatri tetraborat (borat tinh chế - hàn the)"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28401#1",
       "trich": "- Dinatri tetraborat (borat tinh chế - hàn the):",
       "vanTay": "92d9500a1f9177c2d308a20bbbb0ea565e055aeeb2f279bb187200dfc2223411",
-      "cauHoi": "Mặt hàng có phải là dinatri tetraborat (borat tinh chế - hàn the) không?"
+      "cauHoi": "Mặt hàng có phải là dinatri tetraborat (borat tinh chế - hàn the) không?",
+      "moNguon": "nhom:2840:ct:4#2",
+      "moNguonVanTay": "c02712af6d6dcafcce52d62ff17925f413b1f8c1e3430458286f8d39b0f32d7c"
     },
     {
       "id": "hs:bieu:284011:8201",
@@ -318,15 +320,13 @@
       "tap": [
         "dạng khan"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284011#1",
       "trich": "- - Dạng khan",
       "vanTay": "c19cee13f2820db32c54942cce8fd3af41a37d073fef4edadc98fc9bf2e3e9c3",
       "cauHoi": "Dinatri tetraborat có ở dạng khan không?",
-      "tapDu": [
-        "dạng khan",
-        "ngậm nước"
-      ]
+      "moNguon": "nhom:2840:ct:4#2",
+      "moNguonVanTay": "c02712af6d6dcafcce52d62ff17925f413b1f8c1e3430458286f8d39b0f32d7c"
     },
     {
       "id": "hs:bieu:28401100:8201",
@@ -340,15 +340,13 @@
       "tap": [
         "dạng khan"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28401100#1",
       "trich": "- - Dạng khan",
       "vanTay": "c19cee13f2820db32c54942cce8fd3af41a37d073fef4edadc98fc9bf2e3e9c3",
       "cauHoi": "Dinatri tetraborat có ở dạng khan không?",
-      "tapDu": [
-        "dạng khan",
-        "ngậm nước"
-      ]
+      "moNguon": "nhom:2840:ct:4#2",
+      "moNguonVanTay": "c02712af6d6dcafcce52d62ff17925f413b1f8c1e3430458286f8d39b0f32d7c"
     },
     {
       "id": "hs:bieu:284019:8201",
@@ -362,15 +360,13 @@
       "tap": [
         "dạng khan"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284019#1",
       "trich": "- - Loại khác",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
       "cauHoi": "Dinatri tetraborat có ở dạng khác (ngậm nước, trừ dạng khan) không?",
-      "tapDu": [
-        "dạng khan",
-        "ngậm nước"
-      ]
+      "moNguon": "nhom:2840:ct:4#3",
+      "moNguonVanTay": "729b6f4f2a175e98ca1d6df7355e622b2d8b440a5c8970711950171d35a98914"
     },
     {
       "id": "hs:bieu:28401900:8201",
@@ -384,15 +380,13 @@
       "tap": [
         "dạng khan"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28401900#1",
       "trich": "- - Loại khác",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
       "cauHoi": "Dinatri tetraborat có ở dạng khác (ngậm nước, trừ dạng khan) không?",
-      "tapDu": [
-        "dạng khan",
-        "ngậm nước"
-      ]
+      "moNguon": "nhom:2840:ct:4#3",
+      "moNguonVanTay": "729b6f4f2a175e98ca1d6df7355e622b2d8b440a5c8970711950171d35a98914"
     },
     {
       "id": "hs:bieu:284020:8201",
@@ -592,6 +586,99 @@
       "trich": "Borat; peroxoborat (perborat)",
       "nguon": "bieu:2840#1",
       "vanTay": "ac3c4f9627067497ce260064427167d2d1b39dafb7580a6eeeb357573cb01303"
+    },
+    {
+      "id": "hs:bieu:2840:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2840",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2840",
+      "daTri": false,
+      "tap": [
+        "Các natri borat tự nhiên (kernite, tincal) và các canxi borat tự nhiên (pandermite, priceite) chưa qua chế biến hóa học/bay hơi nước muối phức (nhóm 25.28)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2840:ct:13#1",
+      "trich": "Các natri borat tự nhiên (kernite, tincal), được dùng để chế các borat của nhóm này, và các canxi borat tự nhiên (pandermite, priceite), được dùng trong sản xuất axit boric, chúng đều được loại trừ (nhóm 25.28).",
+      "vanTay": "93dd0ef905eb78fe1210ac36c3f4e5ed1f9d727ea816c77613d8da59266f5d8e",
+      "moNguon": "nhom:2840:ct:13#1",
+      "moNguonVanTay": "93dd0ef905eb78fe1210ac36c3f4e5ed1f9d727ea816c77613d8da59266f5d8e",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.40 (Các natri borat tự nhiên (kernite, tincal) và các canxi borat tự nhiên (pandermite, priceite) chưa qua chế biến hóa học/bay hơi nước muối phức (nhóm 25.28)) không?"
+    },
+    {
+      "id": "hs:bieu:2840:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2840",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2840",
+      "daTri": false,
+      "tap": [
+        "Axit boric (nhóm 28.10)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2840:ct:2#1",
+      "trich": "Ngoài các loại trừ nêu trong phần giới thiệu của Phân Chương này, nhóm này bao gồm borat, muối kim loại của các dạng axit boric khác nhau, phần lớn là axit boric thông dụng hoặc axit orthoboric (H3BO3) (nhóm 28.10).",
+      "vanTay": "9e8c6f4cee20373cb4b53cbf367df9d54aa6d20c19f0bd02f4287762bedb547d",
+      "moNguon": "nhom:2840:ct:2#1",
+      "moNguonVanTay": "9e8c6f4cee20373cb4b53cbf367df9d54aa6d20c19f0bd02f4287762bedb547d",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.40 (Axit boric (nhóm 28.10)) không?"
+    },
+    {
+      "id": "hs:bieu:284020:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:284020",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": false,
+      "tap": [
+        "dinatri tetraborat (borat tinh chế - hàn the)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:284020#1",
+      "trich": "- Borat khác",
+      "vanTay": "745af0596043c726257a2cabd75cd8ec2c7d3f27c4c2a5d59284d690be210612",
+      "moNguon": "bieu:284020#1",
+      "moNguonVanTay": "745af0596043c726257a2cabd75cd8ec2c7d3f27c4c2a5d59284d690be210612",
+      "cauHoi": "Muối borat có phải là dinatri tetraborat (borat tinh chế - hàn the, thuộc phân nhóm 2840.1) không?"
+    },
+    {
+      "id": "hs:bieu:28402000:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28402000",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": false,
+      "tap": [
+        "dinatri tetraborat (borat tinh chế - hàn the)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:28402000#1",
+      "trich": "- Borat khác",
+      "vanTay": "745af0596043c726257a2cabd75cd8ec2c7d3f27c4c2a5d59284d690be210612",
+      "moNguon": "bieu:28402000#1",
+      "moNguonVanTay": "745af0596043c726257a2cabd75cd8ec2c7d3f27c4c2a5d59284d690be210612",
+      "cauHoi": "Muối borat có phải là dinatri tetraborat (borat tinh chế - hàn the, thuộc phân nhóm 2840.1) không?"
+    },
+    {
+      "id": "hs:bieu:2840:8301",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:2840",
+      "cap": [
+        "bieu:28401",
+        "bieu:284020"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:284020#1",
+      "trich": "- Borat khác",
+      "vanTay": "745af0596043c726257a2cabd75cd8ec2c7d3f27c4c2a5d59284d690be210612"
     }
   ],
   "ma6": [
@@ -650,7 +737,8 @@
       "lyDo": "Borat khác sau khi loại trừ dinatri tetraborat (2840.1x) và peroxoborat (2840.30).",
       "dieuKienIds": [
         "hs:bieu:2840:8201",
-        "hs:bieu:284020:8201"
+        "hs:bieu:284020:8201",
+        "hs:bieu:284020:8202"
       ],
       "loaiAnhEm": [
         "bieu:284011",
@@ -747,7 +835,8 @@
       "cauHoi": null,
       "lyDo": "Dòng 8 số duy nhất của 2840.20.",
       "dieuKienIds": [
-        "hs:bieu:28402000:8201"
+        "hs:bieu:28402000:8201",
+        "hs:bieu:28402000:8202"
       ],
       "loaiAnhEm": [],
       "canCu": [

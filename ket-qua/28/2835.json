@@ -109,6 +109,17 @@
             "vanTay": "ab20a013b5024e7c9dd4330f82445d442162fc89ff42c42e8cf03e520e802bdb"
           }
         ]
+      },
+      {
+        "moTa": "Canxi hydroorthophosphat có chứa hàm lượng flo không nhỏ hơn 0,2% tính theo trọng lượng của sản phẩm khô khan (nhóm 31.03 hoặc 31.05)",
+        "nhomDich": "bieu:3103",
+        "canCu": [
+          {
+            "idCau": "nhom:2835:ct:38#5",
+            "trich": "làm chất khoáng bổ sung cho thức ăn chăn nuôi, và trong sản xuất thủy tinh, thuốc, v.v. Canxi hydroorthophosphat có chứa không ít hơn 0,2% khối lượng là flo tính toán theo sản phẩm khô khan được loại trừ (nhóm 31.03 hoặc 31.05).",
+            "vanTay": "3c03e320f1aba3fbdb4ef660ef9961b55e095fece9298e787ed16230f075add7"
+          }
+        ]
       }
     ],
     "canhTranh": [
@@ -133,12 +144,23 @@
             "vanTay": "7983bb69192e0eebbb2ac77145c235d93a555af2a02af6b7312062ce3c82e631"
           }
         ]
+      },
+      {
+        "nhom": "bieu:3103",
+        "phepThu": "Canxi hydroorthophosphat chứa hàm lượng flo không nhỏ hơn 0,2% tính theo trọng lượng của sản phẩm khô khan thuộc nhóm 31.03 (hoặc 31.05); loại chứa hàm lượng flo nhỏ hơn 0,2% tính theo trọng lượng sản phẩm khô khan thuộc nhóm 28.35.",
+        "canCu": [
+          {
+            "idCau": "nhom:2835:ct:38#5",
+            "trich": "làm chất khoáng bổ sung cho thức ăn chăn nuôi, và trong sản xuất thủy tinh, thuốc, v.v. Canxi hydroorthophosphat có chứa không ít hơn 0,2% khối lượng là flo tính toán theo sản phẩm khô khan được loại trừ (nhóm 31.03 hoặc 31.05).",
+            "vanTay": "3c03e320f1aba3fbdb4ef660ef9961b55e095fece9298e787ed16230f075add7"
+          }
+        ]
       }
     ],
     "khongCanhTranh": [
       {
         "nhom": "bieu:2815",
-        "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2815 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2815#1",
@@ -149,7 +171,7 @@
       },
       {
         "nhom": "bieu:2833",
-        "lyDo": "Nhóm 2833 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2833 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2833#1",
@@ -160,7 +182,7 @@
       },
       {
         "nhom": "bieu:2843",
-        "lyDo": "Nhóm 2843 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2843 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2843#1",
@@ -171,7 +193,7 @@
       },
       {
         "nhom": "bieu:3810",
-        "lyDo": "Nhóm 3810 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3810 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3810#1",
@@ -182,7 +204,7 @@
       },
       {
         "nhom": "bieu:1901",
-        "lyDo": "Nhóm 1901 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 1901 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:1901#1",
@@ -193,7 +215,7 @@
       },
       {
         "nhom": "bieu:2309",
-        "lyDo": "Nhóm 2309 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2309 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2309#1",
@@ -204,7 +226,7 @@
       },
       {
         "nhom": "bieu:2834",
-        "lyDo": "Nhóm 2834 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2834 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2834#1",
@@ -215,7 +237,7 @@
       },
       {
         "nhom": "bieu:3003",
-        "lyDo": "Nhóm 3003 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3003 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3003#1",
@@ -226,7 +248,7 @@
       },
       {
         "nhom": "bieu:3208",
-        "lyDo": "Nhóm 3208 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3208 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3208#1",
@@ -237,7 +259,7 @@
       },
       {
         "nhom": "bieu:3505",
-        "lyDo": "Nhóm 3505 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3505 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3505#1",
@@ -248,7 +270,7 @@
       },
       {
         "nhom": "bieu:3602",
-        "lyDo": "Nhóm 3602 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3602 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3602#1",
@@ -259,7 +281,7 @@
       },
       {
         "nhom": "bieu:3811",
-        "lyDo": "Nhóm 3811 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3811 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3811#1",
@@ -270,7 +292,7 @@
       },
       {
         "nhom": "bieu:7104",
-        "lyDo": "Nhóm 7104 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 7104 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:7104#1",
@@ -281,7 +303,7 @@
       },
       {
         "nhom": "bieu:8105",
-        "lyDo": "Nhóm 8105 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 8105 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:8105#1",
@@ -292,7 +314,7 @@
       },
       {
         "nhom": "bieu:2836",
-        "lyDo": "Nhóm 2836 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2836 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2836#1",
@@ -303,7 +325,7 @@
       },
       {
         "nhom": "bieu:3104",
-        "lyDo": "Nhóm 3104 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3104 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3104#1",
@@ -314,7 +336,7 @@
       },
       {
         "nhom": "bieu:2841",
-        "lyDo": "Nhóm 2841 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2841 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2841#1",
@@ -325,7 +347,7 @@
       },
       {
         "nhom": "bieu:2842",
-        "lyDo": "Nhóm 2842 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2842 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2842#1",
@@ -336,7 +358,7 @@
       },
       {
         "nhom": "bieu:2106",
-        "lyDo": "Nhóm 2106 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2106 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2106#1",
@@ -347,7 +369,7 @@
       },
       {
         "nhom": "bieu:3101",
-        "lyDo": "Nhóm 3101 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3101 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3101#1",
@@ -358,7 +380,7 @@
       },
       {
         "nhom": "bieu:3209",
-        "lyDo": "Nhóm 3209 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3209 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3209#1",
@@ -369,7 +391,7 @@
       },
       {
         "nhom": "bieu:3825",
-        "lyDo": "Nhóm 3825 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3825 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3825#1",
@@ -380,7 +402,7 @@
       },
       {
         "nhom": "bieu:1806",
-        "lyDo": "Nhóm 1806 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 1806 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:1806#1",
@@ -391,7 +413,7 @@
       },
       {
         "nhom": "bieu:2827",
-        "lyDo": "Nhóm 2827 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2827 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2827#1",
@@ -402,7 +424,7 @@
       },
       {
         "nhom": "bieu:2839",
-        "lyDo": "Nhóm 2839 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2839 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2839#1",
@@ -413,7 +435,7 @@
       },
       {
         "nhom": "bieu:4702",
-        "lyDo": "Nhóm 4702 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 4702 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:4702#1",
@@ -424,7 +446,7 @@
       },
       {
         "nhom": "bieu:8432",
-        "lyDo": "Nhóm 8432 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 8432 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:8432#1",
@@ -435,7 +457,7 @@
       },
       {
         "nhom": "bieu:1601",
-        "lyDo": "Nhóm 1601 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 1601 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:1601#1",
@@ -446,7 +468,7 @@
       },
       {
         "nhom": "bieu:2826",
-        "lyDo": "Nhóm 2826 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2826 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2826#1",
@@ -457,7 +479,7 @@
       },
       {
         "nhom": "bieu:2936",
-        "lyDo": "Nhóm 2936 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2936 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2936#1",
@@ -468,7 +490,7 @@
       },
       {
         "nhom": "bieu:3102",
-        "lyDo": "Nhóm 3102 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 3102 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:3102#1",
@@ -479,7 +501,7 @@
       },
       {
         "nhom": "bieu:2104",
-        "lyDo": "Nhóm 2104 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2104 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2104#1",
@@ -490,7 +512,7 @@
       },
       {
         "nhom": "bieu:2918",
-        "lyDo": "Nhóm 2918 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2918 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2918#1",
@@ -501,7 +523,7 @@
       },
       {
         "nhom": "bieu:1904",
-        "lyDo": "Nhóm 1904 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 1904 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:1904#1",
@@ -511,19 +533,8 @@
         ]
       },
       {
-        "nhom": "bieu:3103",
-        "lyDo": "Nhóm 3103 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
-        "canCu": [
-          {
-            "idCau": "bieu:3103#1",
-            "trich": "Phân khoáng hoặc phân hóa học, có chứa phosphat (phân lân)",
-            "vanTay": "c4adef92d1276209c046e7a95a41c355bb886848b6471990113a6f5a5847ce9c"
-          }
-        ]
-      },
-      {
         "nhom": "bieu:8438",
-        "lyDo": "Nhóm 8438 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 8438 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:8438#1",
@@ -534,7 +545,7 @@
       },
       {
         "nhom": "bieu:8474",
-        "lyDo": "Nhóm 8474 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 8474 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:8474#1",
@@ -545,7 +556,7 @@
       },
       {
         "nhom": "bieu:2844",
-        "lyDo": "Nhóm 2844 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2844 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2844#1",
@@ -556,7 +567,7 @@
       },
       {
         "nhom": "bieu:8476",
-        "lyDo": "Nhóm 8476 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 8476 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:8476#1",
@@ -567,7 +578,7 @@
       },
       {
         "nhom": "bieu:1302",
-        "lyDo": "Nhóm 1302 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 1302 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:1302#1",
@@ -578,7 +589,7 @@
       },
       {
         "nhom": "bieu:2301",
-        "lyDo": "Nhóm 2301 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
+        "lyDo": "Nhóm 2301 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35.",
         "canCu": [
           {
             "idCau": "bieu:2301#1",
@@ -653,7 +664,8 @@
       "loai": "CANH_TRANH",
       "nhomCanhTranh": [
         "bieu:2510",
-        "bieu:3105"
+        "bieu:3105",
+        "bieu:3103"
       ],
       "phepThu": [
         {
@@ -667,6 +679,12 @@
           "trich": "Amoni dihydroorthophosphat (monoamoni phosphat) và diamoni hydroorthophosphat (diamoni phosphat), tinh khiết hay không tinh khiết, và hoặc dạng hỗn hợp của chúng, được loại trừ khỏi nhóm này (nhóm 31.05).",
           "vanTay": "7983bb69192e0eebbb2ac77145c235d93a555af2a02af6b7312062ce3c82e631",
           "nhom": "bieu:3105"
+        },
+        {
+          "nguon": "nhom:2835:ct:38#5",
+          "trich": "làm chất khoáng bổ sung cho thức ăn chăn nuôi, và trong sản xuất thủy tinh, thuốc, v.v. Canxi hydroorthophosphat có chứa không ít hơn 0,2% khối lượng là flo tính toán theo sản phẩm khô khan được loại trừ (nhóm 31.03 hoặc 31.05).",
+          "vanTay": "3c03e320f1aba3fbdb4ef660ef9961b55e095fece9298e787ed16230f075add7",
+          "nhom": "bieu:3103"
         }
       ],
       "khongCanhTranh": [
@@ -675,287 +693,280 @@
           "nguon": "bieu:2815#1",
           "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
           "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae",
-          "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2815 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2833",
           "nguon": "bieu:2833#1",
           "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
           "vanTay": "439c8a1937f94b918e39678eaa9498261329a256b883537028927b400e1fb184",
-          "lyDo": "Nhóm 2833 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2833 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2843",
           "nguon": "bieu:2843#1",
           "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
           "vanTay": "343a6d428e8db7abd8383c5fb0f55644241de5470997b7c1423dcbb3ed49f50a",
-          "lyDo": "Nhóm 2843 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2843 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3810",
           "nguon": "bieu:3810#1",
           "trich": "Chế phẩm tẩy sạch cho bề mặt kim loại; chất giúp chảy và các chế phẩm phụ trợ khác dùng cho hàn thiếc, hàn hơi hoặc hàn điện; bột và bột nhão gồm kim loại và các vật liệu khác dùng để hàn thiếc, hàn hơi hoặc hàn điện; các chế phẩm dùng làm lõi hoặc vỏ cho điện cực hàn hoặc que hàn",
           "vanTay": "260785a5250468860bc99e0c9cfdf48827d87962adabc8448214a89403027561",
-          "lyDo": "Nhóm 3810 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3810 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:1901",
           "nguon": "bieu:1901#1",
           "trich": "Chiết xuất malt; chế phẩm thực phẩm từ bột, tấm, bột thô, tinh bột hoặc từ chiết xuất malt, không chứa ca cao hoặc chứa dưới 40% tính theo khối lượng là ca cao đã khử toàn bộ chất béo, chưa được chi tiết hoặc ghi ở nơi khác; chế phẩm thực phẩm từ sản phẩm thuộc các nhóm 04.01 đến 04.04, không chứa ca cao hoặc chứa dưới 5% tính theo khối lượng là ca cao đã khử toàn bộ chất béo, chưa được chi tiết hoặc ghi ở nơi khác",
           "vanTay": "a5104e0a9f3dcd0cbbe797337b8a7572b5191ffaa414dde2e0f49e709be2c0f2",
-          "lyDo": "Nhóm 1901 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 1901 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2309",
           "nguon": "bieu:2309#1",
           "trich": "Chế phẩm dùng trong chăn nuôi động vật",
           "vanTay": "767ad36ef2807905a41de7f2d85300afa9ec98abab274345239ec26634a66bef",
-          "lyDo": "Nhóm 2309 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2309 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2834",
           "nguon": "bieu:2834#1",
           "trich": "Nitrit; nitrat",
           "vanTay": "8fce02cfa3a5c8f8375527e0bd4d1d6514886c099a752d50824910ba063d7b3f",
-          "lyDo": "Nhóm 2834 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2834 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3003",
           "nguon": "bieu:3003#1",
           "trich": "Thuốc (trừ các mặt hàng thuộc nhóm 30.02, 30.05 hoặc 30.06) gồm từ hai hoặc nhiều thành phần trở lên đã pha trộn với nhau dùng cho phòng bệnh hoặc chữa bệnh, chưa được đóng gói theo liều lượng hoặc làm thành hình dạng nhất định hoặc đóng gói để bán lẻ",
           "vanTay": "c3e73ccf246d704af4ac292d25a28c8b081e204f4c85ecb72172190f38d39d39",
-          "lyDo": "Nhóm 3003 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3003 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3208",
           "nguon": "bieu:3208#1",
           "trich": "Sơn và vecni (kể cả men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường không chứa nước; các dung dịch như đã ghi trong Chú giải 4 của Chương này",
           "vanTay": "8963c0539aed3d3a7f0ecedd42166a9eb0f7d334a1f2e01086e8200a0a0066e4",
-          "lyDo": "Nhóm 3208 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3208 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3505",
           "nguon": "bieu:3505#1",
           "trich": "Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác",
           "vanTay": "32679993e9e67e4e8543478592d16bb9d7e95e586cf445128bf8a175c5c743ac",
-          "lyDo": "Nhóm 3505 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3505 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3602",
           "nguon": "bieu:3602#1",
           "trich": "Thuốc nổ đã điều chế, trừ bột nổ đẩy",
           "vanTay": "3e1d20446f8d354108ee75e0cdeff69dd2ecf42bd6968d715893270519b4129f",
-          "lyDo": "Nhóm 3602 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3602 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3811",
           "nguon": "bieu:3811#1",
           "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
           "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735",
-          "lyDo": "Nhóm 3811 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3811 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:7104",
           "nguon": "bieu:7104#1",
           "trich": "Đá quý hoặc đá bán quý tổng hợp hoặc tái tạo, đã hoặc chưa gia công hoặc phân loại nhưng chưa xâu thành chuỗi, chưa gắn hoặc nạm dát; đá quý hoặc đá bán quý tổng hợp hoặc tái tạo chưa phân loại, đã được xâu thành chuỗi tạm thời để tiện vận chuyển",
           "vanTay": "43603e69f174cf79e138ea93bb014b9cd53c5ff7e6e2bb8058fc05a02affe595",
-          "lyDo": "Nhóm 7104 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 7104 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:8105",
           "nguon": "bieu:8105#1",
           "trich": "Coban sten và các sản phẩm trung gian khác từ luyện coban; coban và các sản phẩm bằng coban, kể cả phế liệu và mảnh vụn",
           "vanTay": "72d1ca53ad883a74986ff91969bd8e9c2ea1b8644f2c029d304d6365804b93f7",
-          "lyDo": "Nhóm 8105 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 8105 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2836",
           "nguon": "bieu:2836#1",
           "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
           "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a",
-          "lyDo": "Nhóm 2836 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2836 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3104",
           "nguon": "bieu:3104#1",
           "trich": "Phân khoáng hoặc phân hóa học, có chứa kali",
           "vanTay": "363d4ae8a4516448c3c6d96e210f149167cfaeaa9dbf75bf0ce04b43941243cf",
-          "lyDo": "Nhóm 3104 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3104 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2841",
           "nguon": "bieu:2841#1",
           "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
           "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665",
-          "lyDo": "Nhóm 2841 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2841 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2842",
           "nguon": "bieu:2842#1",
           "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
           "vanTay": "b5275b389a94a4a0f5c17bd8057cf7ef9de0769a879504056d571556188eddbd",
-          "lyDo": "Nhóm 2842 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2842 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2106",
           "nguon": "bieu:2106#1",
           "trich": "Các chế phẩm thực phẩm chưa được chi tiết hoặc ghi ở nơi khác",
           "vanTay": "e037e805fe489693149b53c97fb16ae1bb847bb13625bc7c00ab7e0902785ff3",
-          "lyDo": "Nhóm 2106 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2106 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3101",
           "nguon": "bieu:3101#1",
           "trich": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật",
           "vanTay": "b80d3d903261ecdbe42d5af00ad9eefeba83447251af3ecb43146f694c4565fb",
-          "lyDo": "Nhóm 3101 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3101 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3209",
           "nguon": "bieu:3209#1",
           "trich": "Sơn và vecni (kể cả các loại men tráng (enamels) và dầu bóng) làm từ các loại polyme tổng hợp hoặc các polyme tự nhiên đã biến đổi về mặt hóa học, đã phân tán hoặc hòa tan trong môi trường nước",
           "vanTay": "7e6a033ba31a5149115bac0d585d93fda0e39c1a87790b2968489ee4534458f6",
-          "lyDo": "Nhóm 3209 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3209 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3825",
           "nguon": "bieu:3825#1",
           "trich": "Các sản phẩm còn lại của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan, chưa được chi tiết hoặc ghi ở nơi khác; rác thải đô thị; bùn cặn của nước thải; các chất thải khác được nêu ở Chú giải 6 của Chương này",
           "vanTay": "b43b435edb0081dca2ddcc9b7b72ec03f0f2157d2f8db610d730dbd4241df739",
-          "lyDo": "Nhóm 3825 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3825 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:1806",
           "nguon": "bieu:1806#1",
           "trich": "Sô cô la và các chế phẩm thực phẩm khác có chứa ca cao",
           "vanTay": "5abf6c68fb2132b12f9cb26fd51bd42cfa51218f39ccc7ea8c03d88357748d77",
-          "lyDo": "Nhóm 1806 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 1806 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2827",
           "nguon": "bieu:2827#1",
           "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
           "vanTay": "3f25132d4b4e3a4fa07a48d5f43f66bcca503e8e007a6d78c39cf8087fb8e5e1",
-          "lyDo": "Nhóm 2827 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2827 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2839",
           "nguon": "bieu:2839#1",
           "trich": "Silicat; silicat kim loại kiềm thương phẩm",
           "vanTay": "f5a4c387c943308c1249954617d62453d2b47593324ba08f11c3ad8ef45e03c2",
-          "lyDo": "Nhóm 2839 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2839 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:4702",
           "nguon": "bieu:4702#1",
           "trich": "Bột giấy hóa học từ gỗ, loại hòa tan",
           "vanTay": "ae2478a5ac16cb2637da15254f9d4fa5042339b136bb2479da30ec8beb727737",
-          "lyDo": "Nhóm 4702 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 4702 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:8432",
           "nguon": "bieu:8432#1",
           "trich": "Máy nông nghiệp, làm vườn hoặc lâm nghiệp dùng cho việc làm đất hoặc trồng trọt; máy cán cho bãi cỏ hoặc cho sân chơi thể thao",
           "vanTay": "d73db847f77efa3ab69330583ad8b722ad969631149cd5b0d975153440d94fdf",
-          "lyDo": "Nhóm 8432 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 8432 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:1601",
           "nguon": "bieu:1601#1",
           "trich": "Xúc xích và các sản phẩm tương tự làm từ thịt, từ phụ phẩm dạng thịt sau giết mổ, tiết hoặc côn trùng; các chế phẩm thực phẩm từ các sản phẩm đó",
           "vanTay": "30e163b6278114176a92e7bf99f49140f9faae692c4ff39669576868a9b47902",
-          "lyDo": "Nhóm 1601 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 1601 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2826",
           "nguon": "bieu:2826#1",
           "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
           "vanTay": "84f71c542a7679fed38446fc48d629260eb7531488cafbd197f0d5ae3f1730bd",
-          "lyDo": "Nhóm 2826 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2826 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2936",
           "nguon": "bieu:2936#1",
           "trich": "Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào",
           "vanTay": "e67302bfb6004514eea981199105a51cfbd1589e2c71b8351384ecf60fbb1baf",
-          "lyDo": "Nhóm 2936 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2936 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:3102",
           "nguon": "bieu:3102#1",
           "trich": "Phân khoáng hoặc phân hóa học, có chứa nitơ",
           "vanTay": "ac59715c0e5ba1b441c8d2dd0ada7ae101ea87102c1f589134553a867284263d",
-          "lyDo": "Nhóm 3102 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 3102 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2104",
           "nguon": "bieu:2104#1",
           "trich": "Súp và nước xuýt (broths) và chế phẩm để làm súp và nước xuýt; chế phẩm thực phẩm tổng hợp đồng nhất",
           "vanTay": "0725b16a2b3a4c505da48d9cddcfa21d2896b707c55cfedbec3230fe39b722b0",
-          "lyDo": "Nhóm 2104 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2104 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2918",
           "nguon": "bieu:2918#1",
           "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
           "vanTay": "f685e65992ce845b982cb6e9a879da8e27ef307003de47c289ebc35c42c8025d",
-          "lyDo": "Nhóm 2918 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2918 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:1904",
           "nguon": "bieu:1904#1",
           "trich": "Thực phẩm chế biến thu được từ quá trình rang hoặc nổ ngũ cốc hoặc các sản phẩm ngũ cốc (ví dụ mảnh ngô được chế biến từ bột ngô (corn flakes)); ngũ cốc (trừ ngô), ở dạng hạt hoặc dạng mảnh hoặc đã làm thành dạng hạt khác (trừ bột, tấm và bột thô), đã làm chín sơ hoặc chế biến cách khác, chưa được chi tiết hoặc ghi ở nơi khác",
           "vanTay": "f8af59123e72aaf02cf08c66275978dbfa886fd04ae2acc3463efddc5fadbf8d",
-          "lyDo": "Nhóm 1904 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
-        },
-        {
-          "nhom": "bieu:3103",
-          "nguon": "bieu:3103#1",
-          "trich": "Phân khoáng hoặc phân hóa học, có chứa phosphat (phân lân)",
-          "vanTay": "c4adef92d1276209c046e7a95a41c355bb886848b6471990113a6f5a5847ce9c",
-          "lyDo": "Nhóm 3103 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 1904 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:8438",
           "nguon": "bieu:8438#1",
           "trich": "Máy chế biến công nghiệp hoặc sản xuất thực phẩm hoặc đồ uống, chưa được ghi hoặc chi tiết ở nơi khác trong Chương này, trừ các loại máy để chiết xuất hoặc chế biến dầu hoặc mỡ động vật hoặc dầu hoặc chất béo không bay hơi của thực vật hoặc vi sinh vật",
           "vanTay": "043810b75923f7e136831f762f7f51a3e5f0a5888e2ab5fcfd98f0f51c4b17d4",
-          "lyDo": "Nhóm 8438 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 8438 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:8474",
           "nguon": "bieu:8474#1",
           "trich": "Máy dùng để phân loại, sàng lọc, phân tách, rửa, nghiền, xay, trộn hoặc nhào đất, đá, quặng hoặc các khoáng vật khác, dạng rắn (kể cả dạng bột hoặc dạng nhão); máy dùng để đóng khối, tạo hình hoặc đúc khuôn các nhiên liệu khoáng rắn, bột gốm nhão, xi măng chưa đông cứng, thạch cao hoặc các sản phẩm khoáng khác ở dạng bột hoặc dạng nhão; máy để tạo khuôn đúc bằng cát",
           "vanTay": "12fa07340c5619df31dc8323ecc368cf003418c13ee12eea7411c5bf9b1cb15a",
-          "lyDo": "Nhóm 8474 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 8474 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2844",
           "nguon": "bieu:2844#1",
           "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
           "vanTay": "32bc5cba7b95e63eb1c4df7448d4e28e71dec100e3fcb02655d4ace204a43ba9",
-          "lyDo": "Nhóm 2844 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2844 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:8476",
           "nguon": "bieu:8476#1",
           "trich": "Máy bán hàng hóa tự động (ví dụ, máy bán tem bưu điện, máy bán thuốc lá, máy bán thực phẩm hoặc đồ uống), kể cả máy đổi tiền",
           "vanTay": "eb99ac2d7025b5d662a11b7fd16f4d8578b02b921c56a407bd1e8313ddb0ae6a",
-          "lyDo": "Nhóm 8476 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 8476 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:1302",
           "nguon": "bieu:1302#1",
           "trich": "Nhựa và các chiết xuất từ thực vật; chất pectic, muối của axit pectinic và muối của axit pectic; thạch rau câu (agar-agar) và các chất nhầy và các chất làm đặc, làm dày khác, đã hoặc chưa cải biến, thu được từ các sản phẩm thực vật",
           "vanTay": "dbf169bfe185cdbb0e7c90ec8c4bdac313e1ba2c16f8f2e169f1ab8b1ff3bed9",
-          "lyDo": "Nhóm 1302 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 1302 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         },
         {
           "nhom": "bieu:2301",
           "nguon": "bieu:2301#1",
           "trich": "Bột mịn, bột thô và viên, từ thịt hoặc phụ phẩm dạng thịt sau giết mổ, từ cá hoặc từ động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác, không thích hợp dùng làm thức ăn cho người; tóp mỡ",
           "vanTay": "1ecfb429a04b3b7c5d4893afbb952db5a5c8954bfc6ad1f8823a2061c3063a9b",
-          "lyDo": "Nhóm 2301 không trùng phạm vi phân loại với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
+          "lyDo": "Nhóm 2301 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học thuộc nhóm 28.35."
         }
       ],
       "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
@@ -1182,10 +1193,6 @@
       "trich": "- - - Loại khác",
       "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f",
       "cauHoi": "Canxi hydroorthophosphat có phải là loại khác ngoài loại dùng làm thức ăn chăn nuôi thuộc mã 2835.25.10 không?",
-      "tapDu": [
-        "dicanxi phosphat loại dùng làm thức ăn chăn nuôi",
-        "canxi hydroorthophosphat loại khác (dùng trong dược phẩm, thủy tinh, công nghiệp...)"
-      ],
       "moNguon": "nhom:2835:ct:38#5",
       "moNguonVanTay": "3c03e320f1aba3fbdb4ef660ef9961b55e095fece9298e787ed16230f075add7"
     },
@@ -1265,29 +1272,6 @@
       "trich": "- - Loại khác:",
       "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9",
       "cauHoi": "Hàng hóa có phải là muối phosphat (orthophosphat) khác trừ của mono-/dinatri, kali và canxi không?",
-      "tapDu": [
-        "mononatri phosphat",
-        "natri dihydroorthophosphat",
-        "dinatri phosphat",
-        "dinatri hydroorthophosphat",
-        "kali phosphat",
-        "canxi hydroorthophosphat",
-        "dicanxi phosphat",
-        "các phosphat khác của canxi",
-        "canxi tetrahydrobis(orthophosphat)",
-        "monocanxi phosphat",
-        "tricanxi bis(orthophosphat)",
-        "canxi phosphat trung tính",
-        "trinatri orthophosphat",
-        "triamoni orthophosphat",
-        "nhôm phosphat",
-        "mangan phosphat",
-        "coban phosphat",
-        "bari phosphat",
-        "crom phosphat",
-        "sắt phosphat",
-        "đồng phosphat"
-      ],
       "moNguon": "nhom:2835:ct:28#1",
       "moNguonVanTay": "de80c954f9ae3fd999df8b095c43068f97f65bf6e118fe39be4dca247e908c4e"
     },
@@ -1329,19 +1313,7 @@
       "nguon": "bieu:28352990#1",
       "trich": "- - - Loại khác",
       "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f",
-      "cauHoi": "Hàng hóa có phải là muối phosphat khác thuộc phân nhóm 2835.29 (như triamoni orthophosphat, nhôm phosphat, mangan phosphat, coban phosphat...) trừ của trinatri không?",
-      "tapDu": [
-        "trinatri orthophosphat",
-        "tribasic phosphat của natri",
-        "triamoni orthophosphat",
-        "nhôm phosphat",
-        "mangan phosphat",
-        "coban phosphat",
-        "bari phosphat",
-        "crom phosphat",
-        "sắt phosphat",
-        "đồng phosphat"
-      ],
+      "cauHoi": "Hàng hóa có phải là muối phosphat khác thuộc phân nhóm 2835.29 (trừ của trinatri) không?",
       "moNguon": "nhom:2835:ct:20#1",
       "moNguonVanTay": "ebc18f2fd4c5a2ca43975c2108fc937409cdf0e280a6ea48133e4e89c9f12a14"
     },
@@ -1427,10 +1399,6 @@
       "trich": "- - - Loại khác",
       "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f",
       "cauHoi": "Natri tripolyphosphat có phải là loại khác ngoài loại dùng cho thực phẩm không?",
-      "tapDu": [
-        "natri tripolyphosphat loại dùng cho thực phẩm (chứa Asen tối đa 3 mg/Kg và Chì tối đa 2 mg/Kg)",
-        "natri tripolyphosphat loại công nghiệp / loại khác"
-      ],
       "moNguon": "nhom:2835:ct:31#1",
       "moNguonVanTay": "8b018234d9c5a7ebcf56c488bddb4699bcf8d940152390077d0d0bdd54722cc0"
     },
@@ -1453,17 +1421,6 @@
       "trich": "- - Loại khác:",
       "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9",
       "cauHoi": "Hàng hóa có phải là muối polyphosphat khác trừ natri triphosphat không?",
-      "tapDu": [
-        "natri triphosphat",
-        "natri tripolyphosphat",
-        "pentanatri triphosphat",
-        "tetranatri pyrophosphat",
-        "dinatri dihydropyrophosphat",
-        "natri metaphosphat",
-        "natri hexametaphosphat",
-        "amoni polyphosphat",
-        "kali polyphosphat"
-      ],
       "moNguon": "nhom:2835:ct:29#1",
       "moNguonVanTay": "947a248fa94b2d6a3be74ebefc03e82b256309ba8250bdca4e553404a15d4202"
     },
@@ -1503,17 +1460,84 @@
       "nguon": "bieu:28353990#1",
       "trich": "- - - Loại khác",
       "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f",
-      "cauHoi": "Hàng hóa có phải là muối polyphosphat khác thuộc phân nhóm 2835.39 (như dinatri dihydropyrophosphat, natri metaphosphat, amoni polyphosphat...) trừ tetranatri pyrophosphat không?",
-      "tapDu": [
-        "tetranatri pyrophosphat",
-        "dinatri dihydropyrophosphat",
-        "natri metaphosphat",
-        "natri hexametaphosphat (muối Graham)",
-        "amoni polyphosphat",
-        "kali polyphosphat"
-      ],
+      "cauHoi": "Hàng hóa có phải là muối polyphosphat khác thuộc phân nhóm 2835.39 (trừ tetranatri pyrophosphat) không?",
       "moNguon": "nhom:2835:ct:30#1",
       "moNguonVanTay": "6b40ecc8cfc776b609d26a43fc76f093554041256ca4999f8353fe224cb41fc4"
+    },
+    {
+      "id": "hs:bieu:283526:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:283526",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "ban-chat-hoa-hoc",
+      "daTri": false,
+      "tap": [
+        "canxi hydroorthophosphat",
+        "dicanxi phosphat"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:283526#1",
+      "trich": "- - Các phosphat khác của canxi",
+      "vanTay": "d0ef817bed1b1c821947e5aac20fad80881717d3b963ed1a7d663b4a7e19314d",
+      "moNguon": "bieu:283526#1",
+      "moNguonVanTay": "d0ef817bed1b1c821947e5aac20fad80881717d3b963ed1a7d663b4a7e19314d",
+      "cauHoi": "Muối canxi phosphat có phải là canxi hydroorthophosphat (\"dicanxi phosphat\" thuộc phân nhóm 2835.25) không?"
+    },
+    {
+      "id": "hs:bieu:28352600:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28352600",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "ban-chat-hoa-hoc",
+      "daTri": false,
+      "tap": [
+        "canxi hydroorthophosphat",
+        "dicanxi phosphat"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:28352600#1",
+      "trich": "- - Các phosphat khác của canxi",
+      "vanTay": "d0ef817bed1b1c821947e5aac20fad80881717d3b963ed1a7d663b4a7e19314d",
+      "moNguon": "bieu:28352600#1",
+      "moNguonVanTay": "d0ef817bed1b1c821947e5aac20fad80881717d3b963ed1a7d663b4a7e19314d",
+      "cauHoi": "Muối canxi phosphat có phải là canxi hydroorthophosphat (\"dicanxi phosphat\" thuộc phân nhóm 2835.25) không?"
+    },
+    {
+      "id": "hs:bieu:28352:8301",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:28352",
+      "cap": [
+        "bieu:283525",
+        "bieu:283526"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:283526#1",
+      "trich": "- - Các phosphat khác của canxi",
+      "vanTay": "d0ef817bed1b1c821947e5aac20fad80881717d3b963ed1a7d663b4a7e19314d"
+    },
+    {
+      "id": "hs:bieu:2835:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2835",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2835",
+      "daTri": false,
+      "tap": [
+        "Canxi hydroorthophosphat có chứa hàm lượng flo không nhỏ hơn 0,2% tính theo trọng lượng của sản phẩm khô khan (nhóm 31.03 hoặc 31.05)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2835:ct:38#5",
+      "trich": "làm chất khoáng bổ sung cho thức ăn chăn nuôi, và trong sản xuất thủy tinh, thuốc, v.v. Canxi hydroorthophosphat có chứa không ít hơn 0,2% khối lượng là flo tính toán theo sản phẩm khô khan được loại trừ (nhóm 31.03 hoặc 31.05).",
+      "vanTay": "3c03e320f1aba3fbdb4ef660ef9961b55e095fece9298e787ed16230f075add7",
+      "moNguon": "nhom:2835:ct:38#5",
+      "moNguonVanTay": "3c03e320f1aba3fbdb4ef660ef9961b55e095fece9298e787ed16230f075add7",
+      "cauHoi": "Mặt hàng có phải là canxi hydroorthophosphat có chứa hàm lượng flo không nhỏ hơn 0,2% tính theo trọng lượng của sản phẩm khô khan (thuộc nhóm 31.03 hoặc 31.05) không?"
     }
   ],
   "ma6": [
@@ -1658,7 +1682,8 @@
       "lyDo": "Chú giải mục (C)(4)(b)-(c) định nghĩa rõ monocanxi phosphat và tricanxi phosphat.",
       "dieuKienIds": [
         "hs:bieu:28352:8201",
-        "hs:bieu:283526:8201"
+        "hs:bieu:283526:8201",
+        "hs:bieu:283526:8202"
       ],
       "loaiAnhEm": [
         "bieu:283522",
@@ -1852,9 +1877,9 @@
     {
       "ma": "bieu:28352510",
       "ten": "- - - Loại dùng làm thức ăn chăn nuôi (SEN)",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Canxi hydroorthophosphat (\"dicanxi phosphat\") của quý khách có đạt tiêu chuẩn cấp thức ăn chăn nuôi (Feed grade) theo hồ sơ kỹ thuật/COA không?",
       "lyDo": "Chú giải bổ sung SEN 2835.25.10 quy định rõ dicanxi phosphat dùng làm thức ăn chăn nuôi có hàm lượng asen hoặc chì không quá 30 ppm.",
       "dieuKienIds": [
         "hs:bieu:28352:8201",
@@ -1886,9 +1911,9 @@
     {
       "ma": "bieu:28352590",
       "ten": "- - - Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Canxi hydroorthophosphat (\"dicanxi phosphat\") của quý khách có phải là loại khác ngoài cấp thức ăn chăn nuôi theo hồ sơ kỹ thuật/COA không?",
       "lyDo": "Phần bù của 2835.25.10: canxi hydroorthophosphat loại khác.",
       "dieuKienIds": [
         "hs:bieu:28352:8201",
@@ -1920,7 +1945,8 @@
       "lyDo": "Mã 8 số 2835.26.00 trùng hoàn toàn phạm vi phân nhóm 2835.26.",
       "dieuKienIds": [
         "hs:bieu:28352:8201",
-        "hs:bieu:28352600:8201"
+        "hs:bieu:28352600:8201",
+        "hs:bieu:28352600:8202"
       ],
       "loaiAnhEm": [],
       "canCu": [
@@ -1995,9 +2021,9 @@
     {
       "ma": "bieu:28353110",
       "ten": "- - - Loại dùng cho thực phẩm (SEN)",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Natri triphosphat (natri tripolyphosphat) của quý khách có đạt tiêu chuẩn cấp thực phẩm (Food grade) theo hồ sơ kỹ thuật/COA không?",
       "lyDo": "Chú giải bổ sung SEN 2835.31.10 quy định rõ thông số kỹ thuật của natri tripolyphosphat loại dùng cho thực phẩm (Asen <= 3 mg/Kg, Chì <= 2 mg/Kg).",
       "dieuKienIds": [
         "hs:bieu:28353:8201",
@@ -2028,9 +2054,9 @@
     {
       "ma": "bieu:28353190",
       "ten": "- - - Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Natri triphosphat (natri tripolyphosphat) của quý khách có phải là loại khác ngoài cấp thực phẩm theo hồ sơ kỹ thuật/COA không?",
       "lyDo": "Phần bù của 2835.31.10: natri tripolyphosphat loại khác.",
       "dieuKienIds": [
         "hs:bieu:28353:8201",

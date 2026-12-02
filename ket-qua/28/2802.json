@@ -181,11 +181,6 @@
         "lưu huỳnh kết tủa",
         "lưu huỳnh dạng keo"
       ],
-      "tapDu": [
-        "lưu huỳnh thăng hoa",
-        "lưu huỳnh kết tủa",
-        "lưu huỳnh dạng keo"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2802:ct:3#1",
       "moNguonVanTay": "1817b763b7f994ec06a8cb32db1c29ecf7de1986a98e4437881fd4c98254c4f3",
@@ -229,11 +224,6 @@
         "lưu huỳnh kết tủa",
         "lưu huỳnh dạng keo"
       ],
-      "tapDu": [
-        "lưu huỳnh thăng hoa",
-        "lưu huỳnh kết tủa",
-        "lưu huỳnh dạng keo"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2802:ct:3#1",
       "moNguonVanTay": "1817b763b7f994ec06a8cb32db1c29ecf7de1986a98e4437881fd4c98254c4f3",
@@ -252,11 +242,6 @@
       "truc": "dangLuuHuynh2802",
       "daTri": false,
       "tap": [
-        "lưu huỳnh thăng hoa",
-        "lưu huỳnh kết tủa",
-        "lưu huỳnh dạng keo"
-      ],
-      "tapDu": [
         "lưu huỳnh thăng hoa",
         "lưu huỳnh kết tủa",
         "lưu huỳnh dạng keo"

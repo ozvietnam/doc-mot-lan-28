@@ -1256,17 +1256,6 @@
         "lưu huỳnh diclorua",
         "thionyl clorua"
       ],
-      "tapDu": [
-        "carbonyl diclorua",
-        "phospho oxyclorua",
-        "phospho triclorua",
-        "phospho pentaclorua",
-        "lưu huỳnh monoclorua",
-        "lưu huỳnh diclorua",
-        "thionyl clorua",
-        "clorua và oxit clorua khác của phi kim loại (như iot clorua, asen triclorua, silic tetraclorua, sulphuryl clorua, selenyl clorua, nitrosyl clorua)",
-        "loại khác cùng phân nhóm"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2812:ct:1#1",
       "moNguonVanTay": "637db291e20001489e55430e9bec09dcae8a5b5bd4cf7e7e27317298ad6c11cc",
@@ -1293,17 +1282,6 @@
         "lưu huỳnh diclorua",
         "thionyl clorua"
       ],
-      "tapDu": [
-        "carbonyl diclorua",
-        "phospho oxyclorua",
-        "phospho triclorua",
-        "phospho pentaclorua",
-        "lưu huỳnh monoclorua",
-        "lưu huỳnh diclorua",
-        "thionyl clorua",
-        "clorua và oxit clorua khác của phi kim loại thuộc mã 2812.19.00",
-        "loại khác cùng phân nhóm"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2812:ct:1#1",
       "moNguonVanTay": "637db291e20001489e55430e9bec09dcae8a5b5bd4cf7e7e27317298ad6c11cc",
@@ -1325,12 +1303,6 @@
         "clorua của phi kim loại",
         "oxit clorua của phi kim loại"
       ],
-      "tapDu": [
-        "clorua của phi kim loại",
-        "oxit clorua của phi kim loại",
-        "halogenua khác (florua, bromua, iodua) và oxit halogenua khác (oxit florua, oxit bromua, oxit iodua) của phi kim loại",
-        "loại khác cùng phân nhóm"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2812:ct:35#1",
       "moNguonVanTay": "e04c508c6e738d3fbedaba4197c639ac251ea35d563aec6ce37868b54b02db8e",
@@ -1351,12 +1323,6 @@
       "tap": [
         "clorua của phi kim loại",
         "oxit clorua của phi kim loại"
-      ],
-      "tapDu": [
-        "clorua của phi kim loại",
-        "oxit clorua của phi kim loại",
-        "halogenua khác và oxit halogenua khác của phi kim loại thuộc mã 2812.90.00",
-        "loại khác cùng phân nhóm"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2812:ct:35#1",

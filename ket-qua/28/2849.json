@@ -552,11 +552,13 @@
       "tap": [
         "của canxi"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284910#1",
       "trich": "- Của canxi",
       "vanTay": "6e5f45fed5b6c24cbed5e9c02e98d623273b9e78172e41a66b571b528d11cd63",
-      "cauHoi": "Mặt hàng có phải là canxi carbua (CaC2) không?"
+      "cauHoi": "Mặt hàng có phải là canxi carbua (CaC2) không?",
+      "moNguon": "nhom:2849:ct:4#1",
+      "moNguonVanTay": "8532d59906695d0ca4d2d1848f6d72d0064776f607c1cf9b41fc73f2485de9c7"
     },
     {
       "id": "hs:bieu:28491000:8201",
@@ -570,11 +572,13 @@
       "tap": [
         "của canxi"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28491000#1",
       "trich": "- Của canxi",
       "vanTay": "6e5f45fed5b6c24cbed5e9c02e98d623273b9e78172e41a66b571b528d11cd63",
-      "cauHoi": "Mặt hàng có phải là canxi carbua (CaC2) không?"
+      "cauHoi": "Mặt hàng có phải là canxi carbua (CaC2) không?",
+      "moNguon": "nhom:2849:ct:4#1",
+      "moNguonVanTay": "8532d59906695d0ca4d2d1848f6d72d0064776f607c1cf9b41fc73f2485de9c7"
     },
     {
       "id": "hs:bieu:284920:8201",
@@ -588,11 +592,13 @@
       "tap": [
         "của silic"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284920#1",
       "trich": "- Của silic",
       "vanTay": "087da381ca87a8faebdd101c8cca06bc200150a4db913e9a55f9d29b6b1f9253",
-      "cauHoi": "Mặt hàng có phải là silic carbua (SiC) không?"
+      "cauHoi": "Mặt hàng có phải là silic carbua (SiC) không?",
+      "moNguon": "nhom:2849:ct:5#1",
+      "moNguonVanTay": "3112e273ce4785d840c9cd83e01bbc41e4291dfb8de2c3ada8f06c42fa569e01"
     },
     {
       "id": "hs:bieu:28492000:8201",
@@ -606,11 +612,13 @@
       "tap": [
         "của silic"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28492000#1",
       "trich": "- Của silic",
       "vanTay": "087da381ca87a8faebdd101c8cca06bc200150a4db913e9a55f9d29b6b1f9253",
-      "cauHoi": "Mặt hàng có phải là silic carbua (SiC) không?"
+      "cauHoi": "Mặt hàng có phải là silic carbua (SiC) không?",
+      "moNguon": "nhom:2849:ct:5#1",
+      "moNguonVanTay": "3112e273ce4785d840c9cd83e01bbc41e4291dfb8de2c3ada8f06c42fa569e01"
     },
     {
       "id": "hs:bieu:284990:8201",
@@ -919,6 +927,66 @@
       "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
       "nguon": "bieu:2849#1",
       "vanTay": "49ce46b6016570196bbc577b8b25ea74c38acbf4b192eb39282244859006977e"
+    },
+    {
+      "id": "hs:bieu:2849:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2849",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2849",
+      "daTri": false,
+      "tap": [
+        "Hợp chất hai thành phần của carbon với oxy (28.11), halogen (28.12 hoặc 29.03), lưu huỳnh (28.13), kim loại quý (28.43), nitơ (28.53), hydro (29.01); thủy ngân carbua (28.52)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2849:ct:16#1",
+      "trich": "(a) Hợp chất hai thành phần của carbon với các nguyên tố sau đây: oxy (nhóm 28.11), halogen (nhóm 28.12 hoặc 29.03), lưu huỳnh (nhóm 28.13), các kim loại quý (nhóm 28.43), nitơ (nhóm 28.53), hydro (nhóm 29.01).",
+      "vanTay": "39e1d518fff5ab384660a587e393bd1ba7ea40a81a696bf7acbb6748f7f0bd9a",
+      "moNguon": "nhom:2849:ct:16#1",
+      "moNguonVanTay": "39e1d518fff5ab384660a587e393bd1ba7ea40a81a696bf7acbb6748f7f0bd9a",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.49 (Hợp chất hai thành phần của carbon với oxy (28.11), halogen (28.12 hoặc 29.03), lưu huỳnh (28.13), kim loại quý (28.43), nitơ (28.53), hydro (29.01); thủy ngân carbua (28.52)) không?"
+    },
+    {
+      "id": "hs:bieu:2849:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2849",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2849",
+      "daTri": false,
+      "tap": [
+        "Hỗn hợp cơ học của các carbua kim loại chưa kết tụ (nhóm 38.24) hoặc đã thiêu kết/ngưng tụ dạng tấm, chóp, que cho dụng cụ (nhóm 82.09); gốm kim loại chứa carbua kim loại được thiêu kết với kim loại (Phần XV)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "chuong:28:cg:3:g#1",
+      "trich": "(g) Kim loại, nguyên chất hoặc không nguyên chất, các hợp kim hoặc gốm kim loại, kể cả carbua kim loại được thiêu kết (carbua kim loại được thiêu kết với một kim loại), thuộc Phần XV; ",
+      "vanTay": "91199923a96ac6d7132e2712f4c62b778c0ca8aa70d16c058faa414d444eb000",
+      "moNguon": "chuong:28:cg:3:g#1",
+      "moNguonVanTay": "91199923a96ac6d7132e2712f4c62b778c0ca8aa70d16c058faa414d444eb000",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.49 (Hỗn hợp cơ học của các carbua kim loại chưa kết tụ (nhóm 38.24) hoặc đã thiêu kết/ngưng tụ dạng tấm, chóp, que cho dụng cụ (nhóm 82.09); gốm kim loại chứa carbua kim loại được thiêu kết với kim loại (Phần XV)) không?"
+    },
+    {
+      "id": "hs:bieu:2849:8206",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2849",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2849",
+      "daTri": false,
+      "tap": [
+        "Hợp kim sắt-carbon của Chương 72 (như gang trắng, hợp kim fero 72.02); carbua silic đã gia công thành đá mài (68.04) hoặc bột/hạt bồi trên vật liệu nền (68.05)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2849:ct:18#1",
+      "trich": "(c) Hợp kim carbon sắt của Chương 72, chẳng hạn như gang trắng, bất kể hàm lượng sắt cacbua của chúng.",
+      "vanTay": "7529225df1939954bc0ab8e976a617da21cbf0cf74e1035f9e8de01505fa1da8",
+      "moNguon": "nhom:2849:ct:18#1",
+      "moNguonVanTay": "7529225df1939954bc0ab8e976a617da21cbf0cf74e1035f9e8de01505fa1da8",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.49 (Hợp kim sắt-carbon của Chương 72 (như gang trắng, hợp kim fero 72.02); carbua silic đã gia công thành đá mài (68.04) hoặc bột/hạt bồi trên vật liệu nền (68.05)) không?"
     }
   ],
   "ma6": [

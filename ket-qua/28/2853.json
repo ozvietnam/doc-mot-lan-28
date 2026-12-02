@@ -307,13 +307,17 @@
       "kieu": "GIA_TRI",
       "daTri": false,
       "tap": [
-        "phosphua, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất, nước khử độ dẫn, nước tinh khiết tương tự); khí hóa lỏng; khí nén; hỗn hống, trừ hỗn hống của kim loại quý"
+        "phosphua, đã hoặc chưa xác định về mặt hóa học (trừ sắt phosphua và đồng phosphua)",
+        "các hợp chất vô cơ khác (kể cả nước cất hoặc nước dẫn điện và nước có độ tinh khiết tương tự)",
+        "không khí lỏng (đã hoặc chưa loại bỏ khí hiếm)",
+        "không khí nén",
+        "hỗn hống, trừ hỗn hống của kim loại quý"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:2853#1",
       "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
       "vanTay": "f283005653548b8921edeeb994d7b9d433d2a1e91d80b6936e0e7c9e9d8c21cd",
-      "cauHoi": "Mặt hàng có phải là phosphua (trừ phosphua sắt), nước cất/nước khử độ dẫn/nước khử khoáng, không khí hóa lỏng, khí nén, hỗn hống kim loại cơ bản hoặc hợp chất vô cơ khác thuộc nhóm 28.53 không?",
+      "cauHoi": "Mặt hàng có phải là phosphua (trừ sắt phosphua và đồng phosphua), hợp chất vô cơ khác (kể cả nước cất, nước dẫn điện và nước có độ tinh khiết tương tự), không khí lỏng, không khí nén hoặc hỗn hống (trừ hỗn hống của kim loại quý) không?",
       "moNguon": "nhom:2853:ct:17#1",
       "moNguonVanTay": "1c94fa40383773195268e634cf8038d41bae93c109ab1d2f9ca71e1ed8365163"
     },
@@ -321,7 +325,7 @@
       "id": "hs:bieu:2853:8202",
       "nut": "bieu:2853",
       "loai": "DIEU_KIEN",
-      "ve": 0,
+      "ve": 1,
       "phu": false,
       "kieu": "SO",
       "mo": "NGUONG",
@@ -425,7 +429,7 @@
       "nguon": "bieu:28539090#1",
       "trich": "- - Loại khác",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
-      "cauHoi": "Mặt hàng có phải là sản phẩm khác thuộc phân nhóm 2853.90 (như phosphua, nước cất, không khí hóa lỏng, khí nén, hỗn hống kim loại cơ bản, hợp chất vô cơ khác trừ cyanogen chloride và nước khử khoáng) không?",
+      "cauHoi": "Mặt hàng có phải là sản phẩm khác thuộc phân nhóm 2853.90 (trừ nước khử khoáng) không?",
       "moNguon": "nhom:2853:ct:17#1",
       "moNguonVanTay": "1c94fa40383773195268e634cf8038d41bae93c109ab1d2f9ca71e1ed8365163"
     },
@@ -533,6 +537,146 @@
       "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
       "nguon": "bieu:2853#1",
       "vanTay": "f283005653548b8921edeeb994d7b9d433d2a1e91d80b6936e0e7c9e9d8c21cd"
+    },
+    {
+      "id": "hs:bieu:2853:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2853",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nhom-hop-chat-vo-co",
+      "daTri": false,
+      "tap": [
+        "đồng phosphua (phosphor copper)"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "chuong:28:cg:7#1",
+      "trich": "7. Nhóm 28.53 bao gồm đồng phosphua (phosphor copper) có chứa trên 15% tính theo trọng lượng của phospho.",
+      "vanTay": "cdae269e6feab572aea1f6c7444ea6dca14b996133dfd0df5e646bba83925aeb",
+      "moNguon": "chuong:28:cg:7#1",
+      "moNguonVanTay": "cdae269e6feab572aea1f6c7444ea6dca14b996133dfd0df5e646bba83925aeb",
+      "cauHoi": "Mặt hàng có phải là đồng phosphua (phosphor copper) không?"
+    },
+    {
+      "id": "hs:bieu:2853:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2853",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2853",
+      "daTri": false,
+      "tap": [
+        "Hợp chất của phospho với oxy (28.09), với halogen (28.12), với lưu huỳnh (28.13); phosphua của kim loại quý (28.43); phosphua sắt (ferrophosphorus, nhóm 72.02); đồng phosphua chứa từ 15% phospho trở xuống (Chương 74)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2853:ct:10#1",
+      "trich": "(a) Hợp chất của Phospho với Oxy (nhóm 28.09), với halogens (nhóm 28.12) hoặc với sulphua (nhóm 28.13).",
+      "vanTay": "9abe707a39d58d57b5d7d1ed5984df2e1f148568b9a9b691991835d435b8ac02",
+      "moNguon": "nhom:2853:ct:10#1",
+      "moNguonVanTay": "9abe707a39d58d57b5d7d1ed5984df2e1f148568b9a9b691991835d435b8ac02",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.53 (Hợp chất của phospho với oxy (28.09), với halogen (28.12), với lưu huỳnh (28.13); phosphua của kim loại quý (28.43); phosphua sắt (ferrophosphorus, nhóm 72.02); đồng phosphua chứa từ 15% phospho trở xuống (Chương 74)) không?"
+    },
+    {
+      "id": "hs:bieu:2853:8206",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2853",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2853",
+      "daTri": false,
+      "tap": [
+        "Nước tự nhiên, kể cả đã lọc, tiệt trùng, làm sạch hoặc làm mềm (nhóm 22.01); nước cất đóng gói như thuốc phân liều hoặc bán lẻ (nhóm 30.04); canxi xyanamit (Chương 31)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2853:ct:15#1",
+      "trich": "Nước tự nhiên, thậm chí nếu đã được lọc, tiệt trùng, làm sạch hoặc làm mềm, được loại trừ (nhóm 22.01). ",
+      "vanTay": "82f40f204621da6df694698d10f5443ace63bc6b0ae85f5cb8d0bf5a9a6156c8",
+      "moNguon": "nhom:2853:ct:15#1",
+      "moNguonVanTay": "82f40f204621da6df694698d10f5443ace63bc6b0ae85f5cb8d0bf5a9a6156c8",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.53 (Nước tự nhiên, kể cả đã lọc, tiệt trùng, làm sạch hoặc làm mềm (nhóm 22.01); nước cất đóng gói như thuốc phân liều hoặc bán lẻ (nhóm 30.04); canxi xyanamit (Chương 31)) không?"
+    },
+    {
+      "id": "hs:bieu:2853:8207",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2853",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2853",
+      "daTri": false,
+      "tap": [
+        "Hỗn hống chứa kim loại quý (nhóm 28.43); hợp chất của thủy ngân trừ hỗn hống (nhóm 28.52)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2853:ct:40#1",
+      "trich": "Những hỗn hống chứa kim loại quý, có hay không kết hợp với các kim loại cơ bản, bị loại trừ (nhóm 28.43). ",
+      "vanTay": "c88c9b9185675d79ae59be713801b692a6469dd364dc95e5d8cac8b89d39b2f4",
+      "moNguon": "nhom:2853:ct:40#1",
+      "moNguonVanTay": "c88c9b9185675d79ae59be713801b692a6469dd364dc95e5d8cac8b89d39b2f4",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.53 (Hỗn hống chứa kim loại quý (nhóm 28.43); hợp chất của thủy ngân trừ hỗn hống (nhóm 28.52)) không?"
+    },
+    {
+      "id": "hs:bieu:2853:8208",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2853",
+      "ve": 1,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2853",
+      "daTri": false,
+      "tap": [
+        "Hợp chất của phospho với oxy (28.09), với halogen (28.12), với lưu huỳnh (28.13); phosphua của kim loại quý (28.43); phosphua sắt (ferrophosphorus, nhóm 72.02); đồng phosphua chứa từ 15% phospho trở xuống (Chương 74)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2853:ct:10#1",
+      "trich": "(a) Hợp chất của Phospho với Oxy (nhóm 28.09), với halogens (nhóm 28.12) hoặc với sulphua (nhóm 28.13).",
+      "vanTay": "9abe707a39d58d57b5d7d1ed5984df2e1f148568b9a9b691991835d435b8ac02",
+      "moNguon": "nhom:2853:ct:10#1",
+      "moNguonVanTay": "9abe707a39d58d57b5d7d1ed5984df2e1f148568b9a9b691991835d435b8ac02",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.53 (Hợp chất của phospho với oxy (28.09), với halogen (28.12), với lưu huỳnh (28.13); phosphua của kim loại quý (28.43); phosphua sắt (ferrophosphorus, nhóm 72.02); đồng phosphua chứa từ 15% phospho trở xuống (Chương 74)) không?"
+    },
+    {
+      "id": "hs:bieu:2853:8209",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2853",
+      "ve": 1,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2853",
+      "daTri": false,
+      "tap": [
+        "Nước tự nhiên, kể cả đã lọc, tiệt trùng, làm sạch hoặc làm mềm (nhóm 22.01); nước cất đóng gói như thuốc phân liều hoặc bán lẻ (nhóm 30.04); canxi xyanamit (Chương 31)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2853:ct:15#1",
+      "trich": "Nước tự nhiên, thậm chí nếu đã được lọc, tiệt trùng, làm sạch hoặc làm mềm, được loại trừ (nhóm 22.01). ",
+      "vanTay": "82f40f204621da6df694698d10f5443ace63bc6b0ae85f5cb8d0bf5a9a6156c8",
+      "moNguon": "nhom:2853:ct:15#1",
+      "moNguonVanTay": "82f40f204621da6df694698d10f5443ace63bc6b0ae85f5cb8d0bf5a9a6156c8",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.53 (Nước tự nhiên, kể cả đã lọc, tiệt trùng, làm sạch hoặc làm mềm (nhóm 22.01); nước cất đóng gói như thuốc phân liều hoặc bán lẻ (nhóm 30.04); canxi xyanamit (Chương 31)) không?"
+    },
+    {
+      "id": "hs:bieu:2853:8210",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2853",
+      "ve": 1,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2853",
+      "daTri": false,
+      "tap": [
+        "Hỗn hống chứa kim loại quý (nhóm 28.43); hợp chất của thủy ngân trừ hỗn hống (nhóm 28.52)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2853:ct:40#1",
+      "trich": "Những hỗn hống chứa kim loại quý, có hay không kết hợp với các kim loại cơ bản, bị loại trừ (nhóm 28.43). ",
+      "vanTay": "c88c9b9185675d79ae59be713801b692a6469dd364dc95e5d8cac8b89d39b2f4",
+      "moNguon": "nhom:2853:ct:40#1",
+      "moNguonVanTay": "c88c9b9185675d79ae59be713801b692a6469dd364dc95e5d8cac8b89d39b2f4",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.53 (Hỗn hống chứa kim loại quý (nhóm 28.43); hợp chất của thủy ngân trừ hỗn hống (nhóm 28.52)) không?"
     }
   ],
   "ma6": [
@@ -614,9 +758,9 @@
     {
       "ma": "bieu:28539010",
       "ten": "- - Nước khử khoáng",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc phân nhóm 2853.90 của quý khách có phải là nước khử khoáng (demineralized water) không?",
       "lyDo": "Nước khử khoáng.",
       "dieuKienIds": [
         "hs:bieu:285390:8201",
@@ -636,9 +780,9 @@
     {
       "ma": "bieu:28539090",
       "ten": "- - Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "NGHIA_THUONG",
+      "cauHoi": "Mặt hàng thuộc phân nhóm 2853.90 của quý khách có phải là sản phẩm khác (ngoài nước khử khoáng) không?",
       "lyDo": "Sản phẩm khác thuộc 2853.90 (phosphua kể cả đồng phosphua > 15% P, nước cất, không khí hóa lỏng, khí nén, hỗn hống kim loại cơ bản, các hợp chất vô cơ khác) sau khi loại trừ nước khử khoáng (2853.90.10).",
       "dieuKienIds": [
         "hs:bieu:285390:8201",

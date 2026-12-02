@@ -692,11 +692,6 @@
       "tap": [
         "carbon disulphua"
       ],
-      "tapDu": [
-        "carbon disulphua",
-        "sulphua khác của phi kim loại (như silic disulphua, asen sulphua nhân tạo, phospho sulphua) và phospho trisulphua thương phẩm",
-        "loại khác cùng phân nhóm"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2813:ct:1#1",
       "moNguonVanTay": "39c85f9ef73451b09bd35c0a6db40e7e0eb45920f470e67e7e1c493c2883d414",
@@ -716,11 +711,6 @@
       "daTri": false,
       "tap": [
         "carbon disulphua"
-      ],
-      "tapDu": [
-        "carbon disulphua",
-        "sulphua khác của phi kim loại và phospho trisulphua thương phẩm thuộc mã 2813.90.00",
-        "loại khác cùng phân nhóm"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "nhom:2813:ct:1#1",

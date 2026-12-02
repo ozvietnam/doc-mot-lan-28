@@ -1181,11 +1181,13 @@
       "tap": [
         "natri dicromat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284130#1",
       "trich": "- Natri dicromat",
       "vanTay": "8830014d050fa2739bef0cbfec4599c654d177e56d657ac506ea0ab2048f5bac",
-      "cauHoi": "Mặt hàng có phải là natri dicromat không?"
+      "cauHoi": "Mặt hàng có phải là natri dicromat không?",
+      "moNguon": "nhom:2841:ct:17#1",
+      "moNguonVanTay": "9d72a214f5a02abad05ebd861853df627c2bff42d3b546f75857b563cdd213c8"
     },
     {
       "id": "hs:bieu:28413000:8201",
@@ -1199,11 +1201,13 @@
       "tap": [
         "natri dicromat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28413000#1",
       "trich": "- Natri dicromat",
       "vanTay": "8830014d050fa2739bef0cbfec4599c654d177e56d657ac506ea0ab2048f5bac",
-      "cauHoi": "Mặt hàng có phải là natri dicromat không?"
+      "cauHoi": "Mặt hàng có phải là natri dicromat không?",
+      "moNguon": "nhom:2841:ct:17#1",
+      "moNguonVanTay": "9d72a214f5a02abad05ebd861853df627c2bff42d3b546f75857b563cdd213c8"
     },
     {
       "id": "hs:bieu:284150:8201",
@@ -1215,13 +1219,15 @@
       "kieu": "GIA_TRI",
       "daTri": false,
       "tap": [
-        "cromat và dicromat khác; peroxocromat"
+        "cromat và dicromat khác"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284150#1",
       "trich": "- Cromat và dicromat khác; peroxocromat",
       "vanTay": "6caaa169bd722b9439fbd14fcab9be02fd6c918b1e123353ebd99cc802ac7bb9",
-      "cauHoi": "Mặt hàng có phải là cromat, dicromat khác (trừ natri dicromat) hoặc peroxocromat không?"
+      "cauHoi": "Mặt hàng có phải là muối cromat hoặc dicromat khác (ngoài kẽm cromat, chì cromat và natri dicromat) không?",
+      "moNguon": "nhom:2841:ct:18#1",
+      "moNguonVanTay": "355ba8b2e0dc785fbe3939cb60a88eb82c10eeec380737ccb786164c085db1d5"
     },
     {
       "id": "hs:bieu:28415000:8201",
@@ -1233,13 +1239,15 @@
       "kieu": "GIA_TRI",
       "daTri": false,
       "tap": [
-        "cromat và dicromat khác; peroxocromat"
+        "cromat và dicromat khác"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28415000#1",
       "trich": "- Cromat và dicromat khác; peroxocromat",
       "vanTay": "6caaa169bd722b9439fbd14fcab9be02fd6c918b1e123353ebd99cc802ac7bb9",
-      "cauHoi": "Mặt hàng có phải là cromat, dicromat khác (trừ natri dicromat) hoặc peroxocromat không?"
+      "cauHoi": "Mặt hàng có phải là muối cromat hoặc dicromat khác (ngoài kẽm cromat, chì cromat và natri dicromat) không?",
+      "moNguon": "nhom:2841:ct:18#1",
+      "moNguonVanTay": "355ba8b2e0dc785fbe3939cb60a88eb82c10eeec380737ccb786164c085db1d5"
     },
     {
       "id": "hs:bieu:28416:8201",
@@ -1253,11 +1261,13 @@
       "tap": [
         "manganit, manganat và permanganat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28416#1",
       "trich": "- Manganit, manganat và permanganat:",
       "vanTay": "c13c6d7b144e23f0d38b93f6f9d1c1e156441e3b82e381905811d4d9940f3db3",
-      "cauHoi": "Mặt hàng có phải là manganit, manganat hoặc permanganat không?"
+      "cauHoi": "Mặt hàng có phải là manganit, manganat hoặc permanganat không?",
+      "moNguon": "nhom:2841:ct:41#1",
+      "moNguonVanTay": "7c5d3abb8b1ae2fdc20907fd5abc82bdbcd6843ffab6212b215ad9cb6e17fdbf"
     },
     {
       "id": "hs:bieu:284161:8201",
@@ -1271,11 +1281,13 @@
       "tap": [
         "kali permanganat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284161#1",
       "trich": "- - Kali permanganat",
       "vanTay": "5728d7965613802378dcfc1899ffb6be0bebbb8c6e84122481f58914efdc142d",
-      "cauHoi": "Mặt hàng có phải là kali permanganat không?"
+      "cauHoi": "Mặt hàng có phải là kali permanganat không?",
+      "moNguon": "nhom:2841:ct:41#1",
+      "moNguonVanTay": "7c5d3abb8b1ae2fdc20907fd5abc82bdbcd6843ffab6212b215ad9cb6e17fdbf"
     },
     {
       "id": "hs:bieu:28416100:8201",
@@ -1289,11 +1301,13 @@
       "tap": [
         "kali permanganat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28416100#1",
       "trich": "- - Kali permanganat",
       "vanTay": "5728d7965613802378dcfc1899ffb6be0bebbb8c6e84122481f58914efdc142d",
-      "cauHoi": "Mặt hàng có phải là kali permanganat không?"
+      "cauHoi": "Mặt hàng có phải là kali permanganat không?",
+      "moNguon": "nhom:2841:ct:41#1",
+      "moNguonVanTay": "7c5d3abb8b1ae2fdc20907fd5abc82bdbcd6843ffab6212b215ad9cb6e17fdbf"
     },
     {
       "id": "hs:bieu:284169:8201",
@@ -1307,11 +1321,13 @@
       "tap": [
         "kali permanganat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284169#1",
       "trich": "- - Loại khác",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
-      "cauHoi": "Mặt hàng có phải là manganit, manganat hoặc permanganat khác (trừ kali permanganat) không?"
+      "cauHoi": "Mặt hàng có phải là manganit, manganat hoặc permanganat khác (trừ kali permanganat) không?",
+      "moNguon": "nhom:2841:ct:41#1",
+      "moNguonVanTay": "7c5d3abb8b1ae2fdc20907fd5abc82bdbcd6843ffab6212b215ad9cb6e17fdbf"
     },
     {
       "id": "hs:bieu:28416900:8201",
@@ -1325,11 +1341,13 @@
       "tap": [
         "kali permanganat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28416900#1",
       "trich": "- - Loại khác",
       "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9",
-      "cauHoi": "Mặt hàng có phải là manganit, manganat hoặc permanganat khác (trừ kali permanganat) không?"
+      "cauHoi": "Mặt hàng có phải là manganit, manganat hoặc permanganat khác (trừ kali permanganat) không?",
+      "moNguon": "nhom:2841:ct:41#1",
+      "moNguonVanTay": "7c5d3abb8b1ae2fdc20907fd5abc82bdbcd6843ffab6212b215ad9cb6e17fdbf"
     },
     {
       "id": "hs:bieu:284170:8201",
@@ -1343,11 +1361,13 @@
       "tap": [
         "molipdat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284170#1",
       "trich": "- Molipdat",
       "vanTay": "481bc7b210a85256a36c08a282c8b1769638eaf0482ed6a2eae092abe74445d9",
-      "cauHoi": "Mặt hàng có phải là molipdat không?"
+      "cauHoi": "Mặt hàng có phải là molipdat không?",
+      "moNguon": "nhom:2841:ct:43#1",
+      "moNguonVanTay": "8059b92cd7ba45f3e681a45c5abef938c0659bbf8fbac8b7f99eea3674e4493f"
     },
     {
       "id": "hs:bieu:28417000:8201",
@@ -1361,11 +1381,13 @@
       "tap": [
         "molipdat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28417000#1",
       "trich": "- Molipdat",
       "vanTay": "481bc7b210a85256a36c08a282c8b1769638eaf0482ed6a2eae092abe74445d9",
-      "cauHoi": "Mặt hàng có phải là molipdat không?"
+      "cauHoi": "Mặt hàng có phải là molipdat không?",
+      "moNguon": "nhom:2841:ct:43#1",
+      "moNguonVanTay": "8059b92cd7ba45f3e681a45c5abef938c0659bbf8fbac8b7f99eea3674e4493f"
     },
     {
       "id": "hs:bieu:284180:8201",
@@ -1379,11 +1401,13 @@
       "tap": [
         "vonframat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284180#1",
       "trich": "- Vonframat",
       "vanTay": "4b8af69e895c37e7d5c64221f7efde2a33e9fe8c37affbec0ad081bd0a9fff9b",
-      "cauHoi": "Mặt hàng có phải là vonframat (tungstat) không?"
+      "cauHoi": "Mặt hàng có phải là vonframat (tungstat) không?",
+      "moNguon": "nhom:2841:ct:50#1",
+      "moNguonVanTay": "bc3ac2aba526ef338652c0dc9502830ad185fe14dd2ac73b2c121cea6acf93bd"
     },
     {
       "id": "hs:bieu:28418000:8201",
@@ -1397,11 +1421,13 @@
       "tap": [
         "vonframat"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28418000#1",
       "trich": "- Vonframat",
       "vanTay": "4b8af69e895c37e7d5c64221f7efde2a33e9fe8c37affbec0ad081bd0a9fff9b",
-      "cauHoi": "Mặt hàng có phải là vonframat (tungstat) không?"
+      "cauHoi": "Mặt hàng có phải là vonframat (tungstat) không?",
+      "moNguon": "nhom:2841:ct:50#1",
+      "moNguonVanTay": "bc3ac2aba526ef338652c0dc9502830ad185fe14dd2ac73b2c121cea6acf93bd"
     },
     {
       "id": "hs:bieu:284190:8201",
@@ -2087,6 +2113,179 @@
       "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
       "nguon": "bieu:2841#1",
       "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665"
+    },
+    {
+      "id": "hs:bieu:2841:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2841",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2841",
+      "daTri": false,
+      "tap": [
+        "Các khoáng tự nhiên như chrysoberyl, crocoisite (nhóm 25.30), wulfenite (26.13), scheelite, hubnerite, ferberite (26.11), ilmenite (26.14), sắt từ (26.01), vẩy sắt (26.19)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2841:ct:12#1",
+      "trich": "Nhóm này không bao gồm beri aluminat tự nhiên (chrysoberyl) (nhóm 25.30, 71.03 hoặc 71.05 tùy trường hợp).",
+      "vanTay": "86fb7385504b69417da90c66ef7536cfe184158d16bdd0b0c831cf03df1d1784",
+      "moNguon": "nhom:2841:ct:12#1",
+      "moNguonVanTay": "86fb7385504b69417da90c66ef7536cfe184158d16bdd0b0c831cf03df1d1784",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.41 (Các khoáng tự nhiên như chrysoberyl, crocoisite (nhóm 25.30), wulfenite (26.13), scheelite, hubnerite, ferberite (26.11), ilmenite (26.14), sắt từ (26.01), vẩy sắt (26.19)) không?"
+    },
+    {
+      "id": "hs:bieu:2841:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2841",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2841",
+      "daTri": false,
+      "tap": [
+        "Các muối flo phức như florotitanat (nhóm 28.26); muối kép hoặc phức khác (nhóm 28.42); antimonit (nhóm 28.53)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2841:ct:100#1",
+      "trich": "Các muối flo phức, như florotitanat được xếp vào nhóm 28.26.",
+      "vanTay": "9483f9bab52eb28e21abdc921654359142b66f99e89e5fa7d94831f76a6f87e3",
+      "moNguon": "nhom:2841:ct:100#1",
+      "moNguonVanTay": "9483f9bab52eb28e21abdc921654359142b66f99e89e5fa7d94831f76a6f87e3",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.41 (Các muối flo phức như florotitanat (nhóm 28.26); muối kép hoặc phức khác (nhóm 28.42); antimonit (nhóm 28.53)) không?"
+    },
+    {
+      "id": "hs:bieu:2841:8206",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2841",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2841",
+      "daTri": false,
+      "tap": [
+        "Các hợp chất của kim loại quý (28.43), nguyên tố/đồng vị phóng xạ (28.44), đất hiếm/ytri/scandi (28.46), thủy ngân (28.52)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2841:ct:96#1",
+      "trich": "(a) Kim loại quý (nhóm 28.43).",
+      "vanTay": "259a08067ecc98a8e169819d7cb8db7e77050b01acf83747339f4174d8932389",
+      "moNguon": "nhom:2841:ct:96#1",
+      "moNguonVanTay": "259a08067ecc98a8e169819d7cb8db7e77050b01acf83747339f4174d8932389",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.41 (Các hợp chất của kim loại quý (28.43), nguyên tố/đồng vị phóng xạ (28.44), đất hiếm/ytri/scandi (28.46), thủy ngân (28.52)) không?"
+    },
+    {
+      "id": "hs:bieu:2841:8207",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2841",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2841",
+      "daTri": false,
+      "tap": [
+        "Các chất màu điều chế với cromat và các chất vô cơ phát quang như tungstat phát quang (nhóm 32.06); hỗn hợp oxit sắt và oxit kim loại khác gọi là ferrates dùng làm chất màu gốm (nhóm 32.07)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2841:ct:35#1",
+      "trich": "(b) Các chất màu được điều chế với cromat (nhóm 32.06).",
+      "vanTay": "04bf42511ab10071cafa5a26c259c955bb31ef0229ba2e8a1bb1b1885a4c1ffc",
+      "moNguon": "nhom:2841:ct:35#1",
+      "moNguonVanTay": "04bf42511ab10071cafa5a26c259c955bb31ef0229ba2e8a1bb1b1885a4c1ffc",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.41 (Các chất màu điều chế với cromat và các chất vô cơ phát quang như tungstat phát quang (nhóm 32.06); hỗn hợp oxit sắt và oxit kim loại khác gọi là ferrates dùng làm chất màu gốm (nhóm 32.07)) không?"
+    },
+    {
+      "id": "hs:bieu:284150:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:284150",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": false,
+      "tap": [
+        "natri dicromat"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:284150#1",
+      "trich": "- Cromat và dicromat khác; peroxocromat",
+      "vanTay": "6caaa169bd722b9439fbd14fcab9be02fd6c918b1e123353ebd99cc802ac7bb9",
+      "moNguon": "bieu:284150#1",
+      "moNguonVanTay": "6caaa169bd722b9439fbd14fcab9be02fd6c918b1e123353ebd99cc802ac7bb9",
+      "cauHoi": "Mặt hàng có phải là natri dicromat (thuộc phân nhóm 2841.30) không?"
+    },
+    {
+      "id": "hs:bieu:284150:8203",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:284150",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": false,
+      "tap": [
+        "peroxocromat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:284150#1",
+      "trich": "- Cromat và dicromat khác; peroxocromat",
+      "vanTay": "6caaa169bd722b9439fbd14fcab9be02fd6c918b1e123353ebd99cc802ac7bb9",
+      "moNguon": "nhom:2841:ct:36#1",
+      "moNguonVanTay": "4156fee36b38ddca841dc1ab84415baea76f6c2e68ab391d10b7d8806985fcb6",
+      "cauHoi": "Mặt hàng có phải là muối peroxocromat không?"
+    },
+    {
+      "id": "hs:bieu:28415000:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28415000",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": false,
+      "tap": [
+        "natri dicromat"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:28415000#1",
+      "trich": "- Cromat và dicromat khác; peroxocromat",
+      "vanTay": "6caaa169bd722b9439fbd14fcab9be02fd6c918b1e123353ebd99cc802ac7bb9",
+      "moNguon": "bieu:28415000#1",
+      "moNguonVanTay": "6caaa169bd722b9439fbd14fcab9be02fd6c918b1e123353ebd99cc802ac7bb9",
+      "cauHoi": "Mặt hàng có phải là natri dicromat (thuộc phân nhóm 2841.30) không?"
+    },
+    {
+      "id": "hs:bieu:28415000:8203",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28415000",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "loai-hop-chat",
+      "daTri": false,
+      "tap": [
+        "peroxocromat"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "bieu:28415000#1",
+      "trich": "- Cromat và dicromat khác; peroxocromat",
+      "vanTay": "6caaa169bd722b9439fbd14fcab9be02fd6c918b1e123353ebd99cc802ac7bb9",
+      "moNguon": "nhom:2841:ct:36#1",
+      "moNguonVanTay": "4156fee36b38ddca841dc1ab84415baea76f6c2e68ab391d10b7d8806985fcb6",
+      "cauHoi": "Mặt hàng có phải là muối peroxocromat không?"
+    },
+    {
+      "id": "hs:bieu:2841:8301",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:2841",
+      "cap": [
+        "bieu:284130",
+        "bieu:284150"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:284150#1",
+      "trich": "- Cromat và dicromat khác; peroxocromat",
+      "vanTay": "6caaa169bd722b9439fbd14fcab9be02fd6c918b1e123353ebd99cc802ac7bb9"
     }
   ],
   "ma6": [
@@ -2121,7 +2320,9 @@
       "lyDo": "Cromat và dicromat khác (trừ natri dicromat 2841.30); peroxocromat.",
       "dieuKienIds": [
         "hs:bieu:2841:8201",
-        "hs:bieu:284150:8201"
+        "hs:bieu:284150:8201",
+        "hs:bieu:284150:8202",
+        "hs:bieu:284150:8203"
       ],
       "loaiAnhEm": [
         "bieu:284130"
@@ -2281,7 +2482,9 @@
       "cauHoi": null,
       "lyDo": "Dòng 8 số duy nhất của 2841.50.",
       "dieuKienIds": [
-        "hs:bieu:28415000:8201"
+        "hs:bieu:28415000:8201",
+        "hs:bieu:28415000:8202",
+        "hs:bieu:28415000:8203"
       ],
       "loaiAnhEm": [],
       "canCu": [

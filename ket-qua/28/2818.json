@@ -301,16 +301,13 @@
       "kieu": "GIA_TRI",
       "daTri": false,
       "tap": [
-        "oxit nhôm, trừ corundum nhân tạo",
-        "nhôm khan",
-        "nhôm nung",
-        "alumin hoạt hóa"
+        "nhôm oxit"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:281820#1",
       "trich": "- Oxit nhôm, trừ corundum nhân tạo",
       "vanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe",
-      "cauHoi": "Hàng hóa có phải là oxit nhôm (kể cả alumin hoạt hóa), trừ corundum nhân tạo không?",
+      "cauHoi": "Mặt hàng có phải là nhôm oxit không?",
       "moNguon": "nhom:2818:ct:5#1",
       "moNguonVanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05"
     },
@@ -324,16 +321,13 @@
       "kieu": "GIA_TRI",
       "daTri": false,
       "tap": [
-        "oxit nhôm, trừ corundum nhân tạo",
-        "nhôm khan",
-        "nhôm nung",
-        "alumin hoạt hóa"
+        "nhôm oxit"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28182000#1",
       "trich": "- Oxit nhôm, trừ corundum nhân tạo",
       "vanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe",
-      "cauHoi": "Hàng hóa có phải là oxit nhôm (trừ corundum nhân tạo) thuộc mã 2818.20.00 không?",
+      "cauHoi": "Mặt hàng có phải là nhôm oxit không?",
       "moNguon": "nhom:2818:ct:5#1",
       "moNguonVanTay": "0139867264269ab2fcc398e841102409fe899345af290267fa54c699906a4c05"
     },
@@ -378,6 +372,59 @@
       "cauHoi": "Hàng hóa có phải là nhôm hydroxit thuộc mã 2818.30.00 không?",
       "moNguon": "nhom:2818:ct:8#1",
       "moNguonVanTay": "db84f1e0ccb5e2af605bdf24be89416e8cef2868378c0ec22c7d320b9244a802"
+    },
+    {
+      "id": "hs:bieu:281820:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:281820",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "ban-chat-hoa-hoc",
+      "daTri": false,
+      "tap": [
+        "corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:281820#1",
+      "trich": "- Oxit nhôm, trừ corundum nhân tạo",
+      "vanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe",
+      "moNguon": "bieu:281820#1",
+      "moNguonVanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe",
+      "cauHoi": "Mặt hàng có phải là corundum nhân tạo (đã hoặc chưa xác định về mặt hóa học) không?"
+    },
+    {
+      "id": "hs:bieu:28182000:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28182000",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "ban-chat-hoa-hoc",
+      "daTri": false,
+      "tap": [
+        "corundum nhân tạo, đã hoặc chưa xác định về mặt hóa học"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:28182000#1",
+      "trich": "- Oxit nhôm, trừ corundum nhân tạo",
+      "vanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe",
+      "moNguon": "bieu:28182000#1",
+      "moNguonVanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe",
+      "cauHoi": "Mặt hàng có phải là corundum nhân tạo (đã hoặc chưa xác định về mặt hóa học) không?"
+    },
+    {
+      "id": "hs:bieu:2818:8301",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:2818",
+      "cap": [
+        "bieu:281810",
+        "bieu:281820"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:281820#1",
+      "trich": "- Oxit nhôm, trừ corundum nhân tạo",
+      "vanTay": "264e45f57cfee121d66fdd4f2c593d973f41188a8ccff0ab0331acc3e2c8bcfe"
     }
   ],
   "ma6": [
@@ -416,7 +463,8 @@
       "cauHoi": null,
       "lyDo": "Chú giải chi tiết mục (B) nhóm 28.18 định nghĩa rõ oxit nhôm (Al2O3, kể cả alumin hoạt hóa), trừ corundum nhân tạo.",
       "dieuKienIds": [
-        "hs:bieu:281820:8201"
+        "hs:bieu:281820:8201",
+        "hs:bieu:281820:8202"
       ],
       "loaiAnhEm": [
         "bieu:281810",
@@ -501,7 +549,8 @@
       "cauHoi": null,
       "lyDo": "Mã 8 số 2818.20.00 trùng hoàn toàn phạm vi phân nhóm 2818.20.",
       "dieuKienIds": [
-        "hs:bieu:28182000:8201"
+        "hs:bieu:28182000:8201",
+        "hs:bieu:28182000:8202"
       ],
       "loaiAnhEm": [],
       "canCu": [

@@ -156,10 +156,6 @@
         "axit nitric",
         "axit sulphonitric"
       ],
-      "tapDu": [
-        "axit nitric",
-        "axit sulphonitric"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2808:ct:3#1",
       "moNguonVanTay": "08285a060536b44935847287de555a29bda00c09fd97d978bf648cb380fcb9f2",
@@ -202,10 +198,6 @@
         "axit nitric",
         "axit sulphonitric"
       ],
-      "tapDu": [
-        "axit nitric",
-        "axit sulphonitric"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2808:ct:3#1",
       "moNguonVanTay": "08285a060536b44935847287de555a29bda00c09fd97d978bf648cb380fcb9f2",
@@ -224,10 +216,6 @@
       "truc": "hopChatAxit2808",
       "daTri": false,
       "tap": [
-        "axit nitric",
-        "axit sulphonitric"
-      ],
-      "tapDu": [
         "axit nitric",
         "axit sulphonitric"
       ],

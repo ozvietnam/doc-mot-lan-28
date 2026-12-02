@@ -359,11 +359,6 @@
         "kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau",
         "thủy ngân"
       ],
-      "tapDu": [
-        "kim loại kiềm hoặc kim loại kiềm thổ",
-        "kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau",
-        "thủy ngân"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:2#1",
       "moNguonVanTay": "d58daa879b1f588db2f3ec7f921420f5f7c56f43e25e392117a578f236169c14",
@@ -408,11 +403,6 @@
       "tap": [
         "kim loại kiềm hoặc kim loại kiềm thổ"
       ],
-      "tapDu": [
-        "kim loại kiềm hoặc kim loại kiềm thổ",
-        "kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau",
-        "thủy ngân"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:2#1",
       "moNguonVanTay": "d58daa879b1f588db2f3ec7f921420f5f7c56f43e25e392117a578f236169c14",
@@ -432,16 +422,6 @@
       "daTri": false,
       "tap": [
         "natri"
-      ],
-      "tapDu": [
-        "natri",
-        "canxi",
-        "liti",
-        "kali",
-        "rubidi",
-        "xezi",
-        "stronti",
-        "bari"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:7#1",
@@ -463,16 +443,6 @@
       "tap": [
         "natri"
       ],
-      "tapDu": [
-        "natri",
-        "canxi",
-        "liti",
-        "kali",
-        "rubidi",
-        "xezi",
-        "stronti",
-        "bari"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:7#1",
       "moNguonVanTay": "6df9f00a49ce4941e6ed9e162376fb2c102b3ee45ff0f57701e7086edaeec13d",
@@ -493,16 +463,6 @@
       "tap": [
         "canxi"
       ],
-      "tapDu": [
-        "natri",
-        "canxi",
-        "liti",
-        "kali",
-        "rubidi",
-        "xezi",
-        "stronti",
-        "bari"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:23#1",
       "moNguonVanTay": "c788fed28001a54b71c5a4af2d67d1c84ca467647b834db99bb2517a45a68c02",
@@ -522,16 +482,6 @@
       "daTri": false,
       "tap": [
         "canxi"
-      ],
-      "tapDu": [
-        "natri",
-        "canxi",
-        "liti",
-        "kali",
-        "rubidi",
-        "xezi",
-        "stronti",
-        "bari"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:23#1",
@@ -554,16 +504,6 @@
         "natri",
         "canxi"
       ],
-      "tapDu": [
-        "natri",
-        "canxi",
-        "liti",
-        "kali",
-        "rubidi",
-        "xezi",
-        "stronti",
-        "bari"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:2#1",
       "moNguonVanTay": "d58daa879b1f588db2f3ec7f921420f5f7c56f43e25e392117a578f236169c14",
@@ -585,16 +525,6 @@
         "natri",
         "canxi"
       ],
-      "tapDu": [
-        "natri",
-        "canxi",
-        "liti",
-        "kali",
-        "rubidi",
-        "xezi",
-        "stronti",
-        "bari"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:2#1",
       "moNguonVanTay": "d58daa879b1f588db2f3ec7f921420f5f7c56f43e25e392117a578f236169c14",
@@ -614,11 +544,6 @@
       "daTri": false,
       "tap": [
         "kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau"
-      ],
-      "tapDu": [
-        "kim loại kiềm hoặc kim loại kiềm thổ",
-        "kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau",
-        "thủy ngân"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:30#1",
@@ -640,11 +565,6 @@
       "tap": [
         "kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau"
       ],
-      "tapDu": [
-        "kim loại kiềm hoặc kim loại kiềm thổ",
-        "kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau",
-        "thủy ngân"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:30#1",
       "moNguonVanTay": "1dcaa4c00f4d62d874ee366fdc09cf889a74bd3b1e8b9ddd4692dde6d49e7c79",
@@ -665,11 +585,6 @@
       "tap": [
         "thủy ngân"
       ],
-      "tapDu": [
-        "kim loại kiềm hoặc kim loại kiềm thổ",
-        "kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau",
-        "thủy ngân"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2805:ct:41#1",
       "moNguonVanTay": "21e834dfc02daea97f20cc36f92b31ced3b7f50763d10c31a5978a2777ce55b5",
@@ -688,11 +603,6 @@
       "truc": "nhomKimLoai2805",
       "daTri": false,
       "tap": [
-        "thủy ngân"
-      ],
-      "tapDu": [
-        "kim loại kiềm hoặc kim loại kiềm thổ",
-        "kim loại đất hiếm, scandi và ytri đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau",
         "thủy ngân"
       ],
       "mo": "DINH_NGHIA_LUAT",

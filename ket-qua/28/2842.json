@@ -186,6 +186,39 @@
             "vanTay": "dd532e76dedea3991168e7e1666678dd40cf43edf186c0430048b84c7c551053"
           }
         ]
+      },
+      {
+        "nhom": "bieu:3206",
+        "phepThu": "Các muối aluminosilicat chưa xác định về mặt hóa học dùng làm chất màu vô cơ hoặc chất màu đã pha trộn thuộc nhóm 32.06; các muối aluminosilicat chưa phải chế phẩm màu thuộc nhóm 28.42.",
+        "canCu": [
+          {
+            "idCau": "nhom:2842:ct:21#4",
+            "trich": "Được sử dụng như thuốc trừ sâu, như một chất màu được biết dưới tên xanh Scheele và để điều chế một số bột màu xanh (xem Chú giải Chi tiết nhóm 32.06).",
+            "vanTay": "add25a1570bb5672f5aac8e9baf72124ac2274f81184e939fcfb5324369195df"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2835",
+        "phepThu": "Theo Chú giải 5 Chương 28, muối kép hoặc muối phức thuộc nhóm 28.42 trừ khi có quy định cụ thể khác (như một số muối phosphat kép đã nêu cụ thể tại nhóm 28.35).",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:5#2",
+            "trich": "Loại trừ có yêu cầu khác, các muối kép hoặc phức được phân loại trong nhóm 28.42.",
+            "vanTay": "10b2853005f15326fbaf54dbbb03b8ff16d8b08b58dcc48b80c08505927fb4c3"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2841",
+        "phepThu": "Theo Chú giải 5 Chương 28, các muối của axit oxometallic hoặc peroxometallic thuộc nhóm 28.41, còn các muối kép hoặc muối phức (trừ trường hợp có quy định khác) thuộc nhóm 28.42.",
+        "canCu": [
+          {
+            "idCau": "chuong:28:cg:5#2",
+            "trich": "Loại trừ có yêu cầu khác, các muối kép hoặc phức được phân loại trong nhóm 28.42.",
+            "vanTay": "10b2853005f15326fbaf54dbbb03b8ff16d8b08b58dcc48b80c08505927fb4c3"
+          }
+        ]
       }
     ],
     "khongCanhTranh": [
@@ -208,28 +241,6 @@
             "idCau": "bieu:9015#1",
             "trich": "Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa",
             "vanTay": "1d6008365cd376652d686d2d9d98a07cf50f57336e22ac02a22e1134f7466635"
-          }
-        ]
-      },
-      {
-        "nhom": "bieu:2835",
-        "lyDo": "Nhóm 2835 (Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit).",
-        "canCu": [
-          {
-            "idCau": "bieu:2835#1",
-            "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
-            "vanTay": "5722e99f144745d0af3a660144848dfff26192dbffdf6959fef9cdf129146e62"
-          }
-        ]
-      },
-      {
-        "nhom": "bieu:2841",
-        "lyDo": "Nhóm 2841 (Muối của axit oxometalic hoặc axit peroxometalic) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit).",
-        "canCu": [
-          {
-            "idCau": "bieu:2841#1",
-            "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
-            "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665"
           }
         ]
       },
@@ -439,17 +450,6 @@
             "idCau": "bieu:3002#1",
             "trich": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
             "vanTay": "409b3ab546673e64346f5c14063ea56277bb346f90e4532b76ac316f0ec338fe"
-          }
-        ]
-      },
-      {
-        "nhom": "bieu:3206",
-        "lyDo": "Nhóm 3206 (Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit).",
-        "canCu": [
-          {
-            "idCau": "bieu:3206#1",
-            "trich": "Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học",
-            "vanTay": "bf2358b21bbc10d24669af81c732b68cf9ce54964b4ad8516a49cd6292f45423"
           }
         ]
       },
@@ -1040,7 +1040,7 @@
       "phu": false,
       "truc": "thanh-phan-hoa-hoc-chi-tiet",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "natri arsenit"
       ],
@@ -1060,7 +1060,7 @@
       "phu": false,
       "truc": "thanh-phan-hoa-hoc-chi-tiet",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "muối của đồng hoặc crom"
       ],
@@ -1080,7 +1080,7 @@
       "phu": false,
       "truc": "thanh-phan-hoa-hoc-chi-tiet",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "fulminat, xyanat và thioxyanat khác"
       ],
@@ -1100,7 +1100,7 @@
       "phu": true,
       "truc": "thanh-phan-hoa-hoc-chi-tiet",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "natri arsenit",
         "muối của đồng hoặc crom",
@@ -1123,7 +1123,10 @@
         "bieu:2843",
         "bieu:2826",
         "bieu:3824",
-        "bieu:2833"
+        "bieu:2833",
+        "bieu:3206",
+        "bieu:2835",
+        "bieu:2841"
       ],
       "phepThu": [
         {
@@ -1155,6 +1158,24 @@
           "trich": "(b) Phèn (nhóm 28.33).",
           "vanTay": "dd532e76dedea3991168e7e1666678dd40cf43edf186c0430048b84c7c551053",
           "nhom": "bieu:2833"
+        },
+        {
+          "nguon": "nhom:2842:ct:21#4",
+          "trich": "Được sử dụng như thuốc trừ sâu, như một chất màu được biết dưới tên xanh Scheele và để điều chế một số bột màu xanh (xem Chú giải Chi tiết nhóm 32.06).",
+          "vanTay": "add25a1570bb5672f5aac8e9baf72124ac2274f81184e939fcfb5324369195df",
+          "nhom": "bieu:3206"
+        },
+        {
+          "nguon": "chuong:28:cg:5#2",
+          "trich": "Loại trừ có yêu cầu khác, các muối kép hoặc phức được phân loại trong nhóm 28.42.",
+          "vanTay": "10b2853005f15326fbaf54dbbb03b8ff16d8b08b58dcc48b80c08505927fb4c3",
+          "nhom": "bieu:2835"
+        },
+        {
+          "nguon": "chuong:28:cg:5#2",
+          "trich": "Loại trừ có yêu cầu khác, các muối kép hoặc phức được phân loại trong nhóm 28.42.",
+          "vanTay": "10b2853005f15326fbaf54dbbb03b8ff16d8b08b58dcc48b80c08505927fb4c3",
+          "nhom": "bieu:2841"
         }
       ],
       "khongCanhTranh": [
@@ -1171,20 +1192,6 @@
           "trich": "Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa",
           "vanTay": "1d6008365cd376652d686d2d9d98a07cf50f57336e22ac02a22e1134f7466635",
           "lyDo": "Nhóm 9015 (Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit)."
-        },
-        {
-          "nhom": "bieu:2835",
-          "nguon": "bieu:2835#1",
-          "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
-          "vanTay": "5722e99f144745d0af3a660144848dfff26192dbffdf6959fef9cdf129146e62",
-          "lyDo": "Nhóm 2835 (Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit)."
-        },
-        {
-          "nhom": "bieu:2841",
-          "nguon": "bieu:2841#1",
-          "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
-          "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665",
-          "lyDo": "Nhóm 2841 (Muối của axit oxometalic hoặc axit peroxometalic) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit)."
         },
         {
           "nhom": "bieu:4115",
@@ -1318,13 +1325,6 @@
           "trich": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
           "vanTay": "409b3ab546673e64346f5c14063ea56277bb346f90e4532b76ac316f0ec338fe",
           "lyDo": "Nhóm 3002 (Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit)."
-        },
-        {
-          "nhom": "bieu:3206",
-          "nguon": "bieu:3206#1",
-          "trich": "Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học",
-          "vanTay": "bf2358b21bbc10d24669af81c732b68cf9ce54964b4ad8516a49cd6292f45423",
-          "lyDo": "Nhóm 3206 (Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2842 (Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit)."
         },
         {
           "nhom": "bieu:3208",
@@ -1638,6 +1638,113 @@
       "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
       "nguon": "bieu:2842#1",
       "vanTay": "b5275b389a94a4a0f5c17bd8057cf7ef9de0769a879504056d571556188eddbd"
+    },
+    {
+      "id": "hs:bieu:2842:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2842",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2842",
+      "daTri": false,
+      "tap": [
+        "Các muối flo phức (nhóm 28.26); phèn (nhóm 28.33); xyanua phức (nhóm 28.37); muối của axit hydrazoic (azit, nhóm 28.50); hợp chất của thủy ngân (nhóm 28.52)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2842:ct:100#1",
+      "trich": "(a) Muối flo phức (nhóm 28.26).",
+      "vanTay": "b90a2bff64457173beb0457b8e6ec797c44db999c9095bf378471744481f891b",
+      "moNguon": "nhom:2842:ct:100#1",
+      "moNguonVanTay": "b90a2bff64457173beb0457b8e6ec797c44db999c9095bf378471744481f891b",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.42 (Các muối flo phức (nhóm 28.26); phèn (nhóm 28.33); xyanua phức (nhóm 28.37); muối của axit hydrazoic (azit, nhóm 28.50); hợp chất của thủy ngân (nhóm 28.52)) không?"
+    },
+    {
+      "id": "hs:bieu:2842:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2842",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2842",
+      "daTri": false,
+      "tap": [
+        "Hợp chất của kim loại quý (nhóm 28.43)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "chuong:28:pc:V:kq:10#1",
+      "trich": "(c) Các hợp chất của kim loại quý (nhóm 28.43), của các nguyên tố phóng xạ (nhóm 28.44), của các kim loại đất hiếm, của yttri hoặc scandi hoặc của các hỗn hợp các kim loại này (nhóm 28.46), hoặc của thủy ngân (nhóm 28.52).",
+      "vanTay": "fc154ce77320be1b2ff298b00f72e775632c0ae2f1ea666302b3d202c94cef9c",
+      "moNguon": "chuong:28:pc:V:kq:10#1",
+      "moNguonVanTay": "fc154ce77320be1b2ff298b00f72e775632c0ae2f1ea666302b3d202c94cef9c",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.42 (Hợp chất của kim loại quý (nhóm 28.43)) không?"
+    },
+    {
+      "id": "hs:bieu:2842:8206",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2842",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2842",
+      "daTri": false,
+      "tap": [
+        "Nhôm silicat chứa chất gắn (ví dụ zeolit chứa đất sét silica-bazơ, nhóm 38.24); magie kali sunphat dùng làm phân bón (Chương 31); quặng tự nhiên như cobaltite, germanit (Chương 26)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2842:ct:96#1",
+      "trich": "Tuy nhiên, nhôm silicat chứa chất gắn (ví dụ, zeolit chứa đất sét silica -bazơ) bị loại trừ (nhóm 38.24). ",
+      "vanTay": "935996ef84362365646408e0a76e65d02d64663776f982d5326040b74ea20d09",
+      "moNguon": "nhom:2842:ct:96#1",
+      "moNguonVanTay": "935996ef84362365646408e0a76e65d02d64663776f982d5326040b74ea20d09",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.42 (Nhôm silicat chứa chất gắn (ví dụ zeolit chứa đất sét silica-bazơ, nhóm 38.24); magie kali sunphat dùng làm phân bón (Chương 31); quặng tự nhiên như cobaltite, germanit (Chương 26)) không?"
+    },
+    {
+      "id": "hs:bieu:28429030:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28429030",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "thanh-phan-hoa-hoc-chi-tiet",
+      "daTri": true,
+      "tap": [
+        "natri arsenit",
+        "muối của đồng hoặc crom"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:28429030#1",
+      "trich": "- - Fulminat, xyanat và thioxyanat khác",
+      "vanTay": "66483ad68ebde92d0a575f2281fa445ee938133e1941a177ab2979dc39e12fd4",
+      "moNguon": "bieu:28429030#1",
+      "moNguonVanTay": "66483ad68ebde92d0a575f2281fa445ee938133e1941a177ab2979dc39e12fd4",
+      "cauHoi": "Muối fulminat, cyanat hoặc thiocyanat có phải là muối của đồng hoặc crom (2842.90.20) hoặc natri arsenit (2842.90.10) không?"
+    },
+    {
+      "id": "hs:bieu:284290:8301",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:284290",
+      "cap": [
+        "bieu:28429010",
+        "bieu:28429030"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:28429030#1",
+      "trich": "- - Fulminat, xyanat và thioxyanat khác",
+      "vanTay": "66483ad68ebde92d0a575f2281fa445ee938133e1941a177ab2979dc39e12fd4"
+    },
+    {
+      "id": "hs:bieu:284290:8302",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:284290",
+      "cap": [
+        "bieu:28429020",
+        "bieu:28429030"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:28429030#1",
+      "trich": "- - Fulminat, xyanat và thioxyanat khác",
+      "vanTay": "66483ad68ebde92d0a575f2281fa445ee938133e1941a177ab2979dc39e12fd4"
     }
   ],
   "ma6": [
@@ -1743,9 +1850,9 @@
     {
       "ma": "bieu:28429020",
       "ten": "- - Muối của đồng hoặc crom",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Muối thuộc phân nhóm 2842.90 của quý khách có phải là muối của đồng hoặc crom (và có đồng thời là muối fulminat, cyanat, thiocyanat hay không)?",
       "lyDo": "Muối của đồng hoặc crom thuộc phân nhóm 2842.90.",
       "dieuKienIds": [
         "hs:bieu:284290:8201",
@@ -1767,13 +1874,14 @@
     {
       "ma": "bieu:28429030",
       "ten": "- - Fulminat, xyanat và thioxyanat khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Muối thuộc phân nhóm 2842.90 của quý khách có phải là muối fulminat, cyanat hoặc thiocyanat khác (không phải muối của đồng hoặc crom) không?",
       "lyDo": "Fulminat, xyanat và thioxyanat khác (sau khi loại trừ muối của đồng hoặc crom ở 2842.90.20).",
       "dieuKienIds": [
         "hs:bieu:284290:8201",
-        "hs:bieu:28429030:8201"
+        "hs:bieu:28429030:8201",
+        "hs:bieu:28429030:8202"
       ],
       "loaiAnhEm": [
         "bieu:28429010",
@@ -1791,9 +1899,9 @@
     {
       "ma": "bieu:28429090",
       "ten": "- - Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Muối thuộc phân nhóm 2842.90 của quý khách có phải là muối khác của axit vô cơ hoặc peroxysalt (như selenat, tellurat, muối kép, muối phức không phải của đồng hoặc crom) không?",
       "lyDo": "Muối khác thuộc 2842.90 sau khi loại trừ 2842.90.10, 2842.90.20 và 2842.90.30.",
       "dieuKienIds": [
         "hs:bieu:284290:8201",

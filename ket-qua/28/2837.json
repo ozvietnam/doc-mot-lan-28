@@ -438,11 +438,7 @@
       "vanTay": "e525b4ab8d27480949e4a615849394f8cd382b0d9c5ccf3f11f0cf105b02a751",
       "cauHoi": "Mặt hàng có phải là xyanua hoặc xyanua oxit không?",
       "moNguon": "nhom:2837:ct:2#1",
-      "moNguonVanTay": "785256ae8ddea262fe631a9958b799f482288128adc4d2dfa453b9e19e0ecadd",
-      "tapDu": [
-        "xyanua và xyanua oxit",
-        "xyanua phức"
-      ]
+      "moNguonVanTay": "785256ae8ddea262fe631a9958b799f482288128adc4d2dfa453b9e19e0ecadd"
     },
     {
       "id": "hs:bieu:283711:8201",
@@ -542,11 +538,7 @@
       "vanTay": "e2549d683d2b6ba7e81b62629700c72abea04bcdbb2f1f3cdde5ddc82b6fdff9",
       "cauHoi": "Mặt hàng có phải là xyanua phức không?",
       "moNguon": "nhom:2837:ct:13#1",
-      "moNguonVanTay": "bb81426ba5e91a96043336b45899f0d42c04f3365dd33e75a3414d6a38513ddc",
-      "tapDu": [
-        "xyanua và xyanua oxit",
-        "xyanua phức"
-      ]
+      "moNguonVanTay": "bb81426ba5e91a96043336b45899f0d42c04f3365dd33e75a3414d6a38513ddc"
     },
     {
       "id": "hs:bieu:28372000:8201",
@@ -566,11 +558,7 @@
       "vanTay": "e2549d683d2b6ba7e81b62629700c72abea04bcdbb2f1f3cdde5ddc82b6fdff9",
       "cauHoi": "Mặt hàng có phải là xyanua phức không?",
       "moNguon": "nhom:2837:ct:13#1",
-      "moNguonVanTay": "bb81426ba5e91a96043336b45899f0d42c04f3365dd33e75a3414d6a38513ddc",
-      "tapDu": [
-        "xyanua và xyanua oxit",
-        "xyanua phức"
-      ]
+      "moNguonVanTay": "bb81426ba5e91a96043336b45899f0d42c04f3365dd33e75a3414d6a38513ddc"
     },
     {
       "id": "hs:bieu:2837:8203",
@@ -767,6 +755,66 @@
       "trich": "Xyanua, xyanua oxit và xyanua phức",
       "nguon": "bieu:2837#1",
       "vanTay": "276342080841e79a3f79717a8653fa05c8fad365b3204b5203d6471f900be060"
+    },
+    {
+      "id": "hs:bieu:2837:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2837",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2837",
+      "daTri": false,
+      "tap": [
+        "Xyanua của thủy ngân và cyanomercurat (nhóm 28.52); xyanua của phi kim như brom xyanua (nhóm 28.53)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2837:ct:12#1",
+      "trich": "Nhóm này không bao gồm xyanua của thủy ngân (nhóm 28.52) và xyanua của á kim, như brom xyanua (nhóm 28.53).",
+      "vanTay": "aa82c2e67ea3e4d80a73d6e19d800af8b4d321de406cfe04f473efdb33d35716",
+      "moNguon": "nhom:2837:ct:12#1",
+      "moNguonVanTay": "aa82c2e67ea3e4d80a73d6e19d800af8b4d321de406cfe04f473efdb33d35716",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.37 (Xyanua của thủy ngân và cyanomercurat (nhóm 28.52); xyanua của phi kim như brom xyanua (nhóm 28.53)) không?"
+    },
+    {
+      "id": "hs:bieu:2837:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2837",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2837",
+      "daTri": false,
+      "tap": [
+        "Hợp chất của kim loại quý (nhóm 28.43)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "chuong:28:pc:V:kq:10#1",
+      "trich": "(c) Các hợp chất của kim loại quý (nhóm 28.43), của các nguyên tố phóng xạ (nhóm 28.44), của các kim loại đất hiếm, của yttri hoặc scandi hoặc của các hỗn hợp các kim loại này (nhóm 28.46), hoặc của thủy ngân (nhóm 28.52).",
+      "vanTay": "fc154ce77320be1b2ff298b00f72e775632c0ae2f1ea666302b3d202c94cef9c",
+      "moNguon": "chuong:28:pc:V:kq:10#1",
+      "moNguonVanTay": "fc154ce77320be1b2ff298b00f72e775632c0ae2f1ea666302b3d202c94cef9c",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.37 (Hợp chất của kim loại quý (nhóm 28.43)) không?"
+    },
+    {
+      "id": "hs:bieu:2837:8206",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2837",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2837",
+      "daTri": false,
+      "tap": [
+        "Màu xanh Prussian (xanh Berlin) và các chất màu khác trên cơ sở của hexacyanoferrat (nhóm 32.06)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2837:ct:21#1",
+      "trich": "Nhóm này loại trừ màu xanh Prussian (xanh Berlin) và các chất màu khác trên cơ sở của hexacyanoferrates (nhóm 32.06).",
+      "vanTay": "bf2a5c75d2bc3942288ab38ac022f86d517066976f280051c8d6c673ecd35c06",
+      "moNguon": "nhom:2837:ct:21#1",
+      "moNguonVanTay": "bf2a5c75d2bc3942288ab38ac022f86d517066976f280051c8d6c673ecd35c06",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.37 (Màu xanh Prussian (xanh Berlin) và các chất màu khác trên cơ sở của hexacyanoferrat (nhóm 32.06)) không?"
     }
   ],
   "ma6": [

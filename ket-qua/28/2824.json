@@ -222,15 +222,6 @@
       "trich": "- Loại khác",
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
       "cauHoi": "Hàng hóa có phải là chì oxit khác, chì đỏ hoặc chì da cam (như Pb3O4, PbO2) trừ chì monoxit không?",
-      "tapDu": [
-        "chì monoxit",
-        "litharge",
-        "maxicot",
-        "massicot",
-        "chì đỏ (minium, Pb3O4)",
-        "chì da cam",
-        "chì dioxit (PbO2)"
-      ],
       "moNguon": "nhom:2824:ct:2#1",
       "moNguonVanTay": "bbc077f0de3cc2d75dcae791906c2f869a006615f8f90cdd138df64740dc7f34"
     },
@@ -254,15 +245,6 @@
       "trich": "- Loại khác",
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
       "cauHoi": "Hàng hóa có phải là chì oxit khác, chì đỏ hoặc chì da cam trừ chì monoxit thuộc mã 2824.90.00 không?",
-      "tapDu": [
-        "chì monoxit",
-        "litharge",
-        "maxicot",
-        "massicot",
-        "chì đỏ (minium, Pb3O4)",
-        "chì da cam",
-        "chì dioxit (PbO2)"
-      ],
       "moNguon": "nhom:2824:ct:2#1",
       "moNguonVanTay": "bbc077f0de3cc2d75dcae791906c2f869a006615f8f90cdd138df64740dc7f34"
     }

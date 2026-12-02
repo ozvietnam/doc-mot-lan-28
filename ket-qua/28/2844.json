@@ -131,31 +131,58 @@
             "vanTay": "513096a278d27926ddc5b5bbdfc29f6658fe720bd4f598237fa752966e4ce5cc"
           }
         ]
-      }
-    ],
-    "khongCanhTranh": [
+      },
       {
-        "nhom": "bieu:2825",
-        "lyDo": "Nhóm 2825 (Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên).",
+        "nhom": "bieu:3206",
+        "phepThu": "Theo Chú giải 1(A) Phần VI và CGCT nhóm 28.44, các chất phát quang vô cơ đã pha trộn với chất muối phóng xạ để tự phát sáng nhưng có hoạt độ phóng xạ riêng không quá 74 Bq/g thuộc nhóm 32.06; nếu đáp ứng mô tả nhóm 28.44 (hoạt độ phóng xạ riêng > 74 Bq/g) thì ưu tiên xếp vào nhóm 28.44.",
         "canCu": [
           {
-            "idCau": "bieu:2825#1",
-            "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
-            "vanTay": "2917b3203071292174cfd232bf1399648462f44f4f4ab59207940d4321f03460"
+            "idCau": "nhom:2844:ct:49#1",
+            "trich": "Cũng bao gồm trong nhóm này là các sản phẩm được sử dụng làm chất phát quang, mà chúng có một lượng nhỏ các chất phóng xạ thêm vào để làm tự phát quang, với điều kiện là các chất phóng xạ có độ phóng xạ lớn hơn 74 Bq/g (0,002 μCi/g).",
+            "vanTay": "0e4043b6e7b065744a8c28a899908bca31423030d4d0ea7203d625619b9f3657"
+          },
+          {
+            "idCau": "phan:VI:cg:1:A#1",
+            "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+            "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:3824",
+        "phepThu": "Theo Chú giải 1(A) Phần VI, mọi sản phẩm (kể cả hỗn hợp, chất thải phóng xạ) đáp ứng mô tả của nhóm 28.44 phải được xếp vào nhóm 28.44 và không xếp vào bất kỳ nhóm nào khác (như nhóm 38.24 hoặc 38.25).",
+        "canCu": [
+          {
+            "idCau": "phan:VI:cg:1:A#1",
+            "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+            "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
+          }
+        ]
+      },
+      {
+        "nhom": "bieu:2825",
+        "phepThu": "Theo Chú giải 1(A) Phần VI, các oxit, hydroxit hoặc muối vô cơ của các nguyên tố/đồng vị phóng xạ (như urani oxit, thori oxit) được xếp vào nhóm 28.44 chứ không xếp vào nhóm 28.25.",
+        "canCu": [
+          {
+            "idCau": "phan:VI:cg:1:A#1",
+            "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+            "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
           }
         ]
       },
       {
         "nhom": "bieu:2942",
-        "lyDo": "Nhóm 2942 (Hợp chất hữu cơ khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên).",
+        "phepThu": "Theo Chú giải 1(A) Phần VI, các hợp chất hữu cơ của các nguyên tố phóng xạ hoặc đồng vị phóng xạ bắt buộc xếp vào nhóm 28.44 và không xếp vào Chương 29 (như nhóm 29.42).",
         "canCu": [
           {
-            "idCau": "bieu:2942#1",
-            "trich": "Hợp chất hữu cơ khác",
-            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+            "idCau": "phan:VI:cg:1:A#1",
+            "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+            "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174"
           }
         ]
-      },
+      }
+    ],
+    "khongCanhTranh": [
       {
         "nhom": "bieu:3101",
         "lyDo": "Nhóm 3101 (Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên).",
@@ -175,17 +202,6 @@
             "idCau": "bieu:3204#1",
             "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
             "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
-          }
-        ]
-      },
-      {
-        "nhom": "bieu:3206",
-        "lyDo": "Nhóm 3206 (Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên).",
-        "canCu": [
-          {
-            "idCau": "bieu:3206#1",
-            "trich": "Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học",
-            "vanTay": "bf2358b21bbc10d24669af81c732b68cf9ce54964b4ad8516a49cd6292f45423"
           }
         ]
       },
@@ -221,17 +237,6 @@
             "vanTay": "c94a418082d2ceb67c771fd46b4e685523c001e6f24165a1d21ceaa44ec3a018"
           }
         ]
-      },
-      {
-        "nhom": "bieu:3824",
-        "lyDo": "Nhóm 3824 (Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên).",
-        "canCu": [
-          {
-            "idCau": "bieu:3824#1",
-            "trich": "Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
-            "vanTay": "d690e4631a9845817b1b84cf289a9ce19d88c9d7bf7686e7282709d9f5bfc891"
-          }
-        ]
       }
     ],
     "trucPhanNhom": [
@@ -258,13 +263,17 @@
       "kieu": "GIA_TRI",
       "daTri": false,
       "tap": [
-        "các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên"
+        "các nguyên tố hóa học phóng xạ",
+        "các đồng vị phóng xạ",
+        "các hợp chất vô cơ hoặc hữu cơ của các nguyên tố hoặc đồng vị phóng xạ, đã hoặc chưa xác định về mặt hóa học",
+        "hộp (cartridges) nhiên liệu (các phần tử) đã bức xạ (đã chiếu xạ) của lò phản ứng hạt nhân",
+        "chất thải phóng xạ"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "nguon": "bieu:2844#1",
       "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
       "vanTay": "32bc5cba7b95e63eb1c4df7448d4e28e71dec100e3fcb02655d4ace204a43ba9",
-      "cauHoi": "Mặt hàng có phải là nguyên tố phóng xạ, đồng vị phóng xạ, hợp chất của chúng, hỗn hợp/hợp kim có nồng độ phóng xạ riêng > 74 Bq/g, hộp nhiên liệu đã bức xạ hoặc phế liệu phóng xạ theo Chú giải 6 Chương 28 không?",
+      "cauHoi": "Mặt hàng có phải là nguyên tố hóa học phóng xạ, đồng vị phóng xạ, hợp chất vô cơ hoặc hữu cơ của chúng, hộp nhiên liệu đã bức xạ của lò phản ứng hạt nhân hoặc chất thải phóng xạ không?",
       "moNguon": "chuong:28:cg:6#1",
       "moNguonVanTay": "6f07b4bc7a5c8afba42ff0593a30301af35a0fc0dd030df362837ab8754c46fb"
     },
@@ -272,7 +281,7 @@
       "id": "hs:bieu:2844:8202",
       "nut": "bieu:2844",
       "loai": "DIEU_KIEN",
-      "ve": 0,
+      "ve": 1,
       "phu": false,
       "kieu": "SO",
       "mo": "NGUONG",
@@ -314,11 +323,13 @@
       "tap": [
         "urani tự nhiên và các hợp chất của nó"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28441010#1",
       "trich": "- - Urani tự nhiên và các hợp chất của nó",
       "vanTay": "622a3be7eea0385facc9844c526039fb7be989a048c860a73f1502a3d3d8984c",
-      "cauHoi": "Mặt hàng có phải là urani tự nhiên hoặc các hợp chất của nó không?"
+      "cauHoi": "Mặt hàng có phải là urani tự nhiên hoặc các hợp chất của nó không?",
+      "moNguon": "nhom:2844:ct:66#1",
+      "moNguonVanTay": "9b05201f05e03f3ee8bcfa6588442e801e76f665a52dd8a864ef3283c36289a7"
     },
     {
       "id": "hs:bieu:28441090:8201",
@@ -372,11 +383,13 @@
       "tap": [
         "urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28442010#1",
       "trich": "- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó",
       "vanTay": "17eaeb2778dc59b5a1dd03ac9cbb809bdce3f444cf49d765626fd386fec8428f",
-      "cauHoi": "Mặt hàng có phải là urani đã làm giàu thành U 235 và hợp chất của nó, hoặc plutoni và hợp chất của nó không?"
+      "cauHoi": "Mặt hàng có phải là urani đã làm giàu thành U 235 và hợp chất của nó, hoặc plutoni và hợp chất của nó không?",
+      "moNguon": "nhom:2844:ct:84#1",
+      "moNguonVanTay": "028a648311199e8ec1f20d42bedbc24a529fe01800a1464a1c63e34df40e22f5"
     },
     {
       "id": "hs:bieu:28442090:8201",
@@ -486,15 +499,17 @@
       "phu": false,
       "truc": "loai-vat-lieu-phong-xa",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "triti và các hợp chất của nó; hợp kim, chất phân tán, các sản phẩm gốm và các hỗn hợp chứa triti hoặc các hợp chất của nó"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:284441#1",
       "trich": "- - Triti và các hợp chất của nó; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa triti hoặc các hợp chất của nó",
       "vanTay": "314c70ed188b8ea205bd4d5a46246a79a7da5afb8202b6bb6b4a0755772ac576",
-      "cauHoi": "Mặt hàng có phải là triti, hợp chất của nó, hoặc hợp kim/chất phân tán/sản phẩm gốm/hỗn hợp chứa triti hoặc hợp chất của nó không?"
+      "cauHoi": "Mặt hàng có phải là triti, hợp chất của nó, hoặc hợp kim/chất phân tán/sản phẩm gốm/hỗn hợp chứa triti hoặc hợp chất của nó không?",
+      "moNguon": "nhom:2844:ct:29#3",
+      "moNguonVanTay": "dc48b688c725bf1367ad2b38d0c3e6fc2652c93ea339377474e195db9795a966"
     },
     {
       "id": "hs:bieu:28444100:8201",
@@ -504,15 +519,17 @@
       "phu": false,
       "truc": "loai-vat-lieu-phong-xa",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "triti và các hợp chất của nó; hợp kim, chất phân tán, các sản phẩm gốm và các hỗn hợp chứa triti hoặc các hợp chất của nó"
       ],
-      "mo": "NGHIA_THUONG",
+      "mo": "MO_TA_HUONG_DAN",
       "nguon": "bieu:28444100#1",
       "trich": "- - Triti và các hợp chất của nó; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa triti hoặc các hợp chất của nó",
       "vanTay": "314c70ed188b8ea205bd4d5a46246a79a7da5afb8202b6bb6b4a0755772ac576",
-      "cauHoi": "Mặt hàng có phải là triti, hợp chất của nó, hoặc hợp kim/chất phân tán/sản phẩm gốm/hỗn hợp chứa triti hoặc hợp chất của nó không?"
+      "cauHoi": "Mặt hàng có phải là triti, hợp chất của nó, hoặc hợp kim/chất phân tán/sản phẩm gốm/hỗn hợp chứa triti hoặc hợp chất của nó không?",
+      "moNguon": "nhom:2844:ct:29#3",
+      "moNguonVanTay": "dc48b688c725bf1367ad2b38d0c3e6fc2652c93ea339377474e195db9795a966"
     },
     {
       "id": "hs:bieu:284442:8201",
@@ -522,7 +539,7 @@
       "phu": false,
       "truc": "loai-vat-lieu-phong-xa",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "actini-225, actini-227, californi-253, curi-240, curi-241, curi-242, curi-243, curi-244, einsteini-253, einsteini-254, gadolini-148, poloni-208, poloni-209, poloni-210, radi-223, urani-230 hoặc urani-232, và các hợp chất/hợp kim/chất phân tán/sản phẩm gốm/hỗn hợp của chúng"
       ],
@@ -540,7 +557,7 @@
       "phu": false,
       "truc": "loai-vat-lieu-phong-xa",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "actini-225, actini-227, californi-253, curi-240, curi-241, curi-242, curi-243, curi-244, einsteini-253, einsteini-254, gadolini-148, poloni-208, poloni-209, poloni-210, radi-223, urani-230 hoặc urani-232, và các hợp chất/hợp kim/chất phân tán/sản phẩm gốm/hỗn hợp của chúng"
       ],
@@ -558,7 +575,7 @@
       "phu": false,
       "truc": "loai-vat-lieu-phong-xa",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác, các sản phẩm gốm và các hỗn hợp khác chứa chúng"
       ],
@@ -578,7 +595,7 @@
       "phu": false,
       "truc": "loai-vat-lieu-phong-xa",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác, các sản phẩm gốm và các hỗn hợp khác chứa chúng"
       ],
@@ -598,7 +615,7 @@
       "phu": false,
       "truc": "loai-vat-lieu-phong-xa",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "phế liệu phóng xạ"
       ],
@@ -618,7 +635,7 @@
       "phu": false,
       "truc": "loai-vat-lieu-phong-xa",
       "kieu": "GIA_TRI",
-      "daTri": false,
+      "daTri": true,
       "tap": [
         "phế liệu phóng xạ"
       ],
@@ -675,7 +692,11 @@
       "nut": "bieu:2844",
       "loai": "CANH_TRANH",
       "nhomCanhTranh": [
-        "bieu:8401"
+        "bieu:8401",
+        "bieu:3206",
+        "bieu:3824",
+        "bieu:2825",
+        "bieu:2942"
       ],
       "phepThu": [
         {
@@ -683,23 +704,33 @@
           "trich": "(e) Ống (cartridges) nhiên liệu đã bức xạ của lò phản ứng hạt nhân;",
           "vanTay": "513096a278d27926ddc5b5bbdfc29f6658fe720bd4f598237fa752966e4ce5cc",
           "nhom": "bieu:8401"
+        },
+        {
+          "nguon": "nhom:2844:ct:49#1",
+          "trich": "Cũng bao gồm trong nhóm này là các sản phẩm được sử dụng làm chất phát quang, mà chúng có một lượng nhỏ các chất phóng xạ thêm vào để làm tự phát quang, với điều kiện là các chất phóng xạ có độ phóng xạ lớn hơn 74 Bq/g (0,002 μCi/g).",
+          "vanTay": "0e4043b6e7b065744a8c28a899908bca31423030d4d0ea7203d625619b9f3657",
+          "nhom": "bieu:3206"
+        },
+        {
+          "nguon": "phan:VI:cg:1:A#1",
+          "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+          "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+          "nhom": "bieu:3824"
+        },
+        {
+          "nguon": "phan:VI:cg:1:A#1",
+          "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+          "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+          "nhom": "bieu:2825"
+        },
+        {
+          "nguon": "phan:VI:cg:1:A#1",
+          "trich": "(A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.",
+          "vanTay": "7f5607e85a7be0dc6f5f295094e9be82574ee20df65f77c2b7f5e2797f5ca174",
+          "nhom": "bieu:2942"
         }
       ],
       "khongCanhTranh": [
-        {
-          "nhom": "bieu:2825",
-          "nguon": "bieu:2825#1",
-          "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
-          "vanTay": "2917b3203071292174cfd232bf1399648462f44f4f4ab59207940d4321f03460",
-          "lyDo": "Nhóm 2825 (Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên)."
-        },
-        {
-          "nhom": "bieu:2942",
-          "nguon": "bieu:2942#1",
-          "trich": "Hợp chất hữu cơ khác",
-          "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc",
-          "lyDo": "Nhóm 2942 (Hợp chất hữu cơ khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên)."
-        },
         {
           "nhom": "bieu:3101",
           "nguon": "bieu:3101#1",
@@ -713,13 +744,6 @@
           "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
           "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
           "lyDo": "Nhóm 3204 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên)."
-        },
-        {
-          "nhom": "bieu:3206",
-          "nguon": "bieu:3206#1",
-          "trich": "Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học",
-          "vanTay": "bf2358b21bbc10d24669af81c732b68cf9ce54964b4ad8516a49cd6292f45423",
-          "lyDo": "Nhóm 3206 (Chất màu khác; các chế phẩm như đã ghi trong Chú giải 3 của Chương này, trừ các loại thuộc nhóm 32.03, 32.04 hoặc 32.05; các sản phẩm vô cơ được dùng như chất phát quang, đã hoặc chưa xác định về mặt hóa học) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên)."
         },
         {
           "nhom": "bieu:7002",
@@ -741,18 +765,177 @@
           "trich": "Bóng đèn dây tóc hoặc bóng đèn phóng điện, kể cả đèn pha gắn kín và bóng đèn tia cực tím hoặc tia hồng ngoại; bóng đèn hồ quang; nguồn sáng đi-ốt phát quang (LED)",
           "vanTay": "c94a418082d2ceb67c771fd46b4e685523c001e6f24165a1d21ceaa44ec3a018",
           "lyDo": "Nhóm 8539 (Bóng đèn dây tóc hoặc bóng đèn phóng điện, kể cả đèn pha gắn kín và bóng đèn tia cực tím hoặc tia hồng ngoại; bóng đèn hồ quang; nguồn sáng đi-ốt phát quang (LED)) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên)."
-        },
-        {
-          "nhom": "bieu:3824",
-          "nguon": "bieu:3824#1",
-          "trich": "Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
-          "vanTay": "d690e4631a9845817b1b84cf289a9ce19d88c9d7bf7686e7282709d9f5bfc891",
-          "lyDo": "Nhóm 3824 (Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác) có bản chất hàng hóa khác biệt rõ theo tên nhóm với nhóm 2844 (Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên)."
         }
       ],
       "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
       "nguon": "bieu:2844#1",
       "vanTay": "32bc5cba7b95e63eb1c4df7448d4e28e71dec100e3fcb02655d4ace204a43ba9"
+    },
+    {
+      "id": "hs:bieu:2844:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2844",
+      "ve": 1,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "nhom-hop-chat-vo-co",
+      "daTri": false,
+      "tap": [
+        "hợp kim, các chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và hỗn hợp chứa các nguyên tố phóng xạ, các đồng vị phóng xạ hoặc các hợp chất vô cơ hoặc hữu cơ của chúng"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "chuong:28:cg:6:d#1",
+      "trich": "(d) Hợp kim, các chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và hỗn hợp chứa các nguyên tố hoặc chất đồng vị hoặc các hợp chất vô cơ hoặc hữu cơ từ các chất đó, có nồng độ phóng xạ riêng (đặc trưng) trên 74 Bq/g (0,002 μCi/g);",
+      "vanTay": "5bc80f5801a2a2ed89555ebc32492bbeda7c0b0061160907d84620349d46bc53",
+      "moNguon": "chuong:28:cg:6:d#1",
+      "moNguonVanTay": "5bc80f5801a2a2ed89555ebc32492bbeda7c0b0061160907d84620349d46bc53",
+      "cauHoi": "Mặt hàng có phải là hợp kim, chất phân tán (kể cả gốm kim loại), sản phẩm gốm hoặc hỗn hợp có chứa nguyên tố phóng xạ, đồng vị phóng xạ hay hợp chất vô cơ hoặc hữu cơ của chúng không?"
+    },
+    {
+      "id": "hs:bieu:2844:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2844",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2844",
+      "daTri": false,
+      "tap": [
+        "Các nguyên tố tồn tại trong tự nhiên ở trạng thái đồng vị đơn (không phóng xạ) và các đồng vị bền vững thuộc nhóm 28.45"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "chuong:28:cg:6:ket#2",
+      "trich": "- các hạt nhân riêng lẻ, không kể những hạt nhân tồn tại trong thiên nhiên dưới dạng chất đồng vị đơn;\n",
+      "vanTay": "e173327389404181b2fb1a93dacb3193fda70007b3f443c1a65f81c20a243b3f",
+      "moNguon": "chuong:28:cg:6:ket#2",
+      "moNguonVanTay": "e173327389404181b2fb1a93dacb3193fda70007b3f443c1a65f81c20a243b3f",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.44 (Các nguyên tố tồn tại trong tự nhiên ở trạng thái đồng vị đơn (không phóng xạ) và các đồng vị bền vững thuộc nhóm 28.45) không?"
+    },
+    {
+      "id": "hs:bieu:2844:8206",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2844",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2844",
+      "daTri": false,
+      "tap": [
+        "Các sản phẩm hoặc bộ phận sản phẩm được tạo ra từ urani được làm nghèo từ U 235 thuộc Phần XVI đến XIX (ví dụ lò phản ứng hạt nhân và ống nhiên liệu chưa bức xạ nhóm 84.01)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2844:ct:88#1",
+      "trich": "Các sản phẩm hoặc bộ phận sản phẩm, được tạo ra từ urani được làm nghèo từ U 235, của Phần XVI đến XIX được loại trừ khỏi nhóm này.",
+      "vanTay": "c71367e11310557bf43cc869c0a26dde2dcadfb6c4a658c3db97c0f9c0fbf28b",
+      "moNguon": "nhom:2844:ct:88#1",
+      "moNguonVanTay": "c71367e11310557bf43cc869c0a26dde2dcadfb6c4a658c3db97c0f9c0fbf28b",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.44 (Các sản phẩm hoặc bộ phận sản phẩm được tạo ra từ urani được làm nghèo từ U 235 thuộc Phần XVI đến XIX (ví dụ lò phản ứng hạt nhân và ống nhiên liệu chưa bức xạ nhóm 84.01)) không?"
+    },
+    {
+      "id": "hs:bieu:2844:8207",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2844",
+      "ve": 1,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2844",
+      "daTri": false,
+      "tap": [
+        "Các nguyên tố tồn tại trong tự nhiên ở trạng thái đồng vị đơn (không phóng xạ) và các đồng vị bền vững thuộc nhóm 28.45"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "chuong:28:cg:6:ket#2",
+      "trich": "- các hạt nhân riêng lẻ, không kể những hạt nhân tồn tại trong thiên nhiên dưới dạng chất đồng vị đơn;\n",
+      "vanTay": "e173327389404181b2fb1a93dacb3193fda70007b3f443c1a65f81c20a243b3f",
+      "moNguon": "chuong:28:cg:6:ket#2",
+      "moNguonVanTay": "e173327389404181b2fb1a93dacb3193fda70007b3f443c1a65f81c20a243b3f",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.44 (Các nguyên tố tồn tại trong tự nhiên ở trạng thái đồng vị đơn (không phóng xạ) và các đồng vị bền vững thuộc nhóm 28.45) không?"
+    },
+    {
+      "id": "hs:bieu:2844:8208",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2844",
+      "ve": 1,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2844",
+      "daTri": false,
+      "tap": [
+        "Các sản phẩm hoặc bộ phận sản phẩm được tạo ra từ urani được làm nghèo từ U 235 thuộc Phần XVI đến XIX (ví dụ lò phản ứng hạt nhân và ống nhiên liệu chưa bức xạ nhóm 84.01)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2844:ct:88#1",
+      "trich": "Các sản phẩm hoặc bộ phận sản phẩm, được tạo ra từ urani được làm nghèo từ U 235, của Phần XVI đến XIX được loại trừ khỏi nhóm này.",
+      "vanTay": "c71367e11310557bf43cc869c0a26dde2dcadfb6c4a658c3db97c0f9c0fbf28b",
+      "moNguon": "nhom:2844:ct:88#1",
+      "moNguonVanTay": "c71367e11310557bf43cc869c0a26dde2dcadfb6c4a658c3db97c0f9c0fbf28b",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.44 (Các sản phẩm hoặc bộ phận sản phẩm được tạo ra từ urani được làm nghèo từ U 235 thuộc Phần XVI đến XIX (ví dụ lò phản ứng hạt nhân và ống nhiên liệu chưa bức xạ nhóm 84.01)) không?"
+    },
+    {
+      "id": "hs:bieu:284443:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:284443",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-vat-lieu-phong-xa",
+      "daTri": true,
+      "tap": [
+        "các sản phẩm thuộc các phân nhóm 2844.10, 2844.20, 2844.30, 2844.41 hoặc 2844.42"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:284443#1",
+      "trich": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này",
+      "vanTay": "4eafb3075b0ac8cf947328cb5d6ff9b48fc4e705b9c788bab0ce6ce806734ab1",
+      "moNguon": "bieu:284443#1",
+      "moNguonVanTay": "4eafb3075b0ac8cf947328cb5d6ff9b48fc4e705b9c788bab0ce6ce806734ab1",
+      "cauHoi": "Mặt hàng có thuộc các phân nhóm 2844.10, 2844.20, 2844.30, 2844.41 hoặc 2844.42 không?"
+    },
+    {
+      "id": "hs:bieu:28444300:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28444300",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-vat-lieu-phong-xa",
+      "daTri": true,
+      "tap": [
+        "các sản phẩm thuộc các phân nhóm 2844.10, 2844.20, 2844.30, 2844.41 hoặc 2844.42"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:28444300#1",
+      "trich": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này",
+      "vanTay": "4eafb3075b0ac8cf947328cb5d6ff9b48fc4e705b9c788bab0ce6ce806734ab1",
+      "moNguon": "bieu:28444300#1",
+      "moNguonVanTay": "4eafb3075b0ac8cf947328cb5d6ff9b48fc4e705b9c788bab0ce6ce806734ab1",
+      "cauHoi": "Mặt hàng có thuộc các phân nhóm 2844.10, 2844.20, 2844.30, 2844.41 hoặc 2844.42 không?"
+    },
+    {
+      "id": "hs:bieu:28444:8301",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:28444",
+      "cap": [
+        "bieu:284441",
+        "bieu:284443"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:284443#1",
+      "trich": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này",
+      "vanTay": "4eafb3075b0ac8cf947328cb5d6ff9b48fc4e705b9c788bab0ce6ce806734ab1"
+    },
+    {
+      "id": "hs:bieu:28444:8302",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:28444",
+      "cap": [
+        "bieu:284442",
+        "bieu:284443"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:284443#1",
+      "trich": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này",
+      "vanTay": "4eafb3075b0ac8cf947328cb5d6ff9b48fc4e705b9c788bab0ce6ce806734ab1"
     }
   ],
   "ma6": [
@@ -843,9 +1026,9 @@
     {
       "ma": "bieu:284441",
       "ten": "- - Triti và các hợp chất của nó; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa triti hoặc các hợp chất của nó",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhánh 2844.4 của quý khách có phải là chất thải phóng xạ (2844.44) không, và chứa cụ thể những nguyên tố hay đồng vị phóng xạ nào (thuộc danh mục 2844.41, 2844.42 hay 2844.43)?",
       "lyDo": "Triti và hợp chất/hỗn hợp của nó theo quy tắc 1 và 6.",
       "dieuKienIds": [
         "hs:bieu:2844:8201",
@@ -868,9 +1051,9 @@
     {
       "ma": "bieu:284442",
       "ten": "- - Actini-225, actini-227, californi-253, curi-240, curi-241, curi-242, curi-243, curi-244, einsteini-253, einsteini-254, gadolini-148, poloni-208, poloni- 209, poloni-210, radi-223, urani-230 hoặc urani-232, và các hợp chất của chúng; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa các nguyên tố hoặc các hợp chất này",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhánh 2844.4 của quý khách có phải là chất thải phóng xạ (2844.44) không, và chứa cụ thể những nguyên tố hay đồng vị phóng xạ nào (thuộc danh mục 2844.41, 2844.42 hay 2844.43)?",
       "lyDo": "Các đồng vị phóng xạ được định danh cụ thể tại 2844.42 và hợp chất/hỗn hợp của chúng.",
       "dieuKienIds": [
         "hs:bieu:2844:8201",
@@ -893,14 +1076,15 @@
     {
       "ma": "bieu:284443",
       "ten": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhánh 2844.4 của quý khách có phải là chất thải phóng xạ (2844.44) không, và chứa cụ thể những nguyên tố hay đồng vị phóng xạ nào (thuộc danh mục 2844.41, 2844.42 hay 2844.43)?",
       "lyDo": "Các nguyên tố, đồng vị và hợp chất phóng xạ khác sau khi loại trừ 2844.10, 2844.20, 2844.30, 2844.41, 2844.42 và 2844.44.",
       "dieuKienIds": [
         "hs:bieu:2844:8201",
         "hs:bieu:28444:8201",
-        "hs:bieu:284443:8201"
+        "hs:bieu:284443:8201",
+        "hs:bieu:284443:8202"
       ],
       "loaiAnhEm": [
         "bieu:284441",
@@ -918,9 +1102,9 @@
     {
       "ma": "bieu:284444",
       "ten": "- - Phế liệu phóng xạ",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhánh 2844.4 của quý khách có phải là chất thải phóng xạ (2844.44) không, và chứa cụ thể những nguyên tố hay đồng vị phóng xạ nào (thuộc danh mục 2844.41, 2844.42 hay 2844.43)?",
       "lyDo": "Phế liệu phóng xạ theo quy tắc 1 và 6.",
       "dieuKienIds": [
         "hs:bieu:2844:8201",
@@ -1110,9 +1294,9 @@
     {
       "ma": "bieu:28443090",
       "ten": "- - Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Sản phẩm thuộc phân nhóm 2844.30 của quý khách là thori và các hợp chất của nó, hay là hợp kim, chất phân tán (kể cả gốm kim loại), sản phẩm gốm và hỗn hợp có chứa urani đã làm nghèo U235, thori hoặc các hợp chất của các sản phẩm này?",
       "lyDo": "Hợp kim, chất phân tán, sản phẩm gốm và hỗn hợp chứa urani làm nghèo U 235, thori hoặc hợp chất của chúng.",
       "dieuKienIds": [
         "hs:bieu:284430:8201",
@@ -1138,9 +1322,9 @@
     {
       "ma": "bieu:28444100",
       "ten": "- - Triti và các hợp chất của nó; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa triti hoặc các hợp chất của nó",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhánh 2844.4 của quý khách có phải là chất thải phóng xạ (2844.44.00) không, và chứa cụ thể những nguyên tố hay đồng vị phóng xạ nào (thuộc danh mục 2844.41.00, 2844.42.00 hay 2844.43.00)?",
       "lyDo": "Dòng 8 số duy nhất của 2844.41.",
       "dieuKienIds": [
         "hs:bieu:28444100:8201"
@@ -1157,9 +1341,9 @@
     {
       "ma": "bieu:28444200",
       "ten": "- - Actini-225, actini-227, californi-253, curi-240, curi-241, curi-242, curi-243, curi-244, einsteini-253, einsteini-254, gadolini-148, poloni-208, poloni- 209, poloni-210, radi-223, urani-230 hoặc urani-232, và các hợp chất của chúng; hợp kim, chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp chứa các nguyên tố hoặc các hợp chất này",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhánh 2844.4 của quý khách có phải là chất thải phóng xạ (2844.44.00) không, và chứa cụ thể những nguyên tố hay đồng vị phóng xạ nào (thuộc danh mục 2844.41.00, 2844.42.00 hay 2844.43.00)?",
       "lyDo": "Dòng 8 số duy nhất của 2844.42.",
       "dieuKienIds": [
         "hs:bieu:28444200:8201"
@@ -1176,12 +1360,13 @@
     {
       "ma": "bieu:28444300",
       "ten": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhánh 2844.4 của quý khách có phải là chất thải phóng xạ (2844.44.00) không, và chứa cụ thể những nguyên tố hay đồng vị phóng xạ nào (thuộc danh mục 2844.41.00, 2844.42.00 hay 2844.43.00)?",
       "lyDo": "Dòng 8 số duy nhất của 2844.43.",
       "dieuKienIds": [
-        "hs:bieu:28444300:8201"
+        "hs:bieu:28444300:8201",
+        "hs:bieu:28444300:8202"
       ],
       "loaiAnhEm": [],
       "canCu": [
@@ -1195,9 +1380,9 @@
     {
       "ma": "bieu:28444400",
       "ten": "- - Phế liệu phóng xạ",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhánh 2844.4 của quý khách có phải là chất thải phóng xạ (2844.44.00) không, và chứa cụ thể những nguyên tố hay đồng vị phóng xạ nào (thuộc danh mục 2844.41.00, 2844.42.00 hay 2844.43.00)?",
       "lyDo": "Dòng 8 số duy nhất của 2844.44.",
       "dieuKienIds": [
         "hs:bieu:28444400:8201"

@@ -134,10 +134,6 @@
         "axit sulphuric",
         "axit sulphuric bốc khói (oleum)"
       ],
-      "tapDu": [
-        "axit sulphuric",
-        "axit sulphuric bốc khói (oleum)"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2807:ct:2#1",
       "moNguonVanTay": "ed288e7f7fe49a5ddc7ea62e07eb1696ccf3c23b2cebcf268a4978b8b6a32c0b",
@@ -181,10 +177,6 @@
         "axit sulphuric",
         "axit sulphuric bốc khói (oleum)"
       ],
-      "tapDu": [
-        "axit sulphuric",
-        "axit sulphuric bốc khói (oleum)"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2807:ct:2#1",
       "moNguonVanTay": "ed288e7f7fe49a5ddc7ea62e07eb1696ccf3c23b2cebcf268a4978b8b6a32c0b",
@@ -212,14 +204,14 @@
       "nut": "bieu:28070090",
       "loai": "DIEU_KIEN",
       "ve": 0,
-      "phu": false,
+      "phu": true,
       "kieu": "SO",
       "mo": "NGUONG",
-      "nguong": "hs:bieu:28070090:7401",
+      "nguong": "hs:bieu:28070010:7401",
       "nguon": "bieu:28070090#1",
       "trich": "- Loại khác",
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
-      "cauHoi": "Hàng hóa có phải là axit sulphuric có hàm lượng H2SO4 từ 80% tính theo trọng lượng trở xuống hoặc axit sulphuric bốc khói (oleum) không?"
+      "cauHoi": "Mặt hàng thuộc nhóm 28.07 có phải là loại khác ngoài axit sulphuric có hàm lượng H2SO4 trên 80% tính theo trọng lượng (như axit sulphuric có hàm lượng H2SO4 từ 80% trở xuống hoặc oleum) không?"
     },
     {
       "id": "hs:bieu:2807:8203",
@@ -281,9 +273,9 @@
     {
       "ma": "bieu:28070010",
       "ten": "- Axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng là axit sulphuric thông thường có hàm lượng H2SO4 trên 80% tính theo trọng lượng hay là axit sulphuric bốc khói (oleum)?",
       "lyDo": "Dòng 2807.00.10 xác định bằng ngưỡng định lượng rõ ràng: axit sulphuric chứa H2SO4 trên 80% tính theo trọng lượng.",
       "dieuKienIds": [
         "hs:bieu:28070010:8201"

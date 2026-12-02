@@ -75,7 +75,7 @@
     "khongCanhTranh": [
       {
         "nhom": "bieu:2815",
-        "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với dithionit và sulphoxylat thuộc nhóm 28.31.",
+        "lyDo": "Nhóm 2815 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với dithionit và sulphoxylat thuộc nhóm 28.31.",
         "canCu": [
           {
             "idCau": "bieu:2815#1",
@@ -86,7 +86,7 @@
       },
       {
         "nhom": "bieu:3204",
-        "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với dithionit và sulphoxylat thuộc nhóm 28.31.",
+        "lyDo": "Nhóm 3204 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với dithionit và sulphoxylat thuộc nhóm 28.31.",
         "canCu": [
           {
             "idCau": "bieu:3204#1",
@@ -168,14 +168,14 @@
           "nguon": "bieu:2815#1",
           "trich": "Natri hydroxit (xút ăn da); kali hydroxit (potash ăn da); natri peroxit hoặc kali peroxit",
           "vanTay": "e35664d6b0a31924a0f72a5a35fe036515ef337ed474854f79f01d603710a5ae",
-          "lyDo": "Nhóm 2815 không trùng phạm vi phân loại với dithionit và sulphoxylat thuộc nhóm 28.31."
+          "lyDo": "Nhóm 2815 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với dithionit và sulphoxylat thuộc nhóm 28.31."
         },
         {
           "nhom": "bieu:3204",
           "nguon": "bieu:3204#1",
           "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
           "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
-          "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với dithionit và sulphoxylat thuộc nhóm 28.31."
+          "lyDo": "Nhóm 3204 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với dithionit và sulphoxylat thuộc nhóm 28.31."
         }
       ],
       "trich": "Dithionit và sulphoxylat",
@@ -247,17 +247,7 @@
       "nguon": "bieu:283190#1",
       "trich": "- Loại khác",
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
-      "cauHoi": "Hàng hóa có phải là dithionit hoặc sulphoxylat của kim loại khác trừ natri (như của kali, canxi, magie, kẽm) không?",
-      "tapDu": [
-        "natri dithionit",
-        "natri hydrosulphit",
-        "natri sulphoxylat",
-        "natri fomaldehyt sulphoxylat",
-        "dithionit và sulphoxylat của kali",
-        "dithionit và sulphoxylat của canxi",
-        "dithionit và sulphoxylat của magie",
-        "dithionit và sulphoxylat của kẽm"
-      ],
+      "cauHoi": "Hàng hóa có phải là dithionit hoặc sulphoxylat của kim loại khác (trừ của natri) không?",
       "moNguon": "nhom:2831:ct:3#1",
       "moNguonVanTay": "7abe38d27934eaf247eaf0671053f232b155b8a988265f5d7b329a3eae37c70b"
     },
@@ -281,16 +271,6 @@
       "trich": "- Loại khác",
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
       "cauHoi": "Hàng hóa có phải là dithionit hoặc sulphoxylat của kim loại khác trừ natri thuộc mã 2831.90.00 không?",
-      "tapDu": [
-        "natri dithionit",
-        "natri hydrosulphit",
-        "natri sulphoxylat",
-        "natri fomaldehyt sulphoxylat",
-        "dithionit và sulphoxylat của kali",
-        "dithionit và sulphoxylat của canxi",
-        "dithionit và sulphoxylat của magie",
-        "dithionit và sulphoxylat của kẽm"
-      ],
       "moNguon": "nhom:2831:ct:3#1",
       "moNguonVanTay": "7abe38d27934eaf247eaf0671053f232b155b8a988265f5d7b329a3eae37c70b"
     }

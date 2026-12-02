@@ -91,7 +91,7 @@
     "khongCanhTranh": [
       {
         "nhom": "bieu:3204",
-        "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32.",
+        "lyDo": "Nhóm 3204 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với sulphit; thiosulphat thuộc nhóm 28.32.",
         "canCu": [
           {
             "idCau": "bieu:3204#1",
@@ -102,7 +102,7 @@
       },
       {
         "nhom": "bieu:3809",
-        "lyDo": "Nhóm 3809 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32.",
+        "lyDo": "Nhóm 3809 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với sulphit; thiosulphat thuộc nhóm 28.32.",
         "canCu": [
           {
             "idCau": "bieu:3809#1",
@@ -113,7 +113,7 @@
       },
       {
         "nhom": "bieu:4702",
-        "lyDo": "Nhóm 4702 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32.",
+        "lyDo": "Nhóm 4702 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với sulphit; thiosulphat thuộc nhóm 28.32.",
         "canCu": [
           {
             "idCau": "bieu:4702#1",
@@ -202,21 +202,21 @@
           "nguon": "bieu:3204#1",
           "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
           "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231",
-          "lyDo": "Nhóm 3204 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32."
+          "lyDo": "Nhóm 3204 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với sulphit; thiosulphat thuộc nhóm 28.32."
         },
         {
           "nhom": "bieu:3809",
           "nguon": "bieu:3809#1",
           "trich": "Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
           "vanTay": "9b9af3ebf02e4ee374267b4e2dd253dcf8d583fba2dfe22b743e3356b06adc57",
-          "lyDo": "Nhóm 3809 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32."
+          "lyDo": "Nhóm 3809 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với sulphit; thiosulphat thuộc nhóm 28.32."
         },
         {
           "nhom": "bieu:4702",
           "nguon": "bieu:4702#1",
           "trich": "Bột giấy hóa học từ gỗ, loại hòa tan",
           "vanTay": "ae2478a5ac16cb2637da15254f9d4fa5042339b136bb2479da30ec8beb727737",
-          "lyDo": "Nhóm 4702 không trùng phạm vi phân loại với sulphit; thiosulphat thuộc nhóm 28.32."
+          "lyDo": "Nhóm 4702 khác phạm vi đối tượng theo nội dung tên nhóm được trích dẫn với sulphit; thiosulphat thuộc nhóm 28.32."
         }
       ],
       "trich": "Sulphit; thiosulphat",
@@ -368,6 +368,67 @@
       "cauHoi": "Hàng hóa có phải là muối thiosulphat thuộc mã 2832.30.00 không?",
       "moNguon": "nhom:2832:ct:20#1",
       "moNguonVanTay": "0a906048fe332e3bcf20b526001129150cfaf4a92e2ef8549be4656cc4d42fa3"
+    },
+    {
+      "id": "hs:bieu:283220:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:283220",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "ban-chat-hoa-hoc",
+      "daTri": false,
+      "tap": [
+        "natri sulphit",
+        "natri hydro sulphit",
+        "natri bisulphit",
+        "dinatri disulphit",
+        "natri metabisulphit"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:283220#1",
+      "trich": "- Sulphit khác",
+      "vanTay": "9bfdac50ba7175d5868e7cf26c7dc7b89a60d65050903695b2138c3d9ab32b37",
+      "moNguon": "bieu:283220#1",
+      "moNguonVanTay": "9bfdac50ba7175d5868e7cf26c7dc7b89a60d65050903695b2138c3d9ab32b37",
+      "cauHoi": "Mặt hàng có phải là các sulphit của natri (thuộc phân nhóm 2832.10) không?"
+    },
+    {
+      "id": "hs:bieu:28322000:8202",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:28322000",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "ban-chat-hoa-hoc",
+      "daTri": false,
+      "tap": [
+        "natri sulphit",
+        "natri hydro sulphit",
+        "natri bisulphit",
+        "dinatri disulphit",
+        "natri metabisulphit"
+      ],
+      "mo": "DINH_NGHIA_LUAT",
+      "nguon": "bieu:28322000#1",
+      "trich": "- Sulphit khác",
+      "vanTay": "9bfdac50ba7175d5868e7cf26c7dc7b89a60d65050903695b2138c3d9ab32b37",
+      "moNguon": "bieu:28322000#1",
+      "moNguonVanTay": "9bfdac50ba7175d5868e7cf26c7dc7b89a60d65050903695b2138c3d9ab32b37",
+      "cauHoi": "Mặt hàng có phải là các sulphit của natri (thuộc phân nhóm 2832.10) không?"
+    },
+    {
+      "id": "hs:bieu:2832:8301",
+      "loai": "GIAI_CHONG",
+      "nut": "bieu:2832",
+      "cap": [
+        "bieu:283210",
+        "bieu:283220"
+      ],
+      "cach": "TRU",
+      "nguon": "bieu:283220#1",
+      "trich": "- Sulphit khác",
+      "vanTay": "9bfdac50ba7175d5868e7cf26c7dc7b89a60d65050903695b2138c3d9ab32b37"
     }
   ],
   "ma6": [
@@ -406,7 +467,8 @@
       "cauHoi": null,
       "lyDo": "Chú giải mục (A)(2) đến (5) định nghĩa rõ các muối sulphit khác của amoni, kali, canxi, magie, kẽm, crom.",
       "dieuKienIds": [
-        "hs:bieu:283220:8201"
+        "hs:bieu:283220:8201",
+        "hs:bieu:283220:8202"
       ],
       "loaiAnhEm": [
         "bieu:283210",
@@ -501,7 +563,8 @@
       "cauHoi": null,
       "lyDo": "Mã 8 số 2832.20.00 trùng hoàn toàn phạm vi phân nhóm 2832.20.",
       "dieuKienIds": [
-        "hs:bieu:28322000:8201"
+        "hs:bieu:28322000:8201",
+        "hs:bieu:28322000:8202"
       ],
       "loaiAnhEm": [],
       "canCu": [

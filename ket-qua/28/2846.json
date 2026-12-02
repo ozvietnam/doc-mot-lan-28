@@ -162,11 +162,7 @@
       "vanTay": "00183a0bc45f7781368e140148554b9946559af81f242e1694e6e139894298f2",
       "cauHoi": "Mặt hàng có phải là hợp chất xeri không?",
       "moNguon": "nhom:2846:ct:3#1",
-      "moNguonVanTay": "db453d5b1b5c43374a211be78555553aaf358442ceffbd6fe60a5bc71b0d864b",
-      "tapDu": [
-        "hợp chất xeri",
-        "hợp chất của kim loại đất hiếm khác, ytri, scandi hoặc hỗn hợp"
-      ]
+      "moNguonVanTay": "db453d5b1b5c43374a211be78555553aaf358442ceffbd6fe60a5bc71b0d864b"
     },
     {
       "id": "hs:bieu:28461000:8201",
@@ -186,11 +182,7 @@
       "vanTay": "00183a0bc45f7781368e140148554b9946559af81f242e1694e6e139894298f2",
       "cauHoi": "Mặt hàng có phải là hợp chất xeri không?",
       "moNguon": "nhom:2846:ct:3#1",
-      "moNguonVanTay": "db453d5b1b5c43374a211be78555553aaf358442ceffbd6fe60a5bc71b0d864b",
-      "tapDu": [
-        "hợp chất xeri",
-        "hợp chất của kim loại đất hiếm khác, ytri, scandi hoặc hỗn hợp"
-      ]
+      "moNguonVanTay": "db453d5b1b5c43374a211be78555553aaf358442ceffbd6fe60a5bc71b0d864b"
     },
     {
       "id": "hs:bieu:284690:8201",
@@ -210,11 +202,7 @@
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
       "cauHoi": "Mặt hàng có phải là hợp chất của kim loại đất hiếm khác, của ytri, của scandi hoặc của hỗn hợp các kim loại này (trừ hợp chất xeri) không?",
       "moNguon": "nhom:2846:ct:1#1",
-      "moNguonVanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8",
-      "tapDu": [
-        "hợp chất xeri",
-        "hợp chất của kim loại đất hiếm khác, ytri, scandi hoặc hỗn hợp"
-      ]
+      "moNguonVanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8"
     },
     {
       "id": "hs:bieu:28469000:8201",
@@ -234,11 +222,7 @@
       "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe",
       "cauHoi": "Mặt hàng có phải là hợp chất của kim loại đất hiếm khác, của ytri, của scandi hoặc của hỗn hợp các kim loại này (trừ hợp chất xeri) không?",
       "moNguon": "nhom:2846:ct:1#1",
-      "moNguonVanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8",
-      "tapDu": [
-        "hợp chất xeri",
-        "hợp chất của kim loại đất hiếm khác, ytri, scandi hoặc hỗn hợp"
-      ]
+      "moNguonVanTay": "7216eec626cba9b8e92b26996a93d08feb6011a8f7b8096db8ccc0de3956f4d8"
     },
     {
       "id": "hs:bieu:2846:8203",
@@ -258,15 +242,75 @@
       "trich": "Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này",
       "nguon": "bieu:2846#1",
       "vanTay": "44e20fdd924d8a158aaeee7659a69a2020eb55be0c656c7c9a6d3105fcf47387"
+    },
+    {
+      "id": "hs:bieu:2846:8204",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2846",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2846",
+      "daTri": false,
+      "tap": [
+        "Hỗn hợp các muối của kim loại đất hiếm có các anion khác nhau được pha trộn có chủ định (nhóm 38.24)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2846:ct:1#3",
+      "trich": "Do đó, ví dụm nhóm này không bao gồm hỗn hợp của các nitrat europi và samari với muối oxalat hoặc một hồn hợp của clorua xeri và sunphat xeri vì những ví dụ này không phải là các hợp chất bắt nguồn trực tiếp từ hỗn hợp của các nguyên tố, nhưng chúng là hỗn hợp của các hợp chất, điều đó có thể xem là đủ được tạo ra có chủ định cho mục đích đặc biệt và vì vậy nó được xếp vào nhóm 38.24.",
+      "vanTay": "b73734ada77dbf736c6ab12fec5449a5d0654592d607503c898e42d189dd8902",
+      "moNguon": "nhom:2846:ct:1#3",
+      "moNguonVanTay": "b73734ada77dbf736c6ab12fec5449a5d0654592d607503c898e42d189dd8902",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.46 (Hỗn hợp các muối của kim loại đất hiếm có các anion khác nhau được pha trộn có chủ định (nhóm 38.24)) không?"
+    },
+    {
+      "id": "hs:bieu:2846:8205",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2846",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2846",
+      "daTri": false,
+      "tap": [
+        "Các hợp chất khoáng tự nhiên của kim loại đất hiếm như xenotim, gadolinit, xerit (nhóm 25.30) và monazit (nhóm 26.12)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2846:ct:13#1",
+      "trich": "(a) Các hợp chất tự nhiên của kim loại đất hiếm, ví dụ, xenotim (photphat phức), gadolinit hoặc ytebit và xerit (silicat phức) (nhóm 25.30) và monazit (phosphat của thori và của kim loại đất hiếm) (nhóm 26.12).",
+      "vanTay": "cb09fc10cc27d17c00e201fb79bc5670a4f92e2d6cb5688f557e96dec454530f",
+      "moNguon": "nhom:2846:ct:13#1",
+      "moNguonVanTay": "cb09fc10cc27d17c00e201fb79bc5670a4f92e2d6cb5688f557e96dec454530f",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.46 (Các hợp chất khoáng tự nhiên của kim loại đất hiếm như xenotim, gadolinit, xerit (nhóm 25.30) và monazit (nhóm 26.12)) không?"
+    },
+    {
+      "id": "hs:bieu:2846:8206",
+      "loai": "DIEU_KIEN",
+      "nut": "bieu:2846",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "loai-tru-nhom-2846",
+      "daTri": false,
+      "tap": [
+        "Muối và các hợp chất khác của prometi (nguyên tố phóng xạ, nhóm 28.44); kim loại đất hiếm, ytri, scandi ở dạng đơn chất hoặc hợp kim (nhóm 28.05)"
+      ],
+      "mo": "MO_TA_HUONG_DAN",
+      "nguon": "nhom:2846:ct:14#1",
+      "trich": "(b) Muối và các hợp chất khác, hữu cơ hoặc vô cơ, của prometi (nhóm 28.44)",
+      "vanTay": "1302ea319c5dc6bedce4c61c0f63e850edac03d693fb81c3b1286f4841d959c1",
+      "moNguon": "nhom:2846:ct:14#1",
+      "moNguonVanTay": "1302ea319c5dc6bedce4c61c0f63e850edac03d693fb81c3b1286f4841d959c1",
+      "cauHoi": "Mặt hàng có thuộc diện bị loại trừ khỏi nhóm 28.46 (Muối và các hợp chất khác của prometi (nguyên tố phóng xạ, nhóm 28.44); kim loại đất hiếm, ytri, scandi ở dạng đơn chất hoặc hợp kim (nhóm 28.05)) không?"
     }
   ],
   "ma6": [
     {
       "ma": "bieu:284610",
       "ten": "- Hợp chất xeri",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.46 của quý khách là hợp chất riêng của xeri hay hợp chất của kim loại đất hiếm khác (hoặc hỗn hợp các kim loại đất hiếm)?",
       "lyDo": "Hợp chất xeri theo quy tắc 1 và 6.",
       "dieuKienIds": [
         "hs:bieu:2846:8201",
@@ -286,9 +330,9 @@
     {
       "ma": "bieu:284690",
       "ten": "- Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.46 của quý khách là hợp chất riêng của xeri hay hợp chất của kim loại đất hiếm khác (hoặc hỗn hợp các kim loại đất hiếm)?",
       "lyDo": "Hợp chất của kim loại đất hiếm khác, của ytri, của scandi hoặc của hỗn hợp các kim loại này sau khi loại trừ hợp chất xeri (2846.10).",
       "dieuKienIds": [
         "hs:bieu:2846:8201",
@@ -315,9 +359,9 @@
     {
       "ma": "bieu:28461000",
       "ten": "- Hợp chất xeri",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.46 của quý khách là các hợp chất của xeri hay là hỗn hợp chứa cả xeri và kim loại đất hiếm khác?",
       "lyDo": "Dòng 8 số duy nhất của 2846.10.",
       "dieuKienIds": [
         "hs:bieu:28461000:8201"
@@ -334,9 +378,9 @@
     {
       "ma": "bieu:28469000",
       "ten": "- Loại khác",
-      "ketQua": "ĐÚNG",
-      "lyDoChuaChot": null,
-      "cauHoi": null,
+      "ketQua": "CHƯA ĐỦ DỮ KIỆN",
+      "lyDoChuaChot": "DIEM_MO_HO",
+      "cauHoi": "Mặt hàng thuộc nhóm 28.46 của quý khách là các hợp chất vô cơ hoặc hữu cơ của các kim loại đất hiếm khác, của yttri, của scandi hoặc của các hỗn hợp kim loại này hay là hỗn hợp chứa cả xeri và kim loại đất hiếm khác?",
       "lyDo": "Dòng 8 số duy nhất của 2846.90.",
       "dieuKienIds": [
         "hs:bieu:28469000:8201"

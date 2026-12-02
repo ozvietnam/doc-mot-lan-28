@@ -195,11 +195,6 @@
         "axit phosphoric",
         "axit polyphosphoric, đã hoặc chưa xác định về mặt hóa học"
       ],
-      "tapDu": [
-        "diphospho pentaoxit",
-        "axit phosphoric",
-        "axit polyphosphoric, đã hoặc chưa xác định về mặt hóa học"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2809:ct:1#1",
       "moNguonVanTay": "f2b85f1d09e45ea415e772169a71ff3e280d82b5055858cf73f71266a609eabd",
@@ -241,11 +236,6 @@
       "tap": [
         "diphospho pentaoxit"
       ],
-      "tapDu": [
-        "diphospho pentaoxit",
-        "axit phosphoric",
-        "axit polyphosphoric, đã hoặc chưa xác định về mặt hóa học"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2809:ct:3#1",
       "moNguonVanTay": "35562271a6899a40265c59ab8d2318327800a0e1e111cdbb0607da6002988cea",
@@ -266,11 +256,6 @@
       "tap": [
         "diphospho pentaoxit"
       ],
-      "tapDu": [
-        "diphospho pentaoxit",
-        "axit phosphoric",
-        "axit polyphosphoric, đã hoặc chưa xác định về mặt hóa học"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2809:ct:3#1",
       "moNguonVanTay": "35562271a6899a40265c59ab8d2318327800a0e1e111cdbb0607da6002988cea",
@@ -289,11 +274,6 @@
       "truc": "hopChatPhospho2809",
       "daTri": false,
       "tap": [
-        "axit phosphoric",
-        "axit polyphosphoric, đã hoặc chưa xác định về mặt hóa học"
-      ],
-      "tapDu": [
-        "diphospho pentaoxit",
         "axit phosphoric",
         "axit polyphosphoric, đã hoặc chưa xác định về mặt hóa học"
       ],
@@ -317,10 +297,6 @@
       "tap": [
         "loại dùng cho thực phẩm"
       ],
-      "tapDu": [
-        "loại dùng cho thực phẩm",
-        "loại khác không dùng cho thực phẩm"
-      ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "sen:28092031:1#2",
       "moNguonVanTay": "04d89f4c2724226ab32f083ec4b82ec2c4e81a349a0f26f570a2bfaee2045903",
@@ -341,11 +317,6 @@
       "tap": [
         "axit hypophosphoric"
       ],
-      "tapDu": [
-        "axit hypophosphoric",
-        "axit phosphoric",
-        "axit polyphosphoric khác"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2809:ct:18#1",
       "moNguonVanTay": "10e2ec9da9683ed1b3e289ca2b6a6bef043e156f90828ec6bc2f207aa9f0dfea",
@@ -365,11 +336,6 @@
       "daTri": false,
       "tap": [
         "axit phosphoric"
-      ],
-      "tapDu": [
-        "axit hypophosphoric",
-        "axit phosphoric",
-        "axit polyphosphoric khác"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2809:ct:6#1",
@@ -392,11 +358,6 @@
         "axit hypophosphoric",
         "axit phosphoric"
       ],
-      "tapDu": [
-        "axit hypophosphoric",
-        "axit phosphoric",
-        "axit polyphosphoric khác"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2809:ct:11#1",
       "moNguonVanTay": "0ae3fdf1c02692746c4d27f5787feb8cb7c6f4b13bc2544bbe3001eb9a76dd82",
@@ -416,10 +377,6 @@
       "daTri": false,
       "tap": [
         "loại dùng cho thực phẩm"
-      ],
-      "tapDu": [
-        "loại dùng cho thực phẩm",
-        "loại khác không dùng cho thực phẩm"
       ],
       "mo": "MO_TA_HUONG_DAN",
       "moNguon": "sen:28092031:1#2",
@@ -441,11 +398,6 @@
       "tap": [
         "axit hypophosphoric"
       ],
-      "tapDu": [
-        "axit hypophosphoric",
-        "axit phosphoric",
-        "axit polyphosphoric khác"
-      ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2809:ct:18#1",
       "moNguonVanTay": "10e2ec9da9683ed1b3e289ca2b6a6bef043e156f90828ec6bc2f207aa9f0dfea",
@@ -465,11 +417,6 @@
       "daTri": false,
       "tap": [
         "axit phosphoric"
-      ],
-      "tapDu": [
-        "axit hypophosphoric",
-        "axit phosphoric",
-        "axit polyphosphoric khác"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2809:ct:6#1",
@@ -491,11 +438,6 @@
       "tap": [
         "axit hypophosphoric",
         "axit phosphoric"
-      ],
-      "tapDu": [
-        "axit hypophosphoric",
-        "axit phosphoric",
-        "axit polyphosphoric khác"
       ],
       "mo": "DINH_NGHIA_LUAT",
       "moNguon": "nhom:2809:ct:11#1",
