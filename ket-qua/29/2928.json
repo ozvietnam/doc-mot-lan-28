@@ -1,0 +1,285 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2928",
+    "nut": "bieu:2928",
+    "chuong": "29",
+    "ten": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "785ba944a534befe31b8989c8dd973e491bf3dc2ff3ce7c569d9703f1ae7ca60",
+    "canCu": [
+      {
+        "idCau": "bieu:2928#1",
+        "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin",
+        "vanTay": "f22722d8e6c6e486428a37be9f2ae89a6d3d71d6dd992e3e8477b339a9d2892a"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2928:ct:1#1",
+        "trich": "Nhóm này không bao gồm hydrazin hoặc hydroxylamin hoặc muối vô cơ của chúng (nhóm 28.25) mà chỉ bao gồm các dẫn xuất hữu cơ của chúng.",
+        "vanTay": "699624db08d6a47bd0d9c8e41fc98b33fbb55556aad101f6e034ca4211d0f2e5"
+      },
+      {
+        "idCau": "nhom:2928:ct:10#1",
+        "trich": "(5) Benzylphenylhydrazin.",
+        "vanTay": "44513ce12e68c51d7e0f18fe370de0948d4789b5b22b15e405a2f8e351234998"
+      },
+      {
+        "idCau": "nhom:2928:ct:11#1",
+        "trich": "(6) Naphthylhydrazin.",
+        "vanTay": "cf2dc7c22cdeb7beac3e85e496c8c68d736fcf0729cb332eca04848e7291fa9a"
+      },
+      {
+        "idCau": "nhom:2928:ct:12#1",
+        "trich": "(7) Phenylhydroxylamin.",
+        "vanTay": "a045d4d2c32a3e0219927cdb5758d8aa28fe411d87488d76564a44f6ba8f8623"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.28 (Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2928#1",
+            "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin",
+            "vanTay": "f22722d8e6c6e486428a37be9f2ae89a6d3d71d6dd992e3e8477b339a9d2892a"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2928:ct:1#1",
+            "trich": "Nhóm này không bao gồm hydrazin hoặc hydroxylamin hoặc muối vô cơ của chúng (nhóm 28.25) mà chỉ bao gồm các dẫn xuất hữu cơ của chúng.",
+            "vanTay": "699624db08d6a47bd0d9c8e41fc98b33fbb55556aad101f6e034ca4211d0f2e5"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nhóm này không bao gồm hydrazin hoặc hydroxylamin hoặc muối vô cơ của chúng (nhóm 28.25) mà chỉ bao gồm các dẫn xuất hữu cơ của chúng.",
+        "dich": "bieu:2825",
+        "canCu": [
+          {
+            "idCau": "nhom:2928:ct:1#1",
+            "trich": "Nhóm này không bao gồm hydrazin hoặc hydroxylamin hoặc muối vô cơ của chúng (nhóm 28.25) mà chỉ bao gồm các dẫn xuất hữu cơ của chúng.",
+            "vanTay": "699624db08d6a47bd0d9c8e41fc98b33fbb55556aad101f6e034ca4211d0f2e5"
+          }
+        ]
+      },
+      {
+        "moTa": "Nitrosophenol, là đồng phân hỗ biến của quinon oxim, và nitrosoamin là đồng phân hỗ biến của quinoneimin oxim, bị loại trừ khỏi nhóm này (xem Chú giải Chi tiết nhóm 29.08 và 29.21)",
+        "dich": "bieu:2908",
+        "canCu": [
+          {
+            "idCau": "nhom:2928:ct:4#1",
+            "trich": "Nitrosophenol, là đồng phân hỗ biến của quinon oxim, và nitrosoamin là đồng phân hỗ biến của quinoneimin oxim, bị loại trừ khỏi nhóm này (xem Chú giải Chi tiết nhóm 29.08 và 29.21)",
+            "vanTay": "5ee94b99074154897929766c686b99f4bb08441efb9653ffa3e2611be796ac17"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2928",
+        "truc": "Phân nhánh cấp dưới của bieu:2928 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:292800"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:292800#1",
+            "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin",
+            "vanTay": "f22722d8e6c6e486428a37be9f2ae89a6d3d71d6dd992e3e8477b339a9d2892a"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292800",
+        "truc": "Phân nhánh cấp dưới của bieu:292800 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29280010",
+          "bieu:29280090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29280010#1",
+            "trich": "- Linuron",
+            "vanTay": "f948c6e3258c2edcad249b993a574fe6007e70cac7d0feb36747792047c87be4"
+          },
+          {
+            "idCau": "bieu:29280090#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2928:8101",
+      "nut": "bieu:2928",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin\" tại bieu:2928 không?",
+      "nguon": "bieu:2928#1",
+      "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin",
+      "vanTay": "f22722d8e6c6e486428a37be9f2ae89a6d3d71d6dd992e3e8477b339a9d2892a"
+    },
+    {
+      "id": "hs:bieu:292800:8101",
+      "nut": "bieu:292800",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2928",
+      "daTri": false,
+      "tap": [
+        "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin\" tại bieu:292800 không?",
+      "nguon": "bieu:292800#1",
+      "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin",
+      "vanTay": "f22722d8e6c6e486428a37be9f2ae89a6d3d71d6dd992e3e8477b339a9d2892a"
+    },
+    {
+      "id": "hs:bieu:29280010:8101",
+      "nut": "bieu:29280010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292800",
+      "daTri": false,
+      "tap": [
+        "Linuron"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Linuron\" tại bieu:29280010 không?",
+      "nguon": "bieu:29280010#1",
+      "trich": "- Linuron",
+      "vanTay": "f948c6e3258c2edcad249b993a574fe6007e70cac7d0feb36747792047c87be4"
+    },
+    {
+      "id": "hs:bieu:29280090:8101",
+      "nut": "bieu:29280090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292800",
+      "daTri": false,
+      "tap": [
+        "Linuron"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Linuron\" (bị loại trừ khỏi nhánh Loại khác bieu:29280090) không?",
+      "nguon": "bieu:29280010#1",
+      "trich": "- Linuron",
+      "vanTay": "f948c6e3258c2edcad249b993a574fe6007e70cac7d0feb36747792047c87be4"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:292800",
+      "maSo": "292800",
+      "cap": 6,
+      "ten": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2928 thỏa mãn trực tiếp mô tả của mã 292800: Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292800:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292800#1",
+          "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin",
+          "vanTay": "f22722d8e6c6e486428a37be9f2ae89a6d3d71d6dd992e3e8477b339a9d2892a"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29280010",
+      "maSo": "29280010",
+      "cap": 8,
+      "ten": "- Linuron",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2928 thỏa mãn trực tiếp mô tả của mã 29280010: Linuron.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29280010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29280010#1",
+          "trich": "- Linuron",
+          "vanTay": "f948c6e3258c2edcad249b993a574fe6007e70cac7d0feb36747792047c87be4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29280090",
+      "maSo": "29280090",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29280090) cho các hợp chất thuộc bieu:292800 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29280090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29280010",
+          "maSo": "29280010",
+          "lyDo": "Không thuộc loại: Linuron",
+          "canCu": [
+            {
+              "idCau": "bieu:29280010#1",
+              "trich": "- Linuron",
+              "vanTay": "f948c6e3258c2edcad249b993a574fe6007e70cac7d0feb36747792047c87be4"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29280090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

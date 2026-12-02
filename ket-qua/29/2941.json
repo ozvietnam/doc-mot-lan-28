@@ -1,0 +1,1252 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2941",
+    "nut": "bieu:2941",
+    "chuong": "29",
+    "ten": "Kháng sinh",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "620ea9669084e0556cd753b6aebcc263610f31943b54821db19733205811752d",
+    "canCu": [
+      {
+        "idCau": "bieu:2941#1",
+        "trich": "Kháng sinh",
+        "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2941:ct:1#1",
+        "trich": "Kháng sinh là những chất được tiết ra bởi các vi sinh vật sống mà có tác dụng giết chết các vi sinh vật khác hoặc ức chế sự tăng trưởng của chúng.",
+        "vanTay": "a99c1d04e66ebd18849a87675295ea0753cb0ae86d5d5b97a84e0ec35da7e439"
+      },
+      {
+        "idCau": "nhom:2941:ct:1#2",
+        "trich": "Chúng được sử dụng chủ yếu bởi tác dụng ức chế mạnh mẽ của chúng trên các vi sinh vật gây bệnh, đặc biệt là vi khuẩn hoặc nấm, hoặc trong một số trường hợp trên khối ung thư.",
+        "vanTay": "791f53050f899cd60c7b9afba1a561f3baba7f45893468b9fff58167177be3c9"
+      },
+      {
+        "idCau": "nhom:2941:ct:1#3",
+        "trich": "Chúng có thể có hiệu quả ở nồng độ một vài microgram trên mỗi ml máu.",
+        "vanTay": "26ad1914f69e5f31f31aad92a3afb9ae20f3bb5053a7f05eb0f4d1340ed5bc9f"
+      },
+      {
+        "idCau": "nhom:2941:ct:10#1",
+        "trich": "(7) Các kháng sinh khác, ví dụ, sarkomycin, vacomycin.",
+        "vanTay": "ade2fd21c8dd50383056e2281533a948c9db133738ad52a4cd73863807cc3585"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.41 (Kháng sinh) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2941:ct:1#1",
+            "trich": "Kháng sinh là những chất được tiết ra bởi các vi sinh vật sống mà có tác dụng giết chết các vi sinh vật khác hoặc ức chế sự tăng trưởng của chúng.",
+            "vanTay": "a99c1d04e66ebd18849a87675295ea0753cb0ae86d5d5b97a84e0ec35da7e439"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nhóm này không bao gồm:",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2941:ct:14#1",
+            "trich": "Nhóm này không bao gồm:",
+            "vanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3204",
+        "tenNhom": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.41 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Kháng sinh\" theo Chú giải 1 Chương 29; còn nhóm 32.04 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "2925",
+        "tenNhom": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin",
+        "phanRanh": "Trong Chương 29, nhóm 29.41 (Kháng sinh) và nhóm 29.25 (Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:2925#1",
+            "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin",
+            "vanTay": "9ad7219d38c1cd4b493902b64d083189f374892af44ccece1ed06cff8b1b21c3"
+          }
+        ]
+      },
+      {
+        "nhom": "2937",
+        "tenNhom": "Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon",
+        "phanRanh": "Trong Chương 29, nhóm 29.41 (Kháng sinh) và nhóm 29.37 (Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:2937#1",
+            "trich": "Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon",
+            "vanTay": "e0d7a623951c43ed6ae37707ebf491141d9fc48ac25adec204b712136888beea"
+          }
+        ]
+      },
+      {
+        "nhom": "3504",
+        "tenNhom": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa",
+        "phanRanh": "Nhóm 29.41 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Kháng sinh\" theo Chú giải 1 Chương 29; còn nhóm 35.04 (Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa) gồm các sản phẩm thuộc Chương 35 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:3504#1",
+            "trich": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa",
+            "vanTay": "4342a22fbe54be490206777ddef4eaa06b3ce5ec33c3519551ab51e20fc11f96"
+          }
+        ]
+      },
+      {
+        "nhom": "2843",
+        "tenNhom": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+        "phanRanh": "Nhóm 29.41 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Kháng sinh\" theo Chú giải 1 Chương 29; còn nhóm 28.43 (Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:2843#1",
+            "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+            "vanTay": "343a6d428e8db7abd8383c5fb0f55644241de5470997b7c1423dcbb3ed49f50a"
+          }
+        ]
+      },
+      {
+        "nhom": "3201",
+        "tenNhom": "Chất chiết xuất để thuộc da có nguồn gốc từ thực vật; ta nanh và các muối, ete, este và các dẫn xuất khác của chúng",
+        "phanRanh": "Nhóm 29.41 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Kháng sinh\" theo Chú giải 1 Chương 29; còn nhóm 32.01 (Chất chiết xuất để thuộc da có nguồn gốc từ thực vật; ta nanh và các muối, ete, este và các dẫn xuất khác của chúng) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:3201#1",
+            "trich": "Chất chiết xuất để thuộc da có nguồn gốc từ thực vật; ta nanh và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "3e4304add9582102db50217b59ebc91a3d22fd469c5dec3ad97a87f718272144"
+          }
+        ]
+      },
+      {
+        "nhom": "2845",
+        "tenNhom": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.41 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Kháng sinh\" theo Chú giải 1 Chương 29; còn nhóm 28.45 (Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:2845#1",
+            "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385"
+          }
+        ]
+      },
+      {
+        "nhom": "3806",
+        "tenNhom": "Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại",
+        "phanRanh": "Nhóm 29.41 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Kháng sinh\" theo Chú giải 1 Chương 29; còn nhóm 38.06 (Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại) gồm các sản phẩm thuộc Chương 38 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:3806#1",
+            "trich": "Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại",
+            "vanTay": "ed6db2b38465df3b2ae101b9487a829c02af0113b53fcd7276267e0fe6f89df9"
+          }
+        ]
+      },
+      {
+        "nhom": "2852",
+        "tenNhom": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+        "phanRanh": "Nhóm 29.41 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Kháng sinh\" theo Chú giải 1 Chương 29; còn nhóm 28.52 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:2852#1",
+            "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+            "vanTay": "366a62e891c784dc2cd0f4f20f70e90aea2ef3982ab40a189ede04a1cde0c279"
+          }
+        ]
+      },
+      {
+        "nhom": "2936",
+        "tenNhom": "Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào",
+        "phanRanh": "Trong Chương 29, nhóm 29.41 (Kháng sinh) và nhóm 29.36 (Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:2936#1",
+            "trich": "Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào",
+            "vanTay": "e67302bfb6004514eea981199105a51cfbd1589e2c71b8351384ecf60fbb1baf"
+          }
+        ]
+      },
+      {
+        "nhom": "2934",
+        "tenNhom": "Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác",
+        "phanRanh": "Trong Chương 29, nhóm 29.41 (Kháng sinh) và nhóm 29.34 (Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2941#1",
+            "trich": "Kháng sinh",
+            "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+          },
+          {
+            "idCau": "bieu:2934#1",
+            "trich": "Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác",
+            "vanTay": "391f85d8a9f09fff183835f1daf2eb2ba76134b606a2d83d5d59b6e5f02a2f58"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2941",
+        "truc": "Phân nhánh cấp dưới của bieu:2941 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:294110",
+          "bieu:294120",
+          "bieu:294130",
+          "bieu:294140",
+          "bieu:294150",
+          "bieu:294190"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:294110#1",
+            "trich": "- Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng:",
+            "vanTay": "0633de9add63718a4459756aefc4afc1cedc4855763d39ad5bff733455f04a42"
+          },
+          {
+            "idCau": "bieu:294120#1",
+            "trich": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+            "vanTay": "0c93e60597cfab2d20951fcbae0620cc9b477415f41b16b2860865e7bc7e90f9"
+          },
+          {
+            "idCau": "bieu:294130#1",
+            "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+            "vanTay": "64b8cf8804112c3011ea008c4530e0ad66e18766e6df195282d812ff955d3401"
+          },
+          {
+            "idCau": "bieu:294140#1",
+            "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+            "vanTay": "4b90ec28f68280e2c7ba2592a1fae8bf980950cceb12bc6d1ced0b3ecd12a3c8"
+          },
+          {
+            "idCau": "bieu:294150#1",
+            "trich": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+            "vanTay": "4204b83154dd53450c5063122b94297efe03064675a7d5ca778552ea1d770615"
+          },
+          {
+            "idCau": "bieu:294190#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:294110",
+        "truc": "Phân nhánh cấp dưới của bieu:294110 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:2941101",
+          "bieu:29411020",
+          "bieu:29411090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:2941101#1",
+            "trich": "- - Amoxicillin và muối của nó:",
+            "vanTay": "7e5bed2d2ea57aa728a12eace3846898dee06c7c90e6e4692e387eec8db3d79a"
+          },
+          {
+            "idCau": "bieu:29411020#1",
+            "trich": "- - Ampicillin và muối của nó",
+            "vanTay": "7d0f9fd5b122d30d9b775cd6cbf3238368989ee3fe2b63fcba26a5dc11cfdf5e"
+          },
+          {
+            "idCau": "bieu:29411090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:2941101",
+        "truc": "Phân nhánh cấp dưới của bieu:2941101 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29411011",
+          "bieu:29411019"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29411011#1",
+            "trich": "- - - Không tiệt trùng (SEN)",
+            "vanTay": "19087b7e6f6321b8b3dc5ecb9733b33d596d70485843efc356f573d0d24e72fe"
+          },
+          {
+            "idCau": "bieu:29411019#1",
+            "trich": "- - - Loại khác (SEN)",
+            "vanTay": "46264c2309b12a63637ee1d58cfd61a94d931f146c6635fb3f2c066b8a802cde"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:294120",
+        "truc": "Phân nhánh cấp dưới của bieu:294120 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29412000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29412000#1",
+            "trich": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+            "vanTay": "0c93e60597cfab2d20951fcbae0620cc9b477415f41b16b2860865e7bc7e90f9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:294130",
+        "truc": "Phân nhánh cấp dưới của bieu:294130 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29413000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29413000#1",
+            "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+            "vanTay": "64b8cf8804112c3011ea008c4530e0ad66e18766e6df195282d812ff955d3401"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:294140",
+        "truc": "Phân nhánh cấp dưới của bieu:294140 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29414000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29414000#1",
+            "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+            "vanTay": "4b90ec28f68280e2c7ba2592a1fae8bf980950cceb12bc6d1ced0b3ecd12a3c8"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:294150",
+        "truc": "Phân nhánh cấp dưới của bieu:294150 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29415000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29415000#1",
+            "trich": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+            "vanTay": "4204b83154dd53450c5063122b94297efe03064675a7d5ca778552ea1d770615"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:294190",
+        "truc": "Phân nhánh cấp dưới của bieu:294190 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29419000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29419000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2941:8101",
+      "nut": "bieu:2941",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Kháng sinh"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Kháng sinh\" tại bieu:2941 không?",
+      "nguon": "bieu:2941#1",
+      "trich": "Kháng sinh",
+      "vanTay": "c61e050bf0efe811955ceec927e23fd7796502508333a0233513f16c6f98fb10"
+    },
+    {
+      "id": "hs:bieu:294110:8101",
+      "nut": "bieu:294110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng\" tại bieu:294110 không?",
+      "nguon": "bieu:294110#1",
+      "trich": "- Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng:",
+      "vanTay": "0633de9add63718a4459756aefc4afc1cedc4855763d39ad5bff733455f04a42"
+    },
+    {
+      "id": "hs:bieu:2941101:8101",
+      "nut": "bieu:2941101",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_294110",
+      "daTri": false,
+      "tap": [
+        "Amoxicillin và muối của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Amoxicillin và muối của nó\" tại bieu:2941101 không?",
+      "nguon": "bieu:2941101#1",
+      "trich": "- - Amoxicillin và muối của nó:",
+      "vanTay": "7e5bed2d2ea57aa728a12eace3846898dee06c7c90e6e4692e387eec8db3d79a"
+    },
+    {
+      "id": "hs:bieu:29411011:8101",
+      "nut": "bieu:29411011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941101",
+      "daTri": false,
+      "tap": [
+        "Không tiệt trùng (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Không tiệt trùng (SEN)\" tại bieu:29411011 không?",
+      "nguon": "bieu:29411011#1",
+      "trich": "- - - Không tiệt trùng (SEN)",
+      "vanTay": "19087b7e6f6321b8b3dc5ecb9733b33d596d70485843efc356f573d0d24e72fe"
+    },
+    {
+      "id": "hs:bieu:29411019:8101",
+      "nut": "bieu:29411019",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941101",
+      "daTri": false,
+      "tap": [
+        "Không tiệt trùng (SEN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Không tiệt trùng (SEN)\" (bị loại trừ khỏi nhánh Loại khác bieu:29411019) không?",
+      "nguon": "bieu:29411011#1",
+      "trich": "- - - Không tiệt trùng (SEN)",
+      "vanTay": "19087b7e6f6321b8b3dc5ecb9733b33d596d70485843efc356f573d0d24e72fe"
+    },
+    {
+      "id": "hs:bieu:29411020:8101",
+      "nut": "bieu:29411020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_294110",
+      "daTri": false,
+      "tap": [
+        "Ampicillin và muối của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Ampicillin và muối của nó\" tại bieu:29411020 không?",
+      "nguon": "bieu:29411020#1",
+      "trich": "- - Ampicillin và muối của nó",
+      "vanTay": "7d0f9fd5b122d30d9b775cd6cbf3238368989ee3fe2b63fcba26a5dc11cfdf5e"
+    },
+    {
+      "id": "hs:bieu:29411090:8101",
+      "nut": "bieu:29411090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_294110",
+      "daTri": false,
+      "tap": [
+        "Amoxicillin và muối của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Amoxicillin và muối của nó\" (bị loại trừ khỏi nhánh Loại khác bieu:29411090) không?",
+      "nguon": "bieu:2941101#1",
+      "trich": "- - Amoxicillin và muối của nó:",
+      "vanTay": "7e5bed2d2ea57aa728a12eace3846898dee06c7c90e6e4692e387eec8db3d79a"
+    },
+    {
+      "id": "hs:bieu:29411090:8102",
+      "nut": "bieu:29411090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_294110",
+      "daTri": false,
+      "tap": [
+        "Ampicillin và muối của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Ampicillin và muối của nó\" (bị loại trừ khỏi nhánh Loại khác bieu:29411090) không?",
+      "nguon": "bieu:29411020#1",
+      "trich": "- - Ampicillin và muối của nó",
+      "vanTay": "7d0f9fd5b122d30d9b775cd6cbf3238368989ee3fe2b63fcba26a5dc11cfdf5e"
+    },
+    {
+      "id": "hs:bieu:294120:8101",
+      "nut": "bieu:294120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Các streptomycin và dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các streptomycin và dẫn xuất của chúng; muối của chúng\" tại bieu:294120 không?",
+      "nguon": "bieu:294120#1",
+      "trich": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+      "vanTay": "0c93e60597cfab2d20951fcbae0620cc9b477415f41b16b2860865e7bc7e90f9"
+    },
+    {
+      "id": "hs:bieu:29412000:8101",
+      "nut": "bieu:29412000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_294120",
+      "daTri": false,
+      "tap": [
+        "Các streptomycin và dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các streptomycin và dẫn xuất của chúng; muối của chúng\" tại bieu:29412000 không?",
+      "nguon": "bieu:29412000#1",
+      "trich": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+      "vanTay": "0c93e60597cfab2d20951fcbae0620cc9b477415f41b16b2860865e7bc7e90f9"
+    },
+    {
+      "id": "hs:bieu:294130:8101",
+      "nut": "bieu:294130",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Các tetracyline và dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các tetracyline và dẫn xuất của chúng; muối của chúng\" tại bieu:294130 không?",
+      "nguon": "bieu:294130#1",
+      "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+      "vanTay": "64b8cf8804112c3011ea008c4530e0ad66e18766e6df195282d812ff955d3401"
+    },
+    {
+      "id": "hs:bieu:29413000:8101",
+      "nut": "bieu:29413000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_294130",
+      "daTri": false,
+      "tap": [
+        "Các tetracyline và dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các tetracyline và dẫn xuất của chúng; muối của chúng\" tại bieu:29413000 không?",
+      "nguon": "bieu:29413000#1",
+      "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+      "vanTay": "64b8cf8804112c3011ea008c4530e0ad66e18766e6df195282d812ff955d3401"
+    },
+    {
+      "id": "hs:bieu:294140:8101",
+      "nut": "bieu:294140",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Cloramphenicol và các dẫn xuất của nó; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Cloramphenicol và các dẫn xuất của nó; muối của chúng\" tại bieu:294140 không?",
+      "nguon": "bieu:294140#1",
+      "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+      "vanTay": "4b90ec28f68280e2c7ba2592a1fae8bf980950cceb12bc6d1ced0b3ecd12a3c8"
+    },
+    {
+      "id": "hs:bieu:29414000:8101",
+      "nut": "bieu:29414000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_294140",
+      "daTri": false,
+      "tap": [
+        "Cloramphenicol và các dẫn xuất của nó; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Cloramphenicol và các dẫn xuất của nó; muối của chúng\" tại bieu:29414000 không?",
+      "nguon": "bieu:29414000#1",
+      "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+      "vanTay": "4b90ec28f68280e2c7ba2592a1fae8bf980950cceb12bc6d1ced0b3ecd12a3c8"
+    },
+    {
+      "id": "hs:bieu:294150:8101",
+      "nut": "bieu:294150",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Erythromycin và các dẫn xuất của nó; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Erythromycin và các dẫn xuất của nó; muối của chúng\" tại bieu:294150 không?",
+      "nguon": "bieu:294150#1",
+      "trich": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+      "vanTay": "4204b83154dd53450c5063122b94297efe03064675a7d5ca778552ea1d770615"
+    },
+    {
+      "id": "hs:bieu:29415000:8101",
+      "nut": "bieu:29415000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_294150",
+      "daTri": false,
+      "tap": [
+        "Erythromycin và các dẫn xuất của nó; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Erythromycin và các dẫn xuất của nó; muối của chúng\" tại bieu:29415000 không?",
+      "nguon": "bieu:29415000#1",
+      "trich": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+      "vanTay": "4204b83154dd53450c5063122b94297efe03064675a7d5ca778552ea1d770615"
+    },
+    {
+      "id": "hs:bieu:294190:8101",
+      "nut": "bieu:294190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng\" (bị loại trừ khỏi nhánh Loại khác bieu:294190) không?",
+      "nguon": "bieu:294110#1",
+      "trich": "- Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng:",
+      "vanTay": "0633de9add63718a4459756aefc4afc1cedc4855763d39ad5bff733455f04a42"
+    },
+    {
+      "id": "hs:bieu:294190:8102",
+      "nut": "bieu:294190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Các streptomycin và dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Các streptomycin và dẫn xuất của chúng; muối của chúng\" (bị loại trừ khỏi nhánh Loại khác bieu:294190) không?",
+      "nguon": "bieu:294120#1",
+      "trich": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+      "vanTay": "0c93e60597cfab2d20951fcbae0620cc9b477415f41b16b2860865e7bc7e90f9"
+    },
+    {
+      "id": "hs:bieu:294190:8103",
+      "nut": "bieu:294190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Các tetracyline và dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Các tetracyline và dẫn xuất của chúng; muối của chúng\" (bị loại trừ khỏi nhánh Loại khác bieu:294190) không?",
+      "nguon": "bieu:294130#1",
+      "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+      "vanTay": "64b8cf8804112c3011ea008c4530e0ad66e18766e6df195282d812ff955d3401"
+    },
+    {
+      "id": "hs:bieu:294190:8104",
+      "nut": "bieu:294190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Cloramphenicol và các dẫn xuất của nó; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Cloramphenicol và các dẫn xuất của nó; muối của chúng\" (bị loại trừ khỏi nhánh Loại khác bieu:294190) không?",
+      "nguon": "bieu:294140#1",
+      "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+      "vanTay": "4b90ec28f68280e2c7ba2592a1fae8bf980950cceb12bc6d1ced0b3ecd12a3c8"
+    },
+    {
+      "id": "hs:bieu:294190:8105",
+      "nut": "bieu:294190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2941",
+      "daTri": false,
+      "tap": [
+        "Erythromycin và các dẫn xuất của nó; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Erythromycin và các dẫn xuất của nó; muối của chúng\" (bị loại trừ khỏi nhánh Loại khác bieu:294190) không?",
+      "nguon": "bieu:294150#1",
+      "trich": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+      "vanTay": "4204b83154dd53450c5063122b94297efe03064675a7d5ca778552ea1d770615"
+    },
+    {
+      "id": "hs:bieu:29419000:8101",
+      "nut": "bieu:29419000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:29419000 không?",
+      "nguon": "bieu:29419000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:294110",
+      "maSo": "294110",
+      "cap": 6,
+      "ten": "- Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 294110: Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:294110:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:294110#1",
+          "trich": "- Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng:",
+          "vanTay": "0633de9add63718a4459756aefc4afc1cedc4855763d39ad5bff733455f04a42"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:294120",
+      "maSo": "294120",
+      "cap": 6,
+      "ten": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 294120: Các streptomycin và dẫn xuất của chúng; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:294120:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:294120#1",
+          "trich": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+          "vanTay": "0c93e60597cfab2d20951fcbae0620cc9b477415f41b16b2860865e7bc7e90f9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:294130",
+      "maSo": "294130",
+      "cap": 6,
+      "ten": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 294130: Các tetracyline và dẫn xuất của chúng; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:294130:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:294130#1",
+          "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+          "vanTay": "64b8cf8804112c3011ea008c4530e0ad66e18766e6df195282d812ff955d3401"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:294140",
+      "maSo": "294140",
+      "cap": 6,
+      "ten": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 294140: Cloramphenicol và các dẫn xuất của nó; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:294140:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:294140#1",
+          "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+          "vanTay": "4b90ec28f68280e2c7ba2592a1fae8bf980950cceb12bc6d1ced0b3ecd12a3c8"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:294150",
+      "maSo": "294150",
+      "cap": 6,
+      "ten": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 294150: Erythromycin và các dẫn xuất của nó; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:294150:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:294150#1",
+          "trich": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+          "vanTay": "4204b83154dd53450c5063122b94297efe03064675a7d5ca778552ea1d770615"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:294190",
+      "maSo": "294190",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (294190) cho các hợp chất thuộc bieu:2941 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:294190:8101",
+        "hs:bieu:294190:8102",
+        "hs:bieu:294190:8103",
+        "hs:bieu:294190:8104",
+        "hs:bieu:294190:8105"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:294110",
+          "maSo": "294110",
+          "lyDo": "Không thuộc loại: Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng",
+          "canCu": [
+            {
+              "idCau": "bieu:294110#1",
+              "trich": "- Các penicillin và các dẫn xuất của chúng có cấu trúc là axit penicillanic; muối của chúng:",
+              "vanTay": "0633de9add63718a4459756aefc4afc1cedc4855763d39ad5bff733455f04a42"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:294120",
+          "maSo": "294120",
+          "lyDo": "Không thuộc loại: Các streptomycin và dẫn xuất của chúng; muối của chúng",
+          "canCu": [
+            {
+              "idCau": "bieu:294120#1",
+              "trich": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+              "vanTay": "0c93e60597cfab2d20951fcbae0620cc9b477415f41b16b2860865e7bc7e90f9"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:294130",
+          "maSo": "294130",
+          "lyDo": "Không thuộc loại: Các tetracyline và dẫn xuất của chúng; muối của chúng",
+          "canCu": [
+            {
+              "idCau": "bieu:294130#1",
+              "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+              "vanTay": "64b8cf8804112c3011ea008c4530e0ad66e18766e6df195282d812ff955d3401"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:294140",
+          "maSo": "294140",
+          "lyDo": "Không thuộc loại: Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+          "canCu": [
+            {
+              "idCau": "bieu:294140#1",
+              "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+              "vanTay": "4b90ec28f68280e2c7ba2592a1fae8bf980950cceb12bc6d1ced0b3ecd12a3c8"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:294150",
+          "maSo": "294150",
+          "lyDo": "Không thuộc loại: Erythromycin và các dẫn xuất của nó; muối của chúng",
+          "canCu": [
+            {
+              "idCau": "bieu:294150#1",
+              "trich": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+              "vanTay": "4204b83154dd53450c5063122b94297efe03064675a7d5ca778552ea1d770615"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:294190#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29411011",
+      "maSo": "29411011",
+      "cap": 8,
+      "ten": "- - - Không tiệt trùng (SEN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 29411011: Không tiệt trùng (SEN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2941101:8101",
+        "hs:bieu:29411011:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29411011#1",
+          "trich": "- - - Không tiệt trùng (SEN)",
+          "vanTay": "19087b7e6f6321b8b3dc5ecb9733b33d596d70485843efc356f573d0d24e72fe"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29411019",
+      "maSo": "29411019",
+      "cap": 8,
+      "ten": "- - - Loại khác (SEN)",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29411019) cho các hợp chất thuộc bieu:2941101 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2941101:8101",
+        "hs:bieu:29411019:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29411011",
+          "maSo": "29411011",
+          "lyDo": "Không thuộc loại: Không tiệt trùng (SEN)",
+          "canCu": [
+            {
+              "idCau": "bieu:29411011#1",
+              "trich": "- - - Không tiệt trùng (SEN)",
+              "vanTay": "19087b7e6f6321b8b3dc5ecb9733b33d596d70485843efc356f573d0d24e72fe"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29411019#1",
+          "trich": "- - - Loại khác (SEN)",
+          "vanTay": "46264c2309b12a63637ee1d58cfd61a94d931f146c6635fb3f2c066b8a802cde"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29411020",
+      "maSo": "29411020",
+      "cap": 8,
+      "ten": "- - Ampicillin và muối của nó",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 29411020: Ampicillin và muối của nó.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29411020:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29411020#1",
+          "trich": "- - Ampicillin và muối của nó",
+          "vanTay": "7d0f9fd5b122d30d9b775cd6cbf3238368989ee3fe2b63fcba26a5dc11cfdf5e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29411090",
+      "maSo": "29411090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29411090) cho các hợp chất thuộc bieu:294110 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29411090:8101",
+        "hs:bieu:29411090:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29411020",
+          "maSo": "29411020",
+          "lyDo": "Không thuộc loại: Ampicillin và muối của nó",
+          "canCu": [
+            {
+              "idCau": "bieu:29411020#1",
+              "trich": "- - Ampicillin và muối của nó",
+              "vanTay": "7d0f9fd5b122d30d9b775cd6cbf3238368989ee3fe2b63fcba26a5dc11cfdf5e"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29411090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29412000",
+      "maSo": "29412000",
+      "cap": 8,
+      "ten": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 29412000: Các streptomycin và dẫn xuất của chúng; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29412000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29412000#1",
+          "trich": "- Các streptomycin và dẫn xuất của chúng; muối của chúng",
+          "vanTay": "0c93e60597cfab2d20951fcbae0620cc9b477415f41b16b2860865e7bc7e90f9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29413000",
+      "maSo": "29413000",
+      "cap": 8,
+      "ten": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 29413000: Các tetracyline và dẫn xuất của chúng; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29413000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29413000#1",
+          "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng",
+          "vanTay": "64b8cf8804112c3011ea008c4530e0ad66e18766e6df195282d812ff955d3401"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29414000",
+      "maSo": "29414000",
+      "cap": 8,
+      "ten": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 29414000: Cloramphenicol và các dẫn xuất của nó; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29414000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29414000#1",
+          "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng",
+          "vanTay": "4b90ec28f68280e2c7ba2592a1fae8bf980950cceb12bc6d1ced0b3ecd12a3c8"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29415000",
+      "maSo": "29415000",
+      "cap": 8,
+      "ten": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2941 thỏa mãn trực tiếp mô tả của mã 29415000: Erythromycin và các dẫn xuất của nó; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29415000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29415000#1",
+          "trich": "- Erythromycin và các dẫn xuất của nó; muối của chúng",
+          "vanTay": "4204b83154dd53450c5063122b94297efe03064675a7d5ca778552ea1d770615"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29419000",
+      "maSo": "29419000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29419000) cho các hợp chất thuộc bieu:294190 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29419000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29419000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

@@ -1,0 +1,1503 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2930",
+    "nut": "bieu:2930",
+    "chuong": "29",
+    "ten": "Hợp chất lưu huỳnh-hữu cơ",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "ee342612205a74f6ee37acc3dc683ad805cb853c1f8d4ac9aac549e64fb01c07",
+    "canCu": [
+      {
+        "idCau": "bieu:2930#1",
+        "trich": "Hợp chất lưu huỳnh-hữu cơ",
+        "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2930:ct:1#1",
+        "trich": "Nhóm này bao gồm các hợp chất lưu huỳnh- hữu cơ mà phân tử của nó có nguyên tử lưu huỳnh liên kết trực tiếp với nguyên tử cacbon (xem Chú giải 6 của Chương này).",
+        "vanTay": "caca5ae103e8d0f394e9e721fede979a8b865c6f3d06d530a2bdd15033945d96"
+      },
+      {
+        "idCau": "nhom:2930:ct:1#2",
+        "trich": "Nó bao gồm các hợp chất mà phân tử của nó có chứa ngoài các nguyên tử lưu huỳnh còn có các nguyên tử phi kim hoặc kim loại khác liên kết trực tiếp với nguyên tử cacbon.",
+        "vanTay": "f1042c41f3fd106a9c027d41c2c04da334a4d0af9347f753fe2345d742185f51"
+      },
+      {
+        "idCau": "nhom:2930:ct:10#1",
+        "trich": "(3) Thiuram mono-, di- hoặc tetrasulphua.",
+        "vanTay": "6152b2b701f636295dd3150e72756424b257de618770b5cfaacbea8ec507d330"
+      },
+      {
+        "idCau": "nhom:2930:ct:10#2",
+        "trich": "Các dẫn xuất thay thế alkyl (ví dụ , tetraetyl thiuram disulphua) được sử dụng làm chất xúc tiến lưu hóa cao su.",
+        "vanTay": "cd2d878e060cef73b5810c9d944f9eef1d6b6be9ac4af849940d76e63a458164"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2930:ct:1#1",
+            "trich": "Nhóm này bao gồm các hợp chất lưu huỳnh- hữu cơ mà phân tử của nó có nguyên tử lưu huỳnh liên kết trực tiếp với nguyên tử cacbon (xem Chú giải 6 của Chương này).",
+            "vanTay": "caca5ae103e8d0f394e9e721fede979a8b865c6f3d06d530a2bdd15033945d96"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các hỗn hợp hoặc chế phẩm hóa học không phải hợp chất hữu cơ xác định về mặt hóa học riêng biệt (trừ trường hợp cho phép tại Chú giải 1 Chương 29) và các hàng hóa bị loại trừ theo Chú giải 2 Chương 29.",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "chuong:29:cg:2#1",
+            "trich": "2. Chương này không bao gồm:",
+            "vanTay": "3e031b38aa3d1a303f0209d0aeb63d5fc8ea3c326765871b1afa46c09601431c"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3812",
+        "tenNhom": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
+        "phanRanh": "Nhóm 29.30 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất lưu huỳnh-hữu cơ\" theo Chú giải 1 Chương 29; còn nhóm 38.12 (Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic) gồm các sản phẩm thuộc Chương 38 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:3812#1",
+            "trich": "Hỗn hợp xúc tiến lưu hóa cao su đã điều chế; các hợp chất hóa dẻo cao su hoặc plastic, chưa được chi tiết hoặc ghi ở nơi khác; các chế phẩm chống oxy hóa và các hợp chất khác làm ổn định cao su hoặc plastic",
+            "vanTay": "c0914aa5a2c1d16c49f691673492f92dbb9f1777e6ebded4bd4d0732b64e9cad"
+          }
+        ]
+      },
+      {
+        "nhom": "2841",
+        "tenNhom": "Muối của axit oxometalic hoặc axit peroxometalic",
+        "phanRanh": "Nhóm 29.30 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất lưu huỳnh-hữu cơ\" theo Chú giải 1 Chương 29; còn nhóm 28.41 (Muối của axit oxometalic hoặc axit peroxometalic) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2841#1",
+            "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+            "vanTay": "bd3a63d86d8d19a8a25a3528a50619ee9c42b885ed61720e65a90044d7fcd665"
+          }
+        ]
+      },
+      {
+        "nhom": "2852",
+        "tenNhom": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+        "phanRanh": "Nhóm 29.30 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất lưu huỳnh-hữu cơ\" theo Chú giải 1 Chương 29; còn nhóm 28.52 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2852#1",
+            "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+            "vanTay": "366a62e891c784dc2cd0f4f20f70e90aea2ef3982ab40a189ede04a1cde0c279"
+          }
+        ]
+      },
+      {
+        "nhom": "2907",
+        "tenNhom": "Phenols; rượu-phenol",
+        "phanRanh": "Trong Chương 29, nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và nhóm 29.07 (Phenols; rượu-phenol) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2907#1",
+            "trich": "Phenols; rượu-phenol",
+            "vanTay": "9fff25a0d6c0645ded453c10fd1388ee82c23ba9ffb90a3a5f77226fa2846cbf"
+          }
+        ]
+      },
+      {
+        "nhom": "2934",
+        "tenNhom": "Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác",
+        "phanRanh": "Trong Chương 29, nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và nhóm 29.34 (Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2934#1",
+            "trich": "Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác",
+            "vanTay": "391f85d8a9f09fff183835f1daf2eb2ba76134b606a2d83d5d59b6e5f02a2f58"
+          }
+        ]
+      },
+      {
+        "nhom": "2909",
+        "tenNhom": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và nhóm 29.09 (Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2909#1",
+            "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "2d576a6cc7eafd2684dd7002d6ccda332bf05898ecfab700543da7be246e35bd"
+          }
+        ]
+      },
+      {
+        "nhom": "3908",
+        "tenNhom": "Các polyamide dạng nguyên sinh",
+        "phanRanh": "Nhóm 29.30 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất lưu huỳnh-hữu cơ\" theo Chú giải 1 Chương 29; còn nhóm 39.08 (Các polyamide dạng nguyên sinh) gồm các sản phẩm thuộc Chương 39 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:3908#1",
+            "trich": "Các polyamide dạng nguyên sinh",
+            "vanTay": "e6f0295483ac83356bbcacc9bdc76b0100bc8b37eebf4fbb3b50197df9d2e666"
+          }
+        ]
+      },
+      {
+        "nhom": "2908",
+        "tenNhom": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol",
+        "phanRanh": "Trong Chương 29, nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và nhóm 29.08 (Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2908#1",
+            "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol",
+            "vanTay": "31864daf25ed244cb2b0340c8a17d95bd81184b934ef8069ecc6c01fd06dd781"
+          }
+        ]
+      },
+      {
+        "nhom": "2939",
+        "tenNhom": "Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và nhóm 29.39 (Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2939#1",
+            "trich": "Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "28bade17c4617bc1290c6b51006183a090f9335a6611532ce2e47169515bdf58"
+          }
+        ]
+      },
+      {
+        "nhom": "2936",
+        "tenNhom": "Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào",
+        "phanRanh": "Trong Chương 29, nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và nhóm 29.36 (Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2936#1",
+            "trich": "Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào",
+            "vanTay": "e67302bfb6004514eea981199105a51cfbd1589e2c71b8351384ecf60fbb1baf"
+          }
+        ]
+      },
+      {
+        "nhom": "2937",
+        "tenNhom": "Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon",
+        "phanRanh": "Trong Chương 29, nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và nhóm 29.37 (Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2937#1",
+            "trich": "Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon",
+            "vanTay": "e0d7a623951c43ed6ae37707ebf491141d9fc48ac25adec204b712136888beea"
+          }
+        ]
+      },
+      {
+        "nhom": "3504",
+        "tenNhom": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa",
+        "phanRanh": "Nhóm 29.30 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất lưu huỳnh-hữu cơ\" theo Chú giải 1 Chương 29; còn nhóm 35.04 (Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa) gồm các sản phẩm thuộc Chương 35 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:3504#1",
+            "trich": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa",
+            "vanTay": "4342a22fbe54be490206777ddef4eaa06b3ce5ec33c3519551ab51e20fc11f96"
+          }
+        ]
+      },
+      {
+        "nhom": "2922",
+        "tenNhom": "Hợp chất amino chức oxy",
+        "phanRanh": "Trong Chương 29, nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và nhóm 29.22 (Hợp chất amino chức oxy) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2922#1",
+            "trich": "Hợp chất amino chức oxy",
+            "vanTay": "813ae614fc71ee569ea9d0a7b8dbbf99d0d51083f11946c36820cc79953ba678"
+          }
+        ]
+      },
+      {
+        "nhom": "2933",
+        "tenNhom": "Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ",
+        "phanRanh": "Trong Chương 29, nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) và nhóm 29.33 (Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:2933#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ",
+            "vanTay": "f26d036b0e2d961c7c32cbc4092bee88f478e6f72480bd8ce22fa9e1c6a5d89a"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "4016",
+        "tenNhom": "Các sản phẩm khác bằng cao su lưu hóa trừ cao su cứng",
+        "lyDo": "Nhóm 4016 (Các sản phẩm khác bằng cao su lưu hóa trừ cao su cứng) thuộc Chương 40 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2930 (Hợp chất lưu huỳnh-hữu cơ), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:4016#1",
+            "trich": "Các sản phẩm khác bằng cao su lưu hóa trừ cao su cứng",
+            "vanTay": "f29b36c7def6a32d1c67d6c309872343af38602174fe0250612405f70e3fb592"
+          }
+        ]
+      },
+      {
+        "nhom": "1103",
+        "tenNhom": "Ngũ cốc dạng tấm, dạng bột thô và viên",
+        "lyDo": "Nhóm 1103 (Ngũ cốc dạng tấm, dạng bột thô và viên) thuộc Chương 11 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2930 (Hợp chất lưu huỳnh-hữu cơ), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:1103#1",
+            "trich": "Ngũ cốc dạng tấm, dạng bột thô và viên",
+            "vanTay": "c814b4383d0b26238594cba148a36e4ba1fdd725e061085648fcca32c3936a24"
+          }
+        ]
+      },
+      {
+        "nhom": "4014",
+        "tenNhom": "Sản phẩm vệ sinh hoặc y tế (kể cả núm vú cao su), bằng cao su lưu hóa trừ cao su cứng, có hoặc không kèm theo các phụ kiện để ghép nối bằng cao su cứng",
+        "lyDo": "Nhóm 4014 (Sản phẩm vệ sinh hoặc y tế (kể cả núm vú cao su), bằng cao su lưu hóa trừ cao su cứng, có hoặc không kèm theo các phụ kiện để ghép nối bằng cao su cứng) thuộc Chương 40 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2930 (Hợp chất lưu huỳnh-hữu cơ), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:4014#1",
+            "trich": "Sản phẩm vệ sinh hoặc y tế (kể cả núm vú cao su), bằng cao su lưu hóa trừ cao su cứng, có hoặc không kèm theo các phụ kiện để ghép nối bằng cao su cứng",
+            "vanTay": "cb9313177b999bea293ac4daaf5e589014adb9b7a8f0c9349e871ef3e2471128"
+          }
+        ]
+      },
+      {
+        "nhom": "4015",
+        "tenNhom": "Sản phẩm may mặc và đồ phụ trợ may mặc (kể cả găng tay, găng hở ngón và găng bao tay), dùng cho mọi mục đích, bằng cao su lưu hóa trừ cao su cứng",
+        "lyDo": "Nhóm 4015 (Sản phẩm may mặc và đồ phụ trợ may mặc (kể cả găng tay, găng hở ngón và găng bao tay), dùng cho mọi mục đích, bằng cao su lưu hóa trừ cao su cứng) thuộc Chương 40 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2930 (Hợp chất lưu huỳnh-hữu cơ), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:4015#1",
+            "trich": "Sản phẩm may mặc và đồ phụ trợ may mặc (kể cả găng tay, găng hở ngón và găng bao tay), dùng cho mọi mục đích, bằng cao su lưu hóa trừ cao su cứng",
+            "vanTay": "ea26a8ab57519544d9a11e907efcb9cb10dcd9a17bae49a1e0f95806c5323fb4"
+          }
+        ]
+      },
+      {
+        "nhom": "4009",
+        "tenNhom": "Các loại ống, ống dẫn và ống vòi, bằng cao su lưu hóa trừ cao su cứng, có hoặc không kèm theo các phụ kiện để ghép nối (ví dụ, các đoạn nối, khớp, khuỷu, vành đệm)",
+        "lyDo": "Nhóm 4009 (Các loại ống, ống dẫn và ống vòi, bằng cao su lưu hóa trừ cao su cứng, có hoặc không kèm theo các phụ kiện để ghép nối (ví dụ, các đoạn nối, khớp, khuỷu, vành đệm)) thuộc Chương 40 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2930 (Hợp chất lưu huỳnh-hữu cơ), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          },
+          {
+            "idCau": "bieu:4009#1",
+            "trich": "Các loại ống, ống dẫn và ống vòi, bằng cao su lưu hóa trừ cao su cứng, có hoặc không kèm theo các phụ kiện để ghép nối (ví dụ, các đoạn nối, khớp, khuỷu, vành đệm)",
+            "vanTay": "74a42cfd580c7771123a0a00dfb509128123cb121a7334668ad8af4a2685c4ad"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2930",
+        "truc": "Phân nhánh cấp dưới của bieu:2930 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:293010",
+          "bieu:293020",
+          "bieu:293030",
+          "bieu:293040",
+          "bieu:293060",
+          "bieu:293070",
+          "bieu:293080",
+          "bieu:293090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:293010#1",
+            "trich": "- 2-(N,N-Dimethylamino) ethanethiol",
+            "vanTay": "52691b34ef68da956c89f42a3d2d11b902486b51e53b9149a7fdd3c4f017ea5d"
+          },
+          {
+            "idCau": "bieu:293020#1",
+            "trich": "- Thiocarbamates và dithiocarbamates",
+            "vanTay": "9b76041803cc8684ffb879ff82954d2baea384b16b73ca53564b51dba6453a47"
+          },
+          {
+            "idCau": "bieu:293030#1",
+            "trich": "- Thiuram mono-, di- hoặc tetrasulphua",
+            "vanTay": "d94d1485014738b83b7f75116de8321c2c81d643f67badaddcd1a77ade3742d3"
+          },
+          {
+            "idCau": "bieu:293040#1",
+            "trich": "- Methionin",
+            "vanTay": "2e11e2a98ab1ccee86e5d754b1e20646710d6d51ae855e08816be5473c9c64ca"
+          },
+          {
+            "idCau": "bieu:293060#1",
+            "trich": "- 2-(N,N-Diethylamino)ethanethiol",
+            "vanTay": "e613c272df158eda45443f20e79e5051762f85759fb9e7fbcf104749439afd50"
+          },
+          {
+            "idCau": "bieu:293070#1",
+            "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+            "vanTay": "0bf8a568f68407e702a86ce1f9300b50b8fc7aac4394700ddc4280cab3096ffe"
+          },
+          {
+            "idCau": "bieu:293080#1",
+            "trich": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+            "vanTay": "795d5c70909262ffaf221515b62ac968f170af1cf57afc7a18d2d91b178f0ac8"
+          },
+          {
+            "idCau": "bieu:293090#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293010",
+        "truc": "Phân nhánh cấp dưới của bieu:293010 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29301000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29301000#1",
+            "trich": "- 2-(N,N-Dimethylamino) ethanethiol",
+            "vanTay": "52691b34ef68da956c89f42a3d2d11b902486b51e53b9149a7fdd3c4f017ea5d"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293020",
+        "truc": "Phân nhánh cấp dưới của bieu:293020 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29302000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29302000#1",
+            "trich": "- Thiocarbamates và dithiocarbamates",
+            "vanTay": "9b76041803cc8684ffb879ff82954d2baea384b16b73ca53564b51dba6453a47"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293030",
+        "truc": "Phân nhánh cấp dưới của bieu:293030 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29303000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29303000#1",
+            "trich": "- Thiuram mono-, di- hoặc tetrasulphua",
+            "vanTay": "d94d1485014738b83b7f75116de8321c2c81d643f67badaddcd1a77ade3742d3"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293040",
+        "truc": "Phân nhánh cấp dưới của bieu:293040 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29304000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29304000#1",
+            "trich": "- Methionin",
+            "vanTay": "2e11e2a98ab1ccee86e5d754b1e20646710d6d51ae855e08816be5473c9c64ca"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293060",
+        "truc": "Phân nhánh cấp dưới của bieu:293060 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29306000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29306000#1",
+            "trich": "- 2-(N,N-Diethylamino)ethanethiol",
+            "vanTay": "e613c272df158eda45443f20e79e5051762f85759fb9e7fbcf104749439afd50"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293070",
+        "truc": "Phân nhánh cấp dưới của bieu:293070 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29307000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29307000#1",
+            "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+            "vanTay": "0bf8a568f68407e702a86ce1f9300b50b8fc7aac4394700ddc4280cab3096ffe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293080",
+        "truc": "Phân nhánh cấp dưới của bieu:293080 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29308000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29308000#1",
+            "trich": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+            "vanTay": "795d5c70909262ffaf221515b62ac968f170af1cf57afc7a18d2d91b178f0ac8"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293090",
+        "truc": "Phân nhánh cấp dưới của bieu:293090 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29309010",
+          "bieu:29309090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29309010#1",
+            "trich": "- - Dithiocarbonates",
+            "vanTay": "d1b7a2690f8dc8a01dde73090a0e93bde293d03d953f0c326d667b596462ae99"
+          },
+          {
+            "idCau": "bieu:29309090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2930:8101",
+      "nut": "bieu:2930",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Hợp chất lưu huỳnh-hữu cơ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất lưu huỳnh-hữu cơ\" tại bieu:2930 không?",
+      "nguon": "bieu:2930#1",
+      "trich": "Hợp chất lưu huỳnh-hữu cơ",
+      "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+    },
+    {
+      "id": "hs:bieu:293010:8101",
+      "nut": "bieu:293010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "2-(N,N-Dimethylamino) ethanethiol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2-(N,N-Dimethylamino) ethanethiol\" tại bieu:293010 không?",
+      "nguon": "bieu:293010#1",
+      "trich": "- 2-(N,N-Dimethylamino) ethanethiol",
+      "vanTay": "52691b34ef68da956c89f42a3d2d11b902486b51e53b9149a7fdd3c4f017ea5d"
+    },
+    {
+      "id": "hs:bieu:29301000:8101",
+      "nut": "bieu:29301000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293010",
+      "daTri": false,
+      "tap": [
+        "2-(N,N-Dimethylamino) ethanethiol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2-(N,N-Dimethylamino) ethanethiol\" tại bieu:29301000 không?",
+      "nguon": "bieu:29301000#1",
+      "trich": "- 2-(N,N-Dimethylamino) ethanethiol",
+      "vanTay": "52691b34ef68da956c89f42a3d2d11b902486b51e53b9149a7fdd3c4f017ea5d"
+    },
+    {
+      "id": "hs:bieu:293020:8101",
+      "nut": "bieu:293020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Thiocarbamates và dithiocarbamates"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Thiocarbamates và dithiocarbamates\" tại bieu:293020 không?",
+      "nguon": "bieu:293020#1",
+      "trich": "- Thiocarbamates và dithiocarbamates",
+      "vanTay": "9b76041803cc8684ffb879ff82954d2baea384b16b73ca53564b51dba6453a47"
+    },
+    {
+      "id": "hs:bieu:29302000:8101",
+      "nut": "bieu:29302000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293020",
+      "daTri": false,
+      "tap": [
+        "Thiocarbamates và dithiocarbamates"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Thiocarbamates và dithiocarbamates\" tại bieu:29302000 không?",
+      "nguon": "bieu:29302000#1",
+      "trich": "- Thiocarbamates và dithiocarbamates",
+      "vanTay": "9b76041803cc8684ffb879ff82954d2baea384b16b73ca53564b51dba6453a47"
+    },
+    {
+      "id": "hs:bieu:293030:8101",
+      "nut": "bieu:293030",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Thiuram mono-, di- hoặc tetrasulphua"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Thiuram mono-, di- hoặc tetrasulphua\" tại bieu:293030 không?",
+      "nguon": "bieu:293030#1",
+      "trich": "- Thiuram mono-, di- hoặc tetrasulphua",
+      "vanTay": "d94d1485014738b83b7f75116de8321c2c81d643f67badaddcd1a77ade3742d3"
+    },
+    {
+      "id": "hs:bieu:29303000:8101",
+      "nut": "bieu:29303000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293030",
+      "daTri": false,
+      "tap": [
+        "Thiuram mono-, di- hoặc tetrasulphua"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Thiuram mono-, di- hoặc tetrasulphua\" tại bieu:29303000 không?",
+      "nguon": "bieu:29303000#1",
+      "trich": "- Thiuram mono-, di- hoặc tetrasulphua",
+      "vanTay": "d94d1485014738b83b7f75116de8321c2c81d643f67badaddcd1a77ade3742d3"
+    },
+    {
+      "id": "hs:bieu:293040:8101",
+      "nut": "bieu:293040",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Methionin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Methionin\" tại bieu:293040 không?",
+      "nguon": "bieu:293040#1",
+      "trich": "- Methionin",
+      "vanTay": "2e11e2a98ab1ccee86e5d754b1e20646710d6d51ae855e08816be5473c9c64ca"
+    },
+    {
+      "id": "hs:bieu:29304000:8101",
+      "nut": "bieu:29304000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293040",
+      "daTri": false,
+      "tap": [
+        "Methionin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Methionin\" tại bieu:29304000 không?",
+      "nguon": "bieu:29304000#1",
+      "trich": "- Methionin",
+      "vanTay": "2e11e2a98ab1ccee86e5d754b1e20646710d6d51ae855e08816be5473c9c64ca"
+    },
+    {
+      "id": "hs:bieu:293060:8101",
+      "nut": "bieu:293060",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "2-(N,N-Diethylamino)ethanethiol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2-(N,N-Diethylamino)ethanethiol\" tại bieu:293060 không?",
+      "nguon": "bieu:293060#1",
+      "trich": "- 2-(N,N-Diethylamino)ethanethiol",
+      "vanTay": "e613c272df158eda45443f20e79e5051762f85759fb9e7fbcf104749439afd50"
+    },
+    {
+      "id": "hs:bieu:29306000:8101",
+      "nut": "bieu:29306000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293060",
+      "daTri": false,
+      "tap": [
+        "2-(N,N-Diethylamino)ethanethiol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2-(N,N-Diethylamino)ethanethiol\" tại bieu:29306000 không?",
+      "nguon": "bieu:29306000#1",
+      "trich": "- 2-(N,N-Diethylamino)ethanethiol",
+      "vanTay": "e613c272df158eda45443f20e79e5051762f85759fb9e7fbcf104749439afd50"
+    },
+    {
+      "id": "hs:bieu:293070:8101",
+      "nut": "bieu:293070",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))\" tại bieu:293070 không?",
+      "nguon": "bieu:293070#1",
+      "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+      "vanTay": "0bf8a568f68407e702a86ce1f9300b50b8fc7aac4394700ddc4280cab3096ffe"
+    },
+    {
+      "id": "hs:bieu:29307000:8101",
+      "nut": "bieu:29307000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293070",
+      "daTri": false,
+      "tap": [
+        "Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))\" tại bieu:29307000 không?",
+      "nguon": "bieu:29307000#1",
+      "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+      "vanTay": "0bf8a568f68407e702a86ce1f9300b50b8fc7aac4394700ddc4280cab3096ffe"
+    },
+    {
+      "id": "hs:bieu:293080:8101",
+      "nut": "bieu:293080",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)\" tại bieu:293080 không?",
+      "nguon": "bieu:293080#1",
+      "trich": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+      "vanTay": "795d5c70909262ffaf221515b62ac968f170af1cf57afc7a18d2d91b178f0ac8"
+    },
+    {
+      "id": "hs:bieu:29308000:8101",
+      "nut": "bieu:29308000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293080",
+      "daTri": false,
+      "tap": [
+        "Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)\" tại bieu:29308000 không?",
+      "nguon": "bieu:29308000#1",
+      "trich": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+      "vanTay": "795d5c70909262ffaf221515b62ac968f170af1cf57afc7a18d2d91b178f0ac8"
+    },
+    {
+      "id": "hs:bieu:293090:8101",
+      "nut": "bieu:293090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "2-(N,N-Dimethylamino) ethanethiol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"2-(N,N-Dimethylamino) ethanethiol\" (bị loại trừ khỏi nhánh Loại khác bieu:293090) không?",
+      "nguon": "bieu:293010#1",
+      "trich": "- 2-(N,N-Dimethylamino) ethanethiol",
+      "vanTay": "52691b34ef68da956c89f42a3d2d11b902486b51e53b9149a7fdd3c4f017ea5d"
+    },
+    {
+      "id": "hs:bieu:293090:8102",
+      "nut": "bieu:293090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Thiocarbamates và dithiocarbamates"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Thiocarbamates và dithiocarbamates\" (bị loại trừ khỏi nhánh Loại khác bieu:293090) không?",
+      "nguon": "bieu:293020#1",
+      "trich": "- Thiocarbamates và dithiocarbamates",
+      "vanTay": "9b76041803cc8684ffb879ff82954d2baea384b16b73ca53564b51dba6453a47"
+    },
+    {
+      "id": "hs:bieu:293090:8103",
+      "nut": "bieu:293090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Thiuram mono-, di- hoặc tetrasulphua"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Thiuram mono-, di- hoặc tetrasulphua\" (bị loại trừ khỏi nhánh Loại khác bieu:293090) không?",
+      "nguon": "bieu:293030#1",
+      "trich": "- Thiuram mono-, di- hoặc tetrasulphua",
+      "vanTay": "d94d1485014738b83b7f75116de8321c2c81d643f67badaddcd1a77ade3742d3"
+    },
+    {
+      "id": "hs:bieu:293090:8104",
+      "nut": "bieu:293090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Methionin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Methionin\" (bị loại trừ khỏi nhánh Loại khác bieu:293090) không?",
+      "nguon": "bieu:293040#1",
+      "trich": "- Methionin",
+      "vanTay": "2e11e2a98ab1ccee86e5d754b1e20646710d6d51ae855e08816be5473c9c64ca"
+    },
+    {
+      "id": "hs:bieu:293090:8105",
+      "nut": "bieu:293090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "2-(N,N-Diethylamino)ethanethiol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"2-(N,N-Diethylamino)ethanethiol\" (bị loại trừ khỏi nhánh Loại khác bieu:293090) không?",
+      "nguon": "bieu:293060#1",
+      "trich": "- 2-(N,N-Diethylamino)ethanethiol",
+      "vanTay": "e613c272df158eda45443f20e79e5051762f85759fb9e7fbcf104749439afd50"
+    },
+    {
+      "id": "hs:bieu:293090:8106",
+      "nut": "bieu:293090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))\" (bị loại trừ khỏi nhánh Loại khác bieu:293090) không?",
+      "nguon": "bieu:293070#1",
+      "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+      "vanTay": "0bf8a568f68407e702a86ce1f9300b50b8fc7aac4394700ddc4280cab3096ffe"
+    },
+    {
+      "id": "hs:bieu:293090:8107",
+      "nut": "bieu:293090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2930",
+      "daTri": false,
+      "tap": [
+        "Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)\" (bị loại trừ khỏi nhánh Loại khác bieu:293090) không?",
+      "nguon": "bieu:293080#1",
+      "trich": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+      "vanTay": "795d5c70909262ffaf221515b62ac968f170af1cf57afc7a18d2d91b178f0ac8"
+    },
+    {
+      "id": "hs:bieu:29309010:8101",
+      "nut": "bieu:29309010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293090",
+      "daTri": false,
+      "tap": [
+        "Dithiocarbonates"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dithiocarbonates\" tại bieu:29309010 không?",
+      "nguon": "bieu:29309010#1",
+      "trich": "- - Dithiocarbonates",
+      "vanTay": "d1b7a2690f8dc8a01dde73090a0e93bde293d03d953f0c326d667b596462ae99"
+    },
+    {
+      "id": "hs:bieu:29309090:8101",
+      "nut": "bieu:29309090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293090",
+      "daTri": false,
+      "tap": [
+        "Dithiocarbonates"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dithiocarbonates\" (bị loại trừ khỏi nhánh Loại khác bieu:29309090) không?",
+      "nguon": "bieu:29309010#1",
+      "trich": "- - Dithiocarbonates",
+      "vanTay": "d1b7a2690f8dc8a01dde73090a0e93bde293d03d953f0c326d667b596462ae99"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:293010",
+      "maSo": "293010",
+      "cap": 6,
+      "ten": "- 2-(N,N-Dimethylamino) ethanethiol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 293010: 2-(N,N-Dimethylamino) ethanethiol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293010#1",
+          "trich": "- 2-(N,N-Dimethylamino) ethanethiol",
+          "vanTay": "52691b34ef68da956c89f42a3d2d11b902486b51e53b9149a7fdd3c4f017ea5d"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293020",
+      "maSo": "293020",
+      "cap": 6,
+      "ten": "- Thiocarbamates và dithiocarbamates",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 293020: Thiocarbamates và dithiocarbamates.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293020:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293020#1",
+          "trich": "- Thiocarbamates và dithiocarbamates",
+          "vanTay": "9b76041803cc8684ffb879ff82954d2baea384b16b73ca53564b51dba6453a47"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293030",
+      "maSo": "293030",
+      "cap": 6,
+      "ten": "- Thiuram mono-, di- hoặc tetrasulphua",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 293030: Thiuram mono-, di- hoặc tetrasulphua.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293030:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293030#1",
+          "trich": "- Thiuram mono-, di- hoặc tetrasulphua",
+          "vanTay": "d94d1485014738b83b7f75116de8321c2c81d643f67badaddcd1a77ade3742d3"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293040",
+      "maSo": "293040",
+      "cap": 6,
+      "ten": "- Methionin",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 293040: Methionin.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293040:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293040#1",
+          "trich": "- Methionin",
+          "vanTay": "2e11e2a98ab1ccee86e5d754b1e20646710d6d51ae855e08816be5473c9c64ca"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293060",
+      "maSo": "293060",
+      "cap": 6,
+      "ten": "- 2-(N,N-Diethylamino)ethanethiol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 293060: 2-(N,N-Diethylamino)ethanethiol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293060:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293060#1",
+          "trich": "- 2-(N,N-Diethylamino)ethanethiol",
+          "vanTay": "e613c272df158eda45443f20e79e5051762f85759fb9e7fbcf104749439afd50"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293070",
+      "maSo": "293070",
+      "cap": 6,
+      "ten": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 293070: Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN)).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293070:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293070#1",
+          "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+          "vanTay": "0bf8a568f68407e702a86ce1f9300b50b8fc7aac4394700ddc4280cab3096ffe"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293080",
+      "maSo": "293080",
+      "cap": 6,
+      "ten": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 293080: Aldicarb (ISO), captafol (ISO) và methamidophos (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293080:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293080#1",
+          "trich": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+          "vanTay": "795d5c70909262ffaf221515b62ac968f170af1cf57afc7a18d2d91b178f0ac8"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293090",
+      "maSo": "293090",
+      "cap": 6,
+      "ten": "- Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (293090) cho các hợp chất thuộc bieu:2930 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293090:8101",
+        "hs:bieu:293090:8102",
+        "hs:bieu:293090:8103",
+        "hs:bieu:293090:8104",
+        "hs:bieu:293090:8105",
+        "hs:bieu:293090:8106",
+        "hs:bieu:293090:8107"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:293010",
+          "maSo": "293010",
+          "lyDo": "Không thuộc loại: 2-(N,N-Dimethylamino) ethanethiol",
+          "canCu": [
+            {
+              "idCau": "bieu:293010#1",
+              "trich": "- 2-(N,N-Dimethylamino) ethanethiol",
+              "vanTay": "52691b34ef68da956c89f42a3d2d11b902486b51e53b9149a7fdd3c4f017ea5d"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293020",
+          "maSo": "293020",
+          "lyDo": "Không thuộc loại: Thiocarbamates và dithiocarbamates",
+          "canCu": [
+            {
+              "idCau": "bieu:293020#1",
+              "trich": "- Thiocarbamates và dithiocarbamates",
+              "vanTay": "9b76041803cc8684ffb879ff82954d2baea384b16b73ca53564b51dba6453a47"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293030",
+          "maSo": "293030",
+          "lyDo": "Không thuộc loại: Thiuram mono-, di- hoặc tetrasulphua",
+          "canCu": [
+            {
+              "idCau": "bieu:293030#1",
+              "trich": "- Thiuram mono-, di- hoặc tetrasulphua",
+              "vanTay": "d94d1485014738b83b7f75116de8321c2c81d643f67badaddcd1a77ade3742d3"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293040",
+          "maSo": "293040",
+          "lyDo": "Không thuộc loại: Methionin",
+          "canCu": [
+            {
+              "idCau": "bieu:293040#1",
+              "trich": "- Methionin",
+              "vanTay": "2e11e2a98ab1ccee86e5d754b1e20646710d6d51ae855e08816be5473c9c64ca"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293060",
+          "maSo": "293060",
+          "lyDo": "Không thuộc loại: 2-(N,N-Diethylamino)ethanethiol",
+          "canCu": [
+            {
+              "idCau": "bieu:293060#1",
+              "trich": "- 2-(N,N-Diethylamino)ethanethiol",
+              "vanTay": "e613c272df158eda45443f20e79e5051762f85759fb9e7fbcf104749439afd50"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293070",
+          "maSo": "293070",
+          "lyDo": "Không thuộc loại: Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+          "canCu": [
+            {
+              "idCau": "bieu:293070#1",
+              "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+              "vanTay": "0bf8a568f68407e702a86ce1f9300b50b8fc7aac4394700ddc4280cab3096ffe"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293080",
+          "maSo": "293080",
+          "lyDo": "Không thuộc loại: Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+          "canCu": [
+            {
+              "idCau": "bieu:293080#1",
+              "trich": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+              "vanTay": "795d5c70909262ffaf221515b62ac968f170af1cf57afc7a18d2d91b178f0ac8"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:293090#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29301000",
+      "maSo": "29301000",
+      "cap": 8,
+      "ten": "- 2-(N,N-Dimethylamino) ethanethiol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 29301000: 2-(N,N-Dimethylamino) ethanethiol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29301000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29301000#1",
+          "trich": "- 2-(N,N-Dimethylamino) ethanethiol",
+          "vanTay": "52691b34ef68da956c89f42a3d2d11b902486b51e53b9149a7fdd3c4f017ea5d"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29302000",
+      "maSo": "29302000",
+      "cap": 8,
+      "ten": "- Thiocarbamates và dithiocarbamates",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 29302000: Thiocarbamates và dithiocarbamates.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29302000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29302000#1",
+          "trich": "- Thiocarbamates và dithiocarbamates",
+          "vanTay": "9b76041803cc8684ffb879ff82954d2baea384b16b73ca53564b51dba6453a47"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29303000",
+      "maSo": "29303000",
+      "cap": 8,
+      "ten": "- Thiuram mono-, di- hoặc tetrasulphua",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 29303000: Thiuram mono-, di- hoặc tetrasulphua.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29303000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29303000#1",
+          "trich": "- Thiuram mono-, di- hoặc tetrasulphua",
+          "vanTay": "d94d1485014738b83b7f75116de8321c2c81d643f67badaddcd1a77ade3742d3"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29304000",
+      "maSo": "29304000",
+      "cap": 8,
+      "ten": "- Methionin",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 29304000: Methionin.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29304000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29304000#1",
+          "trich": "- Methionin",
+          "vanTay": "2e11e2a98ab1ccee86e5d754b1e20646710d6d51ae855e08816be5473c9c64ca"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29306000",
+      "maSo": "29306000",
+      "cap": 8,
+      "ten": "- 2-(N,N-Diethylamino)ethanethiol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 29306000: 2-(N,N-Diethylamino)ethanethiol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29306000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29306000#1",
+          "trich": "- 2-(N,N-Diethylamino)ethanethiol",
+          "vanTay": "e613c272df158eda45443f20e79e5051762f85759fb9e7fbcf104749439afd50"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29307000",
+      "maSo": "29307000",
+      "cap": 8,
+      "ten": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 29307000: Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN)).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29307000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29307000#1",
+          "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+          "vanTay": "0bf8a568f68407e702a86ce1f9300b50b8fc7aac4394700ddc4280cab3096ffe"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29308000",
+      "maSo": "29308000",
+      "cap": 8,
+      "ten": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 29308000: Aldicarb (ISO), captafol (ISO) và methamidophos (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29308000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29308000#1",
+          "trich": "- Aldicarb (ISO), captafol (ISO) và methamidophos (ISO)",
+          "vanTay": "795d5c70909262ffaf221515b62ac968f170af1cf57afc7a18d2d91b178f0ac8"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29309010",
+      "maSo": "29309010",
+      "cap": 8,
+      "ten": "- - Dithiocarbonates",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2930 thỏa mãn trực tiếp mô tả của mã 29309010: Dithiocarbonates.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29309010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29309010#1",
+          "trich": "- - Dithiocarbonates",
+          "vanTay": "d1b7a2690f8dc8a01dde73090a0e93bde293d03d953f0c326d667b596462ae99"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29309090",
+      "maSo": "29309090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29309090) cho các hợp chất thuộc bieu:293090 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29309090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29309010",
+          "maSo": "29309010",
+          "lyDo": "Không thuộc loại: Dithiocarbonates",
+          "canCu": [
+            {
+              "idCau": "bieu:29309010#1",
+              "trich": "- - Dithiocarbonates",
+              "vanTay": "d1b7a2690f8dc8a01dde73090a0e93bde293d03d953f0c326d667b596462ae99"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29309090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

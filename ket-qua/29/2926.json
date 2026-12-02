@@ -1,0 +1,752 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2926",
+    "nut": "bieu:2926",
+    "chuong": "29",
+    "ten": "Hợp chất chức nitril",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "cc8abac0d53b802342da1a64e59f0e934b067449c291ee3e43725013c2530342",
+    "canCu": [
+      {
+        "idCau": "bieu:2926#1",
+        "trich": "Hợp chất chức nitril",
+        "vanTay": "9869bc211ac86d0073f6812184d822da3e5174214e0ab2778c3a6bbfd6f815b4"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2926:ct:1#1",
+        "trich": "Công thức chung của nitril là: RC Ξ N, trong đó R là một gốc aryl hoặc alkyl hoặc đôi khi là nitơ.",
+        "vanTay": "89c7fe199c5c21712dfb42fcb8d5fb177a49854f85e53844eb97a2e32834f786"
+      },
+      {
+        "idCau": "nhom:2926:ct:1#2",
+        "trich": "Mono-, di-, hoặc tri- nitril có chứa 1, 2 hoặc 3 gốc cyanogen (-CN) trong mỗi phân tử, tương ứng.",
+        "vanTay": "6cc0c9b1c209213606198bffaf9c38a517017f59f24e47484cc79350e393a4b8"
+      },
+      {
+        "idCau": "nhom:2926:ct:10#1",
+        "trich": "(7) Benzonitrile.",
+        "vanTay": "6dbbd91989fb9d531f47fda49a7a3749021e89cf623e53d48ff3cd1bc401280d"
+      },
+      {
+        "idCau": "nhom:2926:ct:11#1",
+        "trich": "(8) Acetone cyanohydrin.",
+        "vanTay": "1e570edb79db1688d9259e2dbab98092e68ea1553d7d37cfe3f8fdcead06a665"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.26 (Hợp chất chức nitril) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2926#1",
+            "trich": "Hợp chất chức nitril",
+            "vanTay": "9869bc211ac86d0073f6812184d822da3e5174214e0ab2778c3a6bbfd6f815b4"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2926:ct:1#1",
+            "trich": "Công thức chung của nitril là: RC Ξ N, trong đó R là một gốc aryl hoặc alkyl hoặc đôi khi là nitơ.",
+            "vanTay": "89c7fe199c5c21712dfb42fcb8d5fb177a49854f85e53844eb97a2e32834f786"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Acrylonitril polyme và copolyme bị loại trừ;",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2926:ct:4#1",
+            "trich": "Acrylonitril polyme và copolyme bị loại trừ;",
+            "vanTay": "2a005f566b4629eae53710b1eb30708085aad9e9ace984935da71e009f815980"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2837",
+        "tenNhom": "Xyanua, xyanua oxit và xyanua phức",
+        "phanRanh": "Nhóm 29.26 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất chức nitril\" theo Chú giải 1 Chương 29; còn nhóm 28.37 (Xyanua, xyanua oxit và xyanua phức) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2926#1",
+            "trich": "Hợp chất chức nitril",
+            "vanTay": "9869bc211ac86d0073f6812184d822da3e5174214e0ab2778c3a6bbfd6f815b4"
+          },
+          {
+            "idCau": "bieu:2837#1",
+            "trich": "Xyanua, xyanua oxit và xyanua phức",
+            "vanTay": "276342080841e79a3f79717a8653fa05c8fad365b3204b5203d6471f900be060"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "8472",
+        "tenNhom": "Máy văn phòng khác (ví dụ, máy nhân bản in keo hoặc máy nhân bản sử dụng giấy sáp, máy ghi địa chỉ, máy rút tiền giấy tự động, máy phân loại tiền kim loại, máy đếm hoặc đóng gói tiền kim loại, máy gọt bút chì, máy đột lỗ hoặc máy dập ghim)",
+        "lyDo": "Nhóm 8472 (Máy văn phòng khác (ví dụ, máy nhân bản in keo hoặc máy nhân bản sử dụng giấy sáp, máy ghi địa chỉ, máy rút tiền giấy tự động, máy phân loại tiền kim loại, máy đếm hoặc đóng gói tiền kim loại, máy gọt bút chì, máy đột lỗ hoặc máy dập ghim)) thuộc Chương 84 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2926 (Hợp chất chức nitril), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2926#1",
+            "trich": "Hợp chất chức nitril",
+            "vanTay": "9869bc211ac86d0073f6812184d822da3e5174214e0ab2778c3a6bbfd6f815b4"
+          },
+          {
+            "idCau": "bieu:8472#1",
+            "trich": "Máy văn phòng khác (ví dụ, máy nhân bản in keo hoặc máy nhân bản sử dụng giấy sáp, máy ghi địa chỉ, máy rút tiền giấy tự động, máy phân loại tiền kim loại, máy đếm hoặc đóng gói tiền kim loại, máy gọt bút chì, máy đột lỗ hoặc máy dập ghim)",
+            "vanTay": "d39738697f21363bfc72f92bda655e7b0af803aebebadbacfb9543ef2be8b39a"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2926",
+        "truc": "Phân nhánh cấp dưới của bieu:2926 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:292610",
+          "bieu:292620",
+          "bieu:292630",
+          "bieu:292640",
+          "bieu:292690"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:292610#1",
+            "trich": "- Acrylonitril",
+            "vanTay": "9f515855e174306f084f9dffdb86cb082de639e1d4a9cca70d2204c0e62e2332"
+          },
+          {
+            "idCau": "bieu:292620#1",
+            "trich": "- 1-Cyanoguanidine (dicyandiamide)",
+            "vanTay": "34af4bf58eb44a6fb37ee4a4e9b308146e112ff1d854650dcac18fe0334e9d0e"
+          },
+          {
+            "idCau": "bieu:292630#1",
+            "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+            "vanTay": "cd097ce0aee9cc61b43b07d8ea5c481b57cc1a77f45f98a351124a40190acb37"
+          },
+          {
+            "idCau": "bieu:292640#1",
+            "trich": "- alpha-Phenylacetoacetonitrile",
+            "vanTay": "f07f39b3fdffd45dc8f0a3822fd7bef8f30328d95e9861824808590b34099334"
+          },
+          {
+            "idCau": "bieu:292690#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292610",
+        "truc": "Phân nhánh cấp dưới của bieu:292610 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29261000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29261000#1",
+            "trich": "- Acrylonitril",
+            "vanTay": "9f515855e174306f084f9dffdb86cb082de639e1d4a9cca70d2204c0e62e2332"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292620",
+        "truc": "Phân nhánh cấp dưới của bieu:292620 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29262000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29262000#1",
+            "trich": "- 1-Cyanoguanidine (dicyandiamide)",
+            "vanTay": "34af4bf58eb44a6fb37ee4a4e9b308146e112ff1d854650dcac18fe0334e9d0e"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292630",
+        "truc": "Phân nhánh cấp dưới của bieu:292630 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29263000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29263000#1",
+            "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+            "vanTay": "cd097ce0aee9cc61b43b07d8ea5c481b57cc1a77f45f98a351124a40190acb37"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292640",
+        "truc": "Phân nhánh cấp dưới của bieu:292640 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29264000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29264000#1",
+            "trich": "- alpha-Phenylacetoacetonitrile",
+            "vanTay": "f07f39b3fdffd45dc8f0a3822fd7bef8f30328d95e9861824808590b34099334"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292690",
+        "truc": "Phân nhánh cấp dưới của bieu:292690 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29269000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29269000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2926:8101",
+      "nut": "bieu:2926",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Hợp chất chức nitril"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất chức nitril\" tại bieu:2926 không?",
+      "nguon": "bieu:2926#1",
+      "trich": "Hợp chất chức nitril",
+      "vanTay": "9869bc211ac86d0073f6812184d822da3e5174214e0ab2778c3a6bbfd6f815b4"
+    },
+    {
+      "id": "hs:bieu:292610:8101",
+      "nut": "bieu:292610",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2926",
+      "daTri": false,
+      "tap": [
+        "Acrylonitril"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Acrylonitril\" tại bieu:292610 không?",
+      "nguon": "bieu:292610#1",
+      "trich": "- Acrylonitril",
+      "vanTay": "9f515855e174306f084f9dffdb86cb082de639e1d4a9cca70d2204c0e62e2332"
+    },
+    {
+      "id": "hs:bieu:29261000:8101",
+      "nut": "bieu:29261000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292610",
+      "daTri": false,
+      "tap": [
+        "Acrylonitril"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Acrylonitril\" tại bieu:29261000 không?",
+      "nguon": "bieu:29261000#1",
+      "trich": "- Acrylonitril",
+      "vanTay": "9f515855e174306f084f9dffdb86cb082de639e1d4a9cca70d2204c0e62e2332"
+    },
+    {
+      "id": "hs:bieu:292620:8101",
+      "nut": "bieu:292620",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2926",
+      "daTri": false,
+      "tap": [
+        "1-Cyanoguanidine (dicyandiamide)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"1-Cyanoguanidine (dicyandiamide)\" tại bieu:292620 không?",
+      "nguon": "bieu:292620#1",
+      "trich": "- 1-Cyanoguanidine (dicyandiamide)",
+      "vanTay": "34af4bf58eb44a6fb37ee4a4e9b308146e112ff1d854650dcac18fe0334e9d0e"
+    },
+    {
+      "id": "hs:bieu:29262000:8101",
+      "nut": "bieu:29262000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292620",
+      "daTri": false,
+      "tap": [
+        "1-Cyanoguanidine (dicyandiamide)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"1-Cyanoguanidine (dicyandiamide)\" tại bieu:29262000 không?",
+      "nguon": "bieu:29262000#1",
+      "trich": "- 1-Cyanoguanidine (dicyandiamide)",
+      "vanTay": "34af4bf58eb44a6fb37ee4a4e9b308146e112ff1d854650dcac18fe0334e9d0e"
+    },
+    {
+      "id": "hs:bieu:292630:8101",
+      "nut": "bieu:292630",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2926",
+      "daTri": false,
+      "tap": [
+        "Fenproporex (INN) và muối của nó; methadone (INN) intermediate (4-cyano-2-dimethylamino-4, 4-diphenylbutane)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Fenproporex (INN) và muối của nó; methadone (INN) intermediate (4-cyano-2-dimethylamino-4, 4-diphenylbutane)\" tại bieu:292630 không?",
+      "nguon": "bieu:292630#1",
+      "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+      "vanTay": "cd097ce0aee9cc61b43b07d8ea5c481b57cc1a77f45f98a351124a40190acb37"
+    },
+    {
+      "id": "hs:bieu:29263000:8101",
+      "nut": "bieu:29263000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292630",
+      "daTri": false,
+      "tap": [
+        "Fenproporex (INN) và muối của nó; methadone (INN) intermediate (4-cyano-2-dimethylamino-4, 4-diphenylbutane)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Fenproporex (INN) và muối của nó; methadone (INN) intermediate (4-cyano-2-dimethylamino-4, 4-diphenylbutane)\" tại bieu:29263000 không?",
+      "nguon": "bieu:29263000#1",
+      "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+      "vanTay": "cd097ce0aee9cc61b43b07d8ea5c481b57cc1a77f45f98a351124a40190acb37"
+    },
+    {
+      "id": "hs:bieu:292640:8101",
+      "nut": "bieu:292640",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2926",
+      "daTri": false,
+      "tap": [
+        "alpha-Phenylacetoacetonitrile"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"alpha-Phenylacetoacetonitrile\" tại bieu:292640 không?",
+      "nguon": "bieu:292640#1",
+      "trich": "- alpha-Phenylacetoacetonitrile",
+      "vanTay": "f07f39b3fdffd45dc8f0a3822fd7bef8f30328d95e9861824808590b34099334"
+    },
+    {
+      "id": "hs:bieu:29264000:8101",
+      "nut": "bieu:29264000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292640",
+      "daTri": false,
+      "tap": [
+        "alpha-Phenylacetoacetonitrile"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"alpha-Phenylacetoacetonitrile\" tại bieu:29264000 không?",
+      "nguon": "bieu:29264000#1",
+      "trich": "- alpha-Phenylacetoacetonitrile",
+      "vanTay": "f07f39b3fdffd45dc8f0a3822fd7bef8f30328d95e9861824808590b34099334"
+    },
+    {
+      "id": "hs:bieu:292690:8101",
+      "nut": "bieu:292690",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2926",
+      "daTri": false,
+      "tap": [
+        "Acrylonitril"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Acrylonitril\" (bị loại trừ khỏi nhánh Loại khác bieu:292690) không?",
+      "nguon": "bieu:292610#1",
+      "trich": "- Acrylonitril",
+      "vanTay": "9f515855e174306f084f9dffdb86cb082de639e1d4a9cca70d2204c0e62e2332"
+    },
+    {
+      "id": "hs:bieu:292690:8102",
+      "nut": "bieu:292690",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2926",
+      "daTri": false,
+      "tap": [
+        "1-Cyanoguanidine (dicyandiamide)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"1-Cyanoguanidine (dicyandiamide)\" (bị loại trừ khỏi nhánh Loại khác bieu:292690) không?",
+      "nguon": "bieu:292620#1",
+      "trich": "- 1-Cyanoguanidine (dicyandiamide)",
+      "vanTay": "34af4bf58eb44a6fb37ee4a4e9b308146e112ff1d854650dcac18fe0334e9d0e"
+    },
+    {
+      "id": "hs:bieu:292690:8103",
+      "nut": "bieu:292690",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2926",
+      "daTri": false,
+      "tap": [
+        "Fenproporex (INN) và muối của nó; methadone (INN) intermediate (4-cyano-2-dimethylamino-4, 4-diphenylbutane)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Fenproporex (INN) và muối của nó; methadone (INN) intermediate (4-cyano-2-dimethylamino-4, 4-diphenylbutane)\" (bị loại trừ khỏi nhánh Loại khác bieu:292690) không?",
+      "nguon": "bieu:292630#1",
+      "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+      "vanTay": "cd097ce0aee9cc61b43b07d8ea5c481b57cc1a77f45f98a351124a40190acb37"
+    },
+    {
+      "id": "hs:bieu:292690:8104",
+      "nut": "bieu:292690",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2926",
+      "daTri": false,
+      "tap": [
+        "alpha-Phenylacetoacetonitrile"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"alpha-Phenylacetoacetonitrile\" (bị loại trừ khỏi nhánh Loại khác bieu:292690) không?",
+      "nguon": "bieu:292640#1",
+      "trich": "- alpha-Phenylacetoacetonitrile",
+      "vanTay": "f07f39b3fdffd45dc8f0a3822fd7bef8f30328d95e9861824808590b34099334"
+    },
+    {
+      "id": "hs:bieu:29269000:8101",
+      "nut": "bieu:29269000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:29269000 không?",
+      "nguon": "bieu:29269000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:292610",
+      "maSo": "292610",
+      "cap": 6,
+      "ten": "- Acrylonitril",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2926 thỏa mãn trực tiếp mô tả của mã 292610: Acrylonitril.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292610:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292610#1",
+          "trich": "- Acrylonitril",
+          "vanTay": "9f515855e174306f084f9dffdb86cb082de639e1d4a9cca70d2204c0e62e2332"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292620",
+      "maSo": "292620",
+      "cap": 6,
+      "ten": "- 1-Cyanoguanidine (dicyandiamide)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2926 thỏa mãn trực tiếp mô tả của mã 292620: 1-Cyanoguanidine (dicyandiamide).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292620:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292620#1",
+          "trich": "- 1-Cyanoguanidine (dicyandiamide)",
+          "vanTay": "34af4bf58eb44a6fb37ee4a4e9b308146e112ff1d854650dcac18fe0334e9d0e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292630",
+      "maSo": "292630",
+      "cap": 6,
+      "ten": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2926 thỏa mãn trực tiếp mô tả của mã 292630: Fenproporex (INN) và muối của nó; methadone (INN) intermediate (4-cyano-2-dimethylamino-4, 4-diphenylbutane).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292630:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292630#1",
+          "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+          "vanTay": "cd097ce0aee9cc61b43b07d8ea5c481b57cc1a77f45f98a351124a40190acb37"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292640",
+      "maSo": "292640",
+      "cap": 6,
+      "ten": "- alpha-Phenylacetoacetonitrile",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2926 thỏa mãn trực tiếp mô tả của mã 292640: alpha-Phenylacetoacetonitrile.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292640:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292640#1",
+          "trich": "- alpha-Phenylacetoacetonitrile",
+          "vanTay": "f07f39b3fdffd45dc8f0a3822fd7bef8f30328d95e9861824808590b34099334"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292690",
+      "maSo": "292690",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (292690) cho các hợp chất thuộc bieu:2926 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292690:8101",
+        "hs:bieu:292690:8102",
+        "hs:bieu:292690:8103",
+        "hs:bieu:292690:8104"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:292610",
+          "maSo": "292610",
+          "lyDo": "Không thuộc loại: Acrylonitril",
+          "canCu": [
+            {
+              "idCau": "bieu:292610#1",
+              "trich": "- Acrylonitril",
+              "vanTay": "9f515855e174306f084f9dffdb86cb082de639e1d4a9cca70d2204c0e62e2332"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292620",
+          "maSo": "292620",
+          "lyDo": "Không thuộc loại: 1-Cyanoguanidine (dicyandiamide)",
+          "canCu": [
+            {
+              "idCau": "bieu:292620#1",
+              "trich": "- 1-Cyanoguanidine (dicyandiamide)",
+              "vanTay": "34af4bf58eb44a6fb37ee4a4e9b308146e112ff1d854650dcac18fe0334e9d0e"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292630",
+          "maSo": "292630",
+          "lyDo": "Không thuộc loại: Fenproporex (INN) và muối của nó; methadone (INN) intermediate (4-cyano-2-dimethylamino-4, 4-diphenylbutane)",
+          "canCu": [
+            {
+              "idCau": "bieu:292630#1",
+              "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+              "vanTay": "cd097ce0aee9cc61b43b07d8ea5c481b57cc1a77f45f98a351124a40190acb37"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292640",
+          "maSo": "292640",
+          "lyDo": "Không thuộc loại: alpha-Phenylacetoacetonitrile",
+          "canCu": [
+            {
+              "idCau": "bieu:292640#1",
+              "trich": "- alpha-Phenylacetoacetonitrile",
+              "vanTay": "f07f39b3fdffd45dc8f0a3822fd7bef8f30328d95e9861824808590b34099334"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:292690#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29261000",
+      "maSo": "29261000",
+      "cap": 8,
+      "ten": "- Acrylonitril",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2926 thỏa mãn trực tiếp mô tả của mã 29261000: Acrylonitril.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29261000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29261000#1",
+          "trich": "- Acrylonitril",
+          "vanTay": "9f515855e174306f084f9dffdb86cb082de639e1d4a9cca70d2204c0e62e2332"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29262000",
+      "maSo": "29262000",
+      "cap": 8,
+      "ten": "- 1-Cyanoguanidine (dicyandiamide)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2926 thỏa mãn trực tiếp mô tả của mã 29262000: 1-Cyanoguanidine (dicyandiamide).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29262000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29262000#1",
+          "trich": "- 1-Cyanoguanidine (dicyandiamide)",
+          "vanTay": "34af4bf58eb44a6fb37ee4a4e9b308146e112ff1d854650dcac18fe0334e9d0e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29263000",
+      "maSo": "29263000",
+      "cap": 8,
+      "ten": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2926 thỏa mãn trực tiếp mô tả của mã 29263000: Fenproporex (INN) và muối của nó; methadone (INN) intermediate (4-cyano-2-dimethylamino-4, 4-diphenylbutane).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29263000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29263000#1",
+          "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)",
+          "vanTay": "cd097ce0aee9cc61b43b07d8ea5c481b57cc1a77f45f98a351124a40190acb37"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29264000",
+      "maSo": "29264000",
+      "cap": 8,
+      "ten": "- alpha-Phenylacetoacetonitrile",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2926 thỏa mãn trực tiếp mô tả của mã 29264000: alpha-Phenylacetoacetonitrile.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29264000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29264000#1",
+          "trich": "- alpha-Phenylacetoacetonitrile",
+          "vanTay": "f07f39b3fdffd45dc8f0a3822fd7bef8f30328d95e9861824808590b34099334"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29269000",
+      "maSo": "29269000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29269000) cho các hợp chất thuộc bieu:292690 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29269000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29269000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

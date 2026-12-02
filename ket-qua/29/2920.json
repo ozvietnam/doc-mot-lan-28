@@ -1,0 +1,1417 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2920",
+    "nut": "bieu:2920",
+    "chuong": "29",
+    "ten": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "a704408d546473ae96c154a051a855ecd9b6409fa8b367c3b97889cbff84b8fc",
+    "canCu": [
+      {
+        "idCau": "bieu:2920#1",
+        "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2920:ct:1#1",
+        "trich": "Nhóm này bao gồm các este của axit vô cơ khác của phi kim, là các axit mà trong đó gốc anion chỉ chứa các nguyên tố phi kim.",
+        "vanTay": "79fd9e547f2a2d765c56aed3394a9449a13906b8fb3d0435497c3393e264e058"
+      },
+      {
+        "idCau": "nhom:2920:ct:10#1",
+        "trich": "(1) Methyl hydrogen sulphate (CH3OSO2OH).",
+        "vanTay": "2564a2ef45d196a3101b705a99830ccbd787fbde2f4d07e1f6e2a2ee3686efb0"
+      },
+      {
+        "idCau": "nhom:2920:ct:10#2",
+        "trich": "Dạng lỏng dầu.",
+        "vanTay": "112452efe748fdffdcb880f6ad341ae9f50ed9d09fe0139e633db959a9e89ab8"
+      },
+      {
+        "idCau": "nhom:2920:ct:11#1",
+        "trich": "(2) Dimethyl sulphate ((CH3O)2SO2)*.",
+        "vanTay": "cf20d57612c5107fc60e47ca06baba37024b7c4a3cbbcd1d7ca0d77b1157e8ef"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.20 (Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2920:ct:1#1",
+            "trich": "Nhóm này bao gồm các este của axit vô cơ khác của phi kim, là các axit mà trong đó gốc anion chỉ chứa các nguyên tố phi kim.",
+            "vanTay": "79fd9e547f2a2d765c56aed3394a9449a13906b8fb3d0435497c3393e264e058"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "khi chúng ở dạng thuốc nổ đã được điều chế thì bị loại trừ (nhóm 36.02).",
+        "dich": "bieu:3602",
+        "canCu": [
+          {
+            "idCau": "nhom:2920:ct:17#2",
+            "trich": "khi chúng ở dạng thuốc nổ đã được điều chế thì bị loại trừ (nhóm 36.02).",
+            "vanTay": "2700912a8e856d38ab622eb787ce190546b53c4e90e1018e93cacf3c6dde9b0c"
+          }
+        ]
+      },
+      {
+        "moTa": "Nhóm này không bao gồm:",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2920:ct:2#1",
+            "trich": "Nhóm này không bao gồm:",
+            "vanTay": "7c62efafb2eea14adccc5ec65cedf8b630a624222253102a7d4c7cc835d1adb2"
+          }
+        ]
+      },
+      {
+        "moTa": "Ethyl chlorocarbonate (hoặc ethyl chloroformate) được loại trừ (nhóm 29.15).",
+        "dich": "bieu:2915",
+        "canCu": [
+          {
+            "idCau": "nhom:2920:ct:25#1",
+            "trich": "Ethyl chlorocarbonate (hoặc ethyl chloroformate) được loại trừ (nhóm 29.15).",
+            "vanTay": "8487f050b909ea1b51125238a3be1bf7a5a7a2a50bbd8abab8403a62e6c3f4b6"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2919",
+        "tenNhom": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+        "phanRanh": "Trong Chương 29, nhóm 29.20 (Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) và nhóm 29.19 (Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "bieu:2919#1",
+            "trich": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+            "vanTay": "c4ce7bfa32d5aa82625906b76f5d8e44d2ae5b590a72f66a94642f1c2cfcc6af"
+          }
+        ]
+      },
+      {
+        "nhom": "3204",
+        "tenNhom": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.20 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên\" theo Chú giải 1 Chương 29; còn nhóm 32.04 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "3602",
+        "tenNhom": "Thuốc nổ đã điều chế, trừ bột nổ đẩy",
+        "phanRanh": "Nhóm 29.20 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên\" theo Chú giải 1 Chương 29; còn nhóm 36.02 (Thuốc nổ đã điều chế, trừ bột nổ đẩy) gồm các sản phẩm thuộc Chương 36 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "bieu:3602#1",
+            "trich": "Thuốc nổ đã điều chế, trừ bột nổ đẩy",
+            "vanTay": "3e1d20446f8d354108ee75e0cdeff69dd2ecf42bd6968d715893270519b4129f"
+          }
+        ]
+      },
+      {
+        "nhom": "3811",
+        "tenNhom": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+        "phanRanh": "Nhóm 29.20 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên\" theo Chú giải 1 Chương 29; còn nhóm 38.11 (Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng) gồm các sản phẩm thuộc Chương 38 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "bieu:3811#1",
+            "trich": "Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+            "vanTay": "c8b17f4e9985611bd214d01d02e7a5923f74514a6f5d98ed0434661c3eba0735"
+          }
+        ]
+      },
+      {
+        "nhom": "3212",
+        "tenNhom": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+        "phanRanh": "Nhóm 29.20 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên\" theo Chú giải 1 Chương 29; còn nhóm 32.12 (Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "bieu:3212#1",
+            "trich": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+            "vanTay": "3cdb573df2c557f08db3dafe048fbfccc8892c3574c86a654b680414a1f6dc5d"
+          }
+        ]
+      },
+      {
+        "nhom": "3401",
+        "tenNhom": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+        "phanRanh": "Nhóm 29.20 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên\" theo Chú giải 1 Chương 29; còn nhóm 34.01 (Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy) gồm các sản phẩm thuộc Chương 34 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "bieu:3401#1",
+            "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+            "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66"
+          }
+        ]
+      },
+      {
+        "nhom": "3207",
+        "tenNhom": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+        "phanRanh": "Nhóm 29.20 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên\" theo Chú giải 1 Chương 29; còn nhóm 32.07 (Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          }
+        ]
+      },
+      {
+        "nhom": "3902",
+        "tenNhom": "Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh",
+        "phanRanh": "Nhóm 29.20 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên\" theo Chú giải 1 Chương 29; còn nhóm 39.02 (Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh) gồm các sản phẩm thuộc Chương 39 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "bieu:3902#1",
+            "trich": "Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh",
+            "vanTay": "755e1efd17a779e8404f946d23b54f72b187b470e1fdbcb743d3e420856bff30"
+          }
+        ]
+      },
+      {
+        "nhom": "3907",
+        "tenNhom": "Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh",
+        "phanRanh": "Nhóm 29.20 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên\" theo Chú giải 1 Chương 29; còn nhóm 39.07 (Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh) gồm các sản phẩm thuộc Chương 39 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          },
+          {
+            "idCau": "bieu:3907#1",
+            "trich": "Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh",
+            "vanTay": "414433e1a9bf5776b485e4e66581e4c87c7905096e3ed1f6884e3094aaa88032"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2920",
+        "truc": "Phân nhánh cấp dưới của bieu:2920 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29201",
+          "bieu:29202",
+          "bieu:292030",
+          "bieu:292090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29201#1",
+            "trich": "- Este thiophosphoric (phosphorothioates) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng:",
+            "vanTay": "1db5d7f0797ecda4357facc7309f32bed72fe1cac27f1f330d69f8779949885b"
+          },
+          {
+            "idCau": "bieu:29202#1",
+            "trich": "- Phosphite este và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng:",
+            "vanTay": "b998c7515a1bde342b3bc04b339a8799baf4d9bddcec900f79e58f19454da980"
+          },
+          {
+            "idCau": "bieu:292030#1",
+            "trich": "- Endosulfan (ISO)",
+            "vanTay": "a46a32b6a6e73c56720b92c3411334fcd36a8990b9f11b14ff9cd98acb26d0db"
+          },
+          {
+            "idCau": "bieu:292090#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29201",
+        "truc": "Phân nhánh cấp dưới của bieu:29201 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:292011",
+          "bieu:292019"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:292011#1",
+            "trich": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+            "vanTay": "41bd0acb209663ba5191c344fd212712c477fad20928ae3862294eff5e376853"
+          },
+          {
+            "idCau": "bieu:292019#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292011",
+        "truc": "Phân nhánh cấp dưới của bieu:292011 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29201100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29201100#1",
+            "trich": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+            "vanTay": "41bd0acb209663ba5191c344fd212712c477fad20928ae3862294eff5e376853"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292019",
+        "truc": "Phân nhánh cấp dưới của bieu:292019 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29201900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29201900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29202",
+        "truc": "Phân nhánh cấp dưới của bieu:29202 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:292021",
+          "bieu:292022",
+          "bieu:292023",
+          "bieu:292024",
+          "bieu:292029"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:292021#1",
+            "trich": "- - Dimethyl phosphite",
+            "vanTay": "2b7a3aff507d087f48c6eab245dbe0a3f34b64a16738e4d52e593630a349f0bf"
+          },
+          {
+            "idCau": "bieu:292022#1",
+            "trich": "- - Diethyl phosphite",
+            "vanTay": "aa81886550a00e2bd379f2309784abecf50d6e0aa170a80811eb8f4d5a8cd524"
+          },
+          {
+            "idCau": "bieu:292023#1",
+            "trich": "- - Trimethyl phosphite",
+            "vanTay": "c47928acf1b0f7bd340e558c35e54cd2e91219b8e901cfa486a20ccee7f5b4a1"
+          },
+          {
+            "idCau": "bieu:292024#1",
+            "trich": "- - Triethyl phosphite",
+            "vanTay": "edeb1b762a0a5e98449720556aa29371c6ff5f24f0f2b9319a8a02dccf6f8eb6"
+          },
+          {
+            "idCau": "bieu:292029#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292021",
+        "truc": "Phân nhánh cấp dưới của bieu:292021 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29202100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29202100#1",
+            "trich": "- - Dimethyl phosphite",
+            "vanTay": "2b7a3aff507d087f48c6eab245dbe0a3f34b64a16738e4d52e593630a349f0bf"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292022",
+        "truc": "Phân nhánh cấp dưới của bieu:292022 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29202200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29202200#1",
+            "trich": "- - Diethyl phosphite",
+            "vanTay": "aa81886550a00e2bd379f2309784abecf50d6e0aa170a80811eb8f4d5a8cd524"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292023",
+        "truc": "Phân nhánh cấp dưới của bieu:292023 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29202300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29202300#1",
+            "trich": "- - Trimethyl phosphite",
+            "vanTay": "c47928acf1b0f7bd340e558c35e54cd2e91219b8e901cfa486a20ccee7f5b4a1"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292024",
+        "truc": "Phân nhánh cấp dưới của bieu:292024 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29202400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29202400#1",
+            "trich": "- - Triethyl phosphite",
+            "vanTay": "edeb1b762a0a5e98449720556aa29371c6ff5f24f0f2b9319a8a02dccf6f8eb6"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292029",
+        "truc": "Phân nhánh cấp dưới của bieu:292029 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29202900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29202900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292030",
+        "truc": "Phân nhánh cấp dưới của bieu:292030 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29203000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29203000#1",
+            "trich": "- Endosulfan (ISO)",
+            "vanTay": "a46a32b6a6e73c56720b92c3411334fcd36a8990b9f11b14ff9cd98acb26d0db"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292090",
+        "truc": "Phân nhánh cấp dưới của bieu:292090 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29209000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29209000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2920:8101",
+      "nut": "bieu:2920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên\" tại bieu:2920 không?",
+      "nguon": "bieu:2920#1",
+      "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+      "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+    },
+    {
+      "id": "hs:bieu:29201:8101",
+      "nut": "bieu:29201",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2920",
+      "daTri": false,
+      "tap": [
+        "Este thiophosphoric (phosphorothioates) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Este thiophosphoric (phosphorothioates) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" tại bieu:29201 không?",
+      "nguon": "bieu:29201#1",
+      "trich": "- Este thiophosphoric (phosphorothioates) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng:",
+      "vanTay": "1db5d7f0797ecda4357facc7309f32bed72fe1cac27f1f330d69f8779949885b"
+    },
+    {
+      "id": "hs:bieu:292011:8101",
+      "nut": "bieu:292011",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29201",
+      "daTri": false,
+      "tap": [
+        "Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)\" tại bieu:292011 không?",
+      "nguon": "bieu:292011#1",
+      "trich": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+      "vanTay": "41bd0acb209663ba5191c344fd212712c477fad20928ae3862294eff5e376853"
+    },
+    {
+      "id": "hs:bieu:29201100:8101",
+      "nut": "bieu:29201100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292011",
+      "daTri": false,
+      "tap": [
+        "Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)\" tại bieu:29201100 không?",
+      "nguon": "bieu:29201100#1",
+      "trich": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+      "vanTay": "41bd0acb209663ba5191c344fd212712c477fad20928ae3862294eff5e376853"
+    },
+    {
+      "id": "hs:bieu:292019:8101",
+      "nut": "bieu:292019",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29201",
+      "daTri": false,
+      "tap": [
+        "Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)\" (bị loại trừ khỏi nhánh Loại khác bieu:292019) không?",
+      "nguon": "bieu:292011#1",
+      "trich": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+      "vanTay": "41bd0acb209663ba5191c344fd212712c477fad20928ae3862294eff5e376853"
+    },
+    {
+      "id": "hs:bieu:29201900:8101",
+      "nut": "bieu:29201900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29201900 không?",
+      "nguon": "bieu:29201900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29202:8101",
+      "nut": "bieu:29202",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2920",
+      "daTri": false,
+      "tap": [
+        "Phosphite este và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Phosphite este và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" tại bieu:29202 không?",
+      "nguon": "bieu:29202#1",
+      "trich": "- Phosphite este và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng:",
+      "vanTay": "b998c7515a1bde342b3bc04b339a8799baf4d9bddcec900f79e58f19454da980"
+    },
+    {
+      "id": "hs:bieu:292021:8101",
+      "nut": "bieu:292021",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29202",
+      "daTri": false,
+      "tap": [
+        "Dimethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dimethyl phosphite\" tại bieu:292021 không?",
+      "nguon": "bieu:292021#1",
+      "trich": "- - Dimethyl phosphite",
+      "vanTay": "2b7a3aff507d087f48c6eab245dbe0a3f34b64a16738e4d52e593630a349f0bf"
+    },
+    {
+      "id": "hs:bieu:29202100:8101",
+      "nut": "bieu:29202100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292021",
+      "daTri": false,
+      "tap": [
+        "Dimethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dimethyl phosphite\" tại bieu:29202100 không?",
+      "nguon": "bieu:29202100#1",
+      "trich": "- - Dimethyl phosphite",
+      "vanTay": "2b7a3aff507d087f48c6eab245dbe0a3f34b64a16738e4d52e593630a349f0bf"
+    },
+    {
+      "id": "hs:bieu:292022:8101",
+      "nut": "bieu:292022",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29202",
+      "daTri": false,
+      "tap": [
+        "Diethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Diethyl phosphite\" tại bieu:292022 không?",
+      "nguon": "bieu:292022#1",
+      "trich": "- - Diethyl phosphite",
+      "vanTay": "aa81886550a00e2bd379f2309784abecf50d6e0aa170a80811eb8f4d5a8cd524"
+    },
+    {
+      "id": "hs:bieu:29202200:8101",
+      "nut": "bieu:29202200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292022",
+      "daTri": false,
+      "tap": [
+        "Diethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Diethyl phosphite\" tại bieu:29202200 không?",
+      "nguon": "bieu:29202200#1",
+      "trich": "- - Diethyl phosphite",
+      "vanTay": "aa81886550a00e2bd379f2309784abecf50d6e0aa170a80811eb8f4d5a8cd524"
+    },
+    {
+      "id": "hs:bieu:292023:8101",
+      "nut": "bieu:292023",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29202",
+      "daTri": false,
+      "tap": [
+        "Trimethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Trimethyl phosphite\" tại bieu:292023 không?",
+      "nguon": "bieu:292023#1",
+      "trich": "- - Trimethyl phosphite",
+      "vanTay": "c47928acf1b0f7bd340e558c35e54cd2e91219b8e901cfa486a20ccee7f5b4a1"
+    },
+    {
+      "id": "hs:bieu:29202300:8101",
+      "nut": "bieu:29202300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292023",
+      "daTri": false,
+      "tap": [
+        "Trimethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Trimethyl phosphite\" tại bieu:29202300 không?",
+      "nguon": "bieu:29202300#1",
+      "trich": "- - Trimethyl phosphite",
+      "vanTay": "c47928acf1b0f7bd340e558c35e54cd2e91219b8e901cfa486a20ccee7f5b4a1"
+    },
+    {
+      "id": "hs:bieu:292024:8101",
+      "nut": "bieu:292024",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29202",
+      "daTri": false,
+      "tap": [
+        "Triethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Triethyl phosphite\" tại bieu:292024 không?",
+      "nguon": "bieu:292024#1",
+      "trich": "- - Triethyl phosphite",
+      "vanTay": "edeb1b762a0a5e98449720556aa29371c6ff5f24f0f2b9319a8a02dccf6f8eb6"
+    },
+    {
+      "id": "hs:bieu:29202400:8101",
+      "nut": "bieu:29202400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292024",
+      "daTri": false,
+      "tap": [
+        "Triethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Triethyl phosphite\" tại bieu:29202400 không?",
+      "nguon": "bieu:29202400#1",
+      "trich": "- - Triethyl phosphite",
+      "vanTay": "edeb1b762a0a5e98449720556aa29371c6ff5f24f0f2b9319a8a02dccf6f8eb6"
+    },
+    {
+      "id": "hs:bieu:292029:8101",
+      "nut": "bieu:292029",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29202",
+      "daTri": false,
+      "tap": [
+        "Dimethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dimethyl phosphite\" (bị loại trừ khỏi nhánh Loại khác bieu:292029) không?",
+      "nguon": "bieu:292021#1",
+      "trich": "- - Dimethyl phosphite",
+      "vanTay": "2b7a3aff507d087f48c6eab245dbe0a3f34b64a16738e4d52e593630a349f0bf"
+    },
+    {
+      "id": "hs:bieu:292029:8102",
+      "nut": "bieu:292029",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29202",
+      "daTri": false,
+      "tap": [
+        "Diethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Diethyl phosphite\" (bị loại trừ khỏi nhánh Loại khác bieu:292029) không?",
+      "nguon": "bieu:292022#1",
+      "trich": "- - Diethyl phosphite",
+      "vanTay": "aa81886550a00e2bd379f2309784abecf50d6e0aa170a80811eb8f4d5a8cd524"
+    },
+    {
+      "id": "hs:bieu:292029:8103",
+      "nut": "bieu:292029",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29202",
+      "daTri": false,
+      "tap": [
+        "Trimethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Trimethyl phosphite\" (bị loại trừ khỏi nhánh Loại khác bieu:292029) không?",
+      "nguon": "bieu:292023#1",
+      "trich": "- - Trimethyl phosphite",
+      "vanTay": "c47928acf1b0f7bd340e558c35e54cd2e91219b8e901cfa486a20ccee7f5b4a1"
+    },
+    {
+      "id": "hs:bieu:292029:8104",
+      "nut": "bieu:292029",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29202",
+      "daTri": false,
+      "tap": [
+        "Triethyl phosphite"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Triethyl phosphite\" (bị loại trừ khỏi nhánh Loại khác bieu:292029) không?",
+      "nguon": "bieu:292024#1",
+      "trich": "- - Triethyl phosphite",
+      "vanTay": "edeb1b762a0a5e98449720556aa29371c6ff5f24f0f2b9319a8a02dccf6f8eb6"
+    },
+    {
+      "id": "hs:bieu:29202900:8101",
+      "nut": "bieu:29202900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29202900 không?",
+      "nguon": "bieu:29202900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:292030:8101",
+      "nut": "bieu:292030",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2920",
+      "daTri": false,
+      "tap": [
+        "Endosulfan (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Endosulfan (ISO)\" tại bieu:292030 không?",
+      "nguon": "bieu:292030#1",
+      "trich": "- Endosulfan (ISO)",
+      "vanTay": "a46a32b6a6e73c56720b92c3411334fcd36a8990b9f11b14ff9cd98acb26d0db"
+    },
+    {
+      "id": "hs:bieu:29203000:8101",
+      "nut": "bieu:29203000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292030",
+      "daTri": false,
+      "tap": [
+        "Endosulfan (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Endosulfan (ISO)\" tại bieu:29203000 không?",
+      "nguon": "bieu:29203000#1",
+      "trich": "- Endosulfan (ISO)",
+      "vanTay": "a46a32b6a6e73c56720b92c3411334fcd36a8990b9f11b14ff9cd98acb26d0db"
+    },
+    {
+      "id": "hs:bieu:292090:8101",
+      "nut": "bieu:292090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2920",
+      "daTri": false,
+      "tap": [
+        "Este thiophosphoric (phosphorothioates) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Este thiophosphoric (phosphorothioates) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" (bị loại trừ khỏi nhánh Loại khác bieu:292090) không?",
+      "nguon": "bieu:29201#1",
+      "trich": "- Este thiophosphoric (phosphorothioates) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng:",
+      "vanTay": "1db5d7f0797ecda4357facc7309f32bed72fe1cac27f1f330d69f8779949885b"
+    },
+    {
+      "id": "hs:bieu:292090:8102",
+      "nut": "bieu:292090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2920",
+      "daTri": false,
+      "tap": [
+        "Phosphite este và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Phosphite este và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" (bị loại trừ khỏi nhánh Loại khác bieu:292090) không?",
+      "nguon": "bieu:29202#1",
+      "trich": "- Phosphite este và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng:",
+      "vanTay": "b998c7515a1bde342b3bc04b339a8799baf4d9bddcec900f79e58f19454da980"
+    },
+    {
+      "id": "hs:bieu:292090:8103",
+      "nut": "bieu:292090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2920",
+      "daTri": false,
+      "tap": [
+        "Endosulfan (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Endosulfan (ISO)\" (bị loại trừ khỏi nhánh Loại khác bieu:292090) không?",
+      "nguon": "bieu:292030#1",
+      "trich": "- Endosulfan (ISO)",
+      "vanTay": "a46a32b6a6e73c56720b92c3411334fcd36a8990b9f11b14ff9cd98acb26d0db"
+    },
+    {
+      "id": "hs:bieu:29209000:8101",
+      "nut": "bieu:29209000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:29209000 không?",
+      "nguon": "bieu:29209000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:292011",
+      "maSo": "292011",
+      "cap": 6,
+      "ten": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 292011: Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29201:8101",
+        "hs:bieu:292011:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292011#1",
+          "trich": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+          "vanTay": "41bd0acb209663ba5191c344fd212712c477fad20928ae3862294eff5e376853"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292019",
+      "maSo": "292019",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (292019) cho các hợp chất thuộc bieu:29201 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29201:8101",
+        "hs:bieu:292019:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:292011",
+          "maSo": "292011",
+          "lyDo": "Không thuộc loại: Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+          "canCu": [
+            {
+              "idCau": "bieu:292011#1",
+              "trich": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+              "vanTay": "41bd0acb209663ba5191c344fd212712c477fad20928ae3862294eff5e376853"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:292019#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292021",
+      "maSo": "292021",
+      "cap": 6,
+      "ten": "- - Dimethyl phosphite",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 292021: Dimethyl phosphite.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202:8101",
+        "hs:bieu:292021:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292021#1",
+          "trich": "- - Dimethyl phosphite",
+          "vanTay": "2b7a3aff507d087f48c6eab245dbe0a3f34b64a16738e4d52e593630a349f0bf"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292022",
+      "maSo": "292022",
+      "cap": 6,
+      "ten": "- - Diethyl phosphite",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 292022: Diethyl phosphite.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202:8101",
+        "hs:bieu:292022:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292022#1",
+          "trich": "- - Diethyl phosphite",
+          "vanTay": "aa81886550a00e2bd379f2309784abecf50d6e0aa170a80811eb8f4d5a8cd524"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292023",
+      "maSo": "292023",
+      "cap": 6,
+      "ten": "- - Trimethyl phosphite",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 292023: Trimethyl phosphite.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202:8101",
+        "hs:bieu:292023:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292023#1",
+          "trich": "- - Trimethyl phosphite",
+          "vanTay": "c47928acf1b0f7bd340e558c35e54cd2e91219b8e901cfa486a20ccee7f5b4a1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292024",
+      "maSo": "292024",
+      "cap": 6,
+      "ten": "- - Triethyl phosphite",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 292024: Triethyl phosphite.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202:8101",
+        "hs:bieu:292024:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292024#1",
+          "trich": "- - Triethyl phosphite",
+          "vanTay": "edeb1b762a0a5e98449720556aa29371c6ff5f24f0f2b9319a8a02dccf6f8eb6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292029",
+      "maSo": "292029",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (292029) cho các hợp chất thuộc bieu:29202 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202:8101",
+        "hs:bieu:292029:8101",
+        "hs:bieu:292029:8102",
+        "hs:bieu:292029:8103",
+        "hs:bieu:292029:8104"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:292021",
+          "maSo": "292021",
+          "lyDo": "Không thuộc loại: Dimethyl phosphite",
+          "canCu": [
+            {
+              "idCau": "bieu:292021#1",
+              "trich": "- - Dimethyl phosphite",
+              "vanTay": "2b7a3aff507d087f48c6eab245dbe0a3f34b64a16738e4d52e593630a349f0bf"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292022",
+          "maSo": "292022",
+          "lyDo": "Không thuộc loại: Diethyl phosphite",
+          "canCu": [
+            {
+              "idCau": "bieu:292022#1",
+              "trich": "- - Diethyl phosphite",
+              "vanTay": "aa81886550a00e2bd379f2309784abecf50d6e0aa170a80811eb8f4d5a8cd524"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292023",
+          "maSo": "292023",
+          "lyDo": "Không thuộc loại: Trimethyl phosphite",
+          "canCu": [
+            {
+              "idCau": "bieu:292023#1",
+              "trich": "- - Trimethyl phosphite",
+              "vanTay": "c47928acf1b0f7bd340e558c35e54cd2e91219b8e901cfa486a20ccee7f5b4a1"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292024",
+          "maSo": "292024",
+          "lyDo": "Không thuộc loại: Triethyl phosphite",
+          "canCu": [
+            {
+              "idCau": "bieu:292024#1",
+              "trich": "- - Triethyl phosphite",
+              "vanTay": "edeb1b762a0a5e98449720556aa29371c6ff5f24f0f2b9319a8a02dccf6f8eb6"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:292029#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292030",
+      "maSo": "292030",
+      "cap": 6,
+      "ten": "- Endosulfan (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 292030: Endosulfan (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292030:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292030#1",
+          "trich": "- Endosulfan (ISO)",
+          "vanTay": "a46a32b6a6e73c56720b92c3411334fcd36a8990b9f11b14ff9cd98acb26d0db"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292090",
+      "maSo": "292090",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (292090) cho các hợp chất thuộc bieu:2920 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292090:8101",
+        "hs:bieu:292090:8102",
+        "hs:bieu:292090:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:292030",
+          "maSo": "292030",
+          "lyDo": "Không thuộc loại: Endosulfan (ISO)",
+          "canCu": [
+            {
+              "idCau": "bieu:292030#1",
+              "trich": "- Endosulfan (ISO)",
+              "vanTay": "a46a32b6a6e73c56720b92c3411334fcd36a8990b9f11b14ff9cd98acb26d0db"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:292090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29201100",
+      "maSo": "29201100",
+      "cap": 8,
+      "ten": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 29201100: Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29201100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29201100#1",
+          "trich": "- - Parathion (ISO) và parathion-methyl (ISO) (methyl- parathion)",
+          "vanTay": "41bd0acb209663ba5191c344fd212712c477fad20928ae3862294eff5e376853"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29201900",
+      "maSo": "29201900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29201900) cho các hợp chất thuộc bieu:292019 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29201900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29201900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29202100",
+      "maSo": "29202100",
+      "cap": 8,
+      "ten": "- - Dimethyl phosphite",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 29202100: Dimethyl phosphite.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29202100#1",
+          "trich": "- - Dimethyl phosphite",
+          "vanTay": "2b7a3aff507d087f48c6eab245dbe0a3f34b64a16738e4d52e593630a349f0bf"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29202200",
+      "maSo": "29202200",
+      "cap": 8,
+      "ten": "- - Diethyl phosphite",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 29202200: Diethyl phosphite.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29202200#1",
+          "trich": "- - Diethyl phosphite",
+          "vanTay": "aa81886550a00e2bd379f2309784abecf50d6e0aa170a80811eb8f4d5a8cd524"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29202300",
+      "maSo": "29202300",
+      "cap": 8,
+      "ten": "- - Trimethyl phosphite",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 29202300: Trimethyl phosphite.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29202300#1",
+          "trich": "- - Trimethyl phosphite",
+          "vanTay": "c47928acf1b0f7bd340e558c35e54cd2e91219b8e901cfa486a20ccee7f5b4a1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29202400",
+      "maSo": "29202400",
+      "cap": 8,
+      "ten": "- - Triethyl phosphite",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 29202400: Triethyl phosphite.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29202400#1",
+          "trich": "- - Triethyl phosphite",
+          "vanTay": "edeb1b762a0a5e98449720556aa29371c6ff5f24f0f2b9319a8a02dccf6f8eb6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29202900",
+      "maSo": "29202900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29202900) cho các hợp chất thuộc bieu:292029 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29202900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29202900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29203000",
+      "maSo": "29203000",
+      "cap": 8,
+      "ten": "- Endosulfan (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2920 thỏa mãn trực tiếp mô tả của mã 29203000: Endosulfan (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29203000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29203000#1",
+          "trich": "- Endosulfan (ISO)",
+          "vanTay": "a46a32b6a6e73c56720b92c3411334fcd36a8990b9f11b14ff9cd98acb26d0db"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29209000",
+      "maSo": "29209000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29209000) cho các hợp chất thuộc bieu:292090 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29209000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29209000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

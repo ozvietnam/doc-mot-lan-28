@@ -1,0 +1,326 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2927",
+    "nut": "bieu:2927",
+    "chuong": "29",
+    "ten": "Hợp chất diazo-, azo- hoặc azoxy",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "86771d6aa0b1f3870b473690700ea65827569fd7cbfd8ab94b2dade9d02f2a01",
+    "canCu": [
+      {
+        "idCau": "bieu:2927#1",
+        "trich": "Hợp chất diazo-, azo- hoặc azoxy",
+        "vanTay": "d3acf2b74c73ccb6f3e801f6cc98738ccef3cb806ea182b139361b3c66c0ccce"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2927:ct:1#1",
+        "trich": "Các hợp chất này, quan trọng nhất thuộc về các loại chất thơm, được đặc trưng bởi hai nguyên tử nitơ nối bằng nối đôi.",
+        "vanTay": "1e288eae3efef7240d0ac921f9f66d9a7615ec9ca2ec47276b7d202789693341"
+      },
+      {
+        "idCau": "nhom:2927:ct:10#1",
+        "trich": "(a) Diazometan.",
+        "vanTay": "3a1e6f7dc73e50a38ca5c05b0d1b16ff6e70eb16bfb42524957d23894004b9f3"
+      },
+      {
+        "idCau": "nhom:2927:ct:11#1",
+        "trich": "(b) Etyl diazo axetate.",
+        "vanTay": "6831ecd91e87b598c6e0530d25b82a563cb7b354689e379c873d24f0e98bb87c"
+      },
+      {
+        "idCau": "nhom:2927:ct:12#1",
+        "trich": "(3) Các hợp chất có công thức chung:",
+        "vanTay": "6c8f31aa5b61a557beeed1cf0518eccc71f1f3b240641c384b053c3d61bb3305"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.27 (Hợp chất diazo-, azo- hoặc azoxy) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2927#1",
+            "trich": "Hợp chất diazo-, azo- hoặc azoxy",
+            "vanTay": "d3acf2b74c73ccb6f3e801f6cc98738ccef3cb806ea182b139361b3c66c0ccce"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2927:ct:1#1",
+            "trich": "Các hợp chất này, quan trọng nhất thuộc về các loại chất thơm, được đặc trưng bởi hai nguyên tử nitơ nối bằng nối đôi.",
+            "vanTay": "1e288eae3efef7240d0ac921f9f66d9a7615ec9ca2ec47276b7d202789693341"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Các chất màu hữu cơ được loại trừ khỏi nhóm này và xếp vào Chương 32.",
+        "dich": "chuong:32",
+        "canCu": [
+          {
+            "idCau": "nhom:2927:ct:31#1",
+            "trich": "Các chất màu hữu cơ được loại trừ khỏi nhóm này và xếp vào Chương 32.",
+            "vanTay": "c392262711009fdd30c6a106680619e0471ca9c20d3576ed64e721758547c3a6"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2930",
+        "tenNhom": "Hợp chất lưu huỳnh-hữu cơ",
+        "phanRanh": "Trong Chương 29, nhóm 29.27 (Hợp chất diazo-, azo- hoặc azoxy) và nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2927#1",
+            "trich": "Hợp chất diazo-, azo- hoặc azoxy",
+            "vanTay": "d3acf2b74c73ccb6f3e801f6cc98738ccef3cb806ea182b139361b3c66c0ccce"
+          },
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          }
+        ]
+      },
+      {
+        "nhom": "3204",
+        "tenNhom": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.27 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất diazo-, azo- hoặc azoxy\" theo Chú giải 1 Chương 29; còn nhóm 32.04 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2927#1",
+            "trich": "Hợp chất diazo-, azo- hoặc azoxy",
+            "vanTay": "d3acf2b74c73ccb6f3e801f6cc98738ccef3cb806ea182b139361b3c66c0ccce"
+          },
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "2902",
+        "tenNhom": "Hydrocarbon mạch vòng",
+        "phanRanh": "Trong Chương 29, nhóm 29.27 (Hợp chất diazo-, azo- hoặc azoxy) và nhóm 29.02 (Hydrocarbon mạch vòng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2927#1",
+            "trich": "Hợp chất diazo-, azo- hoặc azoxy",
+            "vanTay": "d3acf2b74c73ccb6f3e801f6cc98738ccef3cb806ea182b139361b3c66c0ccce"
+          },
+          {
+            "idCau": "bieu:2902#1",
+            "trich": "Hydrocarbon mạch vòng",
+            "vanTay": "7e2a770ab610d8a8ffed0a64e1d881e373947e6f5ad1ba20886250de8144c753"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2927",
+        "truc": "Phân nhánh cấp dưới của bieu:2927 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:292700"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:292700#1",
+            "trich": "Hợp chất diazo-, azo- hoặc azoxy",
+            "vanTay": "d3acf2b74c73ccb6f3e801f6cc98738ccef3cb806ea182b139361b3c66c0ccce"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292700",
+        "truc": "Phân nhánh cấp dưới của bieu:292700 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29270010",
+          "bieu:29270090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29270010#1",
+            "trich": "- Azodicarbonamide",
+            "vanTay": "e12d0a785b76df64196005309ba04d356a92a3c92b1d56fd7c1ce23f8d718469"
+          },
+          {
+            "idCau": "bieu:29270090#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2927:8101",
+      "nut": "bieu:2927",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Hợp chất diazo-, azo- hoặc azoxy"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất diazo-, azo- hoặc azoxy\" tại bieu:2927 không?",
+      "nguon": "bieu:2927#1",
+      "trich": "Hợp chất diazo-, azo- hoặc azoxy",
+      "vanTay": "d3acf2b74c73ccb6f3e801f6cc98738ccef3cb806ea182b139361b3c66c0ccce"
+    },
+    {
+      "id": "hs:bieu:292700:8101",
+      "nut": "bieu:292700",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2927",
+      "daTri": false,
+      "tap": [
+        "Hợp chất diazo-, azo- hoặc azoxy"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất diazo-, azo- hoặc azoxy\" tại bieu:292700 không?",
+      "nguon": "bieu:292700#1",
+      "trich": "Hợp chất diazo-, azo- hoặc azoxy",
+      "vanTay": "d3acf2b74c73ccb6f3e801f6cc98738ccef3cb806ea182b139361b3c66c0ccce"
+    },
+    {
+      "id": "hs:bieu:29270010:8101",
+      "nut": "bieu:29270010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292700",
+      "daTri": false,
+      "tap": [
+        "Azodicarbonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Azodicarbonamide\" tại bieu:29270010 không?",
+      "nguon": "bieu:29270010#1",
+      "trich": "- Azodicarbonamide",
+      "vanTay": "e12d0a785b76df64196005309ba04d356a92a3c92b1d56fd7c1ce23f8d718469"
+    },
+    {
+      "id": "hs:bieu:29270090:8101",
+      "nut": "bieu:29270090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292700",
+      "daTri": false,
+      "tap": [
+        "Azodicarbonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Azodicarbonamide\" (bị loại trừ khỏi nhánh Loại khác bieu:29270090) không?",
+      "nguon": "bieu:29270010#1",
+      "trich": "- Azodicarbonamide",
+      "vanTay": "e12d0a785b76df64196005309ba04d356a92a3c92b1d56fd7c1ce23f8d718469"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:292700",
+      "maSo": "292700",
+      "cap": 6,
+      "ten": "Hợp chất diazo-, azo- hoặc azoxy",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2927 thỏa mãn trực tiếp mô tả của mã 292700: Hợp chất diazo-, azo- hoặc azoxy.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292700:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292700#1",
+          "trich": "Hợp chất diazo-, azo- hoặc azoxy",
+          "vanTay": "d3acf2b74c73ccb6f3e801f6cc98738ccef3cb806ea182b139361b3c66c0ccce"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29270010",
+      "maSo": "29270010",
+      "cap": 8,
+      "ten": "- Azodicarbonamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2927 thỏa mãn trực tiếp mô tả của mã 29270010: Azodicarbonamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29270010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29270010#1",
+          "trich": "- Azodicarbonamide",
+          "vanTay": "e12d0a785b76df64196005309ba04d356a92a3c92b1d56fd7c1ce23f8d718469"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29270090",
+      "maSo": "29270090",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29270090) cho các hợp chất thuộc bieu:292700 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29270090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29270010",
+          "maSo": "29270010",
+          "lyDo": "Không thuộc loại: Azodicarbonamide",
+          "canCu": [
+            {
+              "idCau": "bieu:29270010#1",
+              "trich": "- Azodicarbonamide",
+              "vanTay": "e12d0a785b76df64196005309ba04d356a92a3c92b1d56fd7c1ce23f8d718469"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29270090#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

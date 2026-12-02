@@ -1,0 +1,3099 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2931",
+    "nut": "bieu:2931",
+    "chuong": "29",
+    "ten": "Hợp chất vô cơ - hữu cơ khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "7c45c5cf5f37a489ed8295a6738f6284a7694dfbf89b4c6a72c3db422c91bedb",
+    "canCu": [
+      {
+        "idCau": "bieu:2931#1",
+        "trich": "Hợp chất vô cơ - hữu cơ khác",
+        "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2931:ct:1#1",
+        "trich": "Nhóm này bao gồm:",
+        "vanTay": "d85f89db0e6942093f3eeca2fa0aae4ebb35c9ce7de2e4454f27edb73705b6d2"
+      },
+      {
+        "idCau": "nhom:2931:ct:10#1",
+        "trich": "(c) 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6-trioxide.",
+        "vanTay": "97b08df8445643f977e20416a3d1d44a83d41bf2ab34974aa122d4cb509369e6"
+      },
+      {
+        "idCau": "nhom:2931:ct:11#1",
+        "trich": "(d) (5-Ethy-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methyl methylphosphonate.",
+        "vanTay": "333fbb7be21001351aa7c1d554a124d7c8a6c4bd76cb2d3df9f7ecdb9c868287"
+      },
+      {
+        "idCau": "nhom:2931:ct:12#1",
+        "trich": "(e) 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+        "vanTay": "9f60c36ee4b1d7e4919faa9080a9d43e5d9f34df4ed6ae3d235e6131893e3a95"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.31 (Hợp chất vô cơ - hữu cơ khác) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2931:ct:1#1",
+            "trich": "Nhóm này bao gồm:",
+            "vanTay": "d85f89db0e6942093f3eeca2fa0aae4ebb35c9ce7de2e4454f27edb73705b6d2"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nhóm này không bao gồm các hợp chất silicon vô cơ, thường được phân loại trong Chương 28 (ví dụ, silicon tetrachloride (SiCl4) trong nhóm 28.12 hoặc trichlorosilan (SiHCl3) trong nhóm 28.53).",
+        "dich": "bieu:2812",
+        "canCu": [
+          {
+            "idCau": "nhom:2931:ct:23#1",
+            "trich": "Nhóm này không bao gồm các hợp chất silicon vô cơ, thường được phân loại trong Chương 28 (ví dụ, silicon tetrachloride (SiCl4) trong nhóm 28.12 hoặc trichlorosilan (SiHCl3) trong nhóm 28.53).",
+            "vanTay": "2c89e4a35480082f7b9715268ae53c7c5969333904761dff080cae723618a096"
+          }
+        ]
+      },
+      {
+        "moTa": "Nhóm này cũng loại trừ sản phẩm không xác định về mặt hóa học chứa trong phân tử hơn một liên kết silic - oxy- silic, và chứa các nhóm hữu cơ nối với nguyên tử silic bằng liên kết trực tiếp silic-cacbon.",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2931:ct:23#4",
+            "trich": "Nhóm này cũng loại trừ sản phẩm không xác định về mặt hóa học chứa trong phân tử hơn một liên kết silic - oxy- silic, và chứa các nhóm hữu cơ nối với nguyên tử silic bằng liên kết trực tiếp silic-cacbon.",
+            "vanTay": "70498644ec3701bfcc39abcde7ba2c5a9b4030051ff9604cd065601fad052e45"
+          }
+        ]
+      },
+      {
+        "moTa": "Nhóm này loại trừ các hợp chất lưu huỳnh-hữu cơ mà phân tử của nó có nguyên tử lưu huỳnh liên kết trực tiếp với nguyên tử cacbon (xem Chú giải 6 của Chương này).",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2931:ct:34#1",
+            "trich": "Nhóm này loại trừ các hợp chất lưu huỳnh-hữu cơ mà phân tử của nó có nguyên tử lưu huỳnh liên kết trực tiếp với nguyên tử cacbon (xem Chú giải 6 của Chương này).",
+            "vanTay": "df637dd582862288a6e7417d4ac1550133593e29fc9fc322b3478b467a6b6df9"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3204",
+        "tenNhom": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 32.04 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "2843",
+        "tenNhom": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 28.43 (Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:2843#1",
+            "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+            "vanTay": "343a6d428e8db7abd8383c5fb0f55644241de5470997b7c1423dcbb3ed49f50a"
+          }
+        ]
+      },
+      {
+        "nhom": "2920",
+        "tenNhom": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.31 (Hợp chất vô cơ - hữu cơ khác) và nhóm 29.20 (Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:2920#1",
+            "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "318a1c5d03b4c4dd08fc1710ded3050e0bd265b40c2fbe05bed87cd95c30e6e7"
+          }
+        ]
+      },
+      {
+        "nhom": "2930",
+        "tenNhom": "Hợp chất lưu huỳnh-hữu cơ",
+        "phanRanh": "Trong Chương 29, nhóm 29.31 (Hợp chất vô cơ - hữu cơ khác) và nhóm 29.30 (Hợp chất lưu huỳnh-hữu cơ) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:2930#1",
+            "trich": "Hợp chất lưu huỳnh-hữu cơ",
+            "vanTay": "19f29950014684ad5313729eac26b016b2b284707e694575f18709f0fa044c71"
+          }
+        ]
+      },
+      {
+        "nhom": "2942",
+        "tenNhom": "Hợp chất hữu cơ khác",
+        "phanRanh": "Trong Chương 29, nhóm 29.31 (Hợp chất vô cơ - hữu cơ khác) và nhóm 29.42 (Hợp chất hữu cơ khác) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:2942#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          }
+        ]
+      },
+      {
+        "nhom": "3002",
+        "tenNhom": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 30.02 (Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến) gồm các sản phẩm thuộc Chương 30 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:3002#1",
+            "trich": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
+            "vanTay": "409b3ab546673e64346f5c14063ea56277bb346f90e4532b76ac316f0ec338fe"
+          }
+        ]
+      },
+      {
+        "nhom": "3212",
+        "tenNhom": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 32.12 (Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:3212#1",
+            "trich": "Thuốc màu (pigments) (kể cả bột và vẩy kim loại) được phân tán trong môi trường không có nước, ở dạng lỏng hoặc dạng nhão, dùng để sản xuất sơn (kể cả men tráng); lá phôi dập; thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hoặc đã đóng gói để bán lẻ",
+            "vanTay": "3cdb573df2c557f08db3dafe048fbfccc8892c3574c86a654b680414a1f6dc5d"
+          }
+        ]
+      },
+      {
+        "nhom": "3824",
+        "tenNhom": "Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 38.24 (Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác) gồm các sản phẩm thuộc Chương 38 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:3824#1",
+            "trich": "Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "d690e4631a9845817b1b84cf289a9ce19d88c9d7bf7686e7282709d9f5bfc891"
+          }
+        ]
+      },
+      {
+        "nhom": "2852",
+        "tenNhom": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 28.52 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:2852#1",
+            "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+            "vanTay": "366a62e891c784dc2cd0f4f20f70e90aea2ef3982ab40a189ede04a1cde0c279"
+          }
+        ]
+      },
+      {
+        "nhom": "3401",
+        "tenNhom": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 34.01 (Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy) gồm các sản phẩm thuộc Chương 34 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:3401#1",
+            "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+            "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66"
+          }
+        ]
+      },
+      {
+        "nhom": "3207",
+        "tenNhom": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 32.07 (Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          }
+        ]
+      },
+      {
+        "nhom": "2845",
+        "tenNhom": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 28.45 (Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:2845#1",
+            "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "7c95fe68c6cddc9a47b99e336cbbe61c618c742e37f5e0143eaedc8fd57bc385"
+          }
+        ]
+      },
+      {
+        "nhom": "3902",
+        "tenNhom": "Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 39.02 (Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh) gồm các sản phẩm thuộc Chương 39 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:3902#1",
+            "trich": "Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh",
+            "vanTay": "755e1efd17a779e8404f946d23b54f72b187b470e1fdbcb743d3e420856bff30"
+          }
+        ]
+      },
+      {
+        "nhom": "3907",
+        "tenNhom": "Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 39.07 (Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh) gồm các sản phẩm thuộc Chương 39 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:3907#1",
+            "trich": "Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh",
+            "vanTay": "414433e1a9bf5776b485e4e66581e4c87c7905096e3ed1f6884e3094aaa88032"
+          }
+        ]
+      },
+      {
+        "nhom": "3905",
+        "tenNhom": "Các polyme từ vinyl axetat hoặc từ các vinyl este khác, dạng nguyên sinh; các polyme vinyl khác ở dạng nguyên sinh",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 39.05 (Các polyme từ vinyl axetat hoặc từ các vinyl este khác, dạng nguyên sinh; các polyme vinyl khác ở dạng nguyên sinh) gồm các sản phẩm thuộc Chương 39 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:3905#1",
+            "trich": "Các polyme từ vinyl axetat hoặc từ các vinyl este khác, dạng nguyên sinh; các polyme vinyl khác ở dạng nguyên sinh",
+            "vanTay": "473ec3a917501f3d6796c75ba3d8a3a9250b4945fc633d8050fa078393671a5c"
+          }
+        ]
+      },
+      {
+        "nhom": "2847",
+        "tenNhom": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+        "phanRanh": "Nhóm 29.31 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất vô cơ - hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 28.47 (Hydro peroxit, đã hoặc chưa làm rắn bằng ure.) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:2847#1",
+            "trich": "Hydro peroxit, đã hoặc chưa làm rắn bằng ure.",
+            "vanTay": "aa7f8d2de9777b6f6e7bfca9939ce2d83897e9fde603e8518a2f2d2da49d8489"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "9015",
+        "tenNhom": "Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa",
+        "lyDo": "Nhóm 9015 (Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa) thuộc Chương 90 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2931 (Hợp chất vô cơ - hữu cơ khác), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:9015#1",
+            "trich": "Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa",
+            "vanTay": "1d6008365cd376652d686d2d9d98a07cf50f57336e22ac02a22e1134f7466635"
+          }
+        ]
+      },
+      {
+        "nhom": "0401",
+        "tenNhom": "Sữa và kem, chưa cô đặc và chưa pha thêm đường hoặc chất tạo ngọt khác",
+        "lyDo": "Nhóm 0401 (Sữa và kem, chưa cô đặc và chưa pha thêm đường hoặc chất tạo ngọt khác) thuộc Chương 04 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2931 (Hợp chất vô cơ - hữu cơ khác), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2931#1",
+            "trich": "Hợp chất vô cơ - hữu cơ khác",
+            "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+          },
+          {
+            "idCau": "bieu:0401#1",
+            "trich": "Sữa và kem, chưa cô đặc và chưa pha thêm đường hoặc chất tạo ngọt khác",
+            "vanTay": "04bd02798a78eaa7e297ab3172f71a0c7231fe490cbeda057ebe044d610a0646"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2931",
+        "truc": "Phân nhánh cấp dưới của bieu:2931 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:293110",
+          "bieu:293120",
+          "bieu:29314",
+          "bieu:29315",
+          "bieu:293190"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:293110#1",
+            "trich": "-  Chì tetrametyl và chì tetraetyl:",
+            "vanTay": "178267abb9c67ddcf616310cc250bb3e64194e6b039dbe9128d9c946fbc50601"
+          },
+          {
+            "idCau": "bieu:293120#1",
+            "trich": "-  Hợp chất tributyltin",
+            "vanTay": "fec41998f344e21649d3a7133869b9a49fa7e5f338b6b1ca6a6360b15d3babbf"
+          },
+          {
+            "idCau": "bieu:29314#1",
+            "trich": "- Các dẫn xuất phospho - hữu cơ không halogen hóa:",
+            "vanTay": "5f481b8b857bb3a29c1554315dec1fcd74b84e18ddf7765d340a59357ce1ac26"
+          },
+          {
+            "idCau": "bieu:29315#1",
+            "trich": "- Các dẫn xuất phospho - hữu cơ halogen hóa:",
+            "vanTay": "cb480b83da8837d760f7f2690dd6b20faae4e6e599dbab829cd4d543ecf15e66"
+          },
+          {
+            "idCau": "bieu:293190#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293110",
+        "truc": "Phân nhánh cấp dưới của bieu:293110 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29311010",
+          "bieu:29311020"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29311010#1",
+            "trich": "- - Chì tetrametyl",
+            "vanTay": "028af864bd1eedb4cfcd726fe7c00ef4ad0863fcae5cbfe910898c74df7c12ac"
+          },
+          {
+            "idCau": "bieu:29311020#1",
+            "trich": "- - Chì tetraetyl",
+            "vanTay": "04fe43a113b47378fb4ff3dbf5f8d4400d369b1475d7c37d3da38c4c5f259bdf"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293120",
+        "truc": "Phân nhánh cấp dưới của bieu:293120 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29312000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29312000#1",
+            "trich": "-  Hợp chất tributyltin",
+            "vanTay": "fec41998f344e21649d3a7133869b9a49fa7e5f338b6b1ca6a6360b15d3babbf"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29314",
+        "truc": "Phân nhánh cấp dưới của bieu:29314 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:293141",
+          "bieu:293142",
+          "bieu:293143",
+          "bieu:293144",
+          "bieu:293145",
+          "bieu:293146",
+          "bieu:293147",
+          "bieu:293148",
+          "bieu:293149"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:293141#1",
+            "trich": "- - Dimethyl methylphosphonate",
+            "vanTay": "b83df4c147ee58aadbfe049ce14eabe1d720e121d4f76c91e5b343c49aaee157"
+          },
+          {
+            "idCau": "bieu:293142#1",
+            "trich": "- - Dimethyl propylphosphonate",
+            "vanTay": "d1a855e3f898ca254e4e693efb0949fbe1999e8b1ab075f2f7fdc45eca70790f"
+          },
+          {
+            "idCau": "bieu:293143#1",
+            "trich": "- - Diethyl ethylphosphonate",
+            "vanTay": "f036070f2214890a45f4d8685d2d843775c20730bf86485157d654c6e5d774b4"
+          },
+          {
+            "idCau": "bieu:293144#1",
+            "trich": "- - Axit methylphosphonic",
+            "vanTay": "be6cc21fc85351272b60c414499e1d4ed4c0e968fda528878a00710a2f6a9f55"
+          },
+          {
+            "idCau": "bieu:293145#1",
+            "trich": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+            "vanTay": "d301ec3268bfda507807919731c16c24d307b8f3da63a479e9a42744b2e7258b"
+          },
+          {
+            "idCau": "bieu:293146#1",
+            "trich": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+            "vanTay": "399fff100885f26a1fa4f2c33080e8e0999315f663337c75d4f5f5285186cb53"
+          },
+          {
+            "idCau": "bieu:293147#1",
+            "trich": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+            "vanTay": "655d0d4f761b542a6d1f2a66b7fe1283a6de81bfa407dbc4687b66326649b5b5"
+          },
+          {
+            "idCau": "bieu:293148#1",
+            "trich": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+            "vanTay": "3f6169c0a723d6d3c0b3c6aadd90c390f0f6ec5d1a06f108e055a61a73d13d62"
+          },
+          {
+            "idCau": "bieu:293149#1",
+            "trich": "- - Loại khác:",
+            "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293141",
+        "truc": "Phân nhánh cấp dưới của bieu:293141 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29314100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29314100#1",
+            "trich": "- - Dimethyl methylphosphonate",
+            "vanTay": "b83df4c147ee58aadbfe049ce14eabe1d720e121d4f76c91e5b343c49aaee157"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293142",
+        "truc": "Phân nhánh cấp dưới của bieu:293142 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29314200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29314200#1",
+            "trich": "- - Dimethyl propylphosphonate",
+            "vanTay": "d1a855e3f898ca254e4e693efb0949fbe1999e8b1ab075f2f7fdc45eca70790f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293143",
+        "truc": "Phân nhánh cấp dưới của bieu:293143 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29314300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29314300#1",
+            "trich": "- - Diethyl ethylphosphonate",
+            "vanTay": "f036070f2214890a45f4d8685d2d843775c20730bf86485157d654c6e5d774b4"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293144",
+        "truc": "Phân nhánh cấp dưới của bieu:293144 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29314400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29314400#1",
+            "trich": "- - Axit methylphosphonic",
+            "vanTay": "be6cc21fc85351272b60c414499e1d4ed4c0e968fda528878a00710a2f6a9f55"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293145",
+        "truc": "Phân nhánh cấp dưới của bieu:293145 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29314500"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29314500#1",
+            "trich": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+            "vanTay": "d301ec3268bfda507807919731c16c24d307b8f3da63a479e9a42744b2e7258b"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293146",
+        "truc": "Phân nhánh cấp dưới của bieu:293146 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29314600"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29314600#1",
+            "trich": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+            "vanTay": "399fff100885f26a1fa4f2c33080e8e0999315f663337c75d4f5f5285186cb53"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293147",
+        "truc": "Phân nhánh cấp dưới của bieu:293147 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29314700"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29314700#1",
+            "trich": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+            "vanTay": "655d0d4f761b542a6d1f2a66b7fe1283a6de81bfa407dbc4687b66326649b5b5"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293148",
+        "truc": "Phân nhánh cấp dưới của bieu:293148 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29314800"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29314800#1",
+            "trich": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+            "vanTay": "3f6169c0a723d6d3c0b3c6aadd90c390f0f6ec5d1a06f108e055a61a73d13d62"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293149",
+        "truc": "Phân nhánh cấp dưới của bieu:293149 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29314910",
+          "bieu:29314920",
+          "bieu:29314990"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29314910#1",
+            "trich": "- - - N-(phosphonomethyl) glycine",
+            "vanTay": "74c29e2964ac27c4d395f497ec1d79cd78c87e260de1761c4b0301d6d0558c2e"
+          },
+          {
+            "idCau": "bieu:29314920#1",
+            "trich": "- - - Muối của N-(phosphonomethyl) glycine",
+            "vanTay": "be0e16d48d43180a9152f1c1020dddf901332e2cb78033869037fe801304423e"
+          },
+          {
+            "idCau": "bieu:29314990#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29315",
+        "truc": "Phân nhánh cấp dưới của bieu:29315 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:293151",
+          "bieu:293152",
+          "bieu:293153",
+          "bieu:293154",
+          "bieu:293159"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:293151#1",
+            "trich": "- - Methylphosphonic dichloride",
+            "vanTay": "d09dfa58eef060fb9de43ec1f0d61147379938e5dffe0a26963df68c01700123"
+          },
+          {
+            "idCau": "bieu:293152#1",
+            "trich": "- - Propylphosphonic dichloride",
+            "vanTay": "c95ccff49aa75c945e65f56f0d6f6631fec88db2e0ac8d28163f8121ff9d02d8"
+          },
+          {
+            "idCau": "bieu:293153#1",
+            "trich": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+            "vanTay": "4040d68a837ea377bd7bb8996a958f02665c2ecc14682fdac6767f3f683eaf2a"
+          },
+          {
+            "idCau": "bieu:293154#1",
+            "trich": "- - Trichlorfon (ISO)",
+            "vanTay": "6ea7237454909c7b849b5be75e5c7c513a0abd87514033fd8e63ba98ce2656b1"
+          },
+          {
+            "idCau": "bieu:293159#1",
+            "trich": "- - Loại khác:",
+            "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293151",
+        "truc": "Phân nhánh cấp dưới của bieu:293151 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29315100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29315100#1",
+            "trich": "- - Methylphosphonic dichloride",
+            "vanTay": "d09dfa58eef060fb9de43ec1f0d61147379938e5dffe0a26963df68c01700123"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293152",
+        "truc": "Phân nhánh cấp dưới của bieu:293152 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29315200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29315200#1",
+            "trich": "- - Propylphosphonic dichloride",
+            "vanTay": "c95ccff49aa75c945e65f56f0d6f6631fec88db2e0ac8d28163f8121ff9d02d8"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293153",
+        "truc": "Phân nhánh cấp dưới của bieu:293153 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29315300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29315300#1",
+            "trich": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+            "vanTay": "4040d68a837ea377bd7bb8996a958f02665c2ecc14682fdac6767f3f683eaf2a"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293154",
+        "truc": "Phân nhánh cấp dưới của bieu:293154 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29315400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29315400#1",
+            "trich": "- - Trichlorfon (ISO)",
+            "vanTay": "6ea7237454909c7b849b5be75e5c7c513a0abd87514033fd8e63ba98ce2656b1"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293159",
+        "truc": "Phân nhánh cấp dưới của bieu:293159 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29315910",
+          "bieu:29315990"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29315910#1",
+            "trich": "- - - Ethephon",
+            "vanTay": "05938192ab06825ef7734130ee87098b06199230296554ce8ee7fb2c2237c62d"
+          },
+          {
+            "idCau": "bieu:29315990#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293190",
+        "truc": "Phân nhánh cấp dưới của bieu:293190 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:2931904",
+          "bieu:29319050",
+          "bieu:29319090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:2931904#1",
+            "trich": "- - Các hợp chất arsen - hữu cơ:",
+            "vanTay": "58cb8413e5d7e2e3370e755a962e656fb65d35a50e1e552b12bef180d6a91e12"
+          },
+          {
+            "idCau": "bieu:29319050#1",
+            "trich": "- - Dimethyltin dichloride",
+            "vanTay": "1c4c3ed4e1c1cab274cfdb216807f83c94adadb00a1c4bc98f18054129c506c8"
+          },
+          {
+            "idCau": "bieu:29319090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:2931904",
+        "truc": "Phân nhánh cấp dưới của bieu:2931904 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29319041",
+          "bieu:29319049"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29319041#1",
+            "trich": "- - - Dạng lỏng",
+            "vanTay": "350b75401d3d98441554609b4254973770e38c6130f96d173f2d9abbfef0cde8"
+          },
+          {
+            "idCau": "bieu:29319049#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2931:8101",
+      "nut": "bieu:2931",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Hợp chất vô cơ - hữu cơ khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất vô cơ - hữu cơ khác\" tại bieu:2931 không?",
+      "nguon": "bieu:2931#1",
+      "trich": "Hợp chất vô cơ - hữu cơ khác",
+      "vanTay": "3e64157c2e3bdc858fa1e277b7ce84e1c94f542f79b8e7bf718de6bcb8a4932c"
+    },
+    {
+      "id": "hs:bieu:293110:8101",
+      "nut": "bieu:293110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931",
+      "daTri": false,
+      "tap": [
+        "Chì tetrametyl và chì tetraetyl"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chì tetrametyl và chì tetraetyl\" tại bieu:293110 không?",
+      "nguon": "bieu:293110#1",
+      "trich": "-  Chì tetrametyl và chì tetraetyl:",
+      "vanTay": "178267abb9c67ddcf616310cc250bb3e64194e6b039dbe9128d9c946fbc50601"
+    },
+    {
+      "id": "hs:bieu:29311010:8101",
+      "nut": "bieu:29311010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293110",
+      "daTri": false,
+      "tap": [
+        "Chì tetrametyl"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chì tetrametyl\" tại bieu:29311010 không?",
+      "nguon": "bieu:29311010#1",
+      "trich": "- - Chì tetrametyl",
+      "vanTay": "028af864bd1eedb4cfcd726fe7c00ef4ad0863fcae5cbfe910898c74df7c12ac"
+    },
+    {
+      "id": "hs:bieu:29311020:8101",
+      "nut": "bieu:29311020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293110",
+      "daTri": false,
+      "tap": [
+        "Chì tetraetyl"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Chì tetraetyl\" tại bieu:29311020 không?",
+      "nguon": "bieu:29311020#1",
+      "trich": "- - Chì tetraetyl",
+      "vanTay": "04fe43a113b47378fb4ff3dbf5f8d4400d369b1475d7c37d3da38c4c5f259bdf"
+    },
+    {
+      "id": "hs:bieu:293120:8101",
+      "nut": "bieu:293120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931",
+      "daTri": false,
+      "tap": [
+        "Hợp chất tributyltin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất tributyltin\" tại bieu:293120 không?",
+      "nguon": "bieu:293120#1",
+      "trich": "-  Hợp chất tributyltin",
+      "vanTay": "fec41998f344e21649d3a7133869b9a49fa7e5f338b6b1ca6a6360b15d3babbf"
+    },
+    {
+      "id": "hs:bieu:29312000:8101",
+      "nut": "bieu:29312000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293120",
+      "daTri": false,
+      "tap": [
+        "Hợp chất tributyltin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất tributyltin\" tại bieu:29312000 không?",
+      "nguon": "bieu:29312000#1",
+      "trich": "-  Hợp chất tributyltin",
+      "vanTay": "fec41998f344e21649d3a7133869b9a49fa7e5f338b6b1ca6a6360b15d3babbf"
+    },
+    {
+      "id": "hs:bieu:29314:8101",
+      "nut": "bieu:29314",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931",
+      "daTri": false,
+      "tap": [
+        "Các dẫn xuất phospho - hữu cơ không halogen hóa"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các dẫn xuất phospho - hữu cơ không halogen hóa\" tại bieu:29314 không?",
+      "nguon": "bieu:29314#1",
+      "trich": "- Các dẫn xuất phospho - hữu cơ không halogen hóa:",
+      "vanTay": "5f481b8b857bb3a29c1554315dec1fcd74b84e18ddf7765d340a59357ce1ac26"
+    },
+    {
+      "id": "hs:bieu:293141:8101",
+      "nut": "bieu:293141",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Dimethyl methylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dimethyl methylphosphonate\" tại bieu:293141 không?",
+      "nguon": "bieu:293141#1",
+      "trich": "- - Dimethyl methylphosphonate",
+      "vanTay": "b83df4c147ee58aadbfe049ce14eabe1d720e121d4f76c91e5b343c49aaee157"
+    },
+    {
+      "id": "hs:bieu:29314100:8101",
+      "nut": "bieu:29314100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293141",
+      "daTri": false,
+      "tap": [
+        "Dimethyl methylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dimethyl methylphosphonate\" tại bieu:29314100 không?",
+      "nguon": "bieu:29314100#1",
+      "trich": "- - Dimethyl methylphosphonate",
+      "vanTay": "b83df4c147ee58aadbfe049ce14eabe1d720e121d4f76c91e5b343c49aaee157"
+    },
+    {
+      "id": "hs:bieu:293142:8101",
+      "nut": "bieu:293142",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Dimethyl propylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dimethyl propylphosphonate\" tại bieu:293142 không?",
+      "nguon": "bieu:293142#1",
+      "trich": "- - Dimethyl propylphosphonate",
+      "vanTay": "d1a855e3f898ca254e4e693efb0949fbe1999e8b1ab075f2f7fdc45eca70790f"
+    },
+    {
+      "id": "hs:bieu:29314200:8101",
+      "nut": "bieu:29314200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293142",
+      "daTri": false,
+      "tap": [
+        "Dimethyl propylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dimethyl propylphosphonate\" tại bieu:29314200 không?",
+      "nguon": "bieu:29314200#1",
+      "trich": "- - Dimethyl propylphosphonate",
+      "vanTay": "d1a855e3f898ca254e4e693efb0949fbe1999e8b1ab075f2f7fdc45eca70790f"
+    },
+    {
+      "id": "hs:bieu:293143:8101",
+      "nut": "bieu:293143",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Diethyl ethylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Diethyl ethylphosphonate\" tại bieu:293143 không?",
+      "nguon": "bieu:293143#1",
+      "trich": "- - Diethyl ethylphosphonate",
+      "vanTay": "f036070f2214890a45f4d8685d2d843775c20730bf86485157d654c6e5d774b4"
+    },
+    {
+      "id": "hs:bieu:29314300:8101",
+      "nut": "bieu:29314300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293143",
+      "daTri": false,
+      "tap": [
+        "Diethyl ethylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Diethyl ethylphosphonate\" tại bieu:29314300 không?",
+      "nguon": "bieu:29314300#1",
+      "trich": "- - Diethyl ethylphosphonate",
+      "vanTay": "f036070f2214890a45f4d8685d2d843775c20730bf86485157d654c6e5d774b4"
+    },
+    {
+      "id": "hs:bieu:293144:8101",
+      "nut": "bieu:293144",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Axit methylphosphonic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit methylphosphonic\" tại bieu:293144 không?",
+      "nguon": "bieu:293144#1",
+      "trich": "- - Axit methylphosphonic",
+      "vanTay": "be6cc21fc85351272b60c414499e1d4ed4c0e968fda528878a00710a2f6a9f55"
+    },
+    {
+      "id": "hs:bieu:29314400:8101",
+      "nut": "bieu:29314400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293144",
+      "daTri": false,
+      "tap": [
+        "Axit methylphosphonic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit methylphosphonic\" tại bieu:29314400 không?",
+      "nguon": "bieu:29314400#1",
+      "trich": "- - Axit methylphosphonic",
+      "vanTay": "be6cc21fc85351272b60c414499e1d4ed4c0e968fda528878a00710a2f6a9f55"
+    },
+    {
+      "id": "hs:bieu:293145:8101",
+      "nut": "bieu:293145",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)\" tại bieu:293145 không?",
+      "nguon": "bieu:293145#1",
+      "trich": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+      "vanTay": "d301ec3268bfda507807919731c16c24d307b8f3da63a479e9a42744b2e7258b"
+    },
+    {
+      "id": "hs:bieu:29314500:8101",
+      "nut": "bieu:29314500",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293145",
+      "daTri": false,
+      "tap": [
+        "Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)\" tại bieu:29314500 không?",
+      "nguon": "bieu:29314500#1",
+      "trich": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+      "vanTay": "d301ec3268bfda507807919731c16c24d307b8f3da63a479e9a42744b2e7258b"
+    },
+    {
+      "id": "hs:bieu:293146:8101",
+      "nut": "bieu:293146",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide\" tại bieu:293146 không?",
+      "nguon": "bieu:293146#1",
+      "trich": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+      "vanTay": "399fff100885f26a1fa4f2c33080e8e0999315f663337c75d4f5f5285186cb53"
+    },
+    {
+      "id": "hs:bieu:29314600:8101",
+      "nut": "bieu:29314600",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293146",
+      "daTri": false,
+      "tap": [
+        "2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide\" tại bieu:29314600 không?",
+      "nguon": "bieu:29314600#1",
+      "trich": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+      "vanTay": "399fff100885f26a1fa4f2c33080e8e0999315f663337c75d4f5f5285186cb53"
+    },
+    {
+      "id": "hs:bieu:293147:8101",
+      "nut": "bieu:293147",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "(5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"(5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate\" tại bieu:293147 không?",
+      "nguon": "bieu:293147#1",
+      "trich": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+      "vanTay": "655d0d4f761b542a6d1f2a66b7fe1283a6de81bfa407dbc4687b66326649b5b5"
+    },
+    {
+      "id": "hs:bieu:29314700:8101",
+      "nut": "bieu:29314700",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293147",
+      "daTri": false,
+      "tap": [
+        "(5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"(5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate\" tại bieu:29314700 không?",
+      "nguon": "bieu:29314700#1",
+      "trich": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+      "vanTay": "655d0d4f761b542a6d1f2a66b7fe1283a6de81bfa407dbc4687b66326649b5b5"
+    },
+    {
+      "id": "hs:bieu:293148:8101",
+      "nut": "bieu:293148",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide\" tại bieu:293148 không?",
+      "nguon": "bieu:293148#1",
+      "trich": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+      "vanTay": "3f6169c0a723d6d3c0b3c6aadd90c390f0f6ec5d1a06f108e055a61a73d13d62"
+    },
+    {
+      "id": "hs:bieu:29314800:8101",
+      "nut": "bieu:29314800",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293148",
+      "daTri": false,
+      "tap": [
+        "3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide\" tại bieu:29314800 không?",
+      "nguon": "bieu:29314800#1",
+      "trich": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+      "vanTay": "3f6169c0a723d6d3c0b3c6aadd90c390f0f6ec5d1a06f108e055a61a73d13d62"
+    },
+    {
+      "id": "hs:bieu:293149:8101",
+      "nut": "bieu:293149",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Dimethyl methylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dimethyl methylphosphonate\" (bị loại trừ khỏi nhánh Loại khác bieu:293149) không?",
+      "nguon": "bieu:293141#1",
+      "trich": "- - Dimethyl methylphosphonate",
+      "vanTay": "b83df4c147ee58aadbfe049ce14eabe1d720e121d4f76c91e5b343c49aaee157"
+    },
+    {
+      "id": "hs:bieu:293149:8102",
+      "nut": "bieu:293149",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Dimethyl propylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dimethyl propylphosphonate\" (bị loại trừ khỏi nhánh Loại khác bieu:293149) không?",
+      "nguon": "bieu:293142#1",
+      "trich": "- - Dimethyl propylphosphonate",
+      "vanTay": "d1a855e3f898ca254e4e693efb0949fbe1999e8b1ab075f2f7fdc45eca70790f"
+    },
+    {
+      "id": "hs:bieu:293149:8103",
+      "nut": "bieu:293149",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Diethyl ethylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Diethyl ethylphosphonate\" (bị loại trừ khỏi nhánh Loại khác bieu:293149) không?",
+      "nguon": "bieu:293143#1",
+      "trich": "- - Diethyl ethylphosphonate",
+      "vanTay": "f036070f2214890a45f4d8685d2d843775c20730bf86485157d654c6e5d774b4"
+    },
+    {
+      "id": "hs:bieu:293149:8104",
+      "nut": "bieu:293149",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Axit methylphosphonic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Axit methylphosphonic\" (bị loại trừ khỏi nhánh Loại khác bieu:293149) không?",
+      "nguon": "bieu:293144#1",
+      "trich": "- - Axit methylphosphonic",
+      "vanTay": "be6cc21fc85351272b60c414499e1d4ed4c0e968fda528878a00710a2f6a9f55"
+    },
+    {
+      "id": "hs:bieu:293149:8105",
+      "nut": "bieu:293149",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)\" (bị loại trừ khỏi nhánh Loại khác bieu:293149) không?",
+      "nguon": "bieu:293145#1",
+      "trich": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+      "vanTay": "d301ec3268bfda507807919731c16c24d307b8f3da63a479e9a42744b2e7258b"
+    },
+    {
+      "id": "hs:bieu:293149:8106",
+      "nut": "bieu:293149",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide\" (bị loại trừ khỏi nhánh Loại khác bieu:293149) không?",
+      "nguon": "bieu:293146#1",
+      "trich": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+      "vanTay": "399fff100885f26a1fa4f2c33080e8e0999315f663337c75d4f5f5285186cb53"
+    },
+    {
+      "id": "hs:bieu:293149:8107",
+      "nut": "bieu:293149",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "(5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"(5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate\" (bị loại trừ khỏi nhánh Loại khác bieu:293149) không?",
+      "nguon": "bieu:293147#1",
+      "trich": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+      "vanTay": "655d0d4f761b542a6d1f2a66b7fe1283a6de81bfa407dbc4687b66326649b5b5"
+    },
+    {
+      "id": "hs:bieu:293149:8108",
+      "nut": "bieu:293149",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29314",
+      "daTri": false,
+      "tap": [
+        "3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide\" (bị loại trừ khỏi nhánh Loại khác bieu:293149) không?",
+      "nguon": "bieu:293148#1",
+      "trich": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+      "vanTay": "3f6169c0a723d6d3c0b3c6aadd90c390f0f6ec5d1a06f108e055a61a73d13d62"
+    },
+    {
+      "id": "hs:bieu:29314910:8101",
+      "nut": "bieu:29314910",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293149",
+      "daTri": false,
+      "tap": [
+        "N-(phosphonomethyl) glycine"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"N-(phosphonomethyl) glycine\" tại bieu:29314910 không?",
+      "nguon": "bieu:29314910#1",
+      "trich": "- - - N-(phosphonomethyl) glycine",
+      "vanTay": "74c29e2964ac27c4d395f497ec1d79cd78c87e260de1761c4b0301d6d0558c2e"
+    },
+    {
+      "id": "hs:bieu:29314920:8101",
+      "nut": "bieu:29314920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293149",
+      "daTri": false,
+      "tap": [
+        "Muối của N-(phosphonomethyl) glycine"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Muối của N-(phosphonomethyl) glycine\" tại bieu:29314920 không?",
+      "nguon": "bieu:29314920#1",
+      "trich": "- - - Muối của N-(phosphonomethyl) glycine",
+      "vanTay": "be0e16d48d43180a9152f1c1020dddf901332e2cb78033869037fe801304423e"
+    },
+    {
+      "id": "hs:bieu:29314990:8101",
+      "nut": "bieu:29314990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293149",
+      "daTri": false,
+      "tap": [
+        "N-(phosphonomethyl) glycine"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"N-(phosphonomethyl) glycine\" (bị loại trừ khỏi nhánh Loại khác bieu:29314990) không?",
+      "nguon": "bieu:29314910#1",
+      "trich": "- - - N-(phosphonomethyl) glycine",
+      "vanTay": "74c29e2964ac27c4d395f497ec1d79cd78c87e260de1761c4b0301d6d0558c2e"
+    },
+    {
+      "id": "hs:bieu:29314990:8102",
+      "nut": "bieu:29314990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293149",
+      "daTri": false,
+      "tap": [
+        "Muối của N-(phosphonomethyl) glycine"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Muối của N-(phosphonomethyl) glycine\" (bị loại trừ khỏi nhánh Loại khác bieu:29314990) không?",
+      "nguon": "bieu:29314920#1",
+      "trich": "- - - Muối của N-(phosphonomethyl) glycine",
+      "vanTay": "be0e16d48d43180a9152f1c1020dddf901332e2cb78033869037fe801304423e"
+    },
+    {
+      "id": "hs:bieu:29315:8101",
+      "nut": "bieu:29315",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931",
+      "daTri": false,
+      "tap": [
+        "Các dẫn xuất phospho - hữu cơ halogen hóa"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các dẫn xuất phospho - hữu cơ halogen hóa\" tại bieu:29315 không?",
+      "nguon": "bieu:29315#1",
+      "trich": "- Các dẫn xuất phospho - hữu cơ halogen hóa:",
+      "vanTay": "cb480b83da8837d760f7f2690dd6b20faae4e6e599dbab829cd4d543ecf15e66"
+    },
+    {
+      "id": "hs:bieu:293151:8101",
+      "nut": "bieu:293151",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29315",
+      "daTri": false,
+      "tap": [
+        "Methylphosphonic dichloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Methylphosphonic dichloride\" tại bieu:293151 không?",
+      "nguon": "bieu:293151#1",
+      "trich": "- - Methylphosphonic dichloride",
+      "vanTay": "d09dfa58eef060fb9de43ec1f0d61147379938e5dffe0a26963df68c01700123"
+    },
+    {
+      "id": "hs:bieu:29315100:8101",
+      "nut": "bieu:29315100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293151",
+      "daTri": false,
+      "tap": [
+        "Methylphosphonic dichloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Methylphosphonic dichloride\" tại bieu:29315100 không?",
+      "nguon": "bieu:29315100#1",
+      "trich": "- - Methylphosphonic dichloride",
+      "vanTay": "d09dfa58eef060fb9de43ec1f0d61147379938e5dffe0a26963df68c01700123"
+    },
+    {
+      "id": "hs:bieu:293152:8101",
+      "nut": "bieu:293152",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29315",
+      "daTri": false,
+      "tap": [
+        "Propylphosphonic dichloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Propylphosphonic dichloride\" tại bieu:293152 không?",
+      "nguon": "bieu:293152#1",
+      "trich": "- - Propylphosphonic dichloride",
+      "vanTay": "c95ccff49aa75c945e65f56f0d6f6631fec88db2e0ac8d28163f8121ff9d02d8"
+    },
+    {
+      "id": "hs:bieu:29315200:8101",
+      "nut": "bieu:29315200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293152",
+      "daTri": false,
+      "tap": [
+        "Propylphosphonic dichloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Propylphosphonic dichloride\" tại bieu:29315200 không?",
+      "nguon": "bieu:29315200#1",
+      "trich": "- - Propylphosphonic dichloride",
+      "vanTay": "c95ccff49aa75c945e65f56f0d6f6631fec88db2e0ac8d28163f8121ff9d02d8"
+    },
+    {
+      "id": "hs:bieu:293153:8101",
+      "nut": "bieu:293153",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29315",
+      "daTri": false,
+      "tap": [
+        "O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate\" tại bieu:293153 không?",
+      "nguon": "bieu:293153#1",
+      "trich": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+      "vanTay": "4040d68a837ea377bd7bb8996a958f02665c2ecc14682fdac6767f3f683eaf2a"
+    },
+    {
+      "id": "hs:bieu:29315300:8101",
+      "nut": "bieu:29315300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293153",
+      "daTri": false,
+      "tap": [
+        "O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate\" tại bieu:29315300 không?",
+      "nguon": "bieu:29315300#1",
+      "trich": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+      "vanTay": "4040d68a837ea377bd7bb8996a958f02665c2ecc14682fdac6767f3f683eaf2a"
+    },
+    {
+      "id": "hs:bieu:293154:8101",
+      "nut": "bieu:293154",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29315",
+      "daTri": false,
+      "tap": [
+        "Trichlorfon (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Trichlorfon (ISO)\" tại bieu:293154 không?",
+      "nguon": "bieu:293154#1",
+      "trich": "- - Trichlorfon (ISO)",
+      "vanTay": "6ea7237454909c7b849b5be75e5c7c513a0abd87514033fd8e63ba98ce2656b1"
+    },
+    {
+      "id": "hs:bieu:29315400:8101",
+      "nut": "bieu:29315400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293154",
+      "daTri": false,
+      "tap": [
+        "Trichlorfon (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Trichlorfon (ISO)\" tại bieu:29315400 không?",
+      "nguon": "bieu:29315400#1",
+      "trich": "- - Trichlorfon (ISO)",
+      "vanTay": "6ea7237454909c7b849b5be75e5c7c513a0abd87514033fd8e63ba98ce2656b1"
+    },
+    {
+      "id": "hs:bieu:293159:8101",
+      "nut": "bieu:293159",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29315",
+      "daTri": false,
+      "tap": [
+        "Methylphosphonic dichloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Methylphosphonic dichloride\" (bị loại trừ khỏi nhánh Loại khác bieu:293159) không?",
+      "nguon": "bieu:293151#1",
+      "trich": "- - Methylphosphonic dichloride",
+      "vanTay": "d09dfa58eef060fb9de43ec1f0d61147379938e5dffe0a26963df68c01700123"
+    },
+    {
+      "id": "hs:bieu:293159:8102",
+      "nut": "bieu:293159",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29315",
+      "daTri": false,
+      "tap": [
+        "Propylphosphonic dichloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Propylphosphonic dichloride\" (bị loại trừ khỏi nhánh Loại khác bieu:293159) không?",
+      "nguon": "bieu:293152#1",
+      "trich": "- - Propylphosphonic dichloride",
+      "vanTay": "c95ccff49aa75c945e65f56f0d6f6631fec88db2e0ac8d28163f8121ff9d02d8"
+    },
+    {
+      "id": "hs:bieu:293159:8103",
+      "nut": "bieu:293159",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29315",
+      "daTri": false,
+      "tap": [
+        "O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate\" (bị loại trừ khỏi nhánh Loại khác bieu:293159) không?",
+      "nguon": "bieu:293153#1",
+      "trich": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+      "vanTay": "4040d68a837ea377bd7bb8996a958f02665c2ecc14682fdac6767f3f683eaf2a"
+    },
+    {
+      "id": "hs:bieu:293159:8104",
+      "nut": "bieu:293159",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29315",
+      "daTri": false,
+      "tap": [
+        "Trichlorfon (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Trichlorfon (ISO)\" (bị loại trừ khỏi nhánh Loại khác bieu:293159) không?",
+      "nguon": "bieu:293154#1",
+      "trich": "- - Trichlorfon (ISO)",
+      "vanTay": "6ea7237454909c7b849b5be75e5c7c513a0abd87514033fd8e63ba98ce2656b1"
+    },
+    {
+      "id": "hs:bieu:29315910:8101",
+      "nut": "bieu:29315910",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293159",
+      "daTri": false,
+      "tap": [
+        "Ethephon"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Ethephon\" tại bieu:29315910 không?",
+      "nguon": "bieu:29315910#1",
+      "trich": "- - - Ethephon",
+      "vanTay": "05938192ab06825ef7734130ee87098b06199230296554ce8ee7fb2c2237c62d"
+    },
+    {
+      "id": "hs:bieu:29315990:8101",
+      "nut": "bieu:29315990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293159",
+      "daTri": false,
+      "tap": [
+        "Ethephon"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Ethephon\" (bị loại trừ khỏi nhánh Loại khác bieu:29315990) không?",
+      "nguon": "bieu:29315910#1",
+      "trich": "- - - Ethephon",
+      "vanTay": "05938192ab06825ef7734130ee87098b06199230296554ce8ee7fb2c2237c62d"
+    },
+    {
+      "id": "hs:bieu:293190:8101",
+      "nut": "bieu:293190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931",
+      "daTri": false,
+      "tap": [
+        "Chì tetrametyl và chì tetraetyl"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Chì tetrametyl và chì tetraetyl\" (bị loại trừ khỏi nhánh Loại khác bieu:293190) không?",
+      "nguon": "bieu:293110#1",
+      "trich": "-  Chì tetrametyl và chì tetraetyl:",
+      "vanTay": "178267abb9c67ddcf616310cc250bb3e64194e6b039dbe9128d9c946fbc50601"
+    },
+    {
+      "id": "hs:bieu:293190:8102",
+      "nut": "bieu:293190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931",
+      "daTri": false,
+      "tap": [
+        "Hợp chất tributyltin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Hợp chất tributyltin\" (bị loại trừ khỏi nhánh Loại khác bieu:293190) không?",
+      "nguon": "bieu:293120#1",
+      "trich": "-  Hợp chất tributyltin",
+      "vanTay": "fec41998f344e21649d3a7133869b9a49fa7e5f338b6b1ca6a6360b15d3babbf"
+    },
+    {
+      "id": "hs:bieu:293190:8103",
+      "nut": "bieu:293190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931",
+      "daTri": false,
+      "tap": [
+        "Các dẫn xuất phospho - hữu cơ không halogen hóa"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Các dẫn xuất phospho - hữu cơ không halogen hóa\" (bị loại trừ khỏi nhánh Loại khác bieu:293190) không?",
+      "nguon": "bieu:29314#1",
+      "trich": "- Các dẫn xuất phospho - hữu cơ không halogen hóa:",
+      "vanTay": "5f481b8b857bb3a29c1554315dec1fcd74b84e18ddf7765d340a59357ce1ac26"
+    },
+    {
+      "id": "hs:bieu:293190:8104",
+      "nut": "bieu:293190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931",
+      "daTri": false,
+      "tap": [
+        "Các dẫn xuất phospho - hữu cơ halogen hóa"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Các dẫn xuất phospho - hữu cơ halogen hóa\" (bị loại trừ khỏi nhánh Loại khác bieu:293190) không?",
+      "nguon": "bieu:29315#1",
+      "trich": "- Các dẫn xuất phospho - hữu cơ halogen hóa:",
+      "vanTay": "cb480b83da8837d760f7f2690dd6b20faae4e6e599dbab829cd4d543ecf15e66"
+    },
+    {
+      "id": "hs:bieu:2931904:8101",
+      "nut": "bieu:2931904",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293190",
+      "daTri": false,
+      "tap": [
+        "Các hợp chất arsen - hữu cơ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các hợp chất arsen - hữu cơ\" tại bieu:2931904 không?",
+      "nguon": "bieu:2931904#1",
+      "trich": "- - Các hợp chất arsen - hữu cơ:",
+      "vanTay": "58cb8413e5d7e2e3370e755a962e656fb65d35a50e1e552b12bef180d6a91e12"
+    },
+    {
+      "id": "hs:bieu:29319041:8101",
+      "nut": "bieu:29319041",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931904",
+      "daTri": false,
+      "tap": [
+        "Dạng lỏng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dạng lỏng\" tại bieu:29319041 không?",
+      "nguon": "bieu:29319041#1",
+      "trich": "- - - Dạng lỏng",
+      "vanTay": "350b75401d3d98441554609b4254973770e38c6130f96d173f2d9abbfef0cde8"
+    },
+    {
+      "id": "hs:bieu:29319049:8101",
+      "nut": "bieu:29319049",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2931904",
+      "daTri": false,
+      "tap": [
+        "Dạng lỏng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dạng lỏng\" (bị loại trừ khỏi nhánh Loại khác bieu:29319049) không?",
+      "nguon": "bieu:29319041#1",
+      "trich": "- - - Dạng lỏng",
+      "vanTay": "350b75401d3d98441554609b4254973770e38c6130f96d173f2d9abbfef0cde8"
+    },
+    {
+      "id": "hs:bieu:29319050:8101",
+      "nut": "bieu:29319050",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293190",
+      "daTri": false,
+      "tap": [
+        "Dimethyltin dichloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dimethyltin dichloride\" tại bieu:29319050 không?",
+      "nguon": "bieu:29319050#1",
+      "trich": "- - Dimethyltin dichloride",
+      "vanTay": "1c4c3ed4e1c1cab274cfdb216807f83c94adadb00a1c4bc98f18054129c506c8"
+    },
+    {
+      "id": "hs:bieu:29319090:8101",
+      "nut": "bieu:29319090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293190",
+      "daTri": false,
+      "tap": [
+        "Các hợp chất arsen - hữu cơ"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Các hợp chất arsen - hữu cơ\" (bị loại trừ khỏi nhánh Loại khác bieu:29319090) không?",
+      "nguon": "bieu:2931904#1",
+      "trich": "- - Các hợp chất arsen - hữu cơ:",
+      "vanTay": "58cb8413e5d7e2e3370e755a962e656fb65d35a50e1e552b12bef180d6a91e12"
+    },
+    {
+      "id": "hs:bieu:29319090:8102",
+      "nut": "bieu:29319090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293190",
+      "daTri": false,
+      "tap": [
+        "Dimethyltin dichloride"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dimethyltin dichloride\" (bị loại trừ khỏi nhánh Loại khác bieu:29319090) không?",
+      "nguon": "bieu:29319050#1",
+      "trich": "- - Dimethyltin dichloride",
+      "vanTay": "1c4c3ed4e1c1cab274cfdb216807f83c94adadb00a1c4bc98f18054129c506c8"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:293110",
+      "maSo": "293110",
+      "cap": 6,
+      "ten": "-  Chì tetrametyl và chì tetraetyl:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293110: Chì tetrametyl và chì tetraetyl.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293110:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293110#1",
+          "trich": "-  Chì tetrametyl và chì tetraetyl:",
+          "vanTay": "178267abb9c67ddcf616310cc250bb3e64194e6b039dbe9128d9c946fbc50601"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293120",
+      "maSo": "293120",
+      "cap": 6,
+      "ten": "-  Hợp chất tributyltin",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293120: Hợp chất tributyltin.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293120:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293120#1",
+          "trich": "-  Hợp chất tributyltin",
+          "vanTay": "fec41998f344e21649d3a7133869b9a49fa7e5f338b6b1ca6a6360b15d3babbf"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293141",
+      "maSo": "293141",
+      "cap": 6,
+      "ten": "- - Dimethyl methylphosphonate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293141: Dimethyl methylphosphonate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314:8101",
+        "hs:bieu:293141:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293141#1",
+          "trich": "- - Dimethyl methylphosphonate",
+          "vanTay": "b83df4c147ee58aadbfe049ce14eabe1d720e121d4f76c91e5b343c49aaee157"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293142",
+      "maSo": "293142",
+      "cap": 6,
+      "ten": "- - Dimethyl propylphosphonate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293142: Dimethyl propylphosphonate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314:8101",
+        "hs:bieu:293142:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293142#1",
+          "trich": "- - Dimethyl propylphosphonate",
+          "vanTay": "d1a855e3f898ca254e4e693efb0949fbe1999e8b1ab075f2f7fdc45eca70790f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293143",
+      "maSo": "293143",
+      "cap": 6,
+      "ten": "- - Diethyl ethylphosphonate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293143: Diethyl ethylphosphonate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314:8101",
+        "hs:bieu:293143:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293143#1",
+          "trich": "- - Diethyl ethylphosphonate",
+          "vanTay": "f036070f2214890a45f4d8685d2d843775c20730bf86485157d654c6e5d774b4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293144",
+      "maSo": "293144",
+      "cap": 6,
+      "ten": "- - Axit methylphosphonic",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293144: Axit methylphosphonic.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314:8101",
+        "hs:bieu:293144:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293144#1",
+          "trich": "- - Axit methylphosphonic",
+          "vanTay": "be6cc21fc85351272b60c414499e1d4ed4c0e968fda528878a00710a2f6a9f55"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293145",
+      "maSo": "293145",
+      "cap": 6,
+      "ten": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293145: Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314:8101",
+        "hs:bieu:293145:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293145#1",
+          "trich": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+          "vanTay": "d301ec3268bfda507807919731c16c24d307b8f3da63a479e9a42744b2e7258b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293146",
+      "maSo": "293146",
+      "cap": 6,
+      "ten": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293146: 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314:8101",
+        "hs:bieu:293146:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293146#1",
+          "trich": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+          "vanTay": "399fff100885f26a1fa4f2c33080e8e0999315f663337c75d4f5f5285186cb53"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293147",
+      "maSo": "293147",
+      "cap": 6,
+      "ten": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293147: (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314:8101",
+        "hs:bieu:293147:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293147#1",
+          "trich": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+          "vanTay": "655d0d4f761b542a6d1f2a66b7fe1283a6de81bfa407dbc4687b66326649b5b5"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293148",
+      "maSo": "293148",
+      "cap": 6,
+      "ten": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293148: 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314:8101",
+        "hs:bieu:293148:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293148#1",
+          "trich": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+          "vanTay": "3f6169c0a723d6d3c0b3c6aadd90c390f0f6ec5d1a06f108e055a61a73d13d62"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293149",
+      "maSo": "293149",
+      "cap": 6,
+      "ten": "- - Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (293149) cho các hợp chất thuộc bieu:29314 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314:8101",
+        "hs:bieu:293149:8101",
+        "hs:bieu:293149:8102",
+        "hs:bieu:293149:8103",
+        "hs:bieu:293149:8104",
+        "hs:bieu:293149:8105",
+        "hs:bieu:293149:8106",
+        "hs:bieu:293149:8107",
+        "hs:bieu:293149:8108"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:293141",
+          "maSo": "293141",
+          "lyDo": "Không thuộc loại: Dimethyl methylphosphonate",
+          "canCu": [
+            {
+              "idCau": "bieu:293141#1",
+              "trich": "- - Dimethyl methylphosphonate",
+              "vanTay": "b83df4c147ee58aadbfe049ce14eabe1d720e121d4f76c91e5b343c49aaee157"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293142",
+          "maSo": "293142",
+          "lyDo": "Không thuộc loại: Dimethyl propylphosphonate",
+          "canCu": [
+            {
+              "idCau": "bieu:293142#1",
+              "trich": "- - Dimethyl propylphosphonate",
+              "vanTay": "d1a855e3f898ca254e4e693efb0949fbe1999e8b1ab075f2f7fdc45eca70790f"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293143",
+          "maSo": "293143",
+          "lyDo": "Không thuộc loại: Diethyl ethylphosphonate",
+          "canCu": [
+            {
+              "idCau": "bieu:293143#1",
+              "trich": "- - Diethyl ethylphosphonate",
+              "vanTay": "f036070f2214890a45f4d8685d2d843775c20730bf86485157d654c6e5d774b4"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293144",
+          "maSo": "293144",
+          "lyDo": "Không thuộc loại: Axit methylphosphonic",
+          "canCu": [
+            {
+              "idCau": "bieu:293144#1",
+              "trich": "- - Axit methylphosphonic",
+              "vanTay": "be6cc21fc85351272b60c414499e1d4ed4c0e968fda528878a00710a2f6a9f55"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293145",
+          "maSo": "293145",
+          "lyDo": "Không thuộc loại: Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+          "canCu": [
+            {
+              "idCau": "bieu:293145#1",
+              "trich": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+              "vanTay": "d301ec3268bfda507807919731c16c24d307b8f3da63a479e9a42744b2e7258b"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293146",
+          "maSo": "293146",
+          "lyDo": "Không thuộc loại: 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+          "canCu": [
+            {
+              "idCau": "bieu:293146#1",
+              "trich": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+              "vanTay": "399fff100885f26a1fa4f2c33080e8e0999315f663337c75d4f5f5285186cb53"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293147",
+          "maSo": "293147",
+          "lyDo": "Không thuộc loại: (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+          "canCu": [
+            {
+              "idCau": "bieu:293147#1",
+              "trich": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+              "vanTay": "655d0d4f761b542a6d1f2a66b7fe1283a6de81bfa407dbc4687b66326649b5b5"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293148",
+          "maSo": "293148",
+          "lyDo": "Không thuộc loại: 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+          "canCu": [
+            {
+              "idCau": "bieu:293148#1",
+              "trich": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+              "vanTay": "3f6169c0a723d6d3c0b3c6aadd90c390f0f6ec5d1a06f108e055a61a73d13d62"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:293149#1",
+          "trich": "- - Loại khác:",
+          "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293151",
+      "maSo": "293151",
+      "cap": 6,
+      "ten": "- - Methylphosphonic dichloride",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293151: Methylphosphonic dichloride.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315:8101",
+        "hs:bieu:293151:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293151#1",
+          "trich": "- - Methylphosphonic dichloride",
+          "vanTay": "d09dfa58eef060fb9de43ec1f0d61147379938e5dffe0a26963df68c01700123"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293152",
+      "maSo": "293152",
+      "cap": 6,
+      "ten": "- - Propylphosphonic dichloride",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293152: Propylphosphonic dichloride.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315:8101",
+        "hs:bieu:293152:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293152#1",
+          "trich": "- - Propylphosphonic dichloride",
+          "vanTay": "c95ccff49aa75c945e65f56f0d6f6631fec88db2e0ac8d28163f8121ff9d02d8"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293153",
+      "maSo": "293153",
+      "cap": 6,
+      "ten": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293153: O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315:8101",
+        "hs:bieu:293153:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293153#1",
+          "trich": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+          "vanTay": "4040d68a837ea377bd7bb8996a958f02665c2ecc14682fdac6767f3f683eaf2a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293154",
+      "maSo": "293154",
+      "cap": 6,
+      "ten": "- - Trichlorfon (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 293154: Trichlorfon (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315:8101",
+        "hs:bieu:293154:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293154#1",
+          "trich": "- - Trichlorfon (ISO)",
+          "vanTay": "6ea7237454909c7b849b5be75e5c7c513a0abd87514033fd8e63ba98ce2656b1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293159",
+      "maSo": "293159",
+      "cap": 6,
+      "ten": "- - Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (293159) cho các hợp chất thuộc bieu:29315 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315:8101",
+        "hs:bieu:293159:8101",
+        "hs:bieu:293159:8102",
+        "hs:bieu:293159:8103",
+        "hs:bieu:293159:8104"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:293151",
+          "maSo": "293151",
+          "lyDo": "Không thuộc loại: Methylphosphonic dichloride",
+          "canCu": [
+            {
+              "idCau": "bieu:293151#1",
+              "trich": "- - Methylphosphonic dichloride",
+              "vanTay": "d09dfa58eef060fb9de43ec1f0d61147379938e5dffe0a26963df68c01700123"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293152",
+          "maSo": "293152",
+          "lyDo": "Không thuộc loại: Propylphosphonic dichloride",
+          "canCu": [
+            {
+              "idCau": "bieu:293152#1",
+              "trich": "- - Propylphosphonic dichloride",
+              "vanTay": "c95ccff49aa75c945e65f56f0d6f6631fec88db2e0ac8d28163f8121ff9d02d8"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293153",
+          "maSo": "293153",
+          "lyDo": "Không thuộc loại: O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+          "canCu": [
+            {
+              "idCau": "bieu:293153#1",
+              "trich": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+              "vanTay": "4040d68a837ea377bd7bb8996a958f02665c2ecc14682fdac6767f3f683eaf2a"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293154",
+          "maSo": "293154",
+          "lyDo": "Không thuộc loại: Trichlorfon (ISO)",
+          "canCu": [
+            {
+              "idCau": "bieu:293154#1",
+              "trich": "- - Trichlorfon (ISO)",
+              "vanTay": "6ea7237454909c7b849b5be75e5c7c513a0abd87514033fd8e63ba98ce2656b1"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:293159#1",
+          "trich": "- - Loại khác:",
+          "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293190",
+      "maSo": "293190",
+      "cap": 6,
+      "ten": "- Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (293190) cho các hợp chất thuộc bieu:2931 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293190:8101",
+        "hs:bieu:293190:8102",
+        "hs:bieu:293190:8103",
+        "hs:bieu:293190:8104"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:293110",
+          "maSo": "293110",
+          "lyDo": "Không thuộc loại: Chì tetrametyl và chì tetraetyl",
+          "canCu": [
+            {
+              "idCau": "bieu:293110#1",
+              "trich": "-  Chì tetrametyl và chì tetraetyl:",
+              "vanTay": "178267abb9c67ddcf616310cc250bb3e64194e6b039dbe9128d9c946fbc50601"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293120",
+          "maSo": "293120",
+          "lyDo": "Không thuộc loại: Hợp chất tributyltin",
+          "canCu": [
+            {
+              "idCau": "bieu:293120#1",
+              "trich": "-  Hợp chất tributyltin",
+              "vanTay": "fec41998f344e21649d3a7133869b9a49fa7e5f338b6b1ca6a6360b15d3babbf"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:293190#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29311010",
+      "maSo": "29311010",
+      "cap": 8,
+      "ten": "- - Chì tetrametyl",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29311010: Chì tetrametyl.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29311010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29311010#1",
+          "trich": "- - Chì tetrametyl",
+          "vanTay": "028af864bd1eedb4cfcd726fe7c00ef4ad0863fcae5cbfe910898c74df7c12ac"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29311020",
+      "maSo": "29311020",
+      "cap": 8,
+      "ten": "- - Chì tetraetyl",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29311020: Chì tetraetyl.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29311020:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29311020#1",
+          "trich": "- - Chì tetraetyl",
+          "vanTay": "04fe43a113b47378fb4ff3dbf5f8d4400d369b1475d7c37d3da38c4c5f259bdf"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29312000",
+      "maSo": "29312000",
+      "cap": 8,
+      "ten": "-  Hợp chất tributyltin",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29312000: Hợp chất tributyltin.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29312000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29312000#1",
+          "trich": "-  Hợp chất tributyltin",
+          "vanTay": "fec41998f344e21649d3a7133869b9a49fa7e5f338b6b1ca6a6360b15d3babbf"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314100",
+      "maSo": "29314100",
+      "cap": 8,
+      "ten": "- - Dimethyl methylphosphonate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314100: Dimethyl methylphosphonate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314100#1",
+          "trich": "- - Dimethyl methylphosphonate",
+          "vanTay": "b83df4c147ee58aadbfe049ce14eabe1d720e121d4f76c91e5b343c49aaee157"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314200",
+      "maSo": "29314200",
+      "cap": 8,
+      "ten": "- - Dimethyl propylphosphonate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314200: Dimethyl propylphosphonate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314200#1",
+          "trich": "- - Dimethyl propylphosphonate",
+          "vanTay": "d1a855e3f898ca254e4e693efb0949fbe1999e8b1ab075f2f7fdc45eca70790f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314300",
+      "maSo": "29314300",
+      "cap": 8,
+      "ten": "- - Diethyl ethylphosphonate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314300: Diethyl ethylphosphonate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314300#1",
+          "trich": "- - Diethyl ethylphosphonate",
+          "vanTay": "f036070f2214890a45f4d8685d2d843775c20730bf86485157d654c6e5d774b4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314400",
+      "maSo": "29314400",
+      "cap": 8,
+      "ten": "- - Axit methylphosphonic",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314400: Axit methylphosphonic.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314400#1",
+          "trich": "- - Axit methylphosphonic",
+          "vanTay": "be6cc21fc85351272b60c414499e1d4ed4c0e968fda528878a00710a2f6a9f55"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314500",
+      "maSo": "29314500",
+      "cap": 8,
+      "ten": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314500: Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314500:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314500#1",
+          "trich": "- - Muối của axit methylphosphonic và (aminoiminomethyl)urea (1: 1)",
+          "vanTay": "d301ec3268bfda507807919731c16c24d307b8f3da63a479e9a42744b2e7258b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314600",
+      "maSo": "29314600",
+      "cap": 8,
+      "ten": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314600: 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314600:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314600#1",
+          "trich": "- - 2,4,6-Tripropyl-1,3,5,2,4,6-trioxatriphosphinane 2,4,6- trioxide",
+          "vanTay": "399fff100885f26a1fa4f2c33080e8e0999315f663337c75d4f5f5285186cb53"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314700",
+      "maSo": "29314700",
+      "cap": 8,
+      "ten": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314700: (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314700:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314700#1",
+          "trich": "- - (5-Ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl) methyl methylphosphonate",
+          "vanTay": "655d0d4f761b542a6d1f2a66b7fe1283a6de81bfa407dbc4687b66326649b5b5"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314800",
+      "maSo": "29314800",
+      "cap": 8,
+      "ten": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314800: 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314800:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314800#1",
+          "trich": "- - 3,9-Dimethyl-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5] undecane 3,9-dioxide",
+          "vanTay": "3f6169c0a723d6d3c0b3c6aadd90c390f0f6ec5d1a06f108e055a61a73d13d62"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314910",
+      "maSo": "29314910",
+      "cap": 8,
+      "ten": "- - - N-(phosphonomethyl) glycine",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314910: N-(phosphonomethyl) glycine.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314910:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314910#1",
+          "trich": "- - - N-(phosphonomethyl) glycine",
+          "vanTay": "74c29e2964ac27c4d395f497ec1d79cd78c87e260de1761c4b0301d6d0558c2e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314920",
+      "maSo": "29314920",
+      "cap": 8,
+      "ten": "- - - Muối của N-(phosphonomethyl) glycine",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29314920: Muối của N-(phosphonomethyl) glycine.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314920:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29314920#1",
+          "trich": "- - - Muối của N-(phosphonomethyl) glycine",
+          "vanTay": "be0e16d48d43180a9152f1c1020dddf901332e2cb78033869037fe801304423e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29314990",
+      "maSo": "29314990",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29314990) cho các hợp chất thuộc bieu:293149 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29314990:8101",
+        "hs:bieu:29314990:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29314910",
+          "maSo": "29314910",
+          "lyDo": "Không thuộc loại: N-(phosphonomethyl) glycine",
+          "canCu": [
+            {
+              "idCau": "bieu:29314910#1",
+              "trich": "- - - N-(phosphonomethyl) glycine",
+              "vanTay": "74c29e2964ac27c4d395f497ec1d79cd78c87e260de1761c4b0301d6d0558c2e"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:29314920",
+          "maSo": "29314920",
+          "lyDo": "Không thuộc loại: Muối của N-(phosphonomethyl) glycine",
+          "canCu": [
+            {
+              "idCau": "bieu:29314920#1",
+              "trich": "- - - Muối của N-(phosphonomethyl) glycine",
+              "vanTay": "be0e16d48d43180a9152f1c1020dddf901332e2cb78033869037fe801304423e"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29314990#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29315100",
+      "maSo": "29315100",
+      "cap": 8,
+      "ten": "- - Methylphosphonic dichloride",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29315100: Methylphosphonic dichloride.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29315100#1",
+          "trich": "- - Methylphosphonic dichloride",
+          "vanTay": "d09dfa58eef060fb9de43ec1f0d61147379938e5dffe0a26963df68c01700123"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29315200",
+      "maSo": "29315200",
+      "cap": 8,
+      "ten": "- - Propylphosphonic dichloride",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29315200: Propylphosphonic dichloride.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29315200#1",
+          "trich": "- - Propylphosphonic dichloride",
+          "vanTay": "c95ccff49aa75c945e65f56f0d6f6631fec88db2e0ac8d28163f8121ff9d02d8"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29315300",
+      "maSo": "29315300",
+      "cap": 8,
+      "ten": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29315300: O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29315300#1",
+          "trich": "- - O-(3-chloropropyl) O-[4-nitro-3-(trifluoromethyl)phenyl] methylphosphonothionate",
+          "vanTay": "4040d68a837ea377bd7bb8996a958f02665c2ecc14682fdac6767f3f683eaf2a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29315400",
+      "maSo": "29315400",
+      "cap": 8,
+      "ten": "- - Trichlorfon (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29315400: Trichlorfon (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29315400#1",
+          "trich": "- - Trichlorfon (ISO)",
+          "vanTay": "6ea7237454909c7b849b5be75e5c7c513a0abd87514033fd8e63ba98ce2656b1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29315910",
+      "maSo": "29315910",
+      "cap": 8,
+      "ten": "- - - Ethephon",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29315910: Ethephon.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315910:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29315910#1",
+          "trich": "- - - Ethephon",
+          "vanTay": "05938192ab06825ef7734130ee87098b06199230296554ce8ee7fb2c2237c62d"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29315990",
+      "maSo": "29315990",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29315990) cho các hợp chất thuộc bieu:293159 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29315990:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29315910",
+          "maSo": "29315910",
+          "lyDo": "Không thuộc loại: Ethephon",
+          "canCu": [
+            {
+              "idCau": "bieu:29315910#1",
+              "trich": "- - - Ethephon",
+              "vanTay": "05938192ab06825ef7734130ee87098b06199230296554ce8ee7fb2c2237c62d"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29315990#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29319041",
+      "maSo": "29319041",
+      "cap": 8,
+      "ten": "- - - Dạng lỏng",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29319041: Dạng lỏng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2931904:8101",
+        "hs:bieu:29319041:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29319041#1",
+          "trich": "- - - Dạng lỏng",
+          "vanTay": "350b75401d3d98441554609b4254973770e38c6130f96d173f2d9abbfef0cde8"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29319049",
+      "maSo": "29319049",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29319049) cho các hợp chất thuộc bieu:2931904 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:2931904:8101",
+        "hs:bieu:29319049:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29319041",
+          "maSo": "29319041",
+          "lyDo": "Không thuộc loại: Dạng lỏng",
+          "canCu": [
+            {
+              "idCau": "bieu:29319041#1",
+              "trich": "- - - Dạng lỏng",
+              "vanTay": "350b75401d3d98441554609b4254973770e38c6130f96d173f2d9abbfef0cde8"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29319049#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29319050",
+      "maSo": "29319050",
+      "cap": 8,
+      "ten": "- - Dimethyltin dichloride",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2931 thỏa mãn trực tiếp mô tả của mã 29319050: Dimethyltin dichloride.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29319050:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29319050#1",
+          "trich": "- - Dimethyltin dichloride",
+          "vanTay": "1c4c3ed4e1c1cab274cfdb216807f83c94adadb00a1c4bc98f18054129c506c8"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29319090",
+      "maSo": "29319090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29319090) cho các hợp chất thuộc bieu:293190 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29319090:8101",
+        "hs:bieu:29319090:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29319050",
+          "maSo": "29319050",
+          "lyDo": "Không thuộc loại: Dimethyltin dichloride",
+          "canCu": [
+            {
+              "idCau": "bieu:29319050#1",
+              "trich": "- - Dimethyltin dichloride",
+              "vanTay": "1c4c3ed4e1c1cab274cfdb216807f83c94adadb00a1c4bc98f18054129c506c8"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29319090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

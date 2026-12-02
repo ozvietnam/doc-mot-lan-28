@@ -1,0 +1,1205 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2906",
+    "nut": "bieu:2906",
+    "chuong": "29",
+    "ten": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "a1ae2592d855ceaaee6f566650ca09e7f0bda40ec7c1f345f32e374d5c6c1fdf",
+    "canCu": [
+      {
+        "idCau": "bieu:2906#1",
+        "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+        "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2906:ct:1#1",
+        "trich": "(A) CÁC RƯỢU CYCLANIC, CYCLENIC HOẶC CYCLOTERPENIC VÀ CÁC DẪN XUẤT HALOGEN HÓA, SULPHONAT HÓA, NITRO HÓA HOẶC NITROSO HÓA CỦA CHÚNG",
+        "vanTay": "345c988f1eaf49b7bcacf4834a38f756dcac915431fb6f65a1122eb526c6e4e1"
+      },
+      {
+        "idCau": "nhom:2906:ct:10#1",
+        "trich": "(7) Borneol (long não borneo), rượu tương ứng với long não xeton.",
+        "vanTay": "d3d301c05058b6a15d18cad9a53e60ba129327521f025fd7313c299fb46dcb3d"
+      },
+      {
+        "idCau": "nhom:2906:ct:10#2",
+        "trich": "Hình dạng và mùi giống với long não tự nhiên;",
+        "vanTay": "5e211f6e54b24b8df803c5f7262526cd61533cbb370829a4c994fd2372704ea8"
+      },
+      {
+        "idCau": "nhom:2906:ct:10#3",
+        "trich": "khối kết tinh màu trắng hoặc đôi khi có màu nâu nhạt;",
+        "vanTay": "0bfcc392470bfa63ef72707d5d8c7ef9398d07657a39e1ba6f99e50e2698af22"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2906:ct:1#1",
+            "trich": "(A) CÁC RƯỢU CYCLANIC, CYCLENIC HOẶC CYCLOTERPENIC VÀ CÁC DẪN XUẤT HALOGEN HÓA, SULPHONAT HÓA, NITRO HÓA HOẶC NITROSO HÓA CỦA CHÚNG",
+            "vanTay": "345c988f1eaf49b7bcacf4834a38f756dcac915431fb6f65a1122eb526c6e4e1"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nhóm này không bao gồm ergosterol, có trong nấm mốc (mushrooms) và trong lúa mạch, là một tiền vitamin tạo thành vitamin D2 nhờ tia cực tím.",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2906:ct:5#1",
+            "trich": "Nhóm này không bao gồm ergosterol, có trong nấm mốc (mushrooms) và trong lúa mạch, là một tiền vitamin tạo thành vitamin D2 nhờ tia cực tím.",
+            "vanTay": "d982589e04a753c431952d822791aabda8029b50cdf91b5971db4c1fd9d26ef9"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3505",
+        "tenNhom": "Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác",
+        "phanRanh": "Nhóm 29.06 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 35.05 (Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác) gồm các sản phẩm thuộc Chương 35 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:3505#1",
+            "trich": "Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác",
+            "vanTay": "32679993e9e67e4e8543478592d16bb9d7e95e586cf445128bf8a175c5c743ac"
+          }
+        ]
+      },
+      {
+        "nhom": "2914",
+        "tenNhom": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.14 (Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2914#1",
+            "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "3ba39aef30d738ee64cf17aff47093cfb21170d170a35fed0f1a174a4d7a77dd"
+          }
+        ]
+      },
+      {
+        "nhom": "2833",
+        "tenNhom": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+        "phanRanh": "Nhóm 29.06 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 28.33 (Sulphat; phèn (alums); peroxosulphat (persulphat)) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2833#1",
+            "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+            "vanTay": "439c8a1937f94b918e39678eaa9498261329a256b883537028927b400e1fb184"
+          }
+        ]
+      },
+      {
+        "nhom": "2901",
+        "tenNhom": "Hydrocarbon mạch hở",
+        "phanRanh": "Trong Chương 29, nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.01 (Hydrocarbon mạch hở) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2901#1",
+            "trich": "Hydrocarbon mạch hở",
+            "vanTay": "17801a2890ae301c8662ec908a03a180426632f27a9bbc7903a4f2d4ebba8586"
+          }
+        ]
+      },
+      {
+        "nhom": "2909",
+        "tenNhom": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.09 (Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2909#1",
+            "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "2d576a6cc7eafd2684dd7002d6ccda332bf05898ecfab700543da7be246e35bd"
+          }
+        ]
+      },
+      {
+        "nhom": "3204",
+        "tenNhom": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.06 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 32.04 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "3302",
+        "tenNhom": "Hỗn hợp các chất thơm và các hỗn hợp (kể cả dung dịch có cồn) với thành phần chủ yếu gồm một hoặc nhiều các chất thơm này, dùng làm nguyên liệu thô trong công nghiệp; các chế phẩm khác làm từ các chất thơm, dùng cho sản xuất đồ uống",
+        "phanRanh": "Nhóm 29.06 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 33.02 (Hỗn hợp các chất thơm và các hỗn hợp (kể cả dung dịch có cồn) với thành phần chủ yếu gồm một hoặc nhiều các chất thơm này, dùng làm nguyên liệu thô trong công nghiệp; các chế phẩm khác làm từ các chất thơm, dùng cho sản xuất đồ uống) gồm các sản phẩm thuộc Chương 33 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:3302#1",
+            "trich": "Hỗn hợp các chất thơm và các hỗn hợp (kể cả dung dịch có cồn) với thành phần chủ yếu gồm một hoặc nhiều các chất thơm này, dùng làm nguyên liệu thô trong công nghiệp; các chế phẩm khác làm từ các chất thơm, dùng cho sản xuất đồ uống",
+            "vanTay": "df4ff624eb5487666df3514b17110f951fbaa9e9b436734df22c4a45a3b9aeff"
+          }
+        ]
+      },
+      {
+        "nhom": "3401",
+        "tenNhom": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+        "phanRanh": "Nhóm 29.06 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 34.01 (Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy) gồm các sản phẩm thuộc Chương 34 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:3401#1",
+            "trich": "Xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng như xà phòng, ở dạng thanh, bánh, được nén thành miếng hoặc hình dạng nhất định, có hoặc không chứa xà phòng; các sản phẩm và các chế phẩm hữu cơ hoạt động bề mặt dùng để làm sạch da, ở dạng lỏng hoặc ở dạng kem và đã được đóng gói để bán lẻ, có hoặc không chứa xà phòng; giấy, mền xơ, nỉ và sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ xà phòng hoặc chất tẩy",
+            "vanTay": "5a20c23730c49f9f31902568ab8bff36e08f16dfe863a6f905621e481dc82b66"
+          }
+        ]
+      },
+      {
+        "nhom": "3814",
+        "tenNhom": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+        "phanRanh": "Nhóm 29.06 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 38.14 (Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế) gồm các sản phẩm thuộc Chương 38 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:3814#1",
+            "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+            "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+          }
+        ]
+      },
+      {
+        "nhom": "2933",
+        "tenNhom": "Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ",
+        "phanRanh": "Trong Chương 29, nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.33 (Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2933#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ",
+            "vanTay": "f26d036b0e2d961c7c32cbc4092bee88f478e6f72480bd8ce22fa9e1c6a5d89a"
+          }
+        ]
+      },
+      {
+        "nhom": "2843",
+        "tenNhom": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+        "phanRanh": "Nhóm 29.06 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 28.43 (Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2843#1",
+            "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+            "vanTay": "343a6d428e8db7abd8383c5fb0f55644241de5470997b7c1423dcbb3ed49f50a"
+          }
+        ]
+      },
+      {
+        "nhom": "2921",
+        "tenNhom": "Hợp chất chức amin",
+        "phanRanh": "Trong Chương 29, nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.21 (Hợp chất chức amin) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2921#1",
+            "trich": "Hợp chất chức amin",
+            "vanTay": "07acdf342b034915c8ee3f880f479e00f79140b3fead500e4d365c7f0eaa9230"
+          }
+        ]
+      },
+      {
+        "nhom": "3202",
+        "tenNhom": "Chất thuộc da hữu cơ tổng hợp; chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa chất thuộc da tự nhiên; các chế phẩm chứa enzym dùng cho tiền thuộc da",
+        "phanRanh": "Nhóm 29.06 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 32.02 (Chất thuộc da hữu cơ tổng hợp; chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa chất thuộc da tự nhiên; các chế phẩm chứa enzym dùng cho tiền thuộc da) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:3202#1",
+            "trich": "Chất thuộc da hữu cơ tổng hợp; chất thuộc da vô cơ; các chế phẩm thuộc da, có hoặc không chứa chất thuộc da tự nhiên; các chế phẩm chứa enzym dùng cho tiền thuộc da",
+            "vanTay": "bdc9c4a448d3739afda66a6fcb2eb256fb2ab57e6762b2600815a9e7e0488468"
+          }
+        ]
+      },
+      {
+        "nhom": "2836",
+        "tenNhom": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+        "phanRanh": "Nhóm 29.06 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 28.36 (Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2836#1",
+            "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+            "vanTay": "96a146b53795952e0ade69a81b7879a88d36c57402ec568a89a4e6bd68d3d92a"
+          }
+        ]
+      },
+      {
+        "nhom": "2922",
+        "tenNhom": "Hợp chất amino chức oxy",
+        "phanRanh": "Trong Chương 29, nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.22 (Hợp chất amino chức oxy) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2922#1",
+            "trich": "Hợp chất amino chức oxy",
+            "vanTay": "813ae614fc71ee569ea9d0a7b8dbbf99d0d51083f11946c36820cc79953ba678"
+          }
+        ]
+      },
+      {
+        "nhom": "2916",
+        "tenNhom": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.16 (Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2916#1",
+            "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "e55d4e3db1fce5ca59ade47389001b4a798a6b626db97e37cf50295c48f1990d"
+          }
+        ]
+      },
+      {
+        "nhom": "2907",
+        "tenNhom": "Phenols; rượu-phenol",
+        "phanRanh": "Trong Chương 29, nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.07 (Phenols; rượu-phenol) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2907#1",
+            "trich": "Phenols; rượu-phenol",
+            "vanTay": "9fff25a0d6c0645ded453c10fd1388ee82c23ba9ffb90a3a5f77226fa2846cbf"
+          }
+        ]
+      },
+      {
+        "nhom": "2917",
+        "tenNhom": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.17 (Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:2917#1",
+            "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "5a107ce208a9be9dfdae4d7bd448ae2e406f8ee9bd230079a630a99059fbfb25"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "3101",
+        "tenNhom": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật",
+        "lyDo": "Nhóm 3101 (Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật) thuộc Chương 31 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2906 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:3101#1",
+            "trich": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật",
+            "vanTay": "b80d3d903261ecdbe42d5af00ad9eefeba83447251af3ecb43146f694c4565fb"
+          }
+        ]
+      },
+      {
+        "nhom": "1301",
+        "tenNhom": "Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+        "lyDo": "Nhóm 1301 (Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)) thuộc Chương 13 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2906 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          },
+          {
+            "idCau": "bieu:1301#1",
+            "trich": "Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+            "vanTay": "3f4f7a5c17324ffda24f7ed05ffd0bc18956ebdd4bca83f5c5c5438c3b6a2147"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2906",
+        "truc": "Phân nhánh cấp dưới của bieu:2906 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29061",
+          "bieu:29062"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29061#1",
+            "trich": "- Cyclanic, cyclenic hoặc cycloterpenic:",
+            "vanTay": "7d7b5fa4b3f37b764154a02901c2a64420e51419c32feed88c62f945c3e532c5"
+          },
+          {
+            "idCau": "bieu:29062#1",
+            "trich": "- Loại thơm:",
+            "vanTay": "1c5db0267c7447ad882a6f84de17b1f243bfe8ece359f1afe20f4c7a3ef65e44"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29061",
+        "truc": "Phân nhánh cấp dưới của bieu:29061 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:290611",
+          "bieu:290612",
+          "bieu:290613",
+          "bieu:290619"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:290611#1",
+            "trich": "- - Menthol",
+            "vanTay": "7ca5fb06c1a46b61d3d989e01a2f03c16aa0a28d5a8ac00ae0c40b10dff51ee1"
+          },
+          {
+            "idCau": "bieu:290612#1",
+            "trich": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+            "vanTay": "8141f795aa8ffddbe9195998b52e46bdd594ae6dc982779b6b3a6e26ea8fd93a"
+          },
+          {
+            "idCau": "bieu:290613#1",
+            "trich": "- - Sterols và inositols",
+            "vanTay": "207f3bde659ba5da94792fdf8188e14719dbd9b8d7c7830123d8e35e66c2816b"
+          },
+          {
+            "idCau": "bieu:290619#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290611",
+        "truc": "Phân nhánh cấp dưới của bieu:290611 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29061100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29061100#1",
+            "trich": "- - Menthol",
+            "vanTay": "7ca5fb06c1a46b61d3d989e01a2f03c16aa0a28d5a8ac00ae0c40b10dff51ee1"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290612",
+        "truc": "Phân nhánh cấp dưới của bieu:290612 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29061200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29061200#1",
+            "trich": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+            "vanTay": "8141f795aa8ffddbe9195998b52e46bdd594ae6dc982779b6b3a6e26ea8fd93a"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290613",
+        "truc": "Phân nhánh cấp dưới của bieu:290613 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29061300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29061300#1",
+            "trich": "- - Sterols và inositols",
+            "vanTay": "207f3bde659ba5da94792fdf8188e14719dbd9b8d7c7830123d8e35e66c2816b"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290619",
+        "truc": "Phân nhánh cấp dưới của bieu:290619 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29061900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29061900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29062",
+        "truc": "Phân nhánh cấp dưới của bieu:29062 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:290621",
+          "bieu:290629"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:290621#1",
+            "trich": "- - Rượu benzyl",
+            "vanTay": "730939b722d7115cc87b1267cdc87d954259f20255e7ac84873781a5adc8e9c6"
+          },
+          {
+            "idCau": "bieu:290629#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290621",
+        "truc": "Phân nhánh cấp dưới của bieu:290621 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29062100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29062100#1",
+            "trich": "- - Rượu benzyl",
+            "vanTay": "730939b722d7115cc87b1267cdc87d954259f20255e7ac84873781a5adc8e9c6"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290629",
+        "truc": "Phân nhánh cấp dưới của bieu:290629 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29062900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29062900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2906:8101",
+      "nut": "bieu:2906",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" tại bieu:2906 không?",
+      "nguon": "bieu:2906#1",
+      "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+      "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+    },
+    {
+      "id": "hs:bieu:29061:8101",
+      "nut": "bieu:29061",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2906",
+      "daTri": false,
+      "tap": [
+        "Cyclanic, cyclenic hoặc cycloterpenic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Cyclanic, cyclenic hoặc cycloterpenic\" tại bieu:29061 không?",
+      "nguon": "bieu:29061#1",
+      "trich": "- Cyclanic, cyclenic hoặc cycloterpenic:",
+      "vanTay": "7d7b5fa4b3f37b764154a02901c2a64420e51419c32feed88c62f945c3e532c5"
+    },
+    {
+      "id": "hs:bieu:290611:8101",
+      "nut": "bieu:290611",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29061",
+      "daTri": false,
+      "tap": [
+        "Menthol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Menthol\" tại bieu:290611 không?",
+      "nguon": "bieu:290611#1",
+      "trich": "- - Menthol",
+      "vanTay": "7ca5fb06c1a46b61d3d989e01a2f03c16aa0a28d5a8ac00ae0c40b10dff51ee1"
+    },
+    {
+      "id": "hs:bieu:29061100:8101",
+      "nut": "bieu:29061100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290611",
+      "daTri": false,
+      "tap": [
+        "Menthol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Menthol\" tại bieu:29061100 không?",
+      "nguon": "bieu:29061100#1",
+      "trich": "- - Menthol",
+      "vanTay": "7ca5fb06c1a46b61d3d989e01a2f03c16aa0a28d5a8ac00ae0c40b10dff51ee1"
+    },
+    {
+      "id": "hs:bieu:290612:8101",
+      "nut": "bieu:290612",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29061",
+      "daTri": false,
+      "tap": [
+        "Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols\" tại bieu:290612 không?",
+      "nguon": "bieu:290612#1",
+      "trich": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+      "vanTay": "8141f795aa8ffddbe9195998b52e46bdd594ae6dc982779b6b3a6e26ea8fd93a"
+    },
+    {
+      "id": "hs:bieu:29061200:8101",
+      "nut": "bieu:29061200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290612",
+      "daTri": false,
+      "tap": [
+        "Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols\" tại bieu:29061200 không?",
+      "nguon": "bieu:29061200#1",
+      "trich": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+      "vanTay": "8141f795aa8ffddbe9195998b52e46bdd594ae6dc982779b6b3a6e26ea8fd93a"
+    },
+    {
+      "id": "hs:bieu:290613:8101",
+      "nut": "bieu:290613",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29061",
+      "daTri": false,
+      "tap": [
+        "Sterols và inositols"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Sterols và inositols\" tại bieu:290613 không?",
+      "nguon": "bieu:290613#1",
+      "trich": "- - Sterols và inositols",
+      "vanTay": "207f3bde659ba5da94792fdf8188e14719dbd9b8d7c7830123d8e35e66c2816b"
+    },
+    {
+      "id": "hs:bieu:29061300:8101",
+      "nut": "bieu:29061300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290613",
+      "daTri": false,
+      "tap": [
+        "Sterols và inositols"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Sterols và inositols\" tại bieu:29061300 không?",
+      "nguon": "bieu:29061300#1",
+      "trich": "- - Sterols và inositols",
+      "vanTay": "207f3bde659ba5da94792fdf8188e14719dbd9b8d7c7830123d8e35e66c2816b"
+    },
+    {
+      "id": "hs:bieu:290619:8101",
+      "nut": "bieu:290619",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29061",
+      "daTri": false,
+      "tap": [
+        "Menthol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Menthol\" (bị loại trừ khỏi nhánh Loại khác bieu:290619) không?",
+      "nguon": "bieu:290611#1",
+      "trich": "- - Menthol",
+      "vanTay": "7ca5fb06c1a46b61d3d989e01a2f03c16aa0a28d5a8ac00ae0c40b10dff51ee1"
+    },
+    {
+      "id": "hs:bieu:290619:8102",
+      "nut": "bieu:290619",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29061",
+      "daTri": false,
+      "tap": [
+        "Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols\" (bị loại trừ khỏi nhánh Loại khác bieu:290619) không?",
+      "nguon": "bieu:290612#1",
+      "trich": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+      "vanTay": "8141f795aa8ffddbe9195998b52e46bdd594ae6dc982779b6b3a6e26ea8fd93a"
+    },
+    {
+      "id": "hs:bieu:290619:8103",
+      "nut": "bieu:290619",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29061",
+      "daTri": false,
+      "tap": [
+        "Sterols và inositols"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Sterols và inositols\" (bị loại trừ khỏi nhánh Loại khác bieu:290619) không?",
+      "nguon": "bieu:290613#1",
+      "trich": "- - Sterols và inositols",
+      "vanTay": "207f3bde659ba5da94792fdf8188e14719dbd9b8d7c7830123d8e35e66c2816b"
+    },
+    {
+      "id": "hs:bieu:29061900:8101",
+      "nut": "bieu:29061900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29061900 không?",
+      "nguon": "bieu:29061900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29062:8101",
+      "nut": "bieu:29062",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2906",
+      "daTri": false,
+      "tap": [
+        "Loại thơm"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Loại thơm\" tại bieu:29062 không?",
+      "nguon": "bieu:29062#1",
+      "trich": "- Loại thơm:",
+      "vanTay": "1c5db0267c7447ad882a6f84de17b1f243bfe8ece359f1afe20f4c7a3ef65e44"
+    },
+    {
+      "id": "hs:bieu:290621:8101",
+      "nut": "bieu:290621",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29062",
+      "daTri": false,
+      "tap": [
+        "Rượu benzyl"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu benzyl\" tại bieu:290621 không?",
+      "nguon": "bieu:290621#1",
+      "trich": "- - Rượu benzyl",
+      "vanTay": "730939b722d7115cc87b1267cdc87d954259f20255e7ac84873781a5adc8e9c6"
+    },
+    {
+      "id": "hs:bieu:29062100:8101",
+      "nut": "bieu:29062100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290621",
+      "daTri": false,
+      "tap": [
+        "Rượu benzyl"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu benzyl\" tại bieu:29062100 không?",
+      "nguon": "bieu:29062100#1",
+      "trich": "- - Rượu benzyl",
+      "vanTay": "730939b722d7115cc87b1267cdc87d954259f20255e7ac84873781a5adc8e9c6"
+    },
+    {
+      "id": "hs:bieu:290629:8101",
+      "nut": "bieu:290629",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29062",
+      "daTri": false,
+      "tap": [
+        "Rượu benzyl"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Rượu benzyl\" (bị loại trừ khỏi nhánh Loại khác bieu:290629) không?",
+      "nguon": "bieu:290621#1",
+      "trich": "- - Rượu benzyl",
+      "vanTay": "730939b722d7115cc87b1267cdc87d954259f20255e7ac84873781a5adc8e9c6"
+    },
+    {
+      "id": "hs:bieu:29062900:8101",
+      "nut": "bieu:29062900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29062900 không?",
+      "nguon": "bieu:29062900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:290611",
+      "maSo": "290611",
+      "cap": 6,
+      "ten": "- - Menthol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2906 thỏa mãn trực tiếp mô tả của mã 290611: Menthol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29061:8101",
+        "hs:bieu:290611:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290611#1",
+          "trich": "- - Menthol",
+          "vanTay": "7ca5fb06c1a46b61d3d989e01a2f03c16aa0a28d5a8ac00ae0c40b10dff51ee1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290612",
+      "maSo": "290612",
+      "cap": 6,
+      "ten": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2906 thỏa mãn trực tiếp mô tả của mã 290612: Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29061:8101",
+        "hs:bieu:290612:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290612#1",
+          "trich": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+          "vanTay": "8141f795aa8ffddbe9195998b52e46bdd594ae6dc982779b6b3a6e26ea8fd93a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290613",
+      "maSo": "290613",
+      "cap": 6,
+      "ten": "- - Sterols và inositols",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2906 thỏa mãn trực tiếp mô tả của mã 290613: Sterols và inositols.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29061:8101",
+        "hs:bieu:290613:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290613#1",
+          "trich": "- - Sterols và inositols",
+          "vanTay": "207f3bde659ba5da94792fdf8188e14719dbd9b8d7c7830123d8e35e66c2816b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290619",
+      "maSo": "290619",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (290619) cho các hợp chất thuộc bieu:29061 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29061:8101",
+        "hs:bieu:290619:8101",
+        "hs:bieu:290619:8102",
+        "hs:bieu:290619:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:290611",
+          "maSo": "290611",
+          "lyDo": "Không thuộc loại: Menthol",
+          "canCu": [
+            {
+              "idCau": "bieu:290611#1",
+              "trich": "- - Menthol",
+              "vanTay": "7ca5fb06c1a46b61d3d989e01a2f03c16aa0a28d5a8ac00ae0c40b10dff51ee1"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290612",
+          "maSo": "290612",
+          "lyDo": "Không thuộc loại: Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+          "canCu": [
+            {
+              "idCau": "bieu:290612#1",
+              "trich": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+              "vanTay": "8141f795aa8ffddbe9195998b52e46bdd594ae6dc982779b6b3a6e26ea8fd93a"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290613",
+          "maSo": "290613",
+          "lyDo": "Không thuộc loại: Sterols và inositols",
+          "canCu": [
+            {
+              "idCau": "bieu:290613#1",
+              "trich": "- - Sterols và inositols",
+              "vanTay": "207f3bde659ba5da94792fdf8188e14719dbd9b8d7c7830123d8e35e66c2816b"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:290619#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290621",
+      "maSo": "290621",
+      "cap": 6,
+      "ten": "- - Rượu benzyl",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2906 thỏa mãn trực tiếp mô tả của mã 290621: Rượu benzyl.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29062:8101",
+        "hs:bieu:290621:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290621#1",
+          "trich": "- - Rượu benzyl",
+          "vanTay": "730939b722d7115cc87b1267cdc87d954259f20255e7ac84873781a5adc8e9c6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290629",
+      "maSo": "290629",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (290629) cho các hợp chất thuộc bieu:29062 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29062:8101",
+        "hs:bieu:290629:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:290621",
+          "maSo": "290621",
+          "lyDo": "Không thuộc loại: Rượu benzyl",
+          "canCu": [
+            {
+              "idCau": "bieu:290621#1",
+              "trich": "- - Rượu benzyl",
+              "vanTay": "730939b722d7115cc87b1267cdc87d954259f20255e7ac84873781a5adc8e9c6"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:290629#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29061100",
+      "maSo": "29061100",
+      "cap": 8,
+      "ten": "- - Menthol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2906 thỏa mãn trực tiếp mô tả của mã 29061100: Menthol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29061100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29061100#1",
+          "trich": "- - Menthol",
+          "vanTay": "7ca5fb06c1a46b61d3d989e01a2f03c16aa0a28d5a8ac00ae0c40b10dff51ee1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29061200",
+      "maSo": "29061200",
+      "cap": 8,
+      "ten": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2906 thỏa mãn trực tiếp mô tả của mã 29061200: Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29061200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29061200#1",
+          "trich": "- - Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols",
+          "vanTay": "8141f795aa8ffddbe9195998b52e46bdd594ae6dc982779b6b3a6e26ea8fd93a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29061300",
+      "maSo": "29061300",
+      "cap": 8,
+      "ten": "- - Sterols và inositols",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2906 thỏa mãn trực tiếp mô tả của mã 29061300: Sterols và inositols.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29061300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29061300#1",
+          "trich": "- - Sterols và inositols",
+          "vanTay": "207f3bde659ba5da94792fdf8188e14719dbd9b8d7c7830123d8e35e66c2816b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29061900",
+      "maSo": "29061900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29061900) cho các hợp chất thuộc bieu:290619 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29061900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29061900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29062100",
+      "maSo": "29062100",
+      "cap": 8,
+      "ten": "- - Rượu benzyl",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2906 thỏa mãn trực tiếp mô tả của mã 29062100: Rượu benzyl.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29062100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29062100#1",
+          "trich": "- - Rượu benzyl",
+          "vanTay": "730939b722d7115cc87b1267cdc87d954259f20255e7ac84873781a5adc8e9c6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29062900",
+      "maSo": "29062900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29062900) cho các hợp chất thuộc bieu:290629 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29062900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29062900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

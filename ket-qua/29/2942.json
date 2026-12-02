@@ -1,0 +1,267 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2942",
+    "nut": "bieu:2942",
+    "chuong": "29",
+    "ten": "Hợp chất hữu cơ khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "562c04492d1c3b038d351df1a3b42024bb23acf1b8485c3b02581a834f04e104",
+    "canCu": [
+      {
+        "idCau": "bieu:2942#1",
+        "trich": "Hợp chất hữu cơ khác",
+        "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2942:ct:1#1",
+        "trich": "Nhóm này bao gồm các hợp chất hữu cơ đã được xác định về mặt hóa học riêng biệt chưa được chi tiết ở nơi khác.",
+        "vanTay": "eaca8c12c0f70a1f0c1092f871f413d07baa15d0c0bb82c3dcf18be8ab74e588"
+      },
+      {
+        "idCau": "nhom:2942:ct:2#1",
+        "trich": "(1) Ketenes*.",
+        "vanTay": "8988026ace390f49b3eb9e00e6b90cdbc7440e0737cddc01c3937796bab03cc9"
+      },
+      {
+        "idCau": "nhom:2942:ct:2#2",
+        "trich": "Giống xeton, có đặc tính của nhóm carbonyl (C = 0) nhưng nó được nối với nguyên tử cacbon lân cận bằng một liên kết đôi (ví dụ, ketene, diphenylketene).",
+        "vanTay": "2298cc233bbf10a2597adb2104a77251538eac6d89377d8764381e70934d6aa4"
+      },
+      {
+        "idCau": "nhom:2942:ct:3#1",
+        "trich": "Tuy nhiên, nhón này loại trừ diketene là một lacton của nhóm 29.32.",
+        "vanTay": "6d4dee545957c7eb277df16fa86c156d1475cc23f2b506f1c1a8887c7d2d20a9"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.42 (Hợp chất hữu cơ khác) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2942#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2942:ct:1#1",
+            "trich": "Nhóm này bao gồm các hợp chất hữu cơ đã được xác định về mặt hóa học riêng biệt chưa được chi tiết ở nơi khác.",
+            "vanTay": "eaca8c12c0f70a1f0c1092f871f413d07baa15d0c0bb82c3dcf18be8ab74e588"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Tuy nhiên, nhón này loại trừ diketene là một lacton của nhóm 29.32.",
+        "dich": "bieu:2932",
+        "canCu": [
+          {
+            "idCau": "nhom:2942:ct:3#1",
+            "trich": "Tuy nhiên, nhón này loại trừ diketene là một lacton của nhóm 29.32.",
+            "vanTay": "6d4dee545957c7eb277df16fa86c156d1475cc23f2b506f1c1a8887c7d2d20a9"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3204",
+        "tenNhom": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.42 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 32.04 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2942#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          },
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "2843",
+        "tenNhom": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+        "phanRanh": "Nhóm 29.42 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 28.43 (Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2942#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          },
+          {
+            "idCau": "bieu:2843#1",
+            "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+            "vanTay": "343a6d428e8db7abd8383c5fb0f55644241de5470997b7c1423dcbb3ed49f50a"
+          }
+        ]
+      },
+      {
+        "nhom": "2852",
+        "tenNhom": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+        "phanRanh": "Nhóm 29.42 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất hữu cơ khác\" theo Chú giải 1 Chương 29; còn nhóm 28.52 (Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2942#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          },
+          {
+            "idCau": "bieu:2852#1",
+            "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+            "vanTay": "366a62e891c784dc2cd0f4f20f70e90aea2ef3982ab40a189ede04a1cde0c279"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2942",
+        "truc": "Phân nhánh cấp dưới của bieu:2942 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:294200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:294200#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:294200",
+        "truc": "Phân nhánh cấp dưới của bieu:294200 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29420000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29420000#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2942:8101",
+      "nut": "bieu:2942",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Hợp chất hữu cơ khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất hữu cơ khác\" tại bieu:2942 không?",
+      "nguon": "bieu:2942#1",
+      "trich": "Hợp chất hữu cơ khác",
+      "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+    },
+    {
+      "id": "hs:bieu:294200:8101",
+      "nut": "bieu:294200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2942",
+      "daTri": false,
+      "tap": [
+        "Hợp chất hữu cơ khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất hữu cơ khác\" tại bieu:294200 không?",
+      "nguon": "bieu:294200#1",
+      "trich": "Hợp chất hữu cơ khác",
+      "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+    },
+    {
+      "id": "hs:bieu:29420000:8101",
+      "nut": "bieu:29420000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_294200",
+      "daTri": false,
+      "tap": [
+        "Hợp chất hữu cơ khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất hữu cơ khác\" tại bieu:29420000 không?",
+      "nguon": "bieu:29420000#1",
+      "trich": "Hợp chất hữu cơ khác",
+      "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:294200",
+      "maSo": "294200",
+      "cap": 6,
+      "ten": "Hợp chất hữu cơ khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2942 thỏa mãn trực tiếp mô tả của mã 294200: Hợp chất hữu cơ khác.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:294200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:294200#1",
+          "trich": "Hợp chất hữu cơ khác",
+          "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29420000",
+      "maSo": "29420000",
+      "cap": 8,
+      "ten": "Hợp chất hữu cơ khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2942 thỏa mãn trực tiếp mô tả của mã 29420000: Hợp chất hữu cơ khác.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29420000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29420000#1",
+          "trich": "Hợp chất hữu cơ khác",
+          "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

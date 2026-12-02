@@ -1,0 +1,865 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2935",
+    "nut": "bieu:2935",
+    "chuong": "29",
+    "ten": "Sulphonamides",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "c707a3a11fc019ab06c3639cda0686a65eddb7c47d930d372a707f9ebe4386ff",
+    "canCu": [
+      {
+        "idCau": "bieu:2935#1",
+        "trich": "Sulphonamides",
+        "vanTay": "125d4e4b053a0aa677966f45f64376017d1872b2d63c53f1a78b152b82c5d0c7"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2935:ct:1#1",
+        "trich": "Sulphonamit có công thức chung là (R1SO2NR2R3), ở đây R1 là gốc hữu cơ có cấu trúc phức tạp khác nhau, có một nguyên tử cacbon liên kết trực tiếp với gốc SO2 và R2 và R3 là hoặc: hydro, nguyên tử khác hoặc một gốc hữu cơ hoặc vô cơ có cấu trúc phức tạp khác nhau (kể cả các nối đôi hoặc các vòng).",
+        "vanTay": "75fac174e9b489d55bceb3dca80da16f2e1f9ac33cc2c5ed52a38e40575c8656"
+      },
+      {
+        "idCau": "nhom:2935:ct:1#2",
+        "trich": "Nhiều sulphonamit dùng trong y tế như thuốc sát trùng.",
+        "vanTay": "ea821f39cddb8e99f5ba19dabd1fb243b6c0940506af7e6e1b4f93e4fcbb0ffd"
+      },
+      {
+        "idCau": "nhom:2935:ct:10#1",
+        "trich": "(8) Sulphapyridine (INN) hoặc p-aminobenzenesulphonamidopyridine.",
+        "vanTay": "cb8ed7d575e419a65e3fa034a1ea35345a654b8e75e9520e54f4a1b0e3fe1256"
+      },
+      {
+        "idCau": "nhom:2935:ct:11#1",
+        "trich": "(9) Sulphadiazine (INN) hoặc p-aminobenzenesulphonamidopyrimidine.",
+        "vanTay": "0653eafcdbc18cd8652d497308e635782faa45bbecfd4165cda7d3c779797a47"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.35 (Sulphonamides) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2935#1",
+            "trich": "Sulphonamides",
+            "vanTay": "125d4e4b053a0aa677966f45f64376017d1872b2d63c53f1a78b152b82c5d0c7"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2935:ct:1#1",
+            "trich": "Sulphonamit có công thức chung là (R1SO2NR2R3), ở đây R1 là gốc hữu cơ có cấu trúc phức tạp khác nhau, có một nguyên tử cacbon liên kết trực tiếp với gốc SO2 và R2 và R3 là hoặc: hydro, nguyên tử khác hoặc một gốc hữu cơ hoặc vô cơ có cấu trúc phức tạp khác nhau (kể cả các nối đôi hoặc các vòng).",
+            "vanTay": "75fac174e9b489d55bceb3dca80da16f2e1f9ac33cc2c5ed52a38e40575c8656"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nhóm này loại trừ các hợp chất mà toàn bộ các liên kết S-N của nhóm sulphonamit là phần của một vòng.",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2935:ct:16#1",
+            "trich": "Nhóm này loại trừ các hợp chất mà toàn bộ các liên kết S-N của nhóm sulphonamit là phần của một vòng.",
+            "vanTay": "d7166aff26b016c70ef86c03ead7ca0086d4af9fd7b4da86e0a7502d8c011cbf"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2934",
+        "tenNhom": "Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác",
+        "phanRanh": "Trong Chương 29, nhóm 29.35 (Sulphonamides) và nhóm 29.34 (Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2935#1",
+            "trich": "Sulphonamides",
+            "vanTay": "125d4e4b053a0aa677966f45f64376017d1872b2d63c53f1a78b152b82c5d0c7"
+          },
+          {
+            "idCau": "bieu:2934#1",
+            "trich": "Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác",
+            "vanTay": "391f85d8a9f09fff183835f1daf2eb2ba76134b606a2d83d5d59b6e5f02a2f58"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2935",
+        "truc": "Phân nhánh cấp dưới của bieu:2935 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:293510",
+          "bieu:293520",
+          "bieu:293530",
+          "bieu:293540",
+          "bieu:293550",
+          "bieu:293590"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:293510#1",
+            "trich": "- N-Methylperfluorooctane sulphonamide",
+            "vanTay": "cf68830377d77c75676ee49c26bbdf4c9fee0b5504d22d68b8e5efd88abaffbb"
+          },
+          {
+            "idCau": "bieu:293520#1",
+            "trich": "- N-Ethylperfluorooctane sulphonamide",
+            "vanTay": "668ec928914a15e2b0cc16aeb91cbe054fe12e9fc75975b3b6a75aa649369aae"
+          },
+          {
+            "idCau": "bieu:293530#1",
+            "trich": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+            "vanTay": "c1e741c1e4a6549cf81761924ca358fa616225dc84a3d7a3e12a1f311f44919f"
+          },
+          {
+            "idCau": "bieu:293540#1",
+            "trich": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+            "vanTay": "ea1a0e59e4f4de574b35092fcafaa452eb18169f85f2f33623035789b0bbe495"
+          },
+          {
+            "idCau": "bieu:293550#1",
+            "trich": "- Các perfluorooctane sulphonamide khác",
+            "vanTay": "5a88f92387e3ec88e7d6806d243482157a38904744dfe4f29a70ded0baa7d2fb"
+          },
+          {
+            "idCau": "bieu:293590#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293510",
+        "truc": "Phân nhánh cấp dưới của bieu:293510 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29351000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29351000#1",
+            "trich": "- N-Methylperfluorooctane sulphonamide",
+            "vanTay": "cf68830377d77c75676ee49c26bbdf4c9fee0b5504d22d68b8e5efd88abaffbb"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293520",
+        "truc": "Phân nhánh cấp dưới của bieu:293520 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29352000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29352000#1",
+            "trich": "- N-Ethylperfluorooctane sulphonamide",
+            "vanTay": "668ec928914a15e2b0cc16aeb91cbe054fe12e9fc75975b3b6a75aa649369aae"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293530",
+        "truc": "Phân nhánh cấp dưới của bieu:293530 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29353000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29353000#1",
+            "trich": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+            "vanTay": "c1e741c1e4a6549cf81761924ca358fa616225dc84a3d7a3e12a1f311f44919f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293540",
+        "truc": "Phân nhánh cấp dưới của bieu:293540 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29354000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29354000#1",
+            "trich": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+            "vanTay": "ea1a0e59e4f4de574b35092fcafaa452eb18169f85f2f33623035789b0bbe495"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293550",
+        "truc": "Phân nhánh cấp dưới của bieu:293550 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29355000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29355000#1",
+            "trich": "- Các perfluorooctane sulphonamide khác",
+            "vanTay": "5a88f92387e3ec88e7d6806d243482157a38904744dfe4f29a70ded0baa7d2fb"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293590",
+        "truc": "Phân nhánh cấp dưới của bieu:293590 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29359000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29359000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2935:8101",
+      "nut": "bieu:2935",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Sulphonamides"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Sulphonamides\" tại bieu:2935 không?",
+      "nguon": "bieu:2935#1",
+      "trich": "Sulphonamides",
+      "vanTay": "125d4e4b053a0aa677966f45f64376017d1872b2d63c53f1a78b152b82c5d0c7"
+    },
+    {
+      "id": "hs:bieu:293510:8101",
+      "nut": "bieu:293510",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "N-Methylperfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"N-Methylperfluorooctane sulphonamide\" tại bieu:293510 không?",
+      "nguon": "bieu:293510#1",
+      "trich": "- N-Methylperfluorooctane sulphonamide",
+      "vanTay": "cf68830377d77c75676ee49c26bbdf4c9fee0b5504d22d68b8e5efd88abaffbb"
+    },
+    {
+      "id": "hs:bieu:29351000:8101",
+      "nut": "bieu:29351000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293510",
+      "daTri": false,
+      "tap": [
+        "N-Methylperfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"N-Methylperfluorooctane sulphonamide\" tại bieu:29351000 không?",
+      "nguon": "bieu:29351000#1",
+      "trich": "- N-Methylperfluorooctane sulphonamide",
+      "vanTay": "cf68830377d77c75676ee49c26bbdf4c9fee0b5504d22d68b8e5efd88abaffbb"
+    },
+    {
+      "id": "hs:bieu:293520:8101",
+      "nut": "bieu:293520",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "N-Ethylperfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"N-Ethylperfluorooctane sulphonamide\" tại bieu:293520 không?",
+      "nguon": "bieu:293520#1",
+      "trich": "- N-Ethylperfluorooctane sulphonamide",
+      "vanTay": "668ec928914a15e2b0cc16aeb91cbe054fe12e9fc75975b3b6a75aa649369aae"
+    },
+    {
+      "id": "hs:bieu:29352000:8101",
+      "nut": "bieu:29352000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293520",
+      "daTri": false,
+      "tap": [
+        "N-Ethylperfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"N-Ethylperfluorooctane sulphonamide\" tại bieu:29352000 không?",
+      "nguon": "bieu:29352000#1",
+      "trich": "- N-Ethylperfluorooctane sulphonamide",
+      "vanTay": "668ec928914a15e2b0cc16aeb91cbe054fe12e9fc75975b3b6a75aa649369aae"
+    },
+    {
+      "id": "hs:bieu:293530:8101",
+      "nut": "bieu:293530",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide\" tại bieu:293530 không?",
+      "nguon": "bieu:293530#1",
+      "trich": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+      "vanTay": "c1e741c1e4a6549cf81761924ca358fa616225dc84a3d7a3e12a1f311f44919f"
+    },
+    {
+      "id": "hs:bieu:29353000:8101",
+      "nut": "bieu:29353000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293530",
+      "daTri": false,
+      "tap": [
+        "N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide\" tại bieu:29353000 không?",
+      "nguon": "bieu:29353000#1",
+      "trich": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+      "vanTay": "c1e741c1e4a6549cf81761924ca358fa616225dc84a3d7a3e12a1f311f44919f"
+    },
+    {
+      "id": "hs:bieu:293540:8101",
+      "nut": "bieu:293540",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide\" tại bieu:293540 không?",
+      "nguon": "bieu:293540#1",
+      "trich": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+      "vanTay": "ea1a0e59e4f4de574b35092fcafaa452eb18169f85f2f33623035789b0bbe495"
+    },
+    {
+      "id": "hs:bieu:29354000:8101",
+      "nut": "bieu:29354000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293540",
+      "daTri": false,
+      "tap": [
+        "N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide\" tại bieu:29354000 không?",
+      "nguon": "bieu:29354000#1",
+      "trich": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+      "vanTay": "ea1a0e59e4f4de574b35092fcafaa452eb18169f85f2f33623035789b0bbe495"
+    },
+    {
+      "id": "hs:bieu:293550:8101",
+      "nut": "bieu:293550",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "Các perfluorooctane sulphonamide khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các perfluorooctane sulphonamide khác\" tại bieu:293550 không?",
+      "nguon": "bieu:293550#1",
+      "trich": "- Các perfluorooctane sulphonamide khác",
+      "vanTay": "5a88f92387e3ec88e7d6806d243482157a38904744dfe4f29a70ded0baa7d2fb"
+    },
+    {
+      "id": "hs:bieu:29355000:8101",
+      "nut": "bieu:29355000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293550",
+      "daTri": false,
+      "tap": [
+        "Các perfluorooctane sulphonamide khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các perfluorooctane sulphonamide khác\" tại bieu:29355000 không?",
+      "nguon": "bieu:29355000#1",
+      "trich": "- Các perfluorooctane sulphonamide khác",
+      "vanTay": "5a88f92387e3ec88e7d6806d243482157a38904744dfe4f29a70ded0baa7d2fb"
+    },
+    {
+      "id": "hs:bieu:293590:8101",
+      "nut": "bieu:293590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "N-Methylperfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"N-Methylperfluorooctane sulphonamide\" (bị loại trừ khỏi nhánh Loại khác bieu:293590) không?",
+      "nguon": "bieu:293510#1",
+      "trich": "- N-Methylperfluorooctane sulphonamide",
+      "vanTay": "cf68830377d77c75676ee49c26bbdf4c9fee0b5504d22d68b8e5efd88abaffbb"
+    },
+    {
+      "id": "hs:bieu:293590:8102",
+      "nut": "bieu:293590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "N-Ethylperfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"N-Ethylperfluorooctane sulphonamide\" (bị loại trừ khỏi nhánh Loại khác bieu:293590) không?",
+      "nguon": "bieu:293520#1",
+      "trich": "- N-Ethylperfluorooctane sulphonamide",
+      "vanTay": "668ec928914a15e2b0cc16aeb91cbe054fe12e9fc75975b3b6a75aa649369aae"
+    },
+    {
+      "id": "hs:bieu:293590:8103",
+      "nut": "bieu:293590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide\" (bị loại trừ khỏi nhánh Loại khác bieu:293590) không?",
+      "nguon": "bieu:293530#1",
+      "trich": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+      "vanTay": "c1e741c1e4a6549cf81761924ca358fa616225dc84a3d7a3e12a1f311f44919f"
+    },
+    {
+      "id": "hs:bieu:293590:8104",
+      "nut": "bieu:293590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide\" (bị loại trừ khỏi nhánh Loại khác bieu:293590) không?",
+      "nguon": "bieu:293540#1",
+      "trich": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+      "vanTay": "ea1a0e59e4f4de574b35092fcafaa452eb18169f85f2f33623035789b0bbe495"
+    },
+    {
+      "id": "hs:bieu:293590:8105",
+      "nut": "bieu:293590",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2935",
+      "daTri": false,
+      "tap": [
+        "Các perfluorooctane sulphonamide khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Các perfluorooctane sulphonamide khác\" (bị loại trừ khỏi nhánh Loại khác bieu:293590) không?",
+      "nguon": "bieu:293550#1",
+      "trich": "- Các perfluorooctane sulphonamide khác",
+      "vanTay": "5a88f92387e3ec88e7d6806d243482157a38904744dfe4f29a70ded0baa7d2fb"
+    },
+    {
+      "id": "hs:bieu:29359000:8101",
+      "nut": "bieu:29359000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:29359000 không?",
+      "nguon": "bieu:29359000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:293510",
+      "maSo": "293510",
+      "cap": 6,
+      "ten": "- N-Methylperfluorooctane sulphonamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 293510: N-Methylperfluorooctane sulphonamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293510:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293510#1",
+          "trich": "- N-Methylperfluorooctane sulphonamide",
+          "vanTay": "cf68830377d77c75676ee49c26bbdf4c9fee0b5504d22d68b8e5efd88abaffbb"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293520",
+      "maSo": "293520",
+      "cap": 6,
+      "ten": "- N-Ethylperfluorooctane sulphonamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 293520: N-Ethylperfluorooctane sulphonamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293520:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293520#1",
+          "trich": "- N-Ethylperfluorooctane sulphonamide",
+          "vanTay": "668ec928914a15e2b0cc16aeb91cbe054fe12e9fc75975b3b6a75aa649369aae"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293530",
+      "maSo": "293530",
+      "cap": 6,
+      "ten": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 293530: N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293530:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293530#1",
+          "trich": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+          "vanTay": "c1e741c1e4a6549cf81761924ca358fa616225dc84a3d7a3e12a1f311f44919f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293540",
+      "maSo": "293540",
+      "cap": 6,
+      "ten": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 293540: N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293540:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293540#1",
+          "trich": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+          "vanTay": "ea1a0e59e4f4de574b35092fcafaa452eb18169f85f2f33623035789b0bbe495"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293550",
+      "maSo": "293550",
+      "cap": 6,
+      "ten": "- Các perfluorooctane sulphonamide khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 293550: Các perfluorooctane sulphonamide khác.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293550:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293550#1",
+          "trich": "- Các perfluorooctane sulphonamide khác",
+          "vanTay": "5a88f92387e3ec88e7d6806d243482157a38904744dfe4f29a70ded0baa7d2fb"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293590",
+      "maSo": "293590",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (293590) cho các hợp chất thuộc bieu:2935 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293590:8101",
+        "hs:bieu:293590:8102",
+        "hs:bieu:293590:8103",
+        "hs:bieu:293590:8104",
+        "hs:bieu:293590:8105"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:293510",
+          "maSo": "293510",
+          "lyDo": "Không thuộc loại: N-Methylperfluorooctane sulphonamide",
+          "canCu": [
+            {
+              "idCau": "bieu:293510#1",
+              "trich": "- N-Methylperfluorooctane sulphonamide",
+              "vanTay": "cf68830377d77c75676ee49c26bbdf4c9fee0b5504d22d68b8e5efd88abaffbb"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293520",
+          "maSo": "293520",
+          "lyDo": "Không thuộc loại: N-Ethylperfluorooctane sulphonamide",
+          "canCu": [
+            {
+              "idCau": "bieu:293520#1",
+              "trich": "- N-Ethylperfluorooctane sulphonamide",
+              "vanTay": "668ec928914a15e2b0cc16aeb91cbe054fe12e9fc75975b3b6a75aa649369aae"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293530",
+          "maSo": "293530",
+          "lyDo": "Không thuộc loại: N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+          "canCu": [
+            {
+              "idCau": "bieu:293530#1",
+              "trich": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+              "vanTay": "c1e741c1e4a6549cf81761924ca358fa616225dc84a3d7a3e12a1f311f44919f"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293540",
+          "maSo": "293540",
+          "lyDo": "Không thuộc loại: N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+          "canCu": [
+            {
+              "idCau": "bieu:293540#1",
+              "trich": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+              "vanTay": "ea1a0e59e4f4de574b35092fcafaa452eb18169f85f2f33623035789b0bbe495"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293550",
+          "maSo": "293550",
+          "lyDo": "Không thuộc loại: Các perfluorooctane sulphonamide khác",
+          "canCu": [
+            {
+              "idCau": "bieu:293550#1",
+              "trich": "- Các perfluorooctane sulphonamide khác",
+              "vanTay": "5a88f92387e3ec88e7d6806d243482157a38904744dfe4f29a70ded0baa7d2fb"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:293590#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29351000",
+      "maSo": "29351000",
+      "cap": 8,
+      "ten": "- N-Methylperfluorooctane sulphonamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 29351000: N-Methylperfluorooctane sulphonamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29351000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29351000#1",
+          "trich": "- N-Methylperfluorooctane sulphonamide",
+          "vanTay": "cf68830377d77c75676ee49c26bbdf4c9fee0b5504d22d68b8e5efd88abaffbb"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29352000",
+      "maSo": "29352000",
+      "cap": 8,
+      "ten": "- N-Ethylperfluorooctane sulphonamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 29352000: N-Ethylperfluorooctane sulphonamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29352000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29352000#1",
+          "trich": "- N-Ethylperfluorooctane sulphonamide",
+          "vanTay": "668ec928914a15e2b0cc16aeb91cbe054fe12e9fc75975b3b6a75aa649369aae"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29353000",
+      "maSo": "29353000",
+      "cap": 8,
+      "ten": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 29353000: N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29353000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29353000#1",
+          "trich": "- N-Ethyl-N-(2-hydroxyethyl) perfluorooctane sulphonamide",
+          "vanTay": "c1e741c1e4a6549cf81761924ca358fa616225dc84a3d7a3e12a1f311f44919f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29354000",
+      "maSo": "29354000",
+      "cap": 8,
+      "ten": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 29354000: N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29354000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29354000#1",
+          "trich": "- N-(2-Hydroxyethyl)-N-methylperfluorooctane sulphonamide",
+          "vanTay": "ea1a0e59e4f4de574b35092fcafaa452eb18169f85f2f33623035789b0bbe495"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29355000",
+      "maSo": "29355000",
+      "cap": 8,
+      "ten": "- Các perfluorooctane sulphonamide khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2935 thỏa mãn trực tiếp mô tả của mã 29355000: Các perfluorooctane sulphonamide khác.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29355000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29355000#1",
+          "trich": "- Các perfluorooctane sulphonamide khác",
+          "vanTay": "5a88f92387e3ec88e7d6806d243482157a38904744dfe4f29a70ded0baa7d2fb"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29359000",
+      "maSo": "29359000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29359000) cho các hợp chất thuộc bieu:293590 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29359000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29359000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

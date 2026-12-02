@@ -1,0 +1,703 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2929",
+    "nut": "bieu:2929",
+    "chuong": "29",
+    "ten": "Hợp chất chức nitơ khác",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "318b1018f9cdfcc42e7e1dc50ca5173460202dc93452db098fee8a8bf058efd1",
+    "canCu": [
+      {
+        "idCau": "bieu:2929#1",
+        "trich": "Hợp chất chức nitơ khác",
+        "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2929:ct:1#1",
+        "trich": "Nhóm này bao gồm:",
+        "vanTay": "d85f89db0e6942093f3eeca2fa0aae4ebb35c9ce7de2e4454f27edb73705b6d2"
+      },
+      {
+        "idCau": "nhom:2929:ct:10#1",
+        "trich": "(7) Dimethylnitrosamine.",
+        "vanTay": "fb43062290ab58c576ea2d704107e8166e79e22036688579a67ff08d96823c10"
+      },
+      {
+        "idCau": "nhom:2929:ct:11#1",
+        "trich": "(8) Methyltrinitrophenylnitramine (tetryl),… Được dùng như chất nổ.",
+        "vanTay": "828698758a828fb4c8738e5dfdf60751b9033be5534779109f32eaec851aa339"
+      },
+      {
+        "idCau": "nhom:2929:ct:12#1",
+        "trich": "(9) Nitroguanidine.",
+        "vanTay": "79a471318dfbe91059e4831e02f4deca37cdf9ffc847a0486631fe3943b55f33"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.29 (Hợp chất chức nitơ khác) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2929#1",
+            "trich": "Hợp chất chức nitơ khác",
+            "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2929:ct:1#1",
+            "trich": "Nhóm này bao gồm:",
+            "vanTay": "d85f89db0e6942093f3eeca2fa0aae4ebb35c9ce7de2e4454f27edb73705b6d2"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nhóm này không bao gồm poly (metylen phenylisoxyanat) (MDI thô hoặc polyme MDI) (nhóm 39.09).",
+        "dich": "bieu:3909",
+        "canCu": [
+          {
+            "idCau": "nhom:2929:ct:4#1",
+            "trich": "Nhóm này không bao gồm poly (metylen phenylisoxyanat) (MDI thô hoặc polyme MDI) (nhóm 39.09).",
+            "vanTay": "6aff0d7a893180952b73951bfd0949f5ee7756a40280c35d6dbe27cebcb9a85b"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3603",
+        "tenNhom": "Dây cháy chậm; dây nổ; nụ xòe hoặc kíp nổ; bộ phận đánh lửa; kíp nổ điện",
+        "phanRanh": "Nhóm 29.29 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất chức nitơ khác\" theo Chú giải 1 Chương 29; còn nhóm 36.03 (Dây cháy chậm; dây nổ; nụ xòe hoặc kíp nổ; bộ phận đánh lửa; kíp nổ điện) gồm các sản phẩm thuộc Chương 36 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2929#1",
+            "trich": "Hợp chất chức nitơ khác",
+            "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+          },
+          {
+            "idCau": "bieu:3603#1",
+            "trich": "Dây cháy chậm; dây nổ; nụ xòe hoặc kíp nổ; bộ phận đánh lửa; kíp nổ điện",
+            "vanTay": "f11eea361e78e4ec45614d7075dbc3b84effb72a470978ab2bde9e0f67663bc0"
+          }
+        ]
+      },
+      {
+        "nhom": "2916",
+        "tenNhom": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.29 (Hợp chất chức nitơ khác) và nhóm 29.16 (Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2929#1",
+            "trich": "Hợp chất chức nitơ khác",
+            "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+          },
+          {
+            "idCau": "bieu:2916#1",
+            "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "e55d4e3db1fce5ca59ade47389001b4a798a6b626db97e37cf50295c48f1990d"
+          }
+        ]
+      },
+      {
+        "nhom": "3601",
+        "tenNhom": "Bột nổ đẩy",
+        "phanRanh": "Nhóm 29.29 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất chức nitơ khác\" theo Chú giải 1 Chương 29; còn nhóm 36.01 (Bột nổ đẩy) gồm các sản phẩm thuộc Chương 36 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2929#1",
+            "trich": "Hợp chất chức nitơ khác",
+            "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+          },
+          {
+            "idCau": "bieu:3601#1",
+            "trich": "Bột nổ đẩy",
+            "vanTay": "f39678550a9f879e8bea91bcdc35c7e7bd2658bbc6168318bf1298bc56d12868"
+          }
+        ]
+      },
+      {
+        "nhom": "2917",
+        "tenNhom": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.29 (Hợp chất chức nitơ khác) và nhóm 29.17 (Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2929#1",
+            "trich": "Hợp chất chức nitơ khác",
+            "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+          },
+          {
+            "idCau": "bieu:2917#1",
+            "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "5a107ce208a9be9dfdae4d7bd448ae2e406f8ee9bd230079a630a99059fbfb25"
+          }
+        ]
+      },
+      {
+        "nhom": "2918",
+        "tenNhom": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.29 (Hợp chất chức nitơ khác) và nhóm 29.18 (Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2929#1",
+            "trich": "Hợp chất chức nitơ khác",
+            "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+          },
+          {
+            "idCau": "bieu:2918#1",
+            "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "f685e65992ce845b982cb6e9a879da8e27ef307003de47c289ebc35c42c8025d"
+          }
+        ]
+      },
+      {
+        "nhom": "2915",
+        "tenNhom": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.29 (Hợp chất chức nitơ khác) và nhóm 29.15 (Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2929#1",
+            "trich": "Hợp chất chức nitơ khác",
+            "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+          },
+          {
+            "idCau": "bieu:2915#1",
+            "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "6ead780e63c2d44eab514bf675549c1f6a538f7c26d0eaa643c04a4dc66da910"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2929",
+        "truc": "Phân nhánh cấp dưới của bieu:2929 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:292910",
+          "bieu:292990"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:292910#1",
+            "trich": "- Isocyanates:",
+            "vanTay": "9ce1f61b8fb9e22b548ec0c352cda5ad21529b73b7ac3cf45b03d2690aaa4b2f"
+          },
+          {
+            "idCau": "bieu:292990#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292910",
+        "truc": "Phân nhánh cấp dưới của bieu:292910 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29291010",
+          "bieu:29291020",
+          "bieu:29291090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29291010#1",
+            "trich": "- - Diphenylmetan diisoxyanat (MDI)",
+            "vanTay": "049da56822f543b322d594abbcca1050f56993594f2348b2ca22a7bef36016aa"
+          },
+          {
+            "idCau": "bieu:29291020#1",
+            "trich": "- - Toluen diisoxyanat",
+            "vanTay": "e18c61b584324b37e1f6eebf5a7a19a77524138b62f6669754aeecfd6c061107"
+          },
+          {
+            "idCau": "bieu:29291090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292990",
+        "truc": "Phân nhánh cấp dưới của bieu:292990 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29299010",
+          "bieu:29299020",
+          "bieu:29299090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29299010#1",
+            "trich": "- - Natri xyclamat",
+            "vanTay": "bebf1bdc05ad8cb7a906c1b1f2aed7dbc099ef2e7b9318281e3a60ae9840b4ee"
+          },
+          {
+            "idCau": "bieu:29299020#1",
+            "trich": "- - Các xyclamat khác",
+            "vanTay": "2ddce6072afded26c968473088215790b906b9d1a0d5b7bb92863b6c8949146d"
+          },
+          {
+            "idCau": "bieu:29299090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2929:8101",
+      "nut": "bieu:2929",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Hợp chất chức nitơ khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất chức nitơ khác\" tại bieu:2929 không?",
+      "nguon": "bieu:2929#1",
+      "trich": "Hợp chất chức nitơ khác",
+      "vanTay": "ee625873e4cac1813965413de8df1e59e00636212adaf831d12b1e0016156c57"
+    },
+    {
+      "id": "hs:bieu:292910:8101",
+      "nut": "bieu:292910",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2929",
+      "daTri": false,
+      "tap": [
+        "Isocyanates"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Isocyanates\" tại bieu:292910 không?",
+      "nguon": "bieu:292910#1",
+      "trich": "- Isocyanates:",
+      "vanTay": "9ce1f61b8fb9e22b548ec0c352cda5ad21529b73b7ac3cf45b03d2690aaa4b2f"
+    },
+    {
+      "id": "hs:bieu:29291010:8101",
+      "nut": "bieu:29291010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292910",
+      "daTri": false,
+      "tap": [
+        "Diphenylmetan diisoxyanat (MDI)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Diphenylmetan diisoxyanat (MDI)\" tại bieu:29291010 không?",
+      "nguon": "bieu:29291010#1",
+      "trich": "- - Diphenylmetan diisoxyanat (MDI)",
+      "vanTay": "049da56822f543b322d594abbcca1050f56993594f2348b2ca22a7bef36016aa"
+    },
+    {
+      "id": "hs:bieu:29291020:8101",
+      "nut": "bieu:29291020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292910",
+      "daTri": false,
+      "tap": [
+        "Toluen diisoxyanat"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Toluen diisoxyanat\" tại bieu:29291020 không?",
+      "nguon": "bieu:29291020#1",
+      "trich": "- - Toluen diisoxyanat",
+      "vanTay": "e18c61b584324b37e1f6eebf5a7a19a77524138b62f6669754aeecfd6c061107"
+    },
+    {
+      "id": "hs:bieu:29291090:8101",
+      "nut": "bieu:29291090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292910",
+      "daTri": false,
+      "tap": [
+        "Diphenylmetan diisoxyanat (MDI)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Diphenylmetan diisoxyanat (MDI)\" (bị loại trừ khỏi nhánh Loại khác bieu:29291090) không?",
+      "nguon": "bieu:29291010#1",
+      "trich": "- - Diphenylmetan diisoxyanat (MDI)",
+      "vanTay": "049da56822f543b322d594abbcca1050f56993594f2348b2ca22a7bef36016aa"
+    },
+    {
+      "id": "hs:bieu:29291090:8102",
+      "nut": "bieu:29291090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292910",
+      "daTri": false,
+      "tap": [
+        "Toluen diisoxyanat"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Toluen diisoxyanat\" (bị loại trừ khỏi nhánh Loại khác bieu:29291090) không?",
+      "nguon": "bieu:29291020#1",
+      "trich": "- - Toluen diisoxyanat",
+      "vanTay": "e18c61b584324b37e1f6eebf5a7a19a77524138b62f6669754aeecfd6c061107"
+    },
+    {
+      "id": "hs:bieu:292990:8101",
+      "nut": "bieu:292990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2929",
+      "daTri": false,
+      "tap": [
+        "Isocyanates"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Isocyanates\" (bị loại trừ khỏi nhánh Loại khác bieu:292990) không?",
+      "nguon": "bieu:292910#1",
+      "trich": "- Isocyanates:",
+      "vanTay": "9ce1f61b8fb9e22b548ec0c352cda5ad21529b73b7ac3cf45b03d2690aaa4b2f"
+    },
+    {
+      "id": "hs:bieu:29299010:8101",
+      "nut": "bieu:29299010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292990",
+      "daTri": false,
+      "tap": [
+        "Natri xyclamat"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Natri xyclamat\" tại bieu:29299010 không?",
+      "nguon": "bieu:29299010#1",
+      "trich": "- - Natri xyclamat",
+      "vanTay": "bebf1bdc05ad8cb7a906c1b1f2aed7dbc099ef2e7b9318281e3a60ae9840b4ee"
+    },
+    {
+      "id": "hs:bieu:29299020:8101",
+      "nut": "bieu:29299020",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292990",
+      "daTri": false,
+      "tap": [
+        "Các xyclamat khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các xyclamat khác\" tại bieu:29299020 không?",
+      "nguon": "bieu:29299020#1",
+      "trich": "- - Các xyclamat khác",
+      "vanTay": "2ddce6072afded26c968473088215790b906b9d1a0d5b7bb92863b6c8949146d"
+    },
+    {
+      "id": "hs:bieu:29299090:8101",
+      "nut": "bieu:29299090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292990",
+      "daTri": false,
+      "tap": [
+        "Natri xyclamat"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Natri xyclamat\" (bị loại trừ khỏi nhánh Loại khác bieu:29299090) không?",
+      "nguon": "bieu:29299010#1",
+      "trich": "- - Natri xyclamat",
+      "vanTay": "bebf1bdc05ad8cb7a906c1b1f2aed7dbc099ef2e7b9318281e3a60ae9840b4ee"
+    },
+    {
+      "id": "hs:bieu:29299090:8102",
+      "nut": "bieu:29299090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292990",
+      "daTri": false,
+      "tap": [
+        "Các xyclamat khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Các xyclamat khác\" (bị loại trừ khỏi nhánh Loại khác bieu:29299090) không?",
+      "nguon": "bieu:29299020#1",
+      "trich": "- - Các xyclamat khác",
+      "vanTay": "2ddce6072afded26c968473088215790b906b9d1a0d5b7bb92863b6c8949146d"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:292910",
+      "maSo": "292910",
+      "cap": 6,
+      "ten": "- Isocyanates:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2929 thỏa mãn trực tiếp mô tả của mã 292910: Isocyanates.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292910:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292910#1",
+          "trich": "- Isocyanates:",
+          "vanTay": "9ce1f61b8fb9e22b548ec0c352cda5ad21529b73b7ac3cf45b03d2690aaa4b2f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292990",
+      "maSo": "292990",
+      "cap": 6,
+      "ten": "- Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (292990) cho các hợp chất thuộc bieu:2929 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:292990:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:292910",
+          "maSo": "292910",
+          "lyDo": "Không thuộc loại: Isocyanates",
+          "canCu": [
+            {
+              "idCau": "bieu:292910#1",
+              "trich": "- Isocyanates:",
+              "vanTay": "9ce1f61b8fb9e22b548ec0c352cda5ad21529b73b7ac3cf45b03d2690aaa4b2f"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:292990#1",
+          "trich": "- Loại khác:",
+          "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29291010",
+      "maSo": "29291010",
+      "cap": 8,
+      "ten": "- - Diphenylmetan diisoxyanat (MDI)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2929 thỏa mãn trực tiếp mô tả của mã 29291010: Diphenylmetan diisoxyanat (MDI).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29291010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29291010#1",
+          "trich": "- - Diphenylmetan diisoxyanat (MDI)",
+          "vanTay": "049da56822f543b322d594abbcca1050f56993594f2348b2ca22a7bef36016aa"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29291020",
+      "maSo": "29291020",
+      "cap": 8,
+      "ten": "- - Toluen diisoxyanat",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2929 thỏa mãn trực tiếp mô tả của mã 29291020: Toluen diisoxyanat.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29291020:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29291020#1",
+          "trich": "- - Toluen diisoxyanat",
+          "vanTay": "e18c61b584324b37e1f6eebf5a7a19a77524138b62f6669754aeecfd6c061107"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29291090",
+      "maSo": "29291090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29291090) cho các hợp chất thuộc bieu:292910 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29291090:8101",
+        "hs:bieu:29291090:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29291010",
+          "maSo": "29291010",
+          "lyDo": "Không thuộc loại: Diphenylmetan diisoxyanat (MDI)",
+          "canCu": [
+            {
+              "idCau": "bieu:29291010#1",
+              "trich": "- - Diphenylmetan diisoxyanat (MDI)",
+              "vanTay": "049da56822f543b322d594abbcca1050f56993594f2348b2ca22a7bef36016aa"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:29291020",
+          "maSo": "29291020",
+          "lyDo": "Không thuộc loại: Toluen diisoxyanat",
+          "canCu": [
+            {
+              "idCau": "bieu:29291020#1",
+              "trich": "- - Toluen diisoxyanat",
+              "vanTay": "e18c61b584324b37e1f6eebf5a7a19a77524138b62f6669754aeecfd6c061107"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29291090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29299010",
+      "maSo": "29299010",
+      "cap": 8,
+      "ten": "- - Natri xyclamat",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2929 thỏa mãn trực tiếp mô tả của mã 29299010: Natri xyclamat.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29299010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29299010#1",
+          "trich": "- - Natri xyclamat",
+          "vanTay": "bebf1bdc05ad8cb7a906c1b1f2aed7dbc099ef2e7b9318281e3a60ae9840b4ee"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29299020",
+      "maSo": "29299020",
+      "cap": 8,
+      "ten": "- - Các xyclamat khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2929 thỏa mãn trực tiếp mô tả của mã 29299020: Các xyclamat khác.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29299020:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29299020#1",
+          "trich": "- - Các xyclamat khác",
+          "vanTay": "2ddce6072afded26c968473088215790b906b9d1a0d5b7bb92863b6c8949146d"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29299090",
+      "maSo": "29299090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29299090) cho các hợp chất thuộc bieu:292990 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29299090:8101",
+        "hs:bieu:29299090:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29299010",
+          "maSo": "29299010",
+          "lyDo": "Không thuộc loại: Natri xyclamat",
+          "canCu": [
+            {
+              "idCau": "bieu:29299010#1",
+              "trich": "- - Natri xyclamat",
+              "vanTay": "bebf1bdc05ad8cb7a906c1b1f2aed7dbc099ef2e7b9318281e3a60ae9840b4ee"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:29299020",
+          "maSo": "29299020",
+          "lyDo": "Không thuộc loại: Các xyclamat khác",
+          "canCu": [
+            {
+              "idCau": "bieu:29299020#1",
+              "trich": "- - Các xyclamat khác",
+              "vanTay": "2ddce6072afded26c968473088215790b906b9d1a0d5b7bb92863b6c8949146d"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29299090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

@@ -1,0 +1,295 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2913",
+    "nut": "bieu:2913",
+    "chuong": "29",
+    "ten": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "0f7483fc4f8f4df4e6428d4f1487384f4e7ec1a7459000e6414c7cc77c1ee875",
+    "canCu": [
+      {
+        "idCau": "bieu:2913#1",
+        "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+        "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2913:ct:1#1",
+        "trich": "Chúng được tạo thành từ aldehyt bằng cách thay thế một hay nhiều nguyên tử hydro, trừ một hydro của nhóm aldehyt (-CHO) bằng một hay nhiều halogen, nhóm sulpho (-SO3H), nhóm nitro (-NO2) hoặc nhóm nitroso (-NO) hoặc bằng sự kết hợp bất kỳ nào của các nhóm đó.",
+        "vanTay": "fd0f85ac7ae79375460e9d8fc04341e73696fe3f364170adf2721510fad50021"
+      },
+      {
+        "idCau": "nhom:2913:ct:2#1",
+        "trich": "Quan trọng nhất là cloral (trichloroacetaldehyde) (Cl3CCHO);",
+        "vanTay": "c73b90232adf7a937af373641f2b62b5274fc3a3d199dd6ac2c59d0ff8502600"
+      },
+      {
+        "idCau": "nhom:2913:ct:2#2",
+        "trich": "chất lỏng khan, linh động, không mầu, có mùi gắt;",
+        "vanTay": "aae0d2ffa8fb9bb3c930173d4eba555b2f33a7160359aea3886e7398a9221a21"
+      },
+      {
+        "idCau": "nhom:2913:ct:2#3",
+        "trich": "làm thuốc ngủ.",
+        "vanTay": "bcd6a362892c891fc4a5a93b672849da204e441a5a68e92d1fe8a6fb90cfb665"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.13 (Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2913#1",
+            "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+            "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2913:ct:1#1",
+            "trich": "Chúng được tạo thành từ aldehyt bằng cách thay thế một hay nhiều nguyên tử hydro, trừ một hydro của nhóm aldehyt (-CHO) bằng một hay nhiều halogen, nhóm sulpho (-SO3H), nhóm nitro (-NO2) hoặc nhóm nitroso (-NO) hoặc bằng sự kết hợp bất kỳ nào của các nhóm đó.",
+            "vanTay": "fd0f85ac7ae79375460e9d8fc04341e73696fe3f364170adf2721510fad50021"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nhóm này không bao gồm cloral hydrat (Cl3CCH(OH)2) (2,2,2‑trichloroethane‑1,1‑diol) xếp vào nhóm 29.05.",
+        "dich": "bieu:2905",
+        "canCu": [
+          {
+            "idCau": "nhom:2913:ct:3#1",
+            "trich": "Nhóm này không bao gồm cloral hydrat (Cl3CCH(OH)2) (2,2,2‑trichloroethane‑1,1‑diol) xếp vào nhóm 29.05.",
+            "vanTay": "e7ee42a1dc2ec08d43772261b4e50840daeebccb5f6f9f2220b62ec115570b0f"
+          }
+        ]
+      },
+      {
+        "moTa": "Nhóm này cũng loại trừ các hợp chất aldehyt - bisulphit, được phân loại như các dẫn xuất sulphonat hóa của rượu (các nhóm từ 29.05 đến 29.11).",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2913:ct:4#1",
+            "trich": "Nhóm này cũng loại trừ các hợp chất aldehyt - bisulphit, được phân loại như các dẫn xuất sulphonat hóa của rượu (các nhóm từ 29.05 đến 29.11).",
+            "vanTay": "a1a85c9068dc9367dfd33ed536b0b425fcdb61a95fb2b1d1ee97583a67f59dc6"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2908",
+        "tenNhom": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol",
+        "phanRanh": "Trong Chương 29, nhóm 29.13 (Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12) và nhóm 29.08 (Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2913#1",
+            "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+            "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+          },
+          {
+            "idCau": "bieu:2908#1",
+            "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol",
+            "vanTay": "31864daf25ed244cb2b0340c8a17d95bd81184b934ef8069ecc6c01fd06dd781"
+          }
+        ]
+      },
+      {
+        "nhom": "2938",
+        "tenNhom": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.13 (Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12) và nhóm 29.38 (Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2913#1",
+            "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+            "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+          },
+          {
+            "idCau": "bieu:2938#1",
+            "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+          }
+        ]
+      },
+      {
+        "nhom": "2939",
+        "tenNhom": "Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.13 (Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12) và nhóm 29.39 (Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2913#1",
+            "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+            "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+          },
+          {
+            "idCau": "bieu:2939#1",
+            "trich": "Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "28bade17c4617bc1290c6b51006183a090f9335a6611532ce2e47169515bdf58"
+          }
+        ]
+      },
+      {
+        "nhom": "2912",
+        "tenNhom": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+        "phanRanh": "Trong Chương 29, nhóm 29.13 (Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12) và nhóm 29.12 (Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2913#1",
+            "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+            "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+          },
+          {
+            "idCau": "bieu:2912#1",
+            "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+            "vanTay": "d0413affd80624798b81a5760b82e19753ff1ddafdc07f5656a94ec4e449bd78"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2913",
+        "truc": "Phân nhánh cấp dưới của bieu:2913 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:291300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:291300#1",
+            "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+            "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:291300",
+        "truc": "Phân nhánh cấp dưới của bieu:291300 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29130000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29130000#1",
+            "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+            "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2913:8101",
+      "nut": "bieu:2913",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12\" tại bieu:2913 không?",
+      "nguon": "bieu:2913#1",
+      "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+      "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+    },
+    {
+      "id": "hs:bieu:291300:8101",
+      "nut": "bieu:291300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2913",
+      "daTri": false,
+      "tap": [
+        "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12\" tại bieu:291300 không?",
+      "nguon": "bieu:291300#1",
+      "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+      "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+    },
+    {
+      "id": "hs:bieu:29130000:8101",
+      "nut": "bieu:29130000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_291300",
+      "daTri": false,
+      "tap": [
+        "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12\" tại bieu:29130000 không?",
+      "nguon": "bieu:29130000#1",
+      "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+      "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:291300",
+      "maSo": "291300",
+      "cap": 6,
+      "ten": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2913 thỏa mãn trực tiếp mô tả của mã 291300: Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:291300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:291300#1",
+          "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+          "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29130000",
+      "maSo": "29130000",
+      "cap": 8,
+      "ten": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2913 thỏa mãn trực tiếp mô tả của mã 29130000: Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29130000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29130000#1",
+          "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các sản phẩm thuộc nhóm 29.12",
+          "vanTay": "e87ce8ac546cb9b745c9ec5e75d307037377dbb667a1f3f3d1ca759ac9632210"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

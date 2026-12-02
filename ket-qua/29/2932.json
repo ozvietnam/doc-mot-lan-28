@@ -1,0 +1,2288 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2932",
+    "nut": "bieu:2932",
+    "chuong": "29",
+    "ten": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "7cce36769a213f357986545be7214c479c5b514f620a4485d679b1914de75d52",
+    "canCu": [
+      {
+        "idCau": "bieu:2932#1",
+        "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+        "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2932:ct:1#1",
+        "trich": "Các hợp chất dị vòng bao gồm trong nhóm này là:",
+        "vanTay": "141da7cee7fbb531743cab72f00a878c3cec0530788453dd3a6c27874c1cfe98"
+      },
+      {
+        "idCau": "nhom:2932:ct:10#1",
+        "trich": "(B) Lacton*.",
+        "vanTay": "0cf3db5e72266698937c2280bae233160ca9e0e8b58120adfc9cb6e61b24e81b"
+      },
+      {
+        "idCau": "nhom:2932:ct:11#1",
+        "trich": "Các hợp chất này có thể được coi là este nội của axit carboxylic với chức rượu hoặc chức phenol, được tạo ra khi loại bỏ nước.",
+        "vanTay": "785cd08d877672c7baecf404b3b6cd358ada40429aae31e223e06f14bdb5d373"
+      },
+      {
+        "idCau": "nhom:2932:ct:11#2",
+        "trich": "Các phân tử có thể chứa một hoặc nhiều chức este trong một vòng.",
+        "vanTay": "9c82557125b58db478212d698073ceaf8143cf26d8ca7195356f7e6912f396bd"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2932:ct:1#1",
+            "trich": "Các hợp chất dị vòng bao gồm trong nhóm này là:",
+            "vanTay": "141da7cee7fbb531743cab72f00a878c3cec0530788453dd3a6c27874c1cfe98"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Tuy nhiên, este vòng của rượu đa chức với axit đa chức bị loại trừ (xem Chú giải 7 Chương này).",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2932:ct:11#4",
+            "trich": "Tuy nhiên, este vòng của rượu đa chức với axit đa chức bị loại trừ (xem Chú giải 7 Chương này).",
+            "vanTay": "ae3dae4e605013fb272d008bc05ea9d42caa4ff9a6840c5ddb8e35fed0e5d24f"
+          }
+        ]
+      },
+      {
+        "moTa": "Tuy vậy, nhóm này không bao gồm:",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2932:ct:31#1",
+            "trich": "Tuy vậy, nhóm này không bao gồm:",
+            "vanTay": "49dcd88fe1071c0c984fc38d2b1d2810d5d0668385a9660629316f2ab997e158"
+          }
+        ]
+      },
+      {
+        "moTa": "Tuy nhiên, cần lưu ý rằng nhóm này loại trừ axit ascobic (nhóm 29.36).",
+        "dich": "bieu:2936",
+        "canCu": [
+          {
+            "idCau": "nhom:2932:ct:36#1",
+            "trich": "Tuy nhiên, cần lưu ý rằng nhóm này loại trừ axit ascobic (nhóm 29.36).",
+            "vanTay": "94a6594c2a120e7f8e7669b9f0667b58dae597bc61f0e741726adf03078c4f1d"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2912",
+        "tenNhom": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+        "phanRanh": "Trong Chương 29, nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và nhóm 29.12 (Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2912#1",
+            "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+            "vanTay": "d0413affd80624798b81a5760b82e19753ff1ddafdc07f5656a94ec4e449bd78"
+          }
+        ]
+      },
+      {
+        "nhom": "2942",
+        "tenNhom": "Hợp chất hữu cơ khác",
+        "phanRanh": "Trong Chương 29, nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và nhóm 29.42 (Hợp chất hữu cơ khác) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2942#1",
+            "trich": "Hợp chất hữu cơ khác",
+            "vanTay": "b7a49f3851e10070295494718f8682aff2adaaf6ca9f80edb90b44e0ab6faefc"
+          }
+        ]
+      },
+      {
+        "nhom": "3307",
+        "tenNhom": "Các chế phẩm dùng trước, trong hoặc sau khi cạo, các chất khử mùi cơ thể, các chế phẩm dùng để tắm, chế phẩm làm rụng lông và các chế phẩm nước hoa, mỹ phẩm hoặc vệ sinh khác, chưa được chi tiết hoặc ghi ở nơi khác; các chất khử mùi phòng đã được pha chế, có hoặc không có mùi thơm hoặc có đặc tính khử trùng",
+        "phanRanh": "Nhóm 29.32 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất dị vòng chỉ chứa (các) dị tố oxy\" theo Chú giải 1 Chương 29; còn nhóm 33.07 (Các chế phẩm dùng trước, trong hoặc sau khi cạo, các chất khử mùi cơ thể, các chế phẩm dùng để tắm, chế phẩm làm rụng lông và các chế phẩm nước hoa, mỹ phẩm hoặc vệ sinh khác, chưa được chi tiết hoặc ghi ở nơi khác; các chất khử mùi phòng đã được pha chế, có hoặc không có mùi thơm hoặc có đặc tính khử trùng) gồm các sản phẩm thuộc Chương 33 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:3307#1",
+            "trich": "Các chế phẩm dùng trước, trong hoặc sau khi cạo, các chất khử mùi cơ thể, các chế phẩm dùng để tắm, chế phẩm làm rụng lông và các chế phẩm nước hoa, mỹ phẩm hoặc vệ sinh khác, chưa được chi tiết hoặc ghi ở nơi khác; các chất khử mùi phòng đã được pha chế, có hoặc không có mùi thơm hoặc có đặc tính khử trùng",
+            "vanTay": "b521b48006f940f96670f9f275a48aeb2be154abfaa45af49be089194f65c5be"
+          }
+        ]
+      },
+      {
+        "nhom": "3505",
+        "tenNhom": "Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác",
+        "phanRanh": "Nhóm 29.32 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất dị vòng chỉ chứa (các) dị tố oxy\" theo Chú giải 1 Chương 29; còn nhóm 35.05 (Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác) gồm các sản phẩm thuộc Chương 35 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:3505#1",
+            "trich": "Dextrin và các dạng tinh bột biến tính khác (ví dụ, tinh bột đã tiền gelatin hóa hoặc este hóa); các loại keo dựa trên tinh bột, hoặc dextrin hoặc các dạng tinh bột biến tính khác",
+            "vanTay": "32679993e9e67e4e8543478592d16bb9d7e95e586cf445128bf8a175c5c743ac"
+          }
+        ]
+      },
+      {
+        "nhom": "2707",
+        "tenNhom": "Dầu và các sản phẩm khác từ chưng cất hắc ín than đá ở nhiệt độ cao; các sản phẩm tương tự có khối lượng cấu tử thơm lớn hơn cấu tử không thơm",
+        "phanRanh": "Nhóm 29.32 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất dị vòng chỉ chứa (các) dị tố oxy\" theo Chú giải 1 Chương 29; còn nhóm 27.07 (Dầu và các sản phẩm khác từ chưng cất hắc ín than đá ở nhiệt độ cao; các sản phẩm tương tự có khối lượng cấu tử thơm lớn hơn cấu tử không thơm) gồm các sản phẩm thuộc Chương 27 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2707#1",
+            "trich": "Dầu và các sản phẩm khác từ chưng cất hắc ín than đá ở nhiệt độ cao; các sản phẩm tương tự có khối lượng cấu tử thơm lớn hơn cấu tử không thơm",
+            "vanTay": "bac3fd021526071c8c557469ed9abc630e7e6f2806b6fbbbf681f6d8818224c1"
+          }
+        ]
+      },
+      {
+        "nhom": "2914",
+        "tenNhom": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và nhóm 29.14 (Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2914#1",
+            "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "3ba39aef30d738ee64cf17aff47093cfb21170d170a35fed0f1a174a4d7a77dd"
+          }
+        ]
+      },
+      {
+        "nhom": "2915",
+        "tenNhom": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và nhóm 29.15 (Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2915#1",
+            "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "6ead780e63c2d44eab514bf675549c1f6a538f7c26d0eaa643c04a4dc66da910"
+          }
+        ]
+      },
+      {
+        "nhom": "2917",
+        "tenNhom": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và nhóm 29.17 (Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2917#1",
+            "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "5a107ce208a9be9dfdae4d7bd448ae2e406f8ee9bd230079a630a99059fbfb25"
+          }
+        ]
+      },
+      {
+        "nhom": "2926",
+        "tenNhom": "Hợp chất chức nitril",
+        "phanRanh": "Trong Chương 29, nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và nhóm 29.26 (Hợp chất chức nitril) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2926#1",
+            "trich": "Hợp chất chức nitril",
+            "vanTay": "9869bc211ac86d0073f6812184d822da3e5174214e0ab2778c3a6bbfd6f815b4"
+          }
+        ]
+      },
+      {
+        "nhom": "2933",
+        "tenNhom": "Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ",
+        "phanRanh": "Trong Chương 29, nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và nhóm 29.33 (Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2933#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ",
+            "vanTay": "f26d036b0e2d961c7c32cbc4092bee88f478e6f72480bd8ce22fa9e1c6a5d89a"
+          }
+        ]
+      },
+      {
+        "nhom": "3303",
+        "tenNhom": "Nước hoa và nước thơm",
+        "phanRanh": "Nhóm 29.32 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất dị vòng chỉ chứa (các) dị tố oxy\" theo Chú giải 1 Chương 29; còn nhóm 33.03 (Nước hoa và nước thơm) gồm các sản phẩm thuộc Chương 33 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:3303#1",
+            "trich": "Nước hoa và nước thơm",
+            "vanTay": "da421dbde8d32b0239d36041bb3bce853851919cd047301443af2a516fa3c55d"
+          }
+        ]
+      },
+      {
+        "nhom": "2708",
+        "tenNhom": "Nhựa chưng (hắc ín) và than cốc nhựa chưng, thu được từ hắc ín than đá hoặc hắc ín khoáng chất khác",
+        "phanRanh": "Nhóm 29.32 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất dị vòng chỉ chứa (các) dị tố oxy\" theo Chú giải 1 Chương 29; còn nhóm 27.08 (Nhựa chưng (hắc ín) và than cốc nhựa chưng, thu được từ hắc ín than đá hoặc hắc ín khoáng chất khác) gồm các sản phẩm thuộc Chương 27 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2708#1",
+            "trich": "Nhựa chưng (hắc ín) và than cốc nhựa chưng, thu được từ hắc ín than đá hoặc hắc ín khoáng chất khác",
+            "vanTay": "5f82a78a2a1d40433d433c491073ff92247c26627ca2b38f9c495959344f38a1"
+          }
+        ]
+      },
+      {
+        "nhom": "2934",
+        "tenNhom": "Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác",
+        "phanRanh": "Trong Chương 29, nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và nhóm 29.34 (Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2934#1",
+            "trich": "Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác",
+            "vanTay": "391f85d8a9f09fff183835f1daf2eb2ba76134b606a2d83d5d59b6e5f02a2f58"
+          }
+        ]
+      },
+      {
+        "nhom": "3507",
+        "tenNhom": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+        "phanRanh": "Nhóm 29.32 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất dị vòng chỉ chứa (các) dị tố oxy\" theo Chú giải 1 Chương 29; còn nhóm 35.07 (Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác) gồm các sản phẩm thuộc Chương 35 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:3507#1",
+            "trich": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "6f1a2a389bfebdbc513279a1095efe295c130c0aad34a00269afd698073dae8f"
+          }
+        ]
+      },
+      {
+        "nhom": "2903",
+        "tenNhom": "Dẫn xuất halogen hóa của hydrocarbon",
+        "phanRanh": "Trong Chương 29, nhóm 29.32 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy) và nhóm 29.03 (Dẫn xuất halogen hóa của hydrocarbon) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2903#1",
+            "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+            "vanTay": "35499520d361fd1113067925722852cfe21dd4f2d4bc6f350f3133888d7bf738"
+          }
+        ]
+      },
+      {
+        "nhom": "2706",
+        "tenNhom": "Hắc ín chưng cất từ than đá, than non hoặc than bùn, và các loại hắc ín khoáng chất khác, đã hoặc chưa khử nước hoặc chưng cất từng phần, kể cả hắc ín tái chế",
+        "phanRanh": "Nhóm 29.32 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất dị vòng chỉ chứa (các) dị tố oxy\" theo Chú giải 1 Chương 29; còn nhóm 27.06 (Hắc ín chưng cất từ than đá, than non hoặc than bùn, và các loại hắc ín khoáng chất khác, đã hoặc chưa khử nước hoặc chưng cất từng phần, kể cả hắc ín tái chế) gồm các sản phẩm thuộc Chương 27 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:2706#1",
+            "trich": "Hắc ín chưng cất từ than đá, than non hoặc than bùn, và các loại hắc ín khoáng chất khác, đã hoặc chưa khử nước hoặc chưng cất từng phần, kể cả hắc ín tái chế",
+            "vanTay": "a6a885edeeda07152b7d81813fffa81ca94e784793ae32d91bae0fcd5f363db7"
+          }
+        ]
+      },
+      {
+        "nhom": "3301",
+        "tenNhom": "Tinh dầu (đã hoặc chưa khử terpen), kể cả tinh dầu sáp và tinh dầu nguyên chất; chất tựa nhựa; nhựa dầu đã chiết; tinh dầu cô đặc trong chất béo, trong các loại dầu không bay hơi, trong các loại sáp hoặc các chất tương tự, thu được bằng phương pháp tách hương liệu hoặc ngâm tẩm; sản phẩm phụ terpen từ quá trình khử terpen các loại tinh dầu; nước cất tinh dầu và dung dịch nước của các loại tinh dầu",
+        "phanRanh": "Nhóm 29.32 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất dị vòng chỉ chứa (các) dị tố oxy\" theo Chú giải 1 Chương 29; còn nhóm 33.01 (Tinh dầu (đã hoặc chưa khử terpen), kể cả tinh dầu sáp và tinh dầu nguyên chất; chất tựa nhựa; nhựa dầu đã chiết; tinh dầu cô đặc trong chất béo, trong các loại dầu không bay hơi, trong các loại sáp hoặc các chất tương tự, thu được bằng phương pháp tách hương liệu hoặc ngâm tẩm; sản phẩm phụ terpen từ quá trình khử terpen các loại tinh dầu; nước cất tinh dầu và dung dịch nước của các loại tinh dầu) gồm các sản phẩm thuộc Chương 33 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:3301#1",
+            "trich": "Tinh dầu (đã hoặc chưa khử terpen), kể cả tinh dầu sáp và tinh dầu nguyên chất; chất tựa nhựa; nhựa dầu đã chiết; tinh dầu cô đặc trong chất béo, trong các loại dầu không bay hơi, trong các loại sáp hoặc các chất tương tự, thu được bằng phương pháp tách hương liệu hoặc ngâm tẩm; sản phẩm phụ terpen từ quá trình khử terpen các loại tinh dầu; nước cất tinh dầu và dung dịch nước của các loại tinh dầu",
+            "vanTay": "76b4041d682522b2318a95ced91ef9c8ac7d64184cd18d253435a44cb0bf7101"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "8413",
+        "tenNhom": "Bơm chất lỏng, có hoặc không lắp thiết bị đo; máy đẩy chất lỏng",
+        "lyDo": "Nhóm 8413 (Bơm chất lỏng, có hoặc không lắp thiết bị đo; máy đẩy chất lỏng) thuộc Chương 84 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2932 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:8413#1",
+            "trich": "Bơm chất lỏng, có hoặc không lắp thiết bị đo; máy đẩy chất lỏng",
+            "vanTay": "312fe36dc9c7f7726eaeccc3bafc0a1a98e8db1d1de3bf3bc4a59bceb25057cc"
+          }
+        ]
+      },
+      {
+        "nhom": "8105",
+        "tenNhom": "Coban sten và các sản phẩm trung gian khác từ luyện coban; coban và các sản phẩm bằng coban, kể cả phế liệu và mảnh vụn",
+        "lyDo": "Nhóm 8105 (Coban sten và các sản phẩm trung gian khác từ luyện coban; coban và các sản phẩm bằng coban, kể cả phế liệu và mảnh vụn) thuộc Chương 81 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2932 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:8105#1",
+            "trich": "Coban sten và các sản phẩm trung gian khác từ luyện coban; coban và các sản phẩm bằng coban, kể cả phế liệu và mảnh vụn",
+            "vanTay": "72d1ca53ad883a74986ff91969bd8e9c2ea1b8644f2c029d304d6365804b93f7"
+          }
+        ]
+      },
+      {
+        "nhom": "7501",
+        "tenNhom": "Sten niken, oxit niken thiêu kết và các sản phẩm trung gian khác của quá trình luyện niken",
+        "lyDo": "Nhóm 7501 (Sten niken, oxit niken thiêu kết và các sản phẩm trung gian khác của quá trình luyện niken) thuộc Chương 75 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2932 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:7501#1",
+            "trich": "Sten niken, oxit niken thiêu kết và các sản phẩm trung gian khác của quá trình luyện niken",
+            "vanTay": "d5c99590c4b85bbfdffbed63976d6414621ceca610710eacb71180e2977d193e"
+          }
+        ]
+      },
+      {
+        "nhom": "9616",
+        "tenNhom": "Bình, lọ xịt nước hoa hoặc bình, lọ xịt để trang điểm tương tự, và các bộ phận gá lắp và đầu xịt của chúng; miếng và tấm để xoa và chấm mỹ phẩm hoặc các sản phẩm trang điểm",
+        "lyDo": "Nhóm 9616 (Bình, lọ xịt nước hoa hoặc bình, lọ xịt để trang điểm tương tự, và các bộ phận gá lắp và đầu xịt của chúng; miếng và tấm để xoa và chấm mỹ phẩm hoặc các sản phẩm trang điểm) thuộc Chương 96 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2932 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:9616#1",
+            "trich": "Bình, lọ xịt nước hoa hoặc bình, lọ xịt để trang điểm tương tự, và các bộ phận gá lắp và đầu xịt của chúng; miếng và tấm để xoa và chấm mỹ phẩm hoặc các sản phẩm trang điểm",
+            "vanTay": "efcb1a766d2898af3ce5b1e89eea52751dff2eeddb1f04fb771c3ef0494c58fe"
+          }
+        ]
+      },
+      {
+        "nhom": "1211",
+        "tenNhom": "Các loại cây và các bộ phận của cây (kể cả hạt và quả), chủ yếu dùng làm nước hoa, làm dược phẩm hoặc thuốc trừ sâu, thuốc diệt nấm hoặc các mục đích tương tự, tươi, ướp lạnh, đông lạnh hoặc khô, đã hoặc chưa cắt, nghiền hoặc xay thành bột",
+        "lyDo": "Nhóm 1211 (Các loại cây và các bộ phận của cây (kể cả hạt và quả), chủ yếu dùng làm nước hoa, làm dược phẩm hoặc thuốc trừ sâu, thuốc diệt nấm hoặc các mục đích tương tự, tươi, ướp lạnh, đông lạnh hoặc khô, đã hoặc chưa cắt, nghiền hoặc xay thành bột) thuộc Chương 12 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2932 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:1211#1",
+            "trich": "Các loại cây và các bộ phận của cây (kể cả hạt và quả), chủ yếu dùng làm nước hoa, làm dược phẩm hoặc thuốc trừ sâu, thuốc diệt nấm hoặc các mục đích tương tự, tươi, ướp lạnh, đông lạnh hoặc khô, đã hoặc chưa cắt, nghiền hoặc xay thành bột",
+            "vanTay": "01ef8601e812b73155845bed3360deed2bc13ae12366a234df406cfc2be6d497"
+          }
+        ]
+      },
+      {
+        "nhom": "0603",
+        "tenNhom": "Cành hoa và nụ hoa dùng làm hoa bó hoặc để trang trí, tươi, khô, đã nhuộm, tẩy, thấm tẩm hoặc xử lý cách khác",
+        "lyDo": "Nhóm 0603 (Cành hoa và nụ hoa dùng làm hoa bó hoặc để trang trí, tươi, khô, đã nhuộm, tẩy, thấm tẩm hoặc xử lý cách khác) thuộc Chương 06 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2932 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:0603#1",
+            "trich": "Cành hoa và nụ hoa dùng làm hoa bó hoặc để trang trí, tươi, khô, đã nhuộm, tẩy, thấm tẩm hoặc xử lý cách khác",
+            "vanTay": "9b9959649bc830d4e64c9967ac4b21baf98a12597dd8324782f6c425e3fe11a7"
+          }
+        ]
+      },
+      {
+        "nhom": "8419",
+        "tenNhom": "Thiết bị cho phòng thí nghiệm hoặc máy, thiết bị, gia nhiệt bằng điện hoặc không bằng điện (trừ lò luyện, nung, sấy và các thiết bị khác thuộc nhóm 85.14) để xử lý các loại vật liệu bằng quá trình thay đổi nhiệt như làm nóng, nấu, rang, chưng cất, tinh cất, sát trùng, thanh trùng, phun hơi nước, sấy, làm bay hơi, làm khô, ngưng tụ hoặc làm mát trừ các loại máy hoặc thiết bị dùng cho gia đình; thiết bị đun nước nóng nhanh hoặc thiết bị đun nước nóng có dự trữ (1), không dùng điện",
+        "lyDo": "Nhóm 8419 (Thiết bị cho phòng thí nghiệm hoặc máy, thiết bị, gia nhiệt bằng điện hoặc không bằng điện (trừ lò luyện, nung, sấy và các thiết bị khác thuộc nhóm 85.14) để xử lý các loại vật liệu bằng quá trình thay đổi nhiệt như làm nóng, nấu, rang, chưng cất, tinh cất, sát trùng, thanh trùng, phun hơi nước, sấy, làm bay hơi, làm khô, ngưng tụ hoặc làm mát trừ các loại máy hoặc thiết bị dùng cho gia đình; thiết bị đun nước nóng nhanh hoặc thiết bị đun nước nóng có dự trữ (1), không dùng điện) thuộc Chương 84 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2932 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:8419#1",
+            "trich": "Thiết bị cho phòng thí nghiệm hoặc máy, thiết bị, gia nhiệt bằng điện hoặc không bằng điện (trừ lò luyện, nung, sấy và các thiết bị khác thuộc nhóm 85.14) để xử lý các loại vật liệu bằng quá trình thay đổi nhiệt như làm nóng, nấu, rang, chưng cất, tinh cất, sát trùng, thanh trùng, phun hơi nước, sấy, làm bay hơi, làm khô, ngưng tụ hoặc làm mát trừ các loại máy hoặc thiết bị dùng cho gia đình; thiết bị đun nước nóng nhanh hoặc thiết bị đun nước nóng có dự trữ (1), không dùng điện",
+            "vanTay": "44c9d66f468d5addfbcca8b461829f6e0f2182cc3c439256c048ba7173557e75"
+          }
+        ]
+      },
+      {
+        "nhom": "8435",
+        "tenNhom": "Máy ép, máy nghiền và các loại máy tương tự dùng trong sản xuất rượu vang, rượu táo, nước trái cây hoặc các loại đồ uống tương tự",
+        "lyDo": "Nhóm 8435 (Máy ép, máy nghiền và các loại máy tương tự dùng trong sản xuất rượu vang, rượu táo, nước trái cây hoặc các loại đồ uống tương tự) thuộc Chương 84 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2932 (Hợp chất dị vòng chỉ chứa (các) dị tố oxy), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2932#1",
+            "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+            "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+          },
+          {
+            "idCau": "bieu:8435#1",
+            "trich": "Máy ép, máy nghiền và các loại máy tương tự dùng trong sản xuất rượu vang, rượu táo, nước trái cây hoặc các loại đồ uống tương tự",
+            "vanTay": "b75798bb735390b9816ece14e9050a9b641dfa42b349f8296bc0cc19bd4a46a9"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2932",
+        "truc": "Phân nhánh cấp dưới của bieu:2932 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29321",
+          "bieu:293220",
+          "bieu:29329"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29321#1",
+            "trich": "- Hợp chất có chứa một vòng furan chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc:",
+            "vanTay": "f0a1082d2e8525cad306bd8cd20de883263ef0cbe13d356b39ce74a2386cd907"
+          },
+          {
+            "idCau": "bieu:293220#1",
+            "trich": "- Lactones:",
+            "vanTay": "3468fbc198764c9cfb1f235841d1ab7ece234b31ff66b4e332078dedebf8c74c"
+          },
+          {
+            "idCau": "bieu:29329#1",
+            "trich": "- Loại khác:",
+            "vanTay": "26ba235cae46032d7b9b37da989751adb16d6b2f12cb1805caa3af423f88dfec"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29321",
+        "truc": "Phân nhánh cấp dưới của bieu:29321 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:293211",
+          "bieu:293212",
+          "bieu:293213",
+          "bieu:293214",
+          "bieu:293219"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:293211#1",
+            "trich": "- - Tetrahydrofuran",
+            "vanTay": "80d9a17717233ef691a6882f6714487aa1b0148b0353751e17e4afca7095a293"
+          },
+          {
+            "idCau": "bieu:293212#1",
+            "trich": "- - 2-Furaldehyde (furfuraldehyde)",
+            "vanTay": "575a1f7ceded73f10ddb7bdff1ca234d83af4e52c82c57247a47e80136aa3b18"
+          },
+          {
+            "idCau": "bieu:293213#1",
+            "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+            "vanTay": "cbc825326c45bba2f81aa2289f98ac8620e3eb56950342ba9580700b023a1745"
+          },
+          {
+            "idCau": "bieu:293214#1",
+            "trich": "- - Sucralose",
+            "vanTay": "e5e7af72b295abba5975f048499619e5481ae8752fea525a2d8f3e53f9a6efb2"
+          },
+          {
+            "idCau": "bieu:293219#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293211",
+        "truc": "Phân nhánh cấp dưới của bieu:293211 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29321100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29321100#1",
+            "trich": "- - Tetrahydrofuran",
+            "vanTay": "80d9a17717233ef691a6882f6714487aa1b0148b0353751e17e4afca7095a293"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293212",
+        "truc": "Phân nhánh cấp dưới của bieu:293212 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29321200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29321200#1",
+            "trich": "- - 2-Furaldehyde (furfuraldehyde)",
+            "vanTay": "575a1f7ceded73f10ddb7bdff1ca234d83af4e52c82c57247a47e80136aa3b18"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293213",
+        "truc": "Phân nhánh cấp dưới của bieu:293213 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29321300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29321300#1",
+            "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+            "vanTay": "cbc825326c45bba2f81aa2289f98ac8620e3eb56950342ba9580700b023a1745"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293214",
+        "truc": "Phân nhánh cấp dưới của bieu:293214 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29321400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29321400#1",
+            "trich": "- - Sucralose",
+            "vanTay": "e5e7af72b295abba5975f048499619e5481ae8752fea525a2d8f3e53f9a6efb2"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293219",
+        "truc": "Phân nhánh cấp dưới của bieu:293219 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29321900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29321900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293220",
+        "truc": "Phân nhánh cấp dưới của bieu:293220 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29322010",
+          "bieu:29322090"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29322010#1",
+            "trich": "- - Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins",
+            "vanTay": "99691e00d785c7b13b5bd366627589cc31f3ab266b8289cca7b8d56a285d24c1"
+          },
+          {
+            "idCau": "bieu:29322090#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29329",
+        "truc": "Phân nhánh cấp dưới của bieu:29329 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:293291",
+          "bieu:293292",
+          "bieu:293293",
+          "bieu:293294",
+          "bieu:293295",
+          "bieu:293296",
+          "bieu:293299"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:293291#1",
+            "trich": "- - Isosafrole",
+            "vanTay": "ec1922f40b5707be823f9b9e7f4a4ad5c305d69a788338d6ac4d994c79a0e438"
+          },
+          {
+            "idCau": "bieu:293292#1",
+            "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+            "vanTay": "aced11d2d7bc21dbe4ffd41e6ac3c48bbcc64d0d3bd87d9edddfbd65257f2ee4"
+          },
+          {
+            "idCau": "bieu:293293#1",
+            "trich": "- - Piperonal",
+            "vanTay": "fa5fa044b0c8ae7d8048dde7b9d376d81ac7f1149afcba327c0bfb395a46c47b"
+          },
+          {
+            "idCau": "bieu:293294#1",
+            "trich": "- - Safrole",
+            "vanTay": "baf052006c72518dda5f2854ce501a7601de0f18f35cd03610b4607563761a8a"
+          },
+          {
+            "idCau": "bieu:293295#1",
+            "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+            "vanTay": "10c70cd0fbebaf982bca8a7097dbd802955a43ac6909f649adc8e64fb5065900"
+          },
+          {
+            "idCau": "bieu:293296#1",
+            "trich": "- - Carbofuran (ISO)",
+            "vanTay": "b51173dcaae668770dd1beacc81768509ac4fbb8003a63ffe416f61b393049c6"
+          },
+          {
+            "idCau": "bieu:293299#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293291",
+        "truc": "Phân nhánh cấp dưới của bieu:293291 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29329100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29329100#1",
+            "trich": "- - Isosafrole",
+            "vanTay": "ec1922f40b5707be823f9b9e7f4a4ad5c305d69a788338d6ac4d994c79a0e438"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293292",
+        "truc": "Phân nhánh cấp dưới của bieu:293292 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29329200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29329200#1",
+            "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+            "vanTay": "aced11d2d7bc21dbe4ffd41e6ac3c48bbcc64d0d3bd87d9edddfbd65257f2ee4"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293293",
+        "truc": "Phân nhánh cấp dưới của bieu:293293 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29329300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29329300#1",
+            "trich": "- - Piperonal",
+            "vanTay": "fa5fa044b0c8ae7d8048dde7b9d376d81ac7f1149afcba327c0bfb395a46c47b"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293294",
+        "truc": "Phân nhánh cấp dưới của bieu:293294 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29329400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29329400#1",
+            "trich": "- - Safrole",
+            "vanTay": "baf052006c72518dda5f2854ce501a7601de0f18f35cd03610b4607563761a8a"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293295",
+        "truc": "Phân nhánh cấp dưới của bieu:293295 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29329500"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29329500#1",
+            "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+            "vanTay": "10c70cd0fbebaf982bca8a7097dbd802955a43ac6909f649adc8e64fb5065900"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293296",
+        "truc": "Phân nhánh cấp dưới của bieu:293296 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29329600"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29329600#1",
+            "trich": "- - Carbofuran (ISO)",
+            "vanTay": "b51173dcaae668770dd1beacc81768509ac4fbb8003a63ffe416f61b393049c6"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293299",
+        "truc": "Phân nhánh cấp dưới của bieu:293299 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29329900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29329900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2932:8101",
+      "nut": "bieu:2932",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Hợp chất dị vòng chỉ chứa (các) dị tố oxy"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất dị vòng chỉ chứa (các) dị tố oxy\" tại bieu:2932 không?",
+      "nguon": "bieu:2932#1",
+      "trich": "Hợp chất dị vòng chỉ chứa (các) dị tố oxy",
+      "vanTay": "4ceb43bf0ec84361145089ca7490e627cd80b39554ac6549c44989ccae50953f"
+    },
+    {
+      "id": "hs:bieu:29321:8101",
+      "nut": "bieu:29321",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2932",
+      "daTri": false,
+      "tap": [
+        "Hợp chất có chứa một vòng furan chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất có chứa một vòng furan chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc\" tại bieu:29321 không?",
+      "nguon": "bieu:29321#1",
+      "trich": "- Hợp chất có chứa một vòng furan chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc:",
+      "vanTay": "f0a1082d2e8525cad306bd8cd20de883263ef0cbe13d356b39ce74a2386cd907"
+    },
+    {
+      "id": "hs:bieu:293211:8101",
+      "nut": "bieu:293211",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29321",
+      "daTri": false,
+      "tap": [
+        "Tetrahydrofuran"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Tetrahydrofuran\" tại bieu:293211 không?",
+      "nguon": "bieu:293211#1",
+      "trich": "- - Tetrahydrofuran",
+      "vanTay": "80d9a17717233ef691a6882f6714487aa1b0148b0353751e17e4afca7095a293"
+    },
+    {
+      "id": "hs:bieu:29321100:8101",
+      "nut": "bieu:29321100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293211",
+      "daTri": false,
+      "tap": [
+        "Tetrahydrofuran"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Tetrahydrofuran\" tại bieu:29321100 không?",
+      "nguon": "bieu:29321100#1",
+      "trich": "- - Tetrahydrofuran",
+      "vanTay": "80d9a17717233ef691a6882f6714487aa1b0148b0353751e17e4afca7095a293"
+    },
+    {
+      "id": "hs:bieu:293212:8101",
+      "nut": "bieu:293212",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29321",
+      "daTri": false,
+      "tap": [
+        "2-Furaldehyde (furfuraldehyde)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2-Furaldehyde (furfuraldehyde)\" tại bieu:293212 không?",
+      "nguon": "bieu:293212#1",
+      "trich": "- - 2-Furaldehyde (furfuraldehyde)",
+      "vanTay": "575a1f7ceded73f10ddb7bdff1ca234d83af4e52c82c57247a47e80136aa3b18"
+    },
+    {
+      "id": "hs:bieu:29321200:8101",
+      "nut": "bieu:29321200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293212",
+      "daTri": false,
+      "tap": [
+        "2-Furaldehyde (furfuraldehyde)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2-Furaldehyde (furfuraldehyde)\" tại bieu:29321200 không?",
+      "nguon": "bieu:29321200#1",
+      "trich": "- - 2-Furaldehyde (furfuraldehyde)",
+      "vanTay": "575a1f7ceded73f10ddb7bdff1ca234d83af4e52c82c57247a47e80136aa3b18"
+    },
+    {
+      "id": "hs:bieu:293213:8101",
+      "nut": "bieu:293213",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29321",
+      "daTri": false,
+      "tap": [
+        "Furfuryl alcohol và tetrahydrofurfuryl alcohol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Furfuryl alcohol và tetrahydrofurfuryl alcohol\" tại bieu:293213 không?",
+      "nguon": "bieu:293213#1",
+      "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+      "vanTay": "cbc825326c45bba2f81aa2289f98ac8620e3eb56950342ba9580700b023a1745"
+    },
+    {
+      "id": "hs:bieu:29321300:8101",
+      "nut": "bieu:29321300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293213",
+      "daTri": false,
+      "tap": [
+        "Furfuryl alcohol và tetrahydrofurfuryl alcohol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Furfuryl alcohol và tetrahydrofurfuryl alcohol\" tại bieu:29321300 không?",
+      "nguon": "bieu:29321300#1",
+      "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+      "vanTay": "cbc825326c45bba2f81aa2289f98ac8620e3eb56950342ba9580700b023a1745"
+    },
+    {
+      "id": "hs:bieu:293214:8101",
+      "nut": "bieu:293214",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29321",
+      "daTri": false,
+      "tap": [
+        "Sucralose"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Sucralose\" tại bieu:293214 không?",
+      "nguon": "bieu:293214#1",
+      "trich": "- - Sucralose",
+      "vanTay": "e5e7af72b295abba5975f048499619e5481ae8752fea525a2d8f3e53f9a6efb2"
+    },
+    {
+      "id": "hs:bieu:29321400:8101",
+      "nut": "bieu:29321400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293214",
+      "daTri": false,
+      "tap": [
+        "Sucralose"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Sucralose\" tại bieu:29321400 không?",
+      "nguon": "bieu:29321400#1",
+      "trich": "- - Sucralose",
+      "vanTay": "e5e7af72b295abba5975f048499619e5481ae8752fea525a2d8f3e53f9a6efb2"
+    },
+    {
+      "id": "hs:bieu:293219:8101",
+      "nut": "bieu:293219",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29321",
+      "daTri": false,
+      "tap": [
+        "Tetrahydrofuran"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Tetrahydrofuran\" (bị loại trừ khỏi nhánh Loại khác bieu:293219) không?",
+      "nguon": "bieu:293211#1",
+      "trich": "- - Tetrahydrofuran",
+      "vanTay": "80d9a17717233ef691a6882f6714487aa1b0148b0353751e17e4afca7095a293"
+    },
+    {
+      "id": "hs:bieu:293219:8102",
+      "nut": "bieu:293219",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29321",
+      "daTri": false,
+      "tap": [
+        "2-Furaldehyde (furfuraldehyde)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"2-Furaldehyde (furfuraldehyde)\" (bị loại trừ khỏi nhánh Loại khác bieu:293219) không?",
+      "nguon": "bieu:293212#1",
+      "trich": "- - 2-Furaldehyde (furfuraldehyde)",
+      "vanTay": "575a1f7ceded73f10ddb7bdff1ca234d83af4e52c82c57247a47e80136aa3b18"
+    },
+    {
+      "id": "hs:bieu:293219:8103",
+      "nut": "bieu:293219",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29321",
+      "daTri": false,
+      "tap": [
+        "Furfuryl alcohol và tetrahydrofurfuryl alcohol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Furfuryl alcohol và tetrahydrofurfuryl alcohol\" (bị loại trừ khỏi nhánh Loại khác bieu:293219) không?",
+      "nguon": "bieu:293213#1",
+      "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+      "vanTay": "cbc825326c45bba2f81aa2289f98ac8620e3eb56950342ba9580700b023a1745"
+    },
+    {
+      "id": "hs:bieu:293219:8104",
+      "nut": "bieu:293219",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29321",
+      "daTri": false,
+      "tap": [
+        "Sucralose"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Sucralose\" (bị loại trừ khỏi nhánh Loại khác bieu:293219) không?",
+      "nguon": "bieu:293214#1",
+      "trich": "- - Sucralose",
+      "vanTay": "e5e7af72b295abba5975f048499619e5481ae8752fea525a2d8f3e53f9a6efb2"
+    },
+    {
+      "id": "hs:bieu:29321900:8101",
+      "nut": "bieu:29321900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29321900 không?",
+      "nguon": "bieu:29321900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:293220:8101",
+      "nut": "bieu:293220",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2932",
+      "daTri": false,
+      "tap": [
+        "Lactones"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Lactones\" tại bieu:293220 không?",
+      "nguon": "bieu:293220#1",
+      "trich": "- Lactones:",
+      "vanTay": "3468fbc198764c9cfb1f235841d1ab7ece234b31ff66b4e332078dedebf8c74c"
+    },
+    {
+      "id": "hs:bieu:29322010:8101",
+      "nut": "bieu:29322010",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293220",
+      "daTri": false,
+      "tap": [
+        "Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins\" tại bieu:29322010 không?",
+      "nguon": "bieu:29322010#1",
+      "trich": "- - Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins",
+      "vanTay": "99691e00d785c7b13b5bd366627589cc31f3ab266b8289cca7b8d56a285d24c1"
+    },
+    {
+      "id": "hs:bieu:29322090:8101",
+      "nut": "bieu:29322090",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293220",
+      "daTri": false,
+      "tap": [
+        "Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins\" (bị loại trừ khỏi nhánh Loại khác bieu:29322090) không?",
+      "nguon": "bieu:29322010#1",
+      "trich": "- - Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins",
+      "vanTay": "99691e00d785c7b13b5bd366627589cc31f3ab266b8289cca7b8d56a285d24c1"
+    },
+    {
+      "id": "hs:bieu:29329:8101",
+      "nut": "bieu:29329",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2932",
+      "daTri": false,
+      "tap": [
+        "Hợp chất có chứa một vòng furan chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Hợp chất có chứa một vòng furan chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc\" (bị loại trừ khỏi nhánh Loại khác bieu:29329) không?",
+      "nguon": "bieu:29321#1",
+      "trich": "- Hợp chất có chứa một vòng furan chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc:",
+      "vanTay": "f0a1082d2e8525cad306bd8cd20de883263ef0cbe13d356b39ce74a2386cd907"
+    },
+    {
+      "id": "hs:bieu:29329:8102",
+      "nut": "bieu:29329",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2932",
+      "daTri": false,
+      "tap": [
+        "Lactones"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Lactones\" (bị loại trừ khỏi nhánh Loại khác bieu:29329) không?",
+      "nguon": "bieu:293220#1",
+      "trich": "- Lactones:",
+      "vanTay": "3468fbc198764c9cfb1f235841d1ab7ece234b31ff66b4e332078dedebf8c74c"
+    },
+    {
+      "id": "hs:bieu:293291:8101",
+      "nut": "bieu:293291",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Isosafrole"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Isosafrole\" tại bieu:293291 không?",
+      "nguon": "bieu:293291#1",
+      "trich": "- - Isosafrole",
+      "vanTay": "ec1922f40b5707be823f9b9e7f4a4ad5c305d69a788338d6ac4d994c79a0e438"
+    },
+    {
+      "id": "hs:bieu:29329100:8101",
+      "nut": "bieu:29329100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293291",
+      "daTri": false,
+      "tap": [
+        "Isosafrole"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Isosafrole\" tại bieu:29329100 không?",
+      "nguon": "bieu:29329100#1",
+      "trich": "- - Isosafrole",
+      "vanTay": "ec1922f40b5707be823f9b9e7f4a4ad5c305d69a788338d6ac4d994c79a0e438"
+    },
+    {
+      "id": "hs:bieu:293292:8101",
+      "nut": "bieu:293292",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "1-(1,3-Benzodioxol-5-yl)propan-2-one"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"1-(1,3-Benzodioxol-5-yl)propan-2-one\" tại bieu:293292 không?",
+      "nguon": "bieu:293292#1",
+      "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+      "vanTay": "aced11d2d7bc21dbe4ffd41e6ac3c48bbcc64d0d3bd87d9edddfbd65257f2ee4"
+    },
+    {
+      "id": "hs:bieu:29329200:8101",
+      "nut": "bieu:29329200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293292",
+      "daTri": false,
+      "tap": [
+        "1-(1,3-Benzodioxol-5-yl)propan-2-one"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"1-(1,3-Benzodioxol-5-yl)propan-2-one\" tại bieu:29329200 không?",
+      "nguon": "bieu:29329200#1",
+      "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+      "vanTay": "aced11d2d7bc21dbe4ffd41e6ac3c48bbcc64d0d3bd87d9edddfbd65257f2ee4"
+    },
+    {
+      "id": "hs:bieu:293293:8101",
+      "nut": "bieu:293293",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Piperonal"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Piperonal\" tại bieu:293293 không?",
+      "nguon": "bieu:293293#1",
+      "trich": "- - Piperonal",
+      "vanTay": "fa5fa044b0c8ae7d8048dde7b9d376d81ac7f1149afcba327c0bfb395a46c47b"
+    },
+    {
+      "id": "hs:bieu:29329300:8101",
+      "nut": "bieu:29329300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293293",
+      "daTri": false,
+      "tap": [
+        "Piperonal"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Piperonal\" tại bieu:29329300 không?",
+      "nguon": "bieu:29329300#1",
+      "trich": "- - Piperonal",
+      "vanTay": "fa5fa044b0c8ae7d8048dde7b9d376d81ac7f1149afcba327c0bfb395a46c47b"
+    },
+    {
+      "id": "hs:bieu:293294:8101",
+      "nut": "bieu:293294",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Safrole"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Safrole\" tại bieu:293294 không?",
+      "nguon": "bieu:293294#1",
+      "trich": "- - Safrole",
+      "vanTay": "baf052006c72518dda5f2854ce501a7601de0f18f35cd03610b4607563761a8a"
+    },
+    {
+      "id": "hs:bieu:29329400:8101",
+      "nut": "bieu:29329400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293294",
+      "daTri": false,
+      "tap": [
+        "Safrole"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Safrole\" tại bieu:29329400 không?",
+      "nguon": "bieu:29329400#1",
+      "trich": "- - Safrole",
+      "vanTay": "baf052006c72518dda5f2854ce501a7601de0f18f35cd03610b4607563761a8a"
+    },
+    {
+      "id": "hs:bieu:293295:8101",
+      "nut": "bieu:293295",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Tetrahydrocannabinols (tất cả các đồng phân)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Tetrahydrocannabinols (tất cả các đồng phân)\" tại bieu:293295 không?",
+      "nguon": "bieu:293295#1",
+      "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+      "vanTay": "10c70cd0fbebaf982bca8a7097dbd802955a43ac6909f649adc8e64fb5065900"
+    },
+    {
+      "id": "hs:bieu:29329500:8101",
+      "nut": "bieu:29329500",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293295",
+      "daTri": false,
+      "tap": [
+        "Tetrahydrocannabinols (tất cả các đồng phân)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Tetrahydrocannabinols (tất cả các đồng phân)\" tại bieu:29329500 không?",
+      "nguon": "bieu:29329500#1",
+      "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+      "vanTay": "10c70cd0fbebaf982bca8a7097dbd802955a43ac6909f649adc8e64fb5065900"
+    },
+    {
+      "id": "hs:bieu:293296:8101",
+      "nut": "bieu:293296",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Carbofuran (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Carbofuran (ISO)\" tại bieu:293296 không?",
+      "nguon": "bieu:293296#1",
+      "trich": "- - Carbofuran (ISO)",
+      "vanTay": "b51173dcaae668770dd1beacc81768509ac4fbb8003a63ffe416f61b393049c6"
+    },
+    {
+      "id": "hs:bieu:29329600:8101",
+      "nut": "bieu:29329600",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293296",
+      "daTri": false,
+      "tap": [
+        "Carbofuran (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Carbofuran (ISO)\" tại bieu:29329600 không?",
+      "nguon": "bieu:29329600#1",
+      "trich": "- - Carbofuran (ISO)",
+      "vanTay": "b51173dcaae668770dd1beacc81768509ac4fbb8003a63ffe416f61b393049c6"
+    },
+    {
+      "id": "hs:bieu:293299:8101",
+      "nut": "bieu:293299",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Isosafrole"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Isosafrole\" (bị loại trừ khỏi nhánh Loại khác bieu:293299) không?",
+      "nguon": "bieu:293291#1",
+      "trich": "- - Isosafrole",
+      "vanTay": "ec1922f40b5707be823f9b9e7f4a4ad5c305d69a788338d6ac4d994c79a0e438"
+    },
+    {
+      "id": "hs:bieu:293299:8102",
+      "nut": "bieu:293299",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "1-(1,3-Benzodioxol-5-yl)propan-2-one"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"1-(1,3-Benzodioxol-5-yl)propan-2-one\" (bị loại trừ khỏi nhánh Loại khác bieu:293299) không?",
+      "nguon": "bieu:293292#1",
+      "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+      "vanTay": "aced11d2d7bc21dbe4ffd41e6ac3c48bbcc64d0d3bd87d9edddfbd65257f2ee4"
+    },
+    {
+      "id": "hs:bieu:293299:8103",
+      "nut": "bieu:293299",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Piperonal"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Piperonal\" (bị loại trừ khỏi nhánh Loại khác bieu:293299) không?",
+      "nguon": "bieu:293293#1",
+      "trich": "- - Piperonal",
+      "vanTay": "fa5fa044b0c8ae7d8048dde7b9d376d81ac7f1149afcba327c0bfb395a46c47b"
+    },
+    {
+      "id": "hs:bieu:293299:8104",
+      "nut": "bieu:293299",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Safrole"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Safrole\" (bị loại trừ khỏi nhánh Loại khác bieu:293299) không?",
+      "nguon": "bieu:293294#1",
+      "trich": "- - Safrole",
+      "vanTay": "baf052006c72518dda5f2854ce501a7601de0f18f35cd03610b4607563761a8a"
+    },
+    {
+      "id": "hs:bieu:293299:8105",
+      "nut": "bieu:293299",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Tetrahydrocannabinols (tất cả các đồng phân)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Tetrahydrocannabinols (tất cả các đồng phân)\" (bị loại trừ khỏi nhánh Loại khác bieu:293299) không?",
+      "nguon": "bieu:293295#1",
+      "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+      "vanTay": "10c70cd0fbebaf982bca8a7097dbd802955a43ac6909f649adc8e64fb5065900"
+    },
+    {
+      "id": "hs:bieu:293299:8106",
+      "nut": "bieu:293299",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29329",
+      "daTri": false,
+      "tap": [
+        "Carbofuran (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Carbofuran (ISO)\" (bị loại trừ khỏi nhánh Loại khác bieu:293299) không?",
+      "nguon": "bieu:293296#1",
+      "trich": "- - Carbofuran (ISO)",
+      "vanTay": "b51173dcaae668770dd1beacc81768509ac4fbb8003a63ffe416f61b393049c6"
+    },
+    {
+      "id": "hs:bieu:29329900:8101",
+      "nut": "bieu:29329900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29329900 không?",
+      "nguon": "bieu:29329900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:293211",
+      "maSo": "293211",
+      "cap": 6,
+      "ten": "- - Tetrahydrofuran",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293211: Tetrahydrofuran.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321:8101",
+        "hs:bieu:293211:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293211#1",
+          "trich": "- - Tetrahydrofuran",
+          "vanTay": "80d9a17717233ef691a6882f6714487aa1b0148b0353751e17e4afca7095a293"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293212",
+      "maSo": "293212",
+      "cap": 6,
+      "ten": "- - 2-Furaldehyde (furfuraldehyde)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293212: 2-Furaldehyde (furfuraldehyde).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321:8101",
+        "hs:bieu:293212:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293212#1",
+          "trich": "- - 2-Furaldehyde (furfuraldehyde)",
+          "vanTay": "575a1f7ceded73f10ddb7bdff1ca234d83af4e52c82c57247a47e80136aa3b18"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293213",
+      "maSo": "293213",
+      "cap": 6,
+      "ten": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293213: Furfuryl alcohol và tetrahydrofurfuryl alcohol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321:8101",
+        "hs:bieu:293213:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293213#1",
+          "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+          "vanTay": "cbc825326c45bba2f81aa2289f98ac8620e3eb56950342ba9580700b023a1745"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293214",
+      "maSo": "293214",
+      "cap": 6,
+      "ten": "- - Sucralose",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293214: Sucralose.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321:8101",
+        "hs:bieu:293214:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293214#1",
+          "trich": "- - Sucralose",
+          "vanTay": "e5e7af72b295abba5975f048499619e5481ae8752fea525a2d8f3e53f9a6efb2"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293219",
+      "maSo": "293219",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (293219) cho các hợp chất thuộc bieu:29321 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321:8101",
+        "hs:bieu:293219:8101",
+        "hs:bieu:293219:8102",
+        "hs:bieu:293219:8103",
+        "hs:bieu:293219:8104"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:293211",
+          "maSo": "293211",
+          "lyDo": "Không thuộc loại: Tetrahydrofuran",
+          "canCu": [
+            {
+              "idCau": "bieu:293211#1",
+              "trich": "- - Tetrahydrofuran",
+              "vanTay": "80d9a17717233ef691a6882f6714487aa1b0148b0353751e17e4afca7095a293"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293212",
+          "maSo": "293212",
+          "lyDo": "Không thuộc loại: 2-Furaldehyde (furfuraldehyde)",
+          "canCu": [
+            {
+              "idCau": "bieu:293212#1",
+              "trich": "- - 2-Furaldehyde (furfuraldehyde)",
+              "vanTay": "575a1f7ceded73f10ddb7bdff1ca234d83af4e52c82c57247a47e80136aa3b18"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293213",
+          "maSo": "293213",
+          "lyDo": "Không thuộc loại: Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+          "canCu": [
+            {
+              "idCau": "bieu:293213#1",
+              "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+              "vanTay": "cbc825326c45bba2f81aa2289f98ac8620e3eb56950342ba9580700b023a1745"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293214",
+          "maSo": "293214",
+          "lyDo": "Không thuộc loại: Sucralose",
+          "canCu": [
+            {
+              "idCau": "bieu:293214#1",
+              "trich": "- - Sucralose",
+              "vanTay": "e5e7af72b295abba5975f048499619e5481ae8752fea525a2d8f3e53f9a6efb2"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:293219#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293220",
+      "maSo": "293220",
+      "cap": 6,
+      "ten": "- Lactones:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293220: Lactones.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293220:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293220#1",
+          "trich": "- Lactones:",
+          "vanTay": "3468fbc198764c9cfb1f235841d1ab7ece234b31ff66b4e332078dedebf8c74c"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293291",
+      "maSo": "293291",
+      "cap": 6,
+      "ten": "- - Isosafrole",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293291: Isosafrole.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329:8102",
+        "hs:bieu:29329:8101",
+        "hs:bieu:293291:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293291#1",
+          "trich": "- - Isosafrole",
+          "vanTay": "ec1922f40b5707be823f9b9e7f4a4ad5c305d69a788338d6ac4d994c79a0e438"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293292",
+      "maSo": "293292",
+      "cap": 6,
+      "ten": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293292: 1-(1,3-Benzodioxol-5-yl)propan-2-one.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329:8102",
+        "hs:bieu:29329:8101",
+        "hs:bieu:293292:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293292#1",
+          "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+          "vanTay": "aced11d2d7bc21dbe4ffd41e6ac3c48bbcc64d0d3bd87d9edddfbd65257f2ee4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293293",
+      "maSo": "293293",
+      "cap": 6,
+      "ten": "- - Piperonal",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293293: Piperonal.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329:8102",
+        "hs:bieu:29329:8101",
+        "hs:bieu:293293:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293293#1",
+          "trich": "- - Piperonal",
+          "vanTay": "fa5fa044b0c8ae7d8048dde7b9d376d81ac7f1149afcba327c0bfb395a46c47b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293294",
+      "maSo": "293294",
+      "cap": 6,
+      "ten": "- - Safrole",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293294: Safrole.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329:8102",
+        "hs:bieu:29329:8101",
+        "hs:bieu:293294:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293294#1",
+          "trich": "- - Safrole",
+          "vanTay": "baf052006c72518dda5f2854ce501a7601de0f18f35cd03610b4607563761a8a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293295",
+      "maSo": "293295",
+      "cap": 6,
+      "ten": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293295: Tetrahydrocannabinols (tất cả các đồng phân).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329:8102",
+        "hs:bieu:29329:8101",
+        "hs:bieu:293295:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293295#1",
+          "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+          "vanTay": "10c70cd0fbebaf982bca8a7097dbd802955a43ac6909f649adc8e64fb5065900"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293296",
+      "maSo": "293296",
+      "cap": 6,
+      "ten": "- - Carbofuran (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 293296: Carbofuran (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329:8102",
+        "hs:bieu:29329:8101",
+        "hs:bieu:293296:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293296#1",
+          "trich": "- - Carbofuran (ISO)",
+          "vanTay": "b51173dcaae668770dd1beacc81768509ac4fbb8003a63ffe416f61b393049c6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293299",
+      "maSo": "293299",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (293299) cho các hợp chất thuộc bieu:29329 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329:8102",
+        "hs:bieu:29329:8101",
+        "hs:bieu:293299:8101",
+        "hs:bieu:293299:8102",
+        "hs:bieu:293299:8103",
+        "hs:bieu:293299:8104",
+        "hs:bieu:293299:8105",
+        "hs:bieu:293299:8106"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:293291",
+          "maSo": "293291",
+          "lyDo": "Không thuộc loại: Isosafrole",
+          "canCu": [
+            {
+              "idCau": "bieu:293291#1",
+              "trich": "- - Isosafrole",
+              "vanTay": "ec1922f40b5707be823f9b9e7f4a4ad5c305d69a788338d6ac4d994c79a0e438"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293292",
+          "maSo": "293292",
+          "lyDo": "Không thuộc loại: 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+          "canCu": [
+            {
+              "idCau": "bieu:293292#1",
+              "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+              "vanTay": "aced11d2d7bc21dbe4ffd41e6ac3c48bbcc64d0d3bd87d9edddfbd65257f2ee4"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293293",
+          "maSo": "293293",
+          "lyDo": "Không thuộc loại: Piperonal",
+          "canCu": [
+            {
+              "idCau": "bieu:293293#1",
+              "trich": "- - Piperonal",
+              "vanTay": "fa5fa044b0c8ae7d8048dde7b9d376d81ac7f1149afcba327c0bfb395a46c47b"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293294",
+          "maSo": "293294",
+          "lyDo": "Không thuộc loại: Safrole",
+          "canCu": [
+            {
+              "idCau": "bieu:293294#1",
+              "trich": "- - Safrole",
+              "vanTay": "baf052006c72518dda5f2854ce501a7601de0f18f35cd03610b4607563761a8a"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293295",
+          "maSo": "293295",
+          "lyDo": "Không thuộc loại: Tetrahydrocannabinols (tất cả các đồng phân)",
+          "canCu": [
+            {
+              "idCau": "bieu:293295#1",
+              "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+              "vanTay": "10c70cd0fbebaf982bca8a7097dbd802955a43ac6909f649adc8e64fb5065900"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:293296",
+          "maSo": "293296",
+          "lyDo": "Không thuộc loại: Carbofuran (ISO)",
+          "canCu": [
+            {
+              "idCau": "bieu:293296#1",
+              "trich": "- - Carbofuran (ISO)",
+              "vanTay": "b51173dcaae668770dd1beacc81768509ac4fbb8003a63ffe416f61b393049c6"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:293299#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29321100",
+      "maSo": "29321100",
+      "cap": 8,
+      "ten": "- - Tetrahydrofuran",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29321100: Tetrahydrofuran.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29321100#1",
+          "trich": "- - Tetrahydrofuran",
+          "vanTay": "80d9a17717233ef691a6882f6714487aa1b0148b0353751e17e4afca7095a293"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29321200",
+      "maSo": "29321200",
+      "cap": 8,
+      "ten": "- - 2-Furaldehyde (furfuraldehyde)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29321200: 2-Furaldehyde (furfuraldehyde).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29321200#1",
+          "trich": "- - 2-Furaldehyde (furfuraldehyde)",
+          "vanTay": "575a1f7ceded73f10ddb7bdff1ca234d83af4e52c82c57247a47e80136aa3b18"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29321300",
+      "maSo": "29321300",
+      "cap": 8,
+      "ten": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29321300: Furfuryl alcohol và tetrahydrofurfuryl alcohol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29321300#1",
+          "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol",
+          "vanTay": "cbc825326c45bba2f81aa2289f98ac8620e3eb56950342ba9580700b023a1745"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29321400",
+      "maSo": "29321400",
+      "cap": 8,
+      "ten": "- - Sucralose",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29321400: Sucralose.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29321400#1",
+          "trich": "- - Sucralose",
+          "vanTay": "e5e7af72b295abba5975f048499619e5481ae8752fea525a2d8f3e53f9a6efb2"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29321900",
+      "maSo": "29321900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29321900) cho các hợp chất thuộc bieu:293219 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29321900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29321900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29322010",
+      "maSo": "29322010",
+      "cap": 8,
+      "ten": "- - Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29322010: Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29322010:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29322010#1",
+          "trich": "- - Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins",
+          "vanTay": "99691e00d785c7b13b5bd366627589cc31f3ab266b8289cca7b8d56a285d24c1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29322090",
+      "maSo": "29322090",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29322090) cho các hợp chất thuộc bieu:293220 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29322090:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29322010",
+          "maSo": "29322010",
+          "lyDo": "Không thuộc loại: Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins",
+          "canCu": [
+            {
+              "idCau": "bieu:29322010#1",
+              "trich": "- - Coumarin (1,2-Benzopyrone), methylcoumarins và ethylcoumarins",
+              "vanTay": "99691e00d785c7b13b5bd366627589cc31f3ab266b8289cca7b8d56a285d24c1"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29322090#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29329100",
+      "maSo": "29329100",
+      "cap": 8,
+      "ten": "- - Isosafrole",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29329100: Isosafrole.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29329100#1",
+          "trich": "- - Isosafrole",
+          "vanTay": "ec1922f40b5707be823f9b9e7f4a4ad5c305d69a788338d6ac4d994c79a0e438"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29329200",
+      "maSo": "29329200",
+      "cap": 8,
+      "ten": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29329200: 1-(1,3-Benzodioxol-5-yl)propan-2-one.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29329200#1",
+          "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one",
+          "vanTay": "aced11d2d7bc21dbe4ffd41e6ac3c48bbcc64d0d3bd87d9edddfbd65257f2ee4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29329300",
+      "maSo": "29329300",
+      "cap": 8,
+      "ten": "- - Piperonal",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29329300: Piperonal.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29329300#1",
+          "trich": "- - Piperonal",
+          "vanTay": "fa5fa044b0c8ae7d8048dde7b9d376d81ac7f1149afcba327c0bfb395a46c47b"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29329400",
+      "maSo": "29329400",
+      "cap": 8,
+      "ten": "- - Safrole",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29329400: Safrole.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29329400#1",
+          "trich": "- - Safrole",
+          "vanTay": "baf052006c72518dda5f2854ce501a7601de0f18f35cd03610b4607563761a8a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29329500",
+      "maSo": "29329500",
+      "cap": 8,
+      "ten": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29329500: Tetrahydrocannabinols (tất cả các đồng phân).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329500:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29329500#1",
+          "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)",
+          "vanTay": "10c70cd0fbebaf982bca8a7097dbd802955a43ac6909f649adc8e64fb5065900"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29329600",
+      "maSo": "29329600",
+      "cap": 8,
+      "ten": "- - Carbofuran (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2932 thỏa mãn trực tiếp mô tả của mã 29329600: Carbofuran (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329600:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29329600#1",
+          "trich": "- - Carbofuran (ISO)",
+          "vanTay": "b51173dcaae668770dd1beacc81768509ac4fbb8003a63ffe416f61b393049c6"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29329900",
+      "maSo": "29329900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29329900) cho các hợp chất thuộc bieu:293299 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29329900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29329900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

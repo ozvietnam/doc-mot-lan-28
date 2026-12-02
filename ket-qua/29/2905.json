@@ -1,0 +1,2890 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2905",
+    "nut": "bieu:2905",
+    "chuong": "29",
+    "ten": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "2f76b41aa91c787e3fcf598218c0a72add9d35d4992cbb6ba1ec336ac4ecaf07",
+    "canCu": [
+      {
+        "idCau": "bieu:2905#1",
+        "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+        "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2905:ct:1#1",
+        "trich": "Những rượu mạch hở là những dẫn xuất của hydrocarbon mạch hở thu được bằng việc thay thế 1 hay nhiều nguyên tử hydro bằng nhóm hydroxyl.",
+        "vanTay": "306556cfaa9e21e79ed7e23f42819458833ceb83ffa4a24e3a152e4d8686cebb"
+      },
+      {
+        "idCau": "nhom:2905:ct:1#2",
+        "trich": "Chúng là các hợp chất oxy hóa khi phản ứng với axit tạo ra hợp chất là các este.",
+        "vanTay": "e799ad44667a0b29cb415215b6b8677b04cc5f363541bb8781f1fdea83ad0847"
+      },
+      {
+        "idCau": "nhom:2905:ct:10#1",
+        "trich": "(5) Các hexanol và heptanol (rượu hexyl và heptyl).",
+        "vanTay": "73822acb7754180fd7caeeb23ade9bf7e1649d08d8f86c0c831d2702f07f5c3d"
+      },
+      {
+        "idCau": "nhom:2905:ct:11#1",
+        "trich": "(6) Octanol (rượu octyl) và các đồng phân của nó.",
+        "vanTay": "673152ad00d75a4977e1f132ddae36ae35e641f4dc17153db4f27bcab35ec68a"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.05 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2905:ct:1#1",
+            "trich": "Những rượu mạch hở là những dẫn xuất của hydrocarbon mạch hở thu được bằng việc thay thế 1 hay nhiều nguyên tử hydro bằng nhóm hydroxyl.",
+            "vanTay": "306556cfaa9e21e79ed7e23f42819458833ceb83ffa4a24e3a152e4d8686cebb"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nhóm này không bao gồm các rượu béo có độ tinh khiết dưới 90% (tính theo trọng lượng của sản phẩm khô) (nhóm 38.23).",
+        "dich": "bieu:3823",
+        "canCu": [
+          {
+            "idCau": "nhom:2905:ct:13#1",
+            "trich": "Nhóm này không bao gồm các rượu béo có độ tinh khiết dưới 90% (tính theo trọng lượng của sản phẩm khô) (nhóm 38.23).",
+            "vanTay": "3fbb299bc26aa0136d3015a6ba7cdee3f4efe13f5b34e5ecc0134c171068d98d"
+          }
+        ]
+      },
+      {
+        "moTa": "Glyxerin có độ tinh khiết thấp hơn (glyxerin thô) bị loại trừ (nhóm 15.20).",
+        "dich": "bieu:1520",
+        "canCu": [
+          {
+            "idCau": "nhom:2905:ct:26#2",
+            "trich": "Glyxerin có độ tinh khiết thấp hơn (glyxerin thô) bị loại trừ (nhóm 15.20).",
+            "vanTay": "7f65d5c121e412d1bf612cd657a62f1b603f71837d9276b493a1862ea42604e0"
+          }
+        ]
+      },
+      {
+        "moTa": "Nhóm này loại trừ sorbitol của nhóm 38.24.",
+        "dich": "bieu:3824",
+        "canCu": [
+          {
+            "idCau": "nhom:2905:ct:32#1",
+            "trich": "Nhóm này loại trừ sorbitol của nhóm 38.24.",
+            "vanTay": "0285a4af30859b30b7b4d44ac1aba97c0ff6c5bbd265f116292220cc03f490c3"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "3204",
+        "tenNhom": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.05 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 32.04 (Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:3204#1",
+            "trich": "Chất màu hữu cơ tổng hợp, đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu hữu cơ tổng hợp; các sản phẩm hữu cơ tổng hợp được dùng như tác nhân tăng sáng huỳnh quang hoặc như các chất phát quang, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "f910e7d099b8896045e03c531587b7157b4172f1e7685d7a4f58a93366bed231"
+          }
+        ]
+      },
+      {
+        "nhom": "2712",
+        "tenNhom": "Vazơlin (petroleum jelly); sáp parafin, sáp dầu lửa vi tinh thể, sáp than cám, ozokerite, sáp than non, sáp than bùn, sáp khoáng khác, và sản phẩm tương tự thu được từ quy trình tổng hợp hoặc quy trình khác, đã hoặc chưa nhuộm màu",
+        "phanRanh": "Nhóm 29.05 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 27.12 (Vazơlin (petroleum jelly); sáp parafin, sáp dầu lửa vi tinh thể, sáp than cám, ozokerite, sáp than non, sáp than bùn, sáp khoáng khác, và sản phẩm tương tự thu được từ quy trình tổng hợp hoặc quy trình khác, đã hoặc chưa nhuộm màu) gồm các sản phẩm thuộc Chương 27 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:2712#1",
+            "trich": "Vazơlin (petroleum jelly); sáp parafin, sáp dầu lửa vi tinh thể, sáp than cám, ozokerite, sáp than non, sáp than bùn, sáp khoáng khác, và sản phẩm tương tự thu được từ quy trình tổng hợp hoặc quy trình khác, đã hoặc chưa nhuộm màu",
+            "vanTay": "2c64e4d4a71e5d0ba26aa7cd8f7d02fbfe03bddb203f7a6bf9aa482c06edd74d"
+          }
+        ]
+      },
+      {
+        "nhom": "2901",
+        "tenNhom": "Hydrocarbon mạch hở",
+        "phanRanh": "Trong Chương 29, nhóm 29.05 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.01 (Hydrocarbon mạch hở) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:2901#1",
+            "trich": "Hydrocarbon mạch hở",
+            "vanTay": "17801a2890ae301c8662ec908a03a180426632f27a9bbc7903a4f2d4ebba8586"
+          }
+        ]
+      },
+      {
+        "nhom": "2909",
+        "tenNhom": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.05 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.09 (Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:2909#1",
+            "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "2d576a6cc7eafd2684dd7002d6ccda332bf05898ecfab700543da7be246e35bd"
+          }
+        ]
+      },
+      {
+        "nhom": "2915",
+        "tenNhom": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+        "phanRanh": "Trong Chương 29, nhóm 29.05 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.15 (Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:2915#1",
+            "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+            "vanTay": "6ead780e63c2d44eab514bf675549c1f6a538f7c26d0eaa643c04a4dc66da910"
+          }
+        ]
+      },
+      {
+        "nhom": "3207",
+        "tenNhom": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+        "phanRanh": "Nhóm 29.05 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 32.07 (Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:3207#1",
+            "trich": "Thuốc màu đã pha chế, các chất cản quang đã pha chế và các loại màu đã pha chế, các chất men kính và men sứ, men sành (slips), các chất láng bóng dạng lỏng và các chế phẩm tương tự, loại dùng trong công nghiệp gốm sứ, tráng men hoặc thủy tinh; frit thủy tinh và thủy tinh khác, ở dạng bột, hạt hoặc vẩy",
+            "vanTay": "3f7a09787ba60918421666c43b82c432c804033bba941a8dbb94a41aa73f5548"
+          }
+        ]
+      },
+      {
+        "nhom": "3805",
+        "tenNhom": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu",
+        "phanRanh": "Nhóm 29.05 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 38.05 (Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu) gồm các sản phẩm thuộc Chương 38 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:3805#1",
+            "trich": "Dầu turpentine gôm, dầu turpentine gỗ hoặc dầu turpentine sulphate và các loại dầu terpenic khác được sản xuất bằng phương pháp chưng cất hoặc xử lý cách khác từ gỗ cây lá kim; dipentene thô; turpentine sulphit và para-cymene thô khác; dầu thông có chứa alpha-terpineol như thành phần chủ yếu",
+            "vanTay": "c250e005f0e8979a594556623525c66eba95afbe7b93beb7b23a2907edf1d98d"
+          }
+        ]
+      },
+      {
+        "nhom": "2912",
+        "tenNhom": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+        "phanRanh": "Trong Chương 29, nhóm 29.05 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.12 (Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:2912#1",
+            "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+            "vanTay": "d0413affd80624798b81a5760b82e19753ff1ddafdc07f5656a94ec4e449bd78"
+          }
+        ]
+      },
+      {
+        "nhom": "2916",
+        "tenNhom": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.05 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) và nhóm 29.16 (Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:2916#1",
+            "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "e55d4e3db1fce5ca59ade47389001b4a798a6b626db97e37cf50295c48f1990d"
+          }
+        ]
+      },
+      {
+        "nhom": "3814",
+        "tenNhom": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+        "phanRanh": "Nhóm 29.05 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" theo Chú giải 1 Chương 29; còn nhóm 38.14 (Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế) gồm các sản phẩm thuộc Chương 38 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:3814#1",
+            "trich": "Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+            "vanTay": "cd8d21d81010bb15ad21e6e8c0e1c161478127b46da07759e770312702faf57b"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "9015",
+        "tenNhom": "Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa",
+        "lyDo": "Nhóm 9015 (Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa) thuộc Chương 90 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2905 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:9015#1",
+            "trich": "Thiết bị và dụng cụ dùng để quan trắc (kể cả quan trắc ảnh), dùng cho thủy văn học, hải dương học, thủy học, khí tượng học hoặc địa lý học, trừ la bàn; máy đo xa",
+            "vanTay": "1d6008365cd376652d686d2d9d98a07cf50f57336e22ac02a22e1134f7466635"
+          }
+        ]
+      },
+      {
+        "nhom": "7403",
+        "tenNhom": "Đồng tinh luyện và hợp kim đồng, chưa gia công",
+        "lyDo": "Nhóm 7403 (Đồng tinh luyện và hợp kim đồng, chưa gia công) thuộc Chương 74 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2905 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:7403#1",
+            "trich": "Đồng tinh luyện và hợp kim đồng, chưa gia công",
+            "vanTay": "294e3238e7c6cbab3dd288d1074a9ca6b0f3097462d95181cf5b0cf0bf5c0486"
+          }
+        ]
+      },
+      {
+        "nhom": "7402",
+        "tenNhom": "Đồng chưa tinh luyện; a-nốt đồng dùng cho điện phân tinh luyện",
+        "lyDo": "Nhóm 7402 (Đồng chưa tinh luyện; a-nốt đồng dùng cho điện phân tinh luyện) thuộc Chương 74 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2905 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          },
+          {
+            "idCau": "bieu:7402#1",
+            "trich": "Đồng chưa tinh luyện; a-nốt đồng dùng cho điện phân tinh luyện",
+            "vanTay": "7a71f2436019f7d720d689dd43d407223586d323d6c2b0f65bbf03399d161838"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2905",
+        "truc": "Phân nhánh cấp dưới của bieu:2905 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29051",
+          "bieu:29052",
+          "bieu:29053",
+          "bieu:29054",
+          "bieu:29055"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29051#1",
+            "trich": "- Rượu no đơn chức:",
+            "vanTay": "0eef415f2e46f31286da2cd4d9757caf95e877bb0feceddf3fc9f383aef37a0a"
+          },
+          {
+            "idCau": "bieu:29052#1",
+            "trich": "- Rượu đơn chức chưa no:",
+            "vanTay": "d140b3dfa8fa4e8271e4455088a96d6271005e328b28e26658900bac666745d6"
+          },
+          {
+            "idCau": "bieu:29053#1",
+            "trich": "- Rượu hai chức:",
+            "vanTay": "3ea57865eadd1da2e3a5c3fce01b2ce6894f557884d5c44015263fe9af289eb7"
+          },
+          {
+            "idCau": "bieu:29054#1",
+            "trich": "- Rượu đa chức khác:",
+            "vanTay": "6e95fa3a4f1dfc7b0721218adec66abeb86df19f8680a8fefbdf4521c6e0c61d"
+          },
+          {
+            "idCau": "bieu:29055#1",
+            "trich": "- Các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của rượu mạch hở:",
+            "vanTay": "dd41fcf815f94d767ddc6f3f4ccf67e0a75198656cb8afee2735c9759a3989d0"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29051",
+        "truc": "Phân nhánh cấp dưới của bieu:29051 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:290511",
+          "bieu:290512",
+          "bieu:290513",
+          "bieu:290514",
+          "bieu:290516",
+          "bieu:290517",
+          "bieu:290519"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:290511#1",
+            "trich": "- - Metanol (rượu metylic)",
+            "vanTay": "fc8259e657c40ecc2544163bfb38b82e4ee93bf31d8b2d467f46720ff1037f4a"
+          },
+          {
+            "idCau": "bieu:290512#1",
+            "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+            "vanTay": "f9ff17cc5d3a11ea909f5c3e5dc805791789fcd6ab71d28bbadb8e29cf9c3ef1"
+          },
+          {
+            "idCau": "bieu:290513#1",
+            "trich": "- - Butan-1-ol (rượu n-butylic)",
+            "vanTay": "4c3f71d22dc925a445cf183ba4dbdcd206af21aa52b024a1c4251bcf02e640ed"
+          },
+          {
+            "idCau": "bieu:290514#1",
+            "trich": "- - Butanol khác",
+            "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+          },
+          {
+            "idCau": "bieu:290516#1",
+            "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+            "vanTay": "0f3cd19ef2655ad1e017cf3ea789eed4c45cd7c087aaa7df2c3c7e048b40027e"
+          },
+          {
+            "idCau": "bieu:290517#1",
+            "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+            "vanTay": "5b55b74b2fe54e987330215b022d20b8821f5de874c0da2923e662f2fda303fc"
+          },
+          {
+            "idCau": "bieu:290519#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290511",
+        "truc": "Phân nhánh cấp dưới của bieu:290511 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29051100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29051100#1",
+            "trich": "- - Metanol (rượu metylic)",
+            "vanTay": "fc8259e657c40ecc2544163bfb38b82e4ee93bf31d8b2d467f46720ff1037f4a"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290512",
+        "truc": "Phân nhánh cấp dưới của bieu:290512 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29051200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29051200#1",
+            "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+            "vanTay": "f9ff17cc5d3a11ea909f5c3e5dc805791789fcd6ab71d28bbadb8e29cf9c3ef1"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290513",
+        "truc": "Phân nhánh cấp dưới của bieu:290513 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29051300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29051300#1",
+            "trich": "- - Butan-1-ol (rượu n-butylic)",
+            "vanTay": "4c3f71d22dc925a445cf183ba4dbdcd206af21aa52b024a1c4251bcf02e640ed"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290514",
+        "truc": "Phân nhánh cấp dưới của bieu:290514 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29051400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29051400#1",
+            "trich": "- - Butanol khác",
+            "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290516",
+        "truc": "Phân nhánh cấp dưới của bieu:290516 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29051600"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29051600#1",
+            "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+            "vanTay": "0f3cd19ef2655ad1e017cf3ea789eed4c45cd7c087aaa7df2c3c7e048b40027e"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290517",
+        "truc": "Phân nhánh cấp dưới của bieu:290517 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29051700"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29051700#1",
+            "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+            "vanTay": "5b55b74b2fe54e987330215b022d20b8821f5de874c0da2923e662f2fda303fc"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290519",
+        "truc": "Phân nhánh cấp dưới của bieu:290519 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29051900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29051900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29052",
+        "truc": "Phân nhánh cấp dưới của bieu:29052 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:290522",
+          "bieu:290529"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:290522#1",
+            "trich": "- - Rượu tecpen mạch hở",
+            "vanTay": "762510734e4e566473bbab68f6bf8789a2cd95b9ac3d9f1cb4c5b7dc61b2f128"
+          },
+          {
+            "idCau": "bieu:290529#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290522",
+        "truc": "Phân nhánh cấp dưới của bieu:290522 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29052200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29052200#1",
+            "trich": "- - Rượu tecpen mạch hở",
+            "vanTay": "762510734e4e566473bbab68f6bf8789a2cd95b9ac3d9f1cb4c5b7dc61b2f128"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290529",
+        "truc": "Phân nhánh cấp dưới của bieu:290529 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29052900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29052900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29053",
+        "truc": "Phân nhánh cấp dưới của bieu:29053 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:290531",
+          "bieu:290532",
+          "bieu:290539"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:290531#1",
+            "trich": "- - Etylen glycol (ethanediol)",
+            "vanTay": "2386270be954d4cd20578f35502a4cc11b740ada40814e0fba30c618eff2d63c"
+          },
+          {
+            "idCau": "bieu:290532#1",
+            "trich": "- - Propylen glycol (propan-1,2-diol)",
+            "vanTay": "c0d8bdb87090f135626c708e969f9b97df8afc1ca14769805ef64a7a636a84ce"
+          },
+          {
+            "idCau": "bieu:290539#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290531",
+        "truc": "Phân nhánh cấp dưới của bieu:290531 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29053100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29053100#1",
+            "trich": "- - Etylen glycol (ethanediol)",
+            "vanTay": "2386270be954d4cd20578f35502a4cc11b740ada40814e0fba30c618eff2d63c"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290532",
+        "truc": "Phân nhánh cấp dưới của bieu:290532 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29053200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29053200#1",
+            "trich": "- - Propylen glycol (propan-1,2-diol)",
+            "vanTay": "c0d8bdb87090f135626c708e969f9b97df8afc1ca14769805ef64a7a636a84ce"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290539",
+        "truc": "Phân nhánh cấp dưới của bieu:290539 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29053900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29053900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29054",
+        "truc": "Phân nhánh cấp dưới của bieu:29054 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:290541",
+          "bieu:290542",
+          "bieu:290543",
+          "bieu:290544",
+          "bieu:290545",
+          "bieu:290549"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:290541#1",
+            "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+            "vanTay": "a7952e994f17a602dc9900bff779d43abb4cf9717fae7d561b5925c56d738f01"
+          },
+          {
+            "idCau": "bieu:290542#1",
+            "trich": "- - Pentaerythritol",
+            "vanTay": "5df9cdea9f9d9290c524d7314a03a4d3ceaa5b79096502ed0deae5f7cc92d960"
+          },
+          {
+            "idCau": "bieu:290543#1",
+            "trich": "- - Mannitol",
+            "vanTay": "db2231dbc03d092fcc767153ef42cfd9ad493e10f3c7cb97ba59a86cb8895d41"
+          },
+          {
+            "idCau": "bieu:290544#1",
+            "trich": "- - D-glucitol (sorbitol)",
+            "vanTay": "ef5b59003fee5c45d634f46c9ea56d68350a4d6933f6c53089079990f34b8123"
+          },
+          {
+            "idCau": "bieu:290545#1",
+            "trich": "- - Glyxerin",
+            "vanTay": "a4bbdce60d56615e62e98d8e207884160800d6a28e01f5753236bd2c91081573"
+          },
+          {
+            "idCau": "bieu:290549#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290541",
+        "truc": "Phân nhánh cấp dưới của bieu:290541 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29054100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29054100#1",
+            "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+            "vanTay": "a7952e994f17a602dc9900bff779d43abb4cf9717fae7d561b5925c56d738f01"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290542",
+        "truc": "Phân nhánh cấp dưới của bieu:290542 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29054200"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29054200#1",
+            "trich": "- - Pentaerythritol",
+            "vanTay": "5df9cdea9f9d9290c524d7314a03a4d3ceaa5b79096502ed0deae5f7cc92d960"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290543",
+        "truc": "Phân nhánh cấp dưới của bieu:290543 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29054300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29054300#1",
+            "trich": "- - Mannitol",
+            "vanTay": "db2231dbc03d092fcc767153ef42cfd9ad493e10f3c7cb97ba59a86cb8895d41"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290544",
+        "truc": "Phân nhánh cấp dưới của bieu:290544 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29054400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29054400#1",
+            "trich": "- - D-glucitol (sorbitol)",
+            "vanTay": "ef5b59003fee5c45d634f46c9ea56d68350a4d6933f6c53089079990f34b8123"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290545",
+        "truc": "Phân nhánh cấp dưới của bieu:290545 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29054500"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29054500#1",
+            "trich": "- - Glyxerin",
+            "vanTay": "a4bbdce60d56615e62e98d8e207884160800d6a28e01f5753236bd2c91081573"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290549",
+        "truc": "Phân nhánh cấp dưới của bieu:290549 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29054900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29054900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29055",
+        "truc": "Phân nhánh cấp dưới của bieu:29055 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:290551",
+          "bieu:290559"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:290551#1",
+            "trich": "- - Ethchlorvynol (INN)",
+            "vanTay": "e56d37bf6e1b04663beb82e886d6c9db5d829b479479bc4281773e9210b922a9"
+          },
+          {
+            "idCau": "bieu:290559#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290551",
+        "truc": "Phân nhánh cấp dưới của bieu:290551 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29055100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29055100#1",
+            "trich": "- - Ethchlorvynol (INN)",
+            "vanTay": "e56d37bf6e1b04663beb82e886d6c9db5d829b479479bc4281773e9210b922a9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:290559",
+        "truc": "Phân nhánh cấp dưới của bieu:290559 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29055900"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29055900#1",
+            "trich": "- - Loại khác",
+            "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2905:8101",
+      "nut": "bieu:2905",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng\" tại bieu:2905 không?",
+      "nguon": "bieu:2905#1",
+      "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+      "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+    },
+    {
+      "id": "hs:bieu:29051:8101",
+      "nut": "bieu:29051",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2905",
+      "daTri": false,
+      "tap": [
+        "Rượu no đơn chức"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu no đơn chức\" tại bieu:29051 không?",
+      "nguon": "bieu:29051#1",
+      "trich": "- Rượu no đơn chức:",
+      "vanTay": "0eef415f2e46f31286da2cd4d9757caf95e877bb0feceddf3fc9f383aef37a0a"
+    },
+    {
+      "id": "hs:bieu:290511:8101",
+      "nut": "bieu:290511",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Metanol (rượu metylic)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Metanol (rượu metylic)\" tại bieu:290511 không?",
+      "nguon": "bieu:290511#1",
+      "trich": "- - Metanol (rượu metylic)",
+      "vanTay": "fc8259e657c40ecc2544163bfb38b82e4ee93bf31d8b2d467f46720ff1037f4a"
+    },
+    {
+      "id": "hs:bieu:29051100:8101",
+      "nut": "bieu:29051100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290511",
+      "daTri": false,
+      "tap": [
+        "Metanol (rượu metylic)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Metanol (rượu metylic)\" tại bieu:29051100 không?",
+      "nguon": "bieu:29051100#1",
+      "trich": "- - Metanol (rượu metylic)",
+      "vanTay": "fc8259e657c40ecc2544163bfb38b82e4ee93bf31d8b2d467f46720ff1037f4a"
+    },
+    {
+      "id": "hs:bieu:290512:8101",
+      "nut": "bieu:290512",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)\" tại bieu:290512 không?",
+      "nguon": "bieu:290512#1",
+      "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+      "vanTay": "f9ff17cc5d3a11ea909f5c3e5dc805791789fcd6ab71d28bbadb8e29cf9c3ef1"
+    },
+    {
+      "id": "hs:bieu:29051200:8101",
+      "nut": "bieu:29051200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290512",
+      "daTri": false,
+      "tap": [
+        "Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)\" tại bieu:29051200 không?",
+      "nguon": "bieu:29051200#1",
+      "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+      "vanTay": "f9ff17cc5d3a11ea909f5c3e5dc805791789fcd6ab71d28bbadb8e29cf9c3ef1"
+    },
+    {
+      "id": "hs:bieu:290513:8101",
+      "nut": "bieu:290513",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Butan-1-ol (rượu n-butylic)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Butan-1-ol (rượu n-butylic)\" tại bieu:290513 không?",
+      "nguon": "bieu:290513#1",
+      "trich": "- - Butan-1-ol (rượu n-butylic)",
+      "vanTay": "4c3f71d22dc925a445cf183ba4dbdcd206af21aa52b024a1c4251bcf02e640ed"
+    },
+    {
+      "id": "hs:bieu:29051300:8101",
+      "nut": "bieu:29051300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290513",
+      "daTri": false,
+      "tap": [
+        "Butan-1-ol (rượu n-butylic)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Butan-1-ol (rượu n-butylic)\" tại bieu:29051300 không?",
+      "nguon": "bieu:29051300#1",
+      "trich": "- - Butan-1-ol (rượu n-butylic)",
+      "vanTay": "4c3f71d22dc925a445cf183ba4dbdcd206af21aa52b024a1c4251bcf02e640ed"
+    },
+    {
+      "id": "hs:bieu:290514:8101",
+      "nut": "bieu:290514",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Butanol khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Butanol khác\" tại bieu:290514 không?",
+      "nguon": "bieu:290514#1",
+      "trich": "- - Butanol khác",
+      "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+    },
+    {
+      "id": "hs:bieu:29051400:8101",
+      "nut": "bieu:29051400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290514",
+      "daTri": false,
+      "tap": [
+        "Butanol khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Butanol khác\" tại bieu:29051400 không?",
+      "nguon": "bieu:29051400#1",
+      "trich": "- - Butanol khác",
+      "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+    },
+    {
+      "id": "hs:bieu:290516:8101",
+      "nut": "bieu:290516",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Octanol (rượu octylic) và đồng phân của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Octanol (rượu octylic) và đồng phân của nó\" tại bieu:290516 không?",
+      "nguon": "bieu:290516#1",
+      "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+      "vanTay": "0f3cd19ef2655ad1e017cf3ea789eed4c45cd7c087aaa7df2c3c7e048b40027e"
+    },
+    {
+      "id": "hs:bieu:29051600:8101",
+      "nut": "bieu:29051600",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290516",
+      "daTri": false,
+      "tap": [
+        "Octanol (rượu octylic) và đồng phân của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Octanol (rượu octylic) và đồng phân của nó\" tại bieu:29051600 không?",
+      "nguon": "bieu:29051600#1",
+      "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+      "vanTay": "0f3cd19ef2655ad1e017cf3ea789eed4c45cd7c087aaa7df2c3c7e048b40027e"
+    },
+    {
+      "id": "hs:bieu:290517:8101",
+      "nut": "bieu:290517",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)\" tại bieu:290517 không?",
+      "nguon": "bieu:290517#1",
+      "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+      "vanTay": "5b55b74b2fe54e987330215b022d20b8821f5de874c0da2923e662f2fda303fc"
+    },
+    {
+      "id": "hs:bieu:29051700:8101",
+      "nut": "bieu:29051700",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290517",
+      "daTri": false,
+      "tap": [
+        "Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)\" tại bieu:29051700 không?",
+      "nguon": "bieu:29051700#1",
+      "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+      "vanTay": "5b55b74b2fe54e987330215b022d20b8821f5de874c0da2923e662f2fda303fc"
+    },
+    {
+      "id": "hs:bieu:290519:8101",
+      "nut": "bieu:290519",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Metanol (rượu metylic)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Metanol (rượu metylic)\" (bị loại trừ khỏi nhánh Loại khác bieu:290519) không?",
+      "nguon": "bieu:290511#1",
+      "trich": "- - Metanol (rượu metylic)",
+      "vanTay": "fc8259e657c40ecc2544163bfb38b82e4ee93bf31d8b2d467f46720ff1037f4a"
+    },
+    {
+      "id": "hs:bieu:290519:8102",
+      "nut": "bieu:290519",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)\" (bị loại trừ khỏi nhánh Loại khác bieu:290519) không?",
+      "nguon": "bieu:290512#1",
+      "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+      "vanTay": "f9ff17cc5d3a11ea909f5c3e5dc805791789fcd6ab71d28bbadb8e29cf9c3ef1"
+    },
+    {
+      "id": "hs:bieu:290519:8103",
+      "nut": "bieu:290519",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Butan-1-ol (rượu n-butylic)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Butan-1-ol (rượu n-butylic)\" (bị loại trừ khỏi nhánh Loại khác bieu:290519) không?",
+      "nguon": "bieu:290513#1",
+      "trich": "- - Butan-1-ol (rượu n-butylic)",
+      "vanTay": "4c3f71d22dc925a445cf183ba4dbdcd206af21aa52b024a1c4251bcf02e640ed"
+    },
+    {
+      "id": "hs:bieu:290519:8104",
+      "nut": "bieu:290519",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Butanol khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Butanol khác\" (bị loại trừ khỏi nhánh Loại khác bieu:290519) không?",
+      "nguon": "bieu:290514#1",
+      "trich": "- - Butanol khác",
+      "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+    },
+    {
+      "id": "hs:bieu:290519:8105",
+      "nut": "bieu:290519",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Octanol (rượu octylic) và đồng phân của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Octanol (rượu octylic) và đồng phân của nó\" (bị loại trừ khỏi nhánh Loại khác bieu:290519) không?",
+      "nguon": "bieu:290516#1",
+      "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+      "vanTay": "0f3cd19ef2655ad1e017cf3ea789eed4c45cd7c087aaa7df2c3c7e048b40027e"
+    },
+    {
+      "id": "hs:bieu:290519:8106",
+      "nut": "bieu:290519",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29051",
+      "daTri": false,
+      "tap": [
+        "Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)\" (bị loại trừ khỏi nhánh Loại khác bieu:290519) không?",
+      "nguon": "bieu:290517#1",
+      "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+      "vanTay": "5b55b74b2fe54e987330215b022d20b8821f5de874c0da2923e662f2fda303fc"
+    },
+    {
+      "id": "hs:bieu:29051900:8101",
+      "nut": "bieu:29051900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29051900 không?",
+      "nguon": "bieu:29051900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29052:8101",
+      "nut": "bieu:29052",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2905",
+      "daTri": false,
+      "tap": [
+        "Rượu đơn chức chưa no"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu đơn chức chưa no\" tại bieu:29052 không?",
+      "nguon": "bieu:29052#1",
+      "trich": "- Rượu đơn chức chưa no:",
+      "vanTay": "d140b3dfa8fa4e8271e4455088a96d6271005e328b28e26658900bac666745d6"
+    },
+    {
+      "id": "hs:bieu:290522:8101",
+      "nut": "bieu:290522",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29052",
+      "daTri": false,
+      "tap": [
+        "Rượu tecpen mạch hở"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu tecpen mạch hở\" tại bieu:290522 không?",
+      "nguon": "bieu:290522#1",
+      "trich": "- - Rượu tecpen mạch hở",
+      "vanTay": "762510734e4e566473bbab68f6bf8789a2cd95b9ac3d9f1cb4c5b7dc61b2f128"
+    },
+    {
+      "id": "hs:bieu:29052200:8101",
+      "nut": "bieu:29052200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290522",
+      "daTri": false,
+      "tap": [
+        "Rượu tecpen mạch hở"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu tecpen mạch hở\" tại bieu:29052200 không?",
+      "nguon": "bieu:29052200#1",
+      "trich": "- - Rượu tecpen mạch hở",
+      "vanTay": "762510734e4e566473bbab68f6bf8789a2cd95b9ac3d9f1cb4c5b7dc61b2f128"
+    },
+    {
+      "id": "hs:bieu:290529:8101",
+      "nut": "bieu:290529",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29052",
+      "daTri": false,
+      "tap": [
+        "Rượu tecpen mạch hở"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Rượu tecpen mạch hở\" (bị loại trừ khỏi nhánh Loại khác bieu:290529) không?",
+      "nguon": "bieu:290522#1",
+      "trich": "- - Rượu tecpen mạch hở",
+      "vanTay": "762510734e4e566473bbab68f6bf8789a2cd95b9ac3d9f1cb4c5b7dc61b2f128"
+    },
+    {
+      "id": "hs:bieu:29052900:8101",
+      "nut": "bieu:29052900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29052900 không?",
+      "nguon": "bieu:29052900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29053:8101",
+      "nut": "bieu:29053",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2905",
+      "daTri": false,
+      "tap": [
+        "Rượu hai chức"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu hai chức\" tại bieu:29053 không?",
+      "nguon": "bieu:29053#1",
+      "trich": "- Rượu hai chức:",
+      "vanTay": "3ea57865eadd1da2e3a5c3fce01b2ce6894f557884d5c44015263fe9af289eb7"
+    },
+    {
+      "id": "hs:bieu:290531:8101",
+      "nut": "bieu:290531",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29053",
+      "daTri": false,
+      "tap": [
+        "Etylen glycol (ethanediol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Etylen glycol (ethanediol)\" tại bieu:290531 không?",
+      "nguon": "bieu:290531#1",
+      "trich": "- - Etylen glycol (ethanediol)",
+      "vanTay": "2386270be954d4cd20578f35502a4cc11b740ada40814e0fba30c618eff2d63c"
+    },
+    {
+      "id": "hs:bieu:29053100:8101",
+      "nut": "bieu:29053100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290531",
+      "daTri": false,
+      "tap": [
+        "Etylen glycol (ethanediol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Etylen glycol (ethanediol)\" tại bieu:29053100 không?",
+      "nguon": "bieu:29053100#1",
+      "trich": "- - Etylen glycol (ethanediol)",
+      "vanTay": "2386270be954d4cd20578f35502a4cc11b740ada40814e0fba30c618eff2d63c"
+    },
+    {
+      "id": "hs:bieu:290532:8101",
+      "nut": "bieu:290532",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29053",
+      "daTri": false,
+      "tap": [
+        "Propylen glycol (propan-1,2-diol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Propylen glycol (propan-1,2-diol)\" tại bieu:290532 không?",
+      "nguon": "bieu:290532#1",
+      "trich": "- - Propylen glycol (propan-1,2-diol)",
+      "vanTay": "c0d8bdb87090f135626c708e969f9b97df8afc1ca14769805ef64a7a636a84ce"
+    },
+    {
+      "id": "hs:bieu:29053200:8101",
+      "nut": "bieu:29053200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290532",
+      "daTri": false,
+      "tap": [
+        "Propylen glycol (propan-1,2-diol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Propylen glycol (propan-1,2-diol)\" tại bieu:29053200 không?",
+      "nguon": "bieu:29053200#1",
+      "trich": "- - Propylen glycol (propan-1,2-diol)",
+      "vanTay": "c0d8bdb87090f135626c708e969f9b97df8afc1ca14769805ef64a7a636a84ce"
+    },
+    {
+      "id": "hs:bieu:290539:8101",
+      "nut": "bieu:290539",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29053",
+      "daTri": false,
+      "tap": [
+        "Etylen glycol (ethanediol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Etylen glycol (ethanediol)\" (bị loại trừ khỏi nhánh Loại khác bieu:290539) không?",
+      "nguon": "bieu:290531#1",
+      "trich": "- - Etylen glycol (ethanediol)",
+      "vanTay": "2386270be954d4cd20578f35502a4cc11b740ada40814e0fba30c618eff2d63c"
+    },
+    {
+      "id": "hs:bieu:290539:8102",
+      "nut": "bieu:290539",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29053",
+      "daTri": false,
+      "tap": [
+        "Propylen glycol (propan-1,2-diol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Propylen glycol (propan-1,2-diol)\" (bị loại trừ khỏi nhánh Loại khác bieu:290539) không?",
+      "nguon": "bieu:290532#1",
+      "trich": "- - Propylen glycol (propan-1,2-diol)",
+      "vanTay": "c0d8bdb87090f135626c708e969f9b97df8afc1ca14769805ef64a7a636a84ce"
+    },
+    {
+      "id": "hs:bieu:29053900:8101",
+      "nut": "bieu:29053900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29053900 không?",
+      "nguon": "bieu:29053900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29054:8101",
+      "nut": "bieu:29054",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2905",
+      "daTri": false,
+      "tap": [
+        "Rượu đa chức khác"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rượu đa chức khác\" tại bieu:29054 không?",
+      "nguon": "bieu:29054#1",
+      "trich": "- Rượu đa chức khác:",
+      "vanTay": "6e95fa3a4f1dfc7b0721218adec66abeb86df19f8680a8fefbdf4521c6e0c61d"
+    },
+    {
+      "id": "hs:bieu:290541:8101",
+      "nut": "bieu:290541",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)\" tại bieu:290541 không?",
+      "nguon": "bieu:290541#1",
+      "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+      "vanTay": "a7952e994f17a602dc9900bff779d43abb4cf9717fae7d561b5925c56d738f01"
+    },
+    {
+      "id": "hs:bieu:29054100:8101",
+      "nut": "bieu:29054100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290541",
+      "daTri": false,
+      "tap": [
+        "2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)\" tại bieu:29054100 không?",
+      "nguon": "bieu:29054100#1",
+      "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+      "vanTay": "a7952e994f17a602dc9900bff779d43abb4cf9717fae7d561b5925c56d738f01"
+    },
+    {
+      "id": "hs:bieu:290542:8101",
+      "nut": "bieu:290542",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "Pentaerythritol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Pentaerythritol\" tại bieu:290542 không?",
+      "nguon": "bieu:290542#1",
+      "trich": "- - Pentaerythritol",
+      "vanTay": "5df9cdea9f9d9290c524d7314a03a4d3ceaa5b79096502ed0deae5f7cc92d960"
+    },
+    {
+      "id": "hs:bieu:29054200:8101",
+      "nut": "bieu:29054200",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290542",
+      "daTri": false,
+      "tap": [
+        "Pentaerythritol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Pentaerythritol\" tại bieu:29054200 không?",
+      "nguon": "bieu:29054200#1",
+      "trich": "- - Pentaerythritol",
+      "vanTay": "5df9cdea9f9d9290c524d7314a03a4d3ceaa5b79096502ed0deae5f7cc92d960"
+    },
+    {
+      "id": "hs:bieu:290543:8101",
+      "nut": "bieu:290543",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "Mannitol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Mannitol\" tại bieu:290543 không?",
+      "nguon": "bieu:290543#1",
+      "trich": "- - Mannitol",
+      "vanTay": "db2231dbc03d092fcc767153ef42cfd9ad493e10f3c7cb97ba59a86cb8895d41"
+    },
+    {
+      "id": "hs:bieu:29054300:8101",
+      "nut": "bieu:29054300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290543",
+      "daTri": false,
+      "tap": [
+        "Mannitol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Mannitol\" tại bieu:29054300 không?",
+      "nguon": "bieu:29054300#1",
+      "trich": "- - Mannitol",
+      "vanTay": "db2231dbc03d092fcc767153ef42cfd9ad493e10f3c7cb97ba59a86cb8895d41"
+    },
+    {
+      "id": "hs:bieu:290544:8101",
+      "nut": "bieu:290544",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "D-glucitol (sorbitol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"D-glucitol (sorbitol)\" tại bieu:290544 không?",
+      "nguon": "bieu:290544#1",
+      "trich": "- - D-glucitol (sorbitol)",
+      "vanTay": "ef5b59003fee5c45d634f46c9ea56d68350a4d6933f6c53089079990f34b8123"
+    },
+    {
+      "id": "hs:bieu:29054400:8101",
+      "nut": "bieu:29054400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290544",
+      "daTri": false,
+      "tap": [
+        "D-glucitol (sorbitol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"D-glucitol (sorbitol)\" tại bieu:29054400 không?",
+      "nguon": "bieu:29054400#1",
+      "trich": "- - D-glucitol (sorbitol)",
+      "vanTay": "ef5b59003fee5c45d634f46c9ea56d68350a4d6933f6c53089079990f34b8123"
+    },
+    {
+      "id": "hs:bieu:290545:8101",
+      "nut": "bieu:290545",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "Glyxerin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Glyxerin\" tại bieu:290545 không?",
+      "nguon": "bieu:290545#1",
+      "trich": "- - Glyxerin",
+      "vanTay": "a4bbdce60d56615e62e98d8e207884160800d6a28e01f5753236bd2c91081573"
+    },
+    {
+      "id": "hs:bieu:29054500:8101",
+      "nut": "bieu:29054500",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290545",
+      "daTri": false,
+      "tap": [
+        "Glyxerin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Glyxerin\" tại bieu:29054500 không?",
+      "nguon": "bieu:29054500#1",
+      "trich": "- - Glyxerin",
+      "vanTay": "a4bbdce60d56615e62e98d8e207884160800d6a28e01f5753236bd2c91081573"
+    },
+    {
+      "id": "hs:bieu:290549:8101",
+      "nut": "bieu:290549",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)\" (bị loại trừ khỏi nhánh Loại khác bieu:290549) không?",
+      "nguon": "bieu:290541#1",
+      "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+      "vanTay": "a7952e994f17a602dc9900bff779d43abb4cf9717fae7d561b5925c56d738f01"
+    },
+    {
+      "id": "hs:bieu:290549:8102",
+      "nut": "bieu:290549",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "Pentaerythritol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Pentaerythritol\" (bị loại trừ khỏi nhánh Loại khác bieu:290549) không?",
+      "nguon": "bieu:290542#1",
+      "trich": "- - Pentaerythritol",
+      "vanTay": "5df9cdea9f9d9290c524d7314a03a4d3ceaa5b79096502ed0deae5f7cc92d960"
+    },
+    {
+      "id": "hs:bieu:290549:8103",
+      "nut": "bieu:290549",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "Mannitol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Mannitol\" (bị loại trừ khỏi nhánh Loại khác bieu:290549) không?",
+      "nguon": "bieu:290543#1",
+      "trich": "- - Mannitol",
+      "vanTay": "db2231dbc03d092fcc767153ef42cfd9ad493e10f3c7cb97ba59a86cb8895d41"
+    },
+    {
+      "id": "hs:bieu:290549:8104",
+      "nut": "bieu:290549",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "D-glucitol (sorbitol)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"D-glucitol (sorbitol)\" (bị loại trừ khỏi nhánh Loại khác bieu:290549) không?",
+      "nguon": "bieu:290544#1",
+      "trich": "- - D-glucitol (sorbitol)",
+      "vanTay": "ef5b59003fee5c45d634f46c9ea56d68350a4d6933f6c53089079990f34b8123"
+    },
+    {
+      "id": "hs:bieu:290549:8105",
+      "nut": "bieu:290549",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29054",
+      "daTri": false,
+      "tap": [
+        "Glyxerin"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Glyxerin\" (bị loại trừ khỏi nhánh Loại khác bieu:290549) không?",
+      "nguon": "bieu:290545#1",
+      "trich": "- - Glyxerin",
+      "vanTay": "a4bbdce60d56615e62e98d8e207884160800d6a28e01f5753236bd2c91081573"
+    },
+    {
+      "id": "hs:bieu:29054900:8101",
+      "nut": "bieu:29054900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29054900 không?",
+      "nguon": "bieu:29054900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    },
+    {
+      "id": "hs:bieu:29055:8101",
+      "nut": "bieu:29055",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2905",
+      "daTri": false,
+      "tap": [
+        "Các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của rượu mạch hở"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của rượu mạch hở\" tại bieu:29055 không?",
+      "nguon": "bieu:29055#1",
+      "trich": "- Các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của rượu mạch hở:",
+      "vanTay": "dd41fcf815f94d767ddc6f3f4ccf67e0a75198656cb8afee2735c9759a3989d0"
+    },
+    {
+      "id": "hs:bieu:290551:8101",
+      "nut": "bieu:290551",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29055",
+      "daTri": false,
+      "tap": [
+        "Ethchlorvynol (INN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Ethchlorvynol (INN)\" tại bieu:290551 không?",
+      "nguon": "bieu:290551#1",
+      "trich": "- - Ethchlorvynol (INN)",
+      "vanTay": "e56d37bf6e1b04663beb82e886d6c9db5d829b479479bc4281773e9210b922a9"
+    },
+    {
+      "id": "hs:bieu:29055100:8101",
+      "nut": "bieu:29055100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_290551",
+      "daTri": false,
+      "tap": [
+        "Ethchlorvynol (INN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Ethchlorvynol (INN)\" tại bieu:29055100 không?",
+      "nguon": "bieu:29055100#1",
+      "trich": "- - Ethchlorvynol (INN)",
+      "vanTay": "e56d37bf6e1b04663beb82e886d6c9db5d829b479479bc4281773e9210b922a9"
+    },
+    {
+      "id": "hs:bieu:290559:8101",
+      "nut": "bieu:290559",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29055",
+      "daTri": false,
+      "tap": [
+        "Ethchlorvynol (INN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Ethchlorvynol (INN)\" (bị loại trừ khỏi nhánh Loại khác bieu:290559) không?",
+      "nguon": "bieu:290551#1",
+      "trich": "- - Ethchlorvynol (INN)",
+      "vanTay": "e56d37bf6e1b04663beb82e886d6c9db5d829b479479bc4281773e9210b922a9"
+    },
+    {
+      "id": "hs:bieu:29055900:8101",
+      "nut": "bieu:29055900",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- - Loại khác\" tại bieu:29055900 không?",
+      "nguon": "bieu:29055900#1",
+      "trich": "- - Loại khác",
+      "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:290511",
+      "maSo": "290511",
+      "cap": 6,
+      "ten": "- - Metanol (rượu metylic)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290511: Metanol (rượu metylic).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051:8101",
+        "hs:bieu:290511:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290511#1",
+          "trich": "- - Metanol (rượu metylic)",
+          "vanTay": "fc8259e657c40ecc2544163bfb38b82e4ee93bf31d8b2d467f46720ff1037f4a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290512",
+      "maSo": "290512",
+      "cap": 6,
+      "ten": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290512: Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051:8101",
+        "hs:bieu:290512:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290512#1",
+          "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+          "vanTay": "f9ff17cc5d3a11ea909f5c3e5dc805791789fcd6ab71d28bbadb8e29cf9c3ef1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290513",
+      "maSo": "290513",
+      "cap": 6,
+      "ten": "- - Butan-1-ol (rượu n-butylic)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290513: Butan-1-ol (rượu n-butylic).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051:8101",
+        "hs:bieu:290513:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290513#1",
+          "trich": "- - Butan-1-ol (rượu n-butylic)",
+          "vanTay": "4c3f71d22dc925a445cf183ba4dbdcd206af21aa52b024a1c4251bcf02e640ed"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290514",
+      "maSo": "290514",
+      "cap": 6,
+      "ten": "- - Butanol khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290514: Butanol khác.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051:8101",
+        "hs:bieu:290514:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290514#1",
+          "trich": "- - Butanol khác",
+          "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290516",
+      "maSo": "290516",
+      "cap": 6,
+      "ten": "- - Octanol (rượu octylic) và đồng phân của nó",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290516: Octanol (rượu octylic) và đồng phân của nó.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051:8101",
+        "hs:bieu:290516:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290516#1",
+          "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+          "vanTay": "0f3cd19ef2655ad1e017cf3ea789eed4c45cd7c087aaa7df2c3c7e048b40027e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290517",
+      "maSo": "290517",
+      "cap": 6,
+      "ten": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290517: Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051:8101",
+        "hs:bieu:290517:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290517#1",
+          "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+          "vanTay": "5b55b74b2fe54e987330215b022d20b8821f5de874c0da2923e662f2fda303fc"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290519",
+      "maSo": "290519",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (290519) cho các hợp chất thuộc bieu:29051 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051:8101",
+        "hs:bieu:290519:8101",
+        "hs:bieu:290519:8102",
+        "hs:bieu:290519:8103",
+        "hs:bieu:290519:8104",
+        "hs:bieu:290519:8105",
+        "hs:bieu:290519:8106"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:290511",
+          "maSo": "290511",
+          "lyDo": "Không thuộc loại: Metanol (rượu metylic)",
+          "canCu": [
+            {
+              "idCau": "bieu:290511#1",
+              "trich": "- - Metanol (rượu metylic)",
+              "vanTay": "fc8259e657c40ecc2544163bfb38b82e4ee93bf31d8b2d467f46720ff1037f4a"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290512",
+          "maSo": "290512",
+          "lyDo": "Không thuộc loại: Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+          "canCu": [
+            {
+              "idCau": "bieu:290512#1",
+              "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+              "vanTay": "f9ff17cc5d3a11ea909f5c3e5dc805791789fcd6ab71d28bbadb8e29cf9c3ef1"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290513",
+          "maSo": "290513",
+          "lyDo": "Không thuộc loại: Butan-1-ol (rượu n-butylic)",
+          "canCu": [
+            {
+              "idCau": "bieu:290513#1",
+              "trich": "- - Butan-1-ol (rượu n-butylic)",
+              "vanTay": "4c3f71d22dc925a445cf183ba4dbdcd206af21aa52b024a1c4251bcf02e640ed"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290514",
+          "maSo": "290514",
+          "lyDo": "Không thuộc loại: Butanol khác",
+          "canCu": [
+            {
+              "idCau": "bieu:290514#1",
+              "trich": "- - Butanol khác",
+              "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290516",
+          "maSo": "290516",
+          "lyDo": "Không thuộc loại: Octanol (rượu octylic) và đồng phân của nó",
+          "canCu": [
+            {
+              "idCau": "bieu:290516#1",
+              "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+              "vanTay": "0f3cd19ef2655ad1e017cf3ea789eed4c45cd7c087aaa7df2c3c7e048b40027e"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290517",
+          "maSo": "290517",
+          "lyDo": "Không thuộc loại: Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+          "canCu": [
+            {
+              "idCau": "bieu:290517#1",
+              "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+              "vanTay": "5b55b74b2fe54e987330215b022d20b8821f5de874c0da2923e662f2fda303fc"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:290519#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290522",
+      "maSo": "290522",
+      "cap": 6,
+      "ten": "- - Rượu tecpen mạch hở",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290522: Rượu tecpen mạch hở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29052:8101",
+        "hs:bieu:290522:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290522#1",
+          "trich": "- - Rượu tecpen mạch hở",
+          "vanTay": "762510734e4e566473bbab68f6bf8789a2cd95b9ac3d9f1cb4c5b7dc61b2f128"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290529",
+      "maSo": "290529",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (290529) cho các hợp chất thuộc bieu:29052 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29052:8101",
+        "hs:bieu:290529:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:290522",
+          "maSo": "290522",
+          "lyDo": "Không thuộc loại: Rượu tecpen mạch hở",
+          "canCu": [
+            {
+              "idCau": "bieu:290522#1",
+              "trich": "- - Rượu tecpen mạch hở",
+              "vanTay": "762510734e4e566473bbab68f6bf8789a2cd95b9ac3d9f1cb4c5b7dc61b2f128"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:290529#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290531",
+      "maSo": "290531",
+      "cap": 6,
+      "ten": "- - Etylen glycol (ethanediol)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290531: Etylen glycol (ethanediol).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29053:8101",
+        "hs:bieu:290531:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290531#1",
+          "trich": "- - Etylen glycol (ethanediol)",
+          "vanTay": "2386270be954d4cd20578f35502a4cc11b740ada40814e0fba30c618eff2d63c"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290532",
+      "maSo": "290532",
+      "cap": 6,
+      "ten": "- - Propylen glycol (propan-1,2-diol)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290532: Propylen glycol (propan-1,2-diol).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29053:8101",
+        "hs:bieu:290532:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290532#1",
+          "trich": "- - Propylen glycol (propan-1,2-diol)",
+          "vanTay": "c0d8bdb87090f135626c708e969f9b97df8afc1ca14769805ef64a7a636a84ce"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290539",
+      "maSo": "290539",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (290539) cho các hợp chất thuộc bieu:29053 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29053:8101",
+        "hs:bieu:290539:8101",
+        "hs:bieu:290539:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:290531",
+          "maSo": "290531",
+          "lyDo": "Không thuộc loại: Etylen glycol (ethanediol)",
+          "canCu": [
+            {
+              "idCau": "bieu:290531#1",
+              "trich": "- - Etylen glycol (ethanediol)",
+              "vanTay": "2386270be954d4cd20578f35502a4cc11b740ada40814e0fba30c618eff2d63c"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290532",
+          "maSo": "290532",
+          "lyDo": "Không thuộc loại: Propylen glycol (propan-1,2-diol)",
+          "canCu": [
+            {
+              "idCau": "bieu:290532#1",
+              "trich": "- - Propylen glycol (propan-1,2-diol)",
+              "vanTay": "c0d8bdb87090f135626c708e969f9b97df8afc1ca14769805ef64a7a636a84ce"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:290539#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290541",
+      "maSo": "290541",
+      "cap": 6,
+      "ten": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290541: 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054:8101",
+        "hs:bieu:290541:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290541#1",
+          "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+          "vanTay": "a7952e994f17a602dc9900bff779d43abb4cf9717fae7d561b5925c56d738f01"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290542",
+      "maSo": "290542",
+      "cap": 6,
+      "ten": "- - Pentaerythritol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290542: Pentaerythritol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054:8101",
+        "hs:bieu:290542:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290542#1",
+          "trich": "- - Pentaerythritol",
+          "vanTay": "5df9cdea9f9d9290c524d7314a03a4d3ceaa5b79096502ed0deae5f7cc92d960"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290543",
+      "maSo": "290543",
+      "cap": 6,
+      "ten": "- - Mannitol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290543: Mannitol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054:8101",
+        "hs:bieu:290543:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290543#1",
+          "trich": "- - Mannitol",
+          "vanTay": "db2231dbc03d092fcc767153ef42cfd9ad493e10f3c7cb97ba59a86cb8895d41"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290544",
+      "maSo": "290544",
+      "cap": 6,
+      "ten": "- - D-glucitol (sorbitol)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290544: D-glucitol (sorbitol).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054:8101",
+        "hs:bieu:290544:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290544#1",
+          "trich": "- - D-glucitol (sorbitol)",
+          "vanTay": "ef5b59003fee5c45d634f46c9ea56d68350a4d6933f6c53089079990f34b8123"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290545",
+      "maSo": "290545",
+      "cap": 6,
+      "ten": "- - Glyxerin",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290545: Glyxerin.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054:8101",
+        "hs:bieu:290545:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290545#1",
+          "trich": "- - Glyxerin",
+          "vanTay": "a4bbdce60d56615e62e98d8e207884160800d6a28e01f5753236bd2c91081573"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290549",
+      "maSo": "290549",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (290549) cho các hợp chất thuộc bieu:29054 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054:8101",
+        "hs:bieu:290549:8101",
+        "hs:bieu:290549:8102",
+        "hs:bieu:290549:8103",
+        "hs:bieu:290549:8104",
+        "hs:bieu:290549:8105"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:290541",
+          "maSo": "290541",
+          "lyDo": "Không thuộc loại: 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+          "canCu": [
+            {
+              "idCau": "bieu:290541#1",
+              "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+              "vanTay": "a7952e994f17a602dc9900bff779d43abb4cf9717fae7d561b5925c56d738f01"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290542",
+          "maSo": "290542",
+          "lyDo": "Không thuộc loại: Pentaerythritol",
+          "canCu": [
+            {
+              "idCau": "bieu:290542#1",
+              "trich": "- - Pentaerythritol",
+              "vanTay": "5df9cdea9f9d9290c524d7314a03a4d3ceaa5b79096502ed0deae5f7cc92d960"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290543",
+          "maSo": "290543",
+          "lyDo": "Không thuộc loại: Mannitol",
+          "canCu": [
+            {
+              "idCau": "bieu:290543#1",
+              "trich": "- - Mannitol",
+              "vanTay": "db2231dbc03d092fcc767153ef42cfd9ad493e10f3c7cb97ba59a86cb8895d41"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290544",
+          "maSo": "290544",
+          "lyDo": "Không thuộc loại: D-glucitol (sorbitol)",
+          "canCu": [
+            {
+              "idCau": "bieu:290544#1",
+              "trich": "- - D-glucitol (sorbitol)",
+              "vanTay": "ef5b59003fee5c45d634f46c9ea56d68350a4d6933f6c53089079990f34b8123"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:290545",
+          "maSo": "290545",
+          "lyDo": "Không thuộc loại: Glyxerin",
+          "canCu": [
+            {
+              "idCau": "bieu:290545#1",
+              "trich": "- - Glyxerin",
+              "vanTay": "a4bbdce60d56615e62e98d8e207884160800d6a28e01f5753236bd2c91081573"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:290549#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290551",
+      "maSo": "290551",
+      "cap": 6,
+      "ten": "- - Ethchlorvynol (INN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 290551: Ethchlorvynol (INN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29055:8101",
+        "hs:bieu:290551:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:290551#1",
+          "trich": "- - Ethchlorvynol (INN)",
+          "vanTay": "e56d37bf6e1b04663beb82e886d6c9db5d829b479479bc4281773e9210b922a9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:290559",
+      "maSo": "290559",
+      "cap": 6,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (290559) cho các hợp chất thuộc bieu:29055 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29055:8101",
+        "hs:bieu:290559:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:290551",
+          "maSo": "290551",
+          "lyDo": "Không thuộc loại: Ethchlorvynol (INN)",
+          "canCu": [
+            {
+              "idCau": "bieu:290551#1",
+              "trich": "- - Ethchlorvynol (INN)",
+              "vanTay": "e56d37bf6e1b04663beb82e886d6c9db5d829b479479bc4281773e9210b922a9"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:290559#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29051100",
+      "maSo": "29051100",
+      "cap": 8,
+      "ten": "- - Metanol (rượu metylic)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29051100: Metanol (rượu metylic).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29051100#1",
+          "trich": "- - Metanol (rượu metylic)",
+          "vanTay": "fc8259e657c40ecc2544163bfb38b82e4ee93bf31d8b2d467f46720ff1037f4a"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29051200",
+      "maSo": "29051200",
+      "cap": 8,
+      "ten": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29051200: Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29051200#1",
+          "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+          "vanTay": "f9ff17cc5d3a11ea909f5c3e5dc805791789fcd6ab71d28bbadb8e29cf9c3ef1"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29051300",
+      "maSo": "29051300",
+      "cap": 8,
+      "ten": "- - Butan-1-ol (rượu n-butylic)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29051300: Butan-1-ol (rượu n-butylic).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29051300#1",
+          "trich": "- - Butan-1-ol (rượu n-butylic)",
+          "vanTay": "4c3f71d22dc925a445cf183ba4dbdcd206af21aa52b024a1c4251bcf02e640ed"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29051400",
+      "maSo": "29051400",
+      "cap": 8,
+      "ten": "- - Butanol khác",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29051400: Butanol khác.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29051400#1",
+          "trich": "- - Butanol khác",
+          "vanTay": "4bc939a735c7a28f91126b918901a252d25caa33274bf66096ea0c8fb5058831"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29051600",
+      "maSo": "29051600",
+      "cap": 8,
+      "ten": "- - Octanol (rượu octylic) và đồng phân của nó",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29051600: Octanol (rượu octylic) và đồng phân của nó.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051600:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29051600#1",
+          "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+          "vanTay": "0f3cd19ef2655ad1e017cf3ea789eed4c45cd7c087aaa7df2c3c7e048b40027e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29051700",
+      "maSo": "29051700",
+      "cap": 8,
+      "ten": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29051700: Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051700:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29051700#1",
+          "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+          "vanTay": "5b55b74b2fe54e987330215b022d20b8821f5de874c0da2923e662f2fda303fc"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29051900",
+      "maSo": "29051900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29051900) cho các hợp chất thuộc bieu:290519 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29051900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29051900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29052200",
+      "maSo": "29052200",
+      "cap": 8,
+      "ten": "- - Rượu tecpen mạch hở",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29052200: Rượu tecpen mạch hở.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29052200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29052200#1",
+          "trich": "- - Rượu tecpen mạch hở",
+          "vanTay": "762510734e4e566473bbab68f6bf8789a2cd95b9ac3d9f1cb4c5b7dc61b2f128"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29052900",
+      "maSo": "29052900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29052900) cho các hợp chất thuộc bieu:290529 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29052900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29052900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29053100",
+      "maSo": "29053100",
+      "cap": 8,
+      "ten": "- - Etylen glycol (ethanediol)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29053100: Etylen glycol (ethanediol).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29053100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29053100#1",
+          "trich": "- - Etylen glycol (ethanediol)",
+          "vanTay": "2386270be954d4cd20578f35502a4cc11b740ada40814e0fba30c618eff2d63c"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29053200",
+      "maSo": "29053200",
+      "cap": 8,
+      "ten": "- - Propylen glycol (propan-1,2-diol)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29053200: Propylen glycol (propan-1,2-diol).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29053200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29053200#1",
+          "trich": "- - Propylen glycol (propan-1,2-diol)",
+          "vanTay": "c0d8bdb87090f135626c708e969f9b97df8afc1ca14769805ef64a7a636a84ce"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29053900",
+      "maSo": "29053900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29053900) cho các hợp chất thuộc bieu:290539 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29053900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29053900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29054100",
+      "maSo": "29054100",
+      "cap": 8,
+      "ten": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29054100: 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29054100#1",
+          "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+          "vanTay": "a7952e994f17a602dc9900bff779d43abb4cf9717fae7d561b5925c56d738f01"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29054200",
+      "maSo": "29054200",
+      "cap": 8,
+      "ten": "- - Pentaerythritol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29054200: Pentaerythritol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054200:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29054200#1",
+          "trich": "- - Pentaerythritol",
+          "vanTay": "5df9cdea9f9d9290c524d7314a03a4d3ceaa5b79096502ed0deae5f7cc92d960"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29054300",
+      "maSo": "29054300",
+      "cap": 8,
+      "ten": "- - Mannitol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29054300: Mannitol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29054300#1",
+          "trich": "- - Mannitol",
+          "vanTay": "db2231dbc03d092fcc767153ef42cfd9ad493e10f3c7cb97ba59a86cb8895d41"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29054400",
+      "maSo": "29054400",
+      "cap": 8,
+      "ten": "- - D-glucitol (sorbitol)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29054400: D-glucitol (sorbitol).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29054400#1",
+          "trich": "- - D-glucitol (sorbitol)",
+          "vanTay": "ef5b59003fee5c45d634f46c9ea56d68350a4d6933f6c53089079990f34b8123"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29054500",
+      "maSo": "29054500",
+      "cap": 8,
+      "ten": "- - Glyxerin",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29054500: Glyxerin.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054500:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29054500#1",
+          "trich": "- - Glyxerin",
+          "vanTay": "a4bbdce60d56615e62e98d8e207884160800d6a28e01f5753236bd2c91081573"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29054900",
+      "maSo": "29054900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29054900) cho các hợp chất thuộc bieu:290549 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29054900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29054900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29055100",
+      "maSo": "29055100",
+      "cap": 8,
+      "ten": "- - Ethchlorvynol (INN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2905 thỏa mãn trực tiếp mô tả của mã 29055100: Ethchlorvynol (INN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29055100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29055100#1",
+          "trich": "- - Ethchlorvynol (INN)",
+          "vanTay": "e56d37bf6e1b04663beb82e886d6c9db5d829b479479bc4281773e9210b922a9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29055900",
+      "maSo": "29055900",
+      "cap": 8,
+      "ten": "- - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29055900) cho các hợp chất thuộc bieu:290559 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29055900:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29055900#1",
+          "trich": "- - Loại khác",
+          "vanTay": "43c6d0bc4dbfee5211b6f045ed54ae29291d74d420d82e8a3cd596882a754ff9"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

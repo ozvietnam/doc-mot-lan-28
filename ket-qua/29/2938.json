@@ -1,0 +1,421 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2938",
+    "nut": "bieu:2938",
+    "chuong": "29",
+    "ten": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "1f62edf428053e181774ac8e04425dab3f9dba3e89e4718cdfbff18472fb7860",
+    "canCu": [
+      {
+        "idCau": "bieu:2938#1",
+        "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+        "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2938:ct:1#1",
+        "trich": "Glycosit tìm thấy chủ yếu trong giới thực vật.",
+        "vanTay": "518fed8fd3be06d57382950f994b2ce44edb612c12c6b78bbd2d5d9fadd2b55e"
+      },
+      {
+        "idCau": "nhom:2938:ct:1#2",
+        "trich": "Thường thường, dưới tác động của axit, bazơ hoặc enzym, chúng được phân tách ra thành một phần có đường và một phần không đường (aglycone).",
+        "vanTay": "2b5033b05007409a15782313f81e7b8975c1397e867acf12f58b9d72c62241ec"
+      },
+      {
+        "idCau": "nhom:2938:ct:1#3",
+        "trich": "Các phần này được liên kết với nhau qua nguyên tử cacbon anomeric của đường.",
+        "vanTay": "b2a2f0641658eb3b9b49dc91a03433d576f64c0fc4ca7e6d9c69c3dda9bc487d"
+      },
+      {
+        "idCau": "nhom:2938:ct:1#4",
+        "trich": "Bởi vậy, các sản phẩm như vacciniin và hamamelitanin của nhóm 29.40 không được coi là glycosit.",
+        "vanTay": "cfc8ed6fd2a3d47e89480191f760e2cd5ece508fc90a7fc951f0c58282ee5cad"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.38 (Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2938#1",
+            "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2938:ct:1#1",
+            "trich": "Glycosit tìm thấy chủ yếu trong giới thực vật.",
+            "vanTay": "518fed8fd3be06d57382950f994b2ce44edb612c12c6b78bbd2d5d9fadd2b55e"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "nhưng các hỗn hợp hoặc chế phẩm được điều chế có chủ đích bị loại trừ.",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2938:ct:14#2",
+            "trich": "nhưng các hỗn hợp hoặc chế phẩm được điều chế có chủ đích bị loại trừ.",
+            "vanTay": "2bbb9a475f189c3d10c4d55efa7160b9fbdce40a23707a5b789f0edffd7aa77c"
+          }
+        ]
+      },
+      {
+        "moTa": "Nhóm này cũng không bao gồm:",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2938:ct:15#1",
+            "trich": "Nhóm này cũng không bao gồm:",
+            "vanTay": "9221042d5e3a8ef93bec58d27ff28efaea40707168058bc9ffcbce45920c98c5"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2830",
+        "tenNhom": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+        "phanRanh": "Nhóm 29.38 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng\" theo Chú giải 1 Chương 29; còn nhóm 28.30 (Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2938#1",
+            "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+          },
+          {
+            "idCau": "bieu:2830#1",
+            "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+            "vanTay": "06fd6935027f5df573f416f242693a8ed5a29a324ae7278894f59414e58b7d69"
+          }
+        ]
+      },
+      {
+        "nhom": "3002",
+        "tenNhom": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
+        "phanRanh": "Nhóm 29.38 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng\" theo Chú giải 1 Chương 29; còn nhóm 30.02 (Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến) gồm các sản phẩm thuộc Chương 30 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2938#1",
+            "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+          },
+          {
+            "idCau": "bieu:3002#1",
+            "trich": "Máu người; máu động vật đã điều chế dùng cho chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh; kháng huyết thanh, các phần phân đoạn khác của máu và các sản phẩm miễn dịch, có hoặc không được cải biến hoặc thu được từ quy trình công nghệ sinh học; vắc xin, độc tố, vi sinh nuôi cấy (trừ các loại men) và các sản phẩm tương tự; tế bào nuôi cấy, có hoặc không cải biến",
+            "vanTay": "409b3ab546673e64346f5c14063ea56277bb346f90e4532b76ac316f0ec338fe"
+          }
+        ]
+      },
+      {
+        "nhom": "3808",
+        "tenNhom": "Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)",
+        "phanRanh": "Nhóm 29.38 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng\" theo Chú giải 1 Chương 29; còn nhóm 38.08 (Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)) gồm các sản phẩm thuộc Chương 38 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2938#1",
+            "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+          },
+          {
+            "idCau": "bieu:3808#1",
+            "trich": "Thuốc trừ côn trùng, thuốc diệt loài gặm nhấm, thuốc trừ nấm, thuốc diệt cỏ, thuốc chống nẩy mầm và thuốc điều hòa sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự, được làm thành dạng nhất định hoặc đóng gói để bán lẻ hoặc như các chế phẩm hoặc sản phẩm (ví dụ, băng, bấc và nến đã xử lý lưu huỳnh và giấy bẫy ruồi)",
+            "vanTay": "0b3f8a69b196788ab5e66554436363635facad4e4bb32948aa1340f2a8439327"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "2403",
+        "tenNhom": "Lá thuốc lá đã chế biến khác và các nguyên liệu thay thế lá thuốc lá đã chế biến; thuốc lá \"thuần nhất\" hoặc thuốc lá \"hoàn nguyên\"; chiết xuất và tinh chất lá thuốc lá",
+        "lyDo": "Nhóm 2403 (Lá thuốc lá đã chế biến khác và các nguyên liệu thay thế lá thuốc lá đã chế biến; thuốc lá \"thuần nhất\" hoặc thuốc lá \"hoàn nguyên\"; chiết xuất và tinh chất lá thuốc lá) thuộc Chương 24 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2938 (Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2938#1",
+            "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+          },
+          {
+            "idCau": "bieu:2403#1",
+            "trich": "Lá thuốc lá đã chế biến khác và các nguyên liệu thay thế lá thuốc lá đã chế biến; thuốc lá \"thuần nhất\" hoặc thuốc lá \"hoàn nguyên\"; chiết xuất và tinh chất lá thuốc lá",
+            "vanTay": "105a07683abaae438e71ba2eee1d03a6e404c1e1caec9f0f2a9c3b60d85a856f"
+          }
+        ]
+      },
+      {
+        "nhom": "9403",
+        "tenNhom": "Đồ nội thất khác và các bộ phận của chúng",
+        "lyDo": "Nhóm 9403 (Đồ nội thất khác và các bộ phận của chúng) thuộc Chương 94 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2938 (Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2938#1",
+            "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+          },
+          {
+            "idCau": "bieu:9403#1",
+            "trich": "Đồ nội thất khác và các bộ phận của chúng",
+            "vanTay": "e8d540a364dfa1155e26c611abe4f0c7c0d73c6a779c4b0cebe0d457fe194894"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2938",
+        "truc": "Phân nhánh cấp dưới của bieu:2938 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:293810",
+          "bieu:293890"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:293810#1",
+            "trich": "- Rutosit (rutin) và các dẫn xuất của nó",
+            "vanTay": "eb6ee1642658d34b142e74edf2e05f374407db3e4b3977c7bb3d30756a530455"
+          },
+          {
+            "idCau": "bieu:293890#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293810",
+        "truc": "Phân nhánh cấp dưới của bieu:293810 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29381000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29381000#1",
+            "trich": "- Rutosit (rutin) và các dẫn xuất của nó",
+            "vanTay": "eb6ee1642658d34b142e74edf2e05f374407db3e4b3977c7bb3d30756a530455"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:293890",
+        "truc": "Phân nhánh cấp dưới của bieu:293890 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29389000"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29389000#1",
+            "trich": "- Loại khác",
+            "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2938:8101",
+      "nut": "bieu:2938",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng\" tại bieu:2938 không?",
+      "nguon": "bieu:2938#1",
+      "trich": "Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng",
+      "vanTay": "f739302ad1e12ce667fd7c906cbc963ca9efad89480dd47a80c06e7cfb3602b4"
+    },
+    {
+      "id": "hs:bieu:293810:8101",
+      "nut": "bieu:293810",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2938",
+      "daTri": false,
+      "tap": [
+        "Rutosit (rutin) và các dẫn xuất của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rutosit (rutin) và các dẫn xuất của nó\" tại bieu:293810 không?",
+      "nguon": "bieu:293810#1",
+      "trich": "- Rutosit (rutin) và các dẫn xuất của nó",
+      "vanTay": "eb6ee1642658d34b142e74edf2e05f374407db3e4b3977c7bb3d30756a530455"
+    },
+    {
+      "id": "hs:bieu:29381000:8101",
+      "nut": "bieu:29381000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_293810",
+      "daTri": false,
+      "tap": [
+        "Rutosit (rutin) và các dẫn xuất của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Rutosit (rutin) và các dẫn xuất của nó\" tại bieu:29381000 không?",
+      "nguon": "bieu:29381000#1",
+      "trich": "- Rutosit (rutin) và các dẫn xuất của nó",
+      "vanTay": "eb6ee1642658d34b142e74edf2e05f374407db3e4b3977c7bb3d30756a530455"
+    },
+    {
+      "id": "hs:bieu:293890:8101",
+      "nut": "bieu:293890",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2938",
+      "daTri": false,
+      "tap": [
+        "Rutosit (rutin) và các dẫn xuất của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Rutosit (rutin) và các dẫn xuất của nó\" (bị loại trừ khỏi nhánh Loại khác bieu:293890) không?",
+      "nguon": "bieu:293810#1",
+      "trich": "- Rutosit (rutin) và các dẫn xuất của nó",
+      "vanTay": "eb6ee1642658d34b142e74edf2e05f374407db3e4b3977c7bb3d30756a530455"
+    },
+    {
+      "id": "hs:bieu:29389000:8101",
+      "nut": "bieu:29389000",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "CO_KHONG",
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc phạm vi \"- Loại khác\" tại bieu:29389000 không?",
+      "nguon": "bieu:29389000#1",
+      "trich": "- Loại khác",
+      "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:293810",
+      "maSo": "293810",
+      "cap": 6,
+      "ten": "- Rutosit (rutin) và các dẫn xuất của nó",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2938 thỏa mãn trực tiếp mô tả của mã 293810: Rutosit (rutin) và các dẫn xuất của nó.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293810:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:293810#1",
+          "trich": "- Rutosit (rutin) và các dẫn xuất của nó",
+          "vanTay": "eb6ee1642658d34b142e74edf2e05f374407db3e4b3977c7bb3d30756a530455"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:293890",
+      "maSo": "293890",
+      "cap": 6,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (293890) cho các hợp chất thuộc bieu:2938 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:293890:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:293810",
+          "maSo": "293810",
+          "lyDo": "Không thuộc loại: Rutosit (rutin) và các dẫn xuất của nó",
+          "canCu": [
+            {
+              "idCau": "bieu:293810#1",
+              "trich": "- Rutosit (rutin) và các dẫn xuất của nó",
+              "vanTay": "eb6ee1642658d34b142e74edf2e05f374407db3e4b3977c7bb3d30756a530455"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:293890#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29381000",
+      "maSo": "29381000",
+      "cap": 8,
+      "ten": "- Rutosit (rutin) và các dẫn xuất của nó",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2938 thỏa mãn trực tiếp mô tả của mã 29381000: Rutosit (rutin) và các dẫn xuất của nó.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29381000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29381000#1",
+          "trich": "- Rutosit (rutin) và các dẫn xuất của nó",
+          "vanTay": "eb6ee1642658d34b142e74edf2e05f374407db3e4b3977c7bb3d30756a530455"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29389000",
+      "maSo": "29389000",
+      "cap": 8,
+      "ten": "- Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29389000) cho các hợp chất thuộc bieu:293890 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29389000:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29389000#1",
+          "trich": "- Loại khác",
+          "vanTay": "e01a88a083c40bd1fd542463f0820ab9e51282aa553be12aea42f467146300fe"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}

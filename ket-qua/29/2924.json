@@ -1,0 +1,1751 @@
+{
+  "khuon": "doc-mot-lan-nhom@1",
+  "nhom": {
+    "ma": "2924",
+    "nut": "bieu:2924",
+    "chuong": "29",
+    "ten": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+    "nguoiDoc": "gemini-4-argon-high",
+    "vanTayGoi": "f0ebf5feb7dd433c3d0b159b7ea281d8e9263b2fc560fd6787e413d7b674fd3f",
+    "canCu": [
+      {
+        "idCau": "bieu:2924#1",
+        "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+        "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+      },
+      {
+        "idCau": "chuong:29:cg:1:a#1",
+        "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+        "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+      },
+      {
+        "idCau": "nhom:2924:ct:1#1",
+        "trich": "Nhóm này bao gồm dẫn xuất amit của axit cacbonic và axit carboxylic (nhưng không phải dẫn xuất amit của axit vô cơ khác - nhóm 29.29).",
+        "vanTay": "8cec17865cdace77bd387ac58e5a7a19402406186b3724beaa1da95f696b6b0f"
+      },
+      {
+        "idCau": "nhom:2924:ct:10#1",
+        "trich": "(A) AMIT MẠCH HỞ",
+        "vanTay": "49ebc60643f674503eb4c7580f469c4d3c2c3765c46bfc7d3a2d3c78d7bb0544"
+      },
+      {
+        "idCau": "nhom:2924:ct:11#1",
+        "trich": "(1) Acetamit.",
+        "vanTay": "0f4d4c168ad5d14fbc92bb1bda730846b38805fb07b5ca49e000b3f197b2dc11"
+      },
+      {
+        "idCau": "nhom:2924:ct:12#1",
+        "trich": "(2) Asparagine, dạng mono - amit của axit aspartic.",
+        "vanTay": "622f89378574a770234477f322959fc795b76ee15f63224544e3a065039a6236"
+      }
+    ],
+    "dieuKienCanDu": [
+      {
+        "moTa": "Hợp chất hữu cơ thỏa mãn định danh của nhóm 29.24 (Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic) và đáp ứng các quy định về độ tinh khiết/trạng thái trình bày tại Chú giải 1 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2924#1",
+            "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+            "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+          },
+          {
+            "idCau": "chuong:29:cg:1:a#1",
+            "trich": "(a) Các hợp chất hữu cơ đã được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;",
+            "vanTay": "ae2cbb55b1f9fe0995c98c705728eb5d9190d4c22a9708c5fad4b6d7f25f1df2"
+          },
+          {
+            "idCau": "nhom:2924:ct:1#1",
+            "trich": "Nhóm này bao gồm dẫn xuất amit của axit cacbonic và axit carboxylic (nhưng không phải dẫn xuất amit của axit vô cơ khác - nhóm 29.29).",
+            "vanTay": "8cec17865cdace77bd387ac58e5a7a19402406186b3724beaa1da95f696b6b0f"
+          }
+        ]
+      }
+    ],
+    "loaiTru": [
+      {
+        "moTa": "Nhóm này loại trừ 1 - cyanoguanidin (dicyandiamide) (nhóm 29.",
+        "dich": "chuong:38",
+        "canCu": [
+          {
+            "idCau": "nhom:2924:ct:16#1",
+            "trich": "Nhóm này loại trừ 1 - cyanoguanidin (dicyandiamide) (nhóm 29.",
+            "vanTay": "9383f780ab57da468f3525b1d2e3522829a41300068bf8e89c08e19b03f1013e"
+          }
+        ]
+      },
+      {
+        "moTa": "Nhóm này không bao gồm ureides dị vòng, ví dụ, malonylure (axit barbituric) và hydantoin (nhóm 29.33).\n***",
+        "dich": "bieu:2933",
+        "canCu": [
+          {
+            "idCau": "nhom:2924:ct:27#1",
+            "trich": "Nhóm này không bao gồm ureides dị vòng, ví dụ, malonylure (axit barbituric) và hydantoin (nhóm 29.33).\n***",
+            "vanTay": "62e163ec5e8727eff5d5f3a1b0c4b6ba1da6a98bbcb62d183ae124ee6f736f2c"
+          }
+        ]
+      },
+      {
+        "moTa": "Tuy vậy nhóm này loại trừ urea (H2NCONH2), diamide của axit carbonic, chủ yếu được dùng như phân bón và ngay cả khi tinh khiết, phân loại vào nhóm 31.02 hoặc 31.05.",
+        "dich": "bieu:3102",
+        "canCu": [
+          {
+            "idCau": "nhom:2924:ct:9#1",
+            "trich": "Tuy vậy nhóm này loại trừ urea (H2NCONH2), diamide của axit carbonic, chủ yếu được dùng như phân bón và ngay cả khi tinh khiết, phân loại vào nhóm 31.02 hoặc 31.05.",
+            "vanTay": "ee806d2893cde28dd86693f39caafc9a0417910084c6bcfefa0a6d49e3b7aef6"
+          }
+        ]
+      }
+    ],
+    "canhTranh": [
+      {
+        "nhom": "2811",
+        "tenNhom": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+        "phanRanh": "Nhóm 29.24 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic\" theo Chú giải 1 Chương 29; còn nhóm 28.11 (Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại) gồm các sản phẩm thuộc Chương 28 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2924#1",
+            "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+            "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+          },
+          {
+            "idCau": "bieu:2811#1",
+            "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+            "vanTay": "65bd5eed8cf505eba1716d72f6c109ba27bd6d94faa9b574d47250dc1db09f81"
+          }
+        ]
+      },
+      {
+        "nhom": "2905",
+        "tenNhom": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.24 (Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic) và nhóm 29.05 (Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2924#1",
+            "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+            "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+          },
+          {
+            "idCau": "bieu:2905#1",
+            "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "fdd2bd9de09ab25bc1655fa64b6ba68f2ee354f3c51073d007578058ae9dc4f8"
+          }
+        ]
+      },
+      {
+        "nhom": "2906",
+        "tenNhom": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+        "phanRanh": "Trong Chương 29, nhóm 29.24 (Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic) và nhóm 29.06 (Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2924#1",
+            "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+            "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+          },
+          {
+            "idCau": "bieu:2906#1",
+            "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+            "vanTay": "f172be67323e9f32a7b211b9ea438e52fe81e4ca493d61adb7550b681824c630"
+          }
+        ]
+      },
+      {
+        "nhom": "2922",
+        "tenNhom": "Hợp chất amino chức oxy",
+        "phanRanh": "Trong Chương 29, nhóm 29.24 (Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic) và nhóm 29.22 (Hợp chất amino chức oxy) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2924#1",
+            "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+            "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+          },
+          {
+            "idCau": "bieu:2922#1",
+            "trich": "Hợp chất amino chức oxy",
+            "vanTay": "813ae614fc71ee569ea9d0a7b8dbbf99d0d51083f11946c36820cc79953ba678"
+          }
+        ]
+      },
+      {
+        "nhom": "2926",
+        "tenNhom": "Hợp chất chức nitril",
+        "phanRanh": "Trong Chương 29, nhóm 29.24 (Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic) và nhóm 29.26 (Hợp chất chức nitril) được phân ranh theo nhóm chức hữu cơ đặc trưng, Chú giải 3 (xếp vào nhóm có số thứ tự sau cùng khi mang nhiều nhóm chức), và Chú giải 4 đến Chú giải 8 Chương 29.",
+        "canCu": [
+          {
+            "idCau": "bieu:2924#1",
+            "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+            "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+          },
+          {
+            "idCau": "bieu:2926#1",
+            "trich": "Hợp chất chức nitril",
+            "vanTay": "9869bc211ac86d0073f6812184d822da3e5174214e0ab2778c3a6bbfd6f815b4"
+          }
+        ]
+      },
+      {
+        "nhom": "3201",
+        "tenNhom": "Chất chiết xuất để thuộc da có nguồn gốc từ thực vật; ta nanh và các muối, ete, este và các dẫn xuất khác của chúng",
+        "phanRanh": "Nhóm 29.24 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic\" theo Chú giải 1 Chương 29; còn nhóm 32.01 (Chất chiết xuất để thuộc da có nguồn gốc từ thực vật; ta nanh và các muối, ete, este và các dẫn xuất khác của chúng) gồm các sản phẩm thuộc Chương 32 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2924#1",
+            "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+            "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+          },
+          {
+            "idCau": "bieu:3201#1",
+            "trich": "Chất chiết xuất để thuộc da có nguồn gốc từ thực vật; ta nanh và các muối, ete, este và các dẫn xuất khác của chúng",
+            "vanTay": "3e4304add9582102db50217b59ebc91a3d22fd469c5dec3ad97a87f718272144"
+          }
+        ]
+      },
+      {
+        "nhom": "3507",
+        "tenNhom": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+        "phanRanh": "Nhóm 29.24 bao gồm các hợp chất hữu cơ xác định về mặt hóa học riêng biệt thuộc phạm vi \"Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic\" theo Chú giải 1 Chương 29; còn nhóm 35.07 (Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác) gồm các sản phẩm thuộc Chương 35 (hợp chất vô cơ/kim loại quý, sản phẩm khoáng/thô chưa đạt độ tinh khiết, chất màu, dược phẩm, chế phẩm pha trộn hoặc polyme).",
+        "canCu": [
+          {
+            "idCau": "bieu:2924#1",
+            "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+            "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+          },
+          {
+            "idCau": "bieu:3507#1",
+            "trich": "Enzym; enzym đã chế biến chưa được chi tiết hoặc ghi ở nơi khác",
+            "vanTay": "6f1a2a389bfebdbc513279a1095efe295c130c0aad34a00269afd698073dae8f"
+          }
+        ]
+      }
+    ],
+    "khongCanhTranh": [
+      {
+        "nhom": "2505",
+        "tenNhom": "Các loại cát tự nhiên, đã hoặc chưa nhuộm màu, trừ cát chứa kim loại thuộc Chương 26",
+        "lyDo": "Nhóm 2505 (Các loại cát tự nhiên, đã hoặc chưa nhuộm màu, trừ cát chứa kim loại thuộc Chương 26) thuộc Chương 25 có bản chất hàng hóa khác biệt hoàn toàn với hợp chất hữu cơ của nhóm 2924 (Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic), chỉ trùng từ khóa trong tài liệu tra cứu.",
+        "canCu": [
+          {
+            "idCau": "bieu:2924#1",
+            "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+            "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+          },
+          {
+            "idCau": "bieu:2505#1",
+            "trich": "Các loại cát tự nhiên, đã hoặc chưa nhuộm màu, trừ cát chứa kim loại thuộc Chương 26",
+            "vanTay": "f743f29089215721867ce0fd71e196e6f86b7ea37d74e53068323b3ae437480e"
+          }
+        ]
+      }
+    ],
+    "trucPhanNhom": [
+      {
+        "capCha": "bieu:2924",
+        "truc": "Phân nhánh cấp dưới của bieu:2924 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29241",
+          "bieu:29242"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29241#1",
+            "trich": "- Amit mạch hở (kể cả carbamates mạch hở) và các dẫn xuất của chúng; muối của chúng:",
+            "vanTay": "7be92a2168d31c2838db0680e7394b954d1cca5ee89cc26c8f7b2c9496e95cad"
+          },
+          {
+            "idCau": "bieu:29242#1",
+            "trich": "- Amit mạch vòng (kể cả carbamates mạch vòng) và các dẫn xuất của chúng; muối của chúng:",
+            "vanTay": "120209ae27307a4c104eb37f456aa86c3cabef3154827c216479fca95e662c7d"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29241",
+        "truc": "Phân nhánh cấp dưới của bieu:29241 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:292411",
+          "bieu:292412",
+          "bieu:292419"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:292411#1",
+            "trich": "- - Meprobamate (INN)",
+            "vanTay": "0b47cb38b884637104e6e7c0dcac91d65990f9ff5f3278656df05fc98fdc0676"
+          },
+          {
+            "idCau": "bieu:292412#1",
+            "trich": "- - Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO):",
+            "vanTay": "9a5b38669e2cd4811398e525fd70f56e9dc7cc13ffb7994767c5ff5ef0b42141"
+          },
+          {
+            "idCau": "bieu:292419#1",
+            "trich": "- - Loại khác:",
+            "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292411",
+        "truc": "Phân nhánh cấp dưới của bieu:292411 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29241100"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29241100#1",
+            "trich": "- - Meprobamate (INN)",
+            "vanTay": "0b47cb38b884637104e6e7c0dcac91d65990f9ff5f3278656df05fc98fdc0676"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292412",
+        "truc": "Phân nhánh cấp dưới của bieu:292412 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29241210",
+          "bieu:29241220"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29241210#1",
+            "trich": "- - - Fluoroacetamide (ISO) và phosphamidon (ISO)",
+            "vanTay": "b1fe5c6957a9056e914287d1d0b4063a6aeaf79fa4350ef3e79a4ec6d6c11fe4"
+          },
+          {
+            "idCau": "bieu:29241220#1",
+            "trich": "- - - Monocrotophos (ISO)",
+            "vanTay": "768fa20bf1ad2a5bcc25b2caa2dec0601340f9f908d033650098097f51587413"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292419",
+        "truc": "Phân nhánh cấp dưới của bieu:292419 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29241910",
+          "bieu:29241990"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29241910#1",
+            "trich": "- - - Carisoprodol",
+            "vanTay": "2d8e3202b67a5c3532b7fbdd82e92db894b5d044795f75e578e7c35bfdbf2732"
+          },
+          {
+            "idCau": "bieu:29241990#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:29242",
+        "truc": "Phân nhánh cấp dưới của bieu:29242 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:292421",
+          "bieu:292423",
+          "bieu:292424",
+          "bieu:292425",
+          "bieu:292429"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:292421#1",
+            "trich": "- - Ureines và các dẫn xuất của chúng; muối của chúng:",
+            "vanTay": "8b3602cde214aa4beb27cd6f78d7aec77b5adda29bda422320fcf7f5e8a3e111"
+          },
+          {
+            "idCau": "bieu:292423#1",
+            "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+            "vanTay": "f5cce78eb2b090fd529df487d037c82ee2affb369390922886e37bfb66c83610"
+          },
+          {
+            "idCau": "bieu:292424#1",
+            "trich": "- - Ethinamate (INN)",
+            "vanTay": "3d5a821a3c0d7fb937a09956f0331273fa7096736df3750cd876d7e962baf939"
+          },
+          {
+            "idCau": "bieu:292425#1",
+            "trich": "- - Alachlor (ISO)",
+            "vanTay": "9a7c2c0964f87e6208ae867b6a7bf96242b780032003973f87d5afc5cb6b0e0d"
+          },
+          {
+            "idCau": "bieu:292429#1",
+            "trich": "- - Loại khác:",
+            "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292421",
+        "truc": "Phân nhánh cấp dưới của bieu:292421 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29242110",
+          "bieu:29242120",
+          "bieu:29242190"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29242110#1",
+            "trich": "- - - 4- Ethoxyphenylurea (dulcin)",
+            "vanTay": "09c433326b901da3fd0be2dfa1a3bfa67e097e3366c2c7b83d22a249248c9c2c"
+          },
+          {
+            "idCau": "bieu:29242120#1",
+            "trich": "- - - Diuron và monuron",
+            "vanTay": "2c4c7a1092b05a10812492e1505db7e0dc67ed24ef06fe452a1382c650e5c505"
+          },
+          {
+            "idCau": "bieu:29242190#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292423",
+        "truc": "Phân nhánh cấp dưới của bieu:292423 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29242300"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29242300#1",
+            "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+            "vanTay": "f5cce78eb2b090fd529df487d037c82ee2affb369390922886e37bfb66c83610"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292424",
+        "truc": "Phân nhánh cấp dưới của bieu:292424 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29242400"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29242400#1",
+            "trich": "- - Ethinamate (INN)",
+            "vanTay": "3d5a821a3c0d7fb937a09956f0331273fa7096736df3750cd876d7e962baf939"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292425",
+        "truc": "Phân nhánh cấp dưới của bieu:292425 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29242500"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29242500#1",
+            "trich": "- - Alachlor (ISO)",
+            "vanTay": "9a7c2c0964f87e6208ae867b6a7bf96242b780032003973f87d5afc5cb6b0e0d"
+          }
+        ]
+      },
+      {
+        "capCha": "bieu:292429",
+        "truc": "Phân nhánh cấp dưới của bieu:292429 theo cấu trúc hóa học (mạch no/chưa no, số lượng nhóm chức, vòng thơm/cyclanic), tên chất cụ thể hoặc dẫn xuất quy định tại các dòng biểu trực thuộc",
+        "cacNhanh": [
+          "bieu:29242910",
+          "bieu:29242920",
+          "bieu:29242930",
+          "bieu:29242990"
+        ],
+        "canCu": [
+          {
+            "idCau": "bieu:29242910#1",
+            "trich": "- - - Aspartame",
+            "vanTay": "8b426760b1bc41fd5b0c32e831eefef86fd21be3f0080fabd014636f07b698ec"
+          },
+          {
+            "idCau": "bieu:29242920#1",
+            "trich": "- - - Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate",
+            "vanTay": "13fc9cf692e7834164feff97cfd42dd4abb26f05884e064049a72f82f5cce5a0"
+          },
+          {
+            "idCau": "bieu:29242930#1",
+            "trich": "- - - Acetaminophen (paracetamol); salicylamide; ethoxybenzamide",
+            "vanTay": "86c710e1a0010a78d0f2f6f5a083c5d11a2a7372239761a2d006b405d355791e"
+          },
+          {
+            "idCau": "bieu:29242990#1",
+            "trich": "- - - Loại khác",
+            "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+          }
+        ]
+      }
+    ]
+  },
+  "dieuKien": [
+    {
+      "id": "hs:bieu:2924:8101",
+      "nut": "bieu:2924",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29",
+      "daTri": false,
+      "tap": [
+        "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic\" tại bieu:2924 không?",
+      "nguon": "bieu:2924#1",
+      "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic",
+      "vanTay": "dfb1cf3519b284bfe10050a55c53197b919e61204f29d61849af3ccdff620fc1"
+    },
+    {
+      "id": "hs:bieu:29241:8101",
+      "nut": "bieu:29241",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2924",
+      "daTri": false,
+      "tap": [
+        "Amit mạch hở (kể cả carbamates mạch hở) và các dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Amit mạch hở (kể cả carbamates mạch hở) và các dẫn xuất của chúng; muối của chúng\" tại bieu:29241 không?",
+      "nguon": "bieu:29241#1",
+      "trich": "- Amit mạch hở (kể cả carbamates mạch hở) và các dẫn xuất của chúng; muối của chúng:",
+      "vanTay": "7be92a2168d31c2838db0680e7394b954d1cca5ee89cc26c8f7b2c9496e95cad"
+    },
+    {
+      "id": "hs:bieu:292411:8101",
+      "nut": "bieu:292411",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29241",
+      "daTri": false,
+      "tap": [
+        "Meprobamate (INN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Meprobamate (INN)\" tại bieu:292411 không?",
+      "nguon": "bieu:292411#1",
+      "trich": "- - Meprobamate (INN)",
+      "vanTay": "0b47cb38b884637104e6e7c0dcac91d65990f9ff5f3278656df05fc98fdc0676"
+    },
+    {
+      "id": "hs:bieu:29241100:8101",
+      "nut": "bieu:29241100",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292411",
+      "daTri": false,
+      "tap": [
+        "Meprobamate (INN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Meprobamate (INN)\" tại bieu:29241100 không?",
+      "nguon": "bieu:29241100#1",
+      "trich": "- - Meprobamate (INN)",
+      "vanTay": "0b47cb38b884637104e6e7c0dcac91d65990f9ff5f3278656df05fc98fdc0676"
+    },
+    {
+      "id": "hs:bieu:292412:8101",
+      "nut": "bieu:292412",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29241",
+      "daTri": false,
+      "tap": [
+        "Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO)\" tại bieu:292412 không?",
+      "nguon": "bieu:292412#1",
+      "trich": "- - Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO):",
+      "vanTay": "9a5b38669e2cd4811398e525fd70f56e9dc7cc13ffb7994767c5ff5ef0b42141"
+    },
+    {
+      "id": "hs:bieu:29241210:8101",
+      "nut": "bieu:29241210",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292412",
+      "daTri": false,
+      "tap": [
+        "Fluoroacetamide (ISO) và phosphamidon (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Fluoroacetamide (ISO) và phosphamidon (ISO)\" tại bieu:29241210 không?",
+      "nguon": "bieu:29241210#1",
+      "trich": "- - - Fluoroacetamide (ISO) và phosphamidon (ISO)",
+      "vanTay": "b1fe5c6957a9056e914287d1d0b4063a6aeaf79fa4350ef3e79a4ec6d6c11fe4"
+    },
+    {
+      "id": "hs:bieu:29241220:8101",
+      "nut": "bieu:29241220",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292412",
+      "daTri": false,
+      "tap": [
+        "Monocrotophos (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Monocrotophos (ISO)\" tại bieu:29241220 không?",
+      "nguon": "bieu:29241220#1",
+      "trich": "- - - Monocrotophos (ISO)",
+      "vanTay": "768fa20bf1ad2a5bcc25b2caa2dec0601340f9f908d033650098097f51587413"
+    },
+    {
+      "id": "hs:bieu:292419:8101",
+      "nut": "bieu:292419",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29241",
+      "daTri": false,
+      "tap": [
+        "Meprobamate (INN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Meprobamate (INN)\" (bị loại trừ khỏi nhánh Loại khác bieu:292419) không?",
+      "nguon": "bieu:292411#1",
+      "trich": "- - Meprobamate (INN)",
+      "vanTay": "0b47cb38b884637104e6e7c0dcac91d65990f9ff5f3278656df05fc98fdc0676"
+    },
+    {
+      "id": "hs:bieu:292419:8102",
+      "nut": "bieu:292419",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29241",
+      "daTri": false,
+      "tap": [
+        "Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO)\" (bị loại trừ khỏi nhánh Loại khác bieu:292419) không?",
+      "nguon": "bieu:292412#1",
+      "trich": "- - Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO):",
+      "vanTay": "9a5b38669e2cd4811398e525fd70f56e9dc7cc13ffb7994767c5ff5ef0b42141"
+    },
+    {
+      "id": "hs:bieu:29241910:8101",
+      "nut": "bieu:29241910",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292419",
+      "daTri": false,
+      "tap": [
+        "Carisoprodol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Carisoprodol\" tại bieu:29241910 không?",
+      "nguon": "bieu:29241910#1",
+      "trich": "- - - Carisoprodol",
+      "vanTay": "2d8e3202b67a5c3532b7fbdd82e92db894b5d044795f75e578e7c35bfdbf2732"
+    },
+    {
+      "id": "hs:bieu:29241990:8101",
+      "nut": "bieu:29241990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292419",
+      "daTri": false,
+      "tap": [
+        "Carisoprodol"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Carisoprodol\" (bị loại trừ khỏi nhánh Loại khác bieu:29241990) không?",
+      "nguon": "bieu:29241910#1",
+      "trich": "- - - Carisoprodol",
+      "vanTay": "2d8e3202b67a5c3532b7fbdd82e92db894b5d044795f75e578e7c35bfdbf2732"
+    },
+    {
+      "id": "hs:bieu:29242:8101",
+      "nut": "bieu:29242",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_2924",
+      "daTri": false,
+      "tap": [
+        "Amit mạch vòng (kể cả carbamates mạch vòng) và các dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Amit mạch vòng (kể cả carbamates mạch vòng) và các dẫn xuất của chúng; muối của chúng\" tại bieu:29242 không?",
+      "nguon": "bieu:29242#1",
+      "trich": "- Amit mạch vòng (kể cả carbamates mạch vòng) và các dẫn xuất của chúng; muối của chúng:",
+      "vanTay": "120209ae27307a4c104eb37f456aa86c3cabef3154827c216479fca95e662c7d"
+    },
+    {
+      "id": "hs:bieu:292421:8101",
+      "nut": "bieu:292421",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29242",
+      "daTri": false,
+      "tap": [
+        "Ureines và các dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Ureines và các dẫn xuất của chúng; muối của chúng\" tại bieu:292421 không?",
+      "nguon": "bieu:292421#1",
+      "trich": "- - Ureines và các dẫn xuất của chúng; muối của chúng:",
+      "vanTay": "8b3602cde214aa4beb27cd6f78d7aec77b5adda29bda422320fcf7f5e8a3e111"
+    },
+    {
+      "id": "hs:bieu:29242110:8101",
+      "nut": "bieu:29242110",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292421",
+      "daTri": false,
+      "tap": [
+        "4- Ethoxyphenylurea (dulcin)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"4- Ethoxyphenylurea (dulcin)\" tại bieu:29242110 không?",
+      "nguon": "bieu:29242110#1",
+      "trich": "- - - 4- Ethoxyphenylurea (dulcin)",
+      "vanTay": "09c433326b901da3fd0be2dfa1a3bfa67e097e3366c2c7b83d22a249248c9c2c"
+    },
+    {
+      "id": "hs:bieu:29242120:8101",
+      "nut": "bieu:29242120",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292421",
+      "daTri": false,
+      "tap": [
+        "Diuron và monuron"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Diuron và monuron\" tại bieu:29242120 không?",
+      "nguon": "bieu:29242120#1",
+      "trich": "- - - Diuron và monuron",
+      "vanTay": "2c4c7a1092b05a10812492e1505db7e0dc67ed24ef06fe452a1382c650e5c505"
+    },
+    {
+      "id": "hs:bieu:29242190:8101",
+      "nut": "bieu:29242190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292421",
+      "daTri": false,
+      "tap": [
+        "4- Ethoxyphenylurea (dulcin)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"4- Ethoxyphenylurea (dulcin)\" (bị loại trừ khỏi nhánh Loại khác bieu:29242190) không?",
+      "nguon": "bieu:29242110#1",
+      "trich": "- - - 4- Ethoxyphenylurea (dulcin)",
+      "vanTay": "09c433326b901da3fd0be2dfa1a3bfa67e097e3366c2c7b83d22a249248c9c2c"
+    },
+    {
+      "id": "hs:bieu:29242190:8102",
+      "nut": "bieu:29242190",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292421",
+      "daTri": false,
+      "tap": [
+        "Diuron và monuron"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Diuron và monuron\" (bị loại trừ khỏi nhánh Loại khác bieu:29242190) không?",
+      "nguon": "bieu:29242120#1",
+      "trich": "- - - Diuron và monuron",
+      "vanTay": "2c4c7a1092b05a10812492e1505db7e0dc67ed24ef06fe452a1382c650e5c505"
+    },
+    {
+      "id": "hs:bieu:292423:8101",
+      "nut": "bieu:292423",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29242",
+      "daTri": false,
+      "tap": [
+        "Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó\" tại bieu:292423 không?",
+      "nguon": "bieu:292423#1",
+      "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+      "vanTay": "f5cce78eb2b090fd529df487d037c82ee2affb369390922886e37bfb66c83610"
+    },
+    {
+      "id": "hs:bieu:29242300:8101",
+      "nut": "bieu:29242300",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292423",
+      "daTri": false,
+      "tap": [
+        "Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó\" tại bieu:29242300 không?",
+      "nguon": "bieu:29242300#1",
+      "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+      "vanTay": "f5cce78eb2b090fd529df487d037c82ee2affb369390922886e37bfb66c83610"
+    },
+    {
+      "id": "hs:bieu:292424:8101",
+      "nut": "bieu:292424",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29242",
+      "daTri": false,
+      "tap": [
+        "Ethinamate (INN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Ethinamate (INN)\" tại bieu:292424 không?",
+      "nguon": "bieu:292424#1",
+      "trich": "- - Ethinamate (INN)",
+      "vanTay": "3d5a821a3c0d7fb937a09956f0331273fa7096736df3750cd876d7e962baf939"
+    },
+    {
+      "id": "hs:bieu:29242400:8101",
+      "nut": "bieu:29242400",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292424",
+      "daTri": false,
+      "tap": [
+        "Ethinamate (INN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Ethinamate (INN)\" tại bieu:29242400 không?",
+      "nguon": "bieu:29242400#1",
+      "trich": "- - Ethinamate (INN)",
+      "vanTay": "3d5a821a3c0d7fb937a09956f0331273fa7096736df3750cd876d7e962baf939"
+    },
+    {
+      "id": "hs:bieu:292425:8101",
+      "nut": "bieu:292425",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29242",
+      "daTri": false,
+      "tap": [
+        "Alachlor (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Alachlor (ISO)\" tại bieu:292425 không?",
+      "nguon": "bieu:292425#1",
+      "trich": "- - Alachlor (ISO)",
+      "vanTay": "9a7c2c0964f87e6208ae867b6a7bf96242b780032003973f87d5afc5cb6b0e0d"
+    },
+    {
+      "id": "hs:bieu:29242500:8101",
+      "nut": "bieu:29242500",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292425",
+      "daTri": false,
+      "tap": [
+        "Alachlor (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Alachlor (ISO)\" tại bieu:29242500 không?",
+      "nguon": "bieu:29242500#1",
+      "trich": "- - Alachlor (ISO)",
+      "vanTay": "9a7c2c0964f87e6208ae867b6a7bf96242b780032003973f87d5afc5cb6b0e0d"
+    },
+    {
+      "id": "hs:bieu:292429:8101",
+      "nut": "bieu:292429",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29242",
+      "daTri": false,
+      "tap": [
+        "Ureines và các dẫn xuất của chúng; muối của chúng"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Ureines và các dẫn xuất của chúng; muối của chúng\" (bị loại trừ khỏi nhánh Loại khác bieu:292429) không?",
+      "nguon": "bieu:292421#1",
+      "trich": "- - Ureines và các dẫn xuất của chúng; muối của chúng:",
+      "vanTay": "8b3602cde214aa4beb27cd6f78d7aec77b5adda29bda422320fcf7f5e8a3e111"
+    },
+    {
+      "id": "hs:bieu:292429:8102",
+      "nut": "bieu:292429",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29242",
+      "daTri": false,
+      "tap": [
+        "Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó\" (bị loại trừ khỏi nhánh Loại khác bieu:292429) không?",
+      "nguon": "bieu:292423#1",
+      "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+      "vanTay": "f5cce78eb2b090fd529df487d037c82ee2affb369390922886e37bfb66c83610"
+    },
+    {
+      "id": "hs:bieu:292429:8103",
+      "nut": "bieu:292429",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29242",
+      "daTri": false,
+      "tap": [
+        "Ethinamate (INN)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Ethinamate (INN)\" (bị loại trừ khỏi nhánh Loại khác bieu:292429) không?",
+      "nguon": "bieu:292424#1",
+      "trich": "- - Ethinamate (INN)",
+      "vanTay": "3d5a821a3c0d7fb937a09956f0331273fa7096736df3750cd876d7e962baf939"
+    },
+    {
+      "id": "hs:bieu:292429:8104",
+      "nut": "bieu:292429",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_29242",
+      "daTri": false,
+      "tap": [
+        "Alachlor (ISO)"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Alachlor (ISO)\" (bị loại trừ khỏi nhánh Loại khác bieu:292429) không?",
+      "nguon": "bieu:292425#1",
+      "trich": "- - Alachlor (ISO)",
+      "vanTay": "9a7c2c0964f87e6208ae867b6a7bf96242b780032003973f87d5afc5cb6b0e0d"
+    },
+    {
+      "id": "hs:bieu:29242910:8101",
+      "nut": "bieu:29242910",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292429",
+      "daTri": false,
+      "tap": [
+        "Aspartame"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Aspartame\" tại bieu:29242910 không?",
+      "nguon": "bieu:29242910#1",
+      "trich": "- - - Aspartame",
+      "vanTay": "8b426760b1bc41fd5b0c32e831eefef86fd21be3f0080fabd014636f07b698ec"
+    },
+    {
+      "id": "hs:bieu:29242920:8101",
+      "nut": "bieu:29242920",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292429",
+      "daTri": false,
+      "tap": [
+        "Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate\" tại bieu:29242920 không?",
+      "nguon": "bieu:29242920#1",
+      "trich": "- - - Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate",
+      "vanTay": "13fc9cf692e7834164feff97cfd42dd4abb26f05884e064049a72f82f5cce5a0"
+    },
+    {
+      "id": "hs:bieu:29242930:8101",
+      "nut": "bieu:29242930",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": false,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292429",
+      "daTri": false,
+      "tap": [
+        "Acetaminophen (paracetamol); salicylamide; ethoxybenzamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thỏa điều kiện \"Acetaminophen (paracetamol); salicylamide; ethoxybenzamide\" tại bieu:29242930 không?",
+      "nguon": "bieu:29242930#1",
+      "trich": "- - - Acetaminophen (paracetamol); salicylamide; ethoxybenzamide",
+      "vanTay": "86c710e1a0010a78d0f2f6f5a083c5d11a2a7372239761a2d006b405d355791e"
+    },
+    {
+      "id": "hs:bieu:29242990:8101",
+      "nut": "bieu:29242990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292429",
+      "daTri": false,
+      "tap": [
+        "Aspartame"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Aspartame\" (bị loại trừ khỏi nhánh Loại khác bieu:29242990) không?",
+      "nguon": "bieu:29242910#1",
+      "trich": "- - - Aspartame",
+      "vanTay": "8b426760b1bc41fd5b0c32e831eefef86fd21be3f0080fabd014636f07b698ec"
+    },
+    {
+      "id": "hs:bieu:29242990:8102",
+      "nut": "bieu:29242990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292429",
+      "daTri": false,
+      "tap": [
+        "Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate\" (bị loại trừ khỏi nhánh Loại khác bieu:29242990) không?",
+      "nguon": "bieu:29242920#1",
+      "trich": "- - - Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate",
+      "vanTay": "13fc9cf692e7834164feff97cfd42dd4abb26f05884e064049a72f82f5cce5a0"
+    },
+    {
+      "id": "hs:bieu:29242990:8103",
+      "nut": "bieu:29242990",
+      "loai": "DIEU_KIEN",
+      "ve": 0,
+      "phu": true,
+      "kieu": "GIA_TRI",
+      "truc": "phan_nhanh_bieu_292429",
+      "daTri": false,
+      "tap": [
+        "Acetaminophen (paracetamol); salicylamide; ethoxybenzamide"
+      ],
+      "mo": "NGHIA_THUONG",
+      "cauHoi": "Hàng hóa có thuộc loại \"Acetaminophen (paracetamol); salicylamide; ethoxybenzamide\" (bị loại trừ khỏi nhánh Loại khác bieu:29242990) không?",
+      "nguon": "bieu:29242930#1",
+      "trich": "- - - Acetaminophen (paracetamol); salicylamide; ethoxybenzamide",
+      "vanTay": "86c710e1a0010a78d0f2f6f5a083c5d11a2a7372239761a2d006b405d355791e"
+    }
+  ],
+  "ma6": [
+    {
+      "ma": "bieu:292411",
+      "maSo": "292411",
+      "cap": 6,
+      "ten": "- - Meprobamate (INN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 292411: Meprobamate (INN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29241:8101",
+        "hs:bieu:292411:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292411#1",
+          "trich": "- - Meprobamate (INN)",
+          "vanTay": "0b47cb38b884637104e6e7c0dcac91d65990f9ff5f3278656df05fc98fdc0676"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292412",
+      "maSo": "292412",
+      "cap": 6,
+      "ten": "- - Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO):",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 292412: Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29241:8101",
+        "hs:bieu:292412:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292412#1",
+          "trich": "- - Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO):",
+          "vanTay": "9a5b38669e2cd4811398e525fd70f56e9dc7cc13ffb7994767c5ff5ef0b42141"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292419",
+      "maSo": "292419",
+      "cap": 6,
+      "ten": "- - Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (292419) cho các hợp chất thuộc bieu:29241 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29241:8101",
+        "hs:bieu:292419:8101",
+        "hs:bieu:292419:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:292411",
+          "maSo": "292411",
+          "lyDo": "Không thuộc loại: Meprobamate (INN)",
+          "canCu": [
+            {
+              "idCau": "bieu:292411#1",
+              "trich": "- - Meprobamate (INN)",
+              "vanTay": "0b47cb38b884637104e6e7c0dcac91d65990f9ff5f3278656df05fc98fdc0676"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292412",
+          "maSo": "292412",
+          "lyDo": "Không thuộc loại: Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO)",
+          "canCu": [
+            {
+              "idCau": "bieu:292412#1",
+              "trich": "- - Fluoroacetamide (ISO), monocrotophos (ISO) và phosphamidon (ISO):",
+              "vanTay": "9a5b38669e2cd4811398e525fd70f56e9dc7cc13ffb7994767c5ff5ef0b42141"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:292419#1",
+          "trich": "- - Loại khác:",
+          "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292421",
+      "maSo": "292421",
+      "cap": 6,
+      "ten": "- - Ureines và các dẫn xuất của chúng; muối của chúng:",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 292421: Ureines và các dẫn xuất của chúng; muối của chúng.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242:8101",
+        "hs:bieu:292421:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292421#1",
+          "trich": "- - Ureines và các dẫn xuất của chúng; muối của chúng:",
+          "vanTay": "8b3602cde214aa4beb27cd6f78d7aec77b5adda29bda422320fcf7f5e8a3e111"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292423",
+      "maSo": "292423",
+      "cap": 6,
+      "ten": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 292423: Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242:8101",
+        "hs:bieu:292423:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292423#1",
+          "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+          "vanTay": "f5cce78eb2b090fd529df487d037c82ee2affb369390922886e37bfb66c83610"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292424",
+      "maSo": "292424",
+      "cap": 6,
+      "ten": "- - Ethinamate (INN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 292424: Ethinamate (INN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242:8101",
+        "hs:bieu:292424:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292424#1",
+          "trich": "- - Ethinamate (INN)",
+          "vanTay": "3d5a821a3c0d7fb937a09956f0331273fa7096736df3750cd876d7e962baf939"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292425",
+      "maSo": "292425",
+      "cap": 6,
+      "ten": "- - Alachlor (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 292425: Alachlor (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242:8101",
+        "hs:bieu:292425:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:292425#1",
+          "trich": "- - Alachlor (ISO)",
+          "vanTay": "9a7c2c0964f87e6208ae867b6a7bf96242b780032003973f87d5afc5cb6b0e0d"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:292429",
+      "maSo": "292429",
+      "cap": 6,
+      "ten": "- - Loại khác:",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (292429) cho các hợp chất thuộc bieu:29242 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242:8101",
+        "hs:bieu:292429:8101",
+        "hs:bieu:292429:8102",
+        "hs:bieu:292429:8103",
+        "hs:bieu:292429:8104"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:292421",
+          "maSo": "292421",
+          "lyDo": "Không thuộc loại: Ureines và các dẫn xuất của chúng; muối của chúng",
+          "canCu": [
+            {
+              "idCau": "bieu:292421#1",
+              "trich": "- - Ureines và các dẫn xuất của chúng; muối của chúng:",
+              "vanTay": "8b3602cde214aa4beb27cd6f78d7aec77b5adda29bda422320fcf7f5e8a3e111"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292423",
+          "maSo": "292423",
+          "lyDo": "Không thuộc loại: Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+          "canCu": [
+            {
+              "idCau": "bieu:292423#1",
+              "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+              "vanTay": "f5cce78eb2b090fd529df487d037c82ee2affb369390922886e37bfb66c83610"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292424",
+          "maSo": "292424",
+          "lyDo": "Không thuộc loại: Ethinamate (INN)",
+          "canCu": [
+            {
+              "idCau": "bieu:292424#1",
+              "trich": "- - Ethinamate (INN)",
+              "vanTay": "3d5a821a3c0d7fb937a09956f0331273fa7096736df3750cd876d7e962baf939"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:292425",
+          "maSo": "292425",
+          "lyDo": "Không thuộc loại: Alachlor (ISO)",
+          "canCu": [
+            {
+              "idCau": "bieu:292425#1",
+              "trich": "- - Alachlor (ISO)",
+              "vanTay": "9a7c2c0964f87e6208ae867b6a7bf96242b780032003973f87d5afc5cb6b0e0d"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:292429#1",
+          "trich": "- - Loại khác:",
+          "vanTay": "f7471cc258651df3a699c9ded6e380c1d526ade5c0ef4511b997105979ec5aa9"
+        }
+      ]
+    }
+  ],
+  "ma8": [
+    {
+      "ma": "bieu:29241100",
+      "maSo": "29241100",
+      "cap": 8,
+      "ten": "- - Meprobamate (INN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29241100: Meprobamate (INN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29241100:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29241100#1",
+          "trich": "- - Meprobamate (INN)",
+          "vanTay": "0b47cb38b884637104e6e7c0dcac91d65990f9ff5f3278656df05fc98fdc0676"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29241210",
+      "maSo": "29241210",
+      "cap": 8,
+      "ten": "- - - Fluoroacetamide (ISO) và phosphamidon (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29241210: Fluoroacetamide (ISO) và phosphamidon (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29241210:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29241210#1",
+          "trich": "- - - Fluoroacetamide (ISO) và phosphamidon (ISO)",
+          "vanTay": "b1fe5c6957a9056e914287d1d0b4063a6aeaf79fa4350ef3e79a4ec6d6c11fe4"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29241220",
+      "maSo": "29241220",
+      "cap": 8,
+      "ten": "- - - Monocrotophos (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29241220: Monocrotophos (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29241220:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29241220#1",
+          "trich": "- - - Monocrotophos (ISO)",
+          "vanTay": "768fa20bf1ad2a5bcc25b2caa2dec0601340f9f908d033650098097f51587413"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29241910",
+      "maSo": "29241910",
+      "cap": 8,
+      "ten": "- - - Carisoprodol",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29241910: Carisoprodol.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29241910:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29241910#1",
+          "trich": "- - - Carisoprodol",
+          "vanTay": "2d8e3202b67a5c3532b7fbdd82e92db894b5d044795f75e578e7c35bfdbf2732"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29241990",
+      "maSo": "29241990",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29241990) cho các hợp chất thuộc bieu:292419 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29241990:8101"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29241910",
+          "maSo": "29241910",
+          "lyDo": "Không thuộc loại: Carisoprodol",
+          "canCu": [
+            {
+              "idCau": "bieu:29241910#1",
+              "trich": "- - - Carisoprodol",
+              "vanTay": "2d8e3202b67a5c3532b7fbdd82e92db894b5d044795f75e578e7c35bfdbf2732"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29241990#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242110",
+      "maSo": "29242110",
+      "cap": 8,
+      "ten": "- - - 4- Ethoxyphenylurea (dulcin)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29242110: 4- Ethoxyphenylurea (dulcin).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242110:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29242110#1",
+          "trich": "- - - 4- Ethoxyphenylurea (dulcin)",
+          "vanTay": "09c433326b901da3fd0be2dfa1a3bfa67e097e3366c2c7b83d22a249248c9c2c"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242120",
+      "maSo": "29242120",
+      "cap": 8,
+      "ten": "- - - Diuron và monuron",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29242120: Diuron và monuron.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242120:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29242120#1",
+          "trich": "- - - Diuron và monuron",
+          "vanTay": "2c4c7a1092b05a10812492e1505db7e0dc67ed24ef06fe452a1382c650e5c505"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242190",
+      "maSo": "29242190",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29242190) cho các hợp chất thuộc bieu:292421 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242190:8101",
+        "hs:bieu:29242190:8102"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29242110",
+          "maSo": "29242110",
+          "lyDo": "Không thuộc loại: 4- Ethoxyphenylurea (dulcin)",
+          "canCu": [
+            {
+              "idCau": "bieu:29242110#1",
+              "trich": "- - - 4- Ethoxyphenylurea (dulcin)",
+              "vanTay": "09c433326b901da3fd0be2dfa1a3bfa67e097e3366c2c7b83d22a249248c9c2c"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:29242120",
+          "maSo": "29242120",
+          "lyDo": "Không thuộc loại: Diuron và monuron",
+          "canCu": [
+            {
+              "idCau": "bieu:29242120#1",
+              "trich": "- - - Diuron và monuron",
+              "vanTay": "2c4c7a1092b05a10812492e1505db7e0dc67ed24ef06fe452a1382c650e5c505"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29242190#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242300",
+      "maSo": "29242300",
+      "cap": 8,
+      "ten": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29242300: Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242300:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29242300#1",
+          "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó",
+          "vanTay": "f5cce78eb2b090fd529df487d037c82ee2affb369390922886e37bfb66c83610"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242400",
+      "maSo": "29242400",
+      "cap": 8,
+      "ten": "- - Ethinamate (INN)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29242400: Ethinamate (INN).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242400:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29242400#1",
+          "trich": "- - Ethinamate (INN)",
+          "vanTay": "3d5a821a3c0d7fb937a09956f0331273fa7096736df3750cd876d7e962baf939"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242500",
+      "maSo": "29242500",
+      "cap": 8,
+      "ten": "- - Alachlor (ISO)",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29242500: Alachlor (ISO).",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242500:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29242500#1",
+          "trich": "- - Alachlor (ISO)",
+          "vanTay": "9a7c2c0964f87e6208ae867b6a7bf96242b780032003973f87d5afc5cb6b0e0d"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242910",
+      "maSo": "29242910",
+      "cap": 8,
+      "ten": "- - - Aspartame",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29242910: Aspartame.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242910:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29242910#1",
+          "trich": "- - - Aspartame",
+          "vanTay": "8b426760b1bc41fd5b0c32e831eefef86fd21be3f0080fabd014636f07b698ec"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242920",
+      "maSo": "29242920",
+      "cap": 8,
+      "ten": "- - - Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29242920: Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242920:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29242920#1",
+          "trich": "- - - Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate",
+          "vanTay": "13fc9cf692e7834164feff97cfd42dd4abb26f05884e064049a72f82f5cce5a0"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242930",
+      "maSo": "29242930",
+      "cap": 8,
+      "ten": "- - - Acetaminophen (paracetamol); salicylamide; ethoxybenzamide",
+      "laLoaiKhac": false,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Hợp chất thuộc nhóm 2924 thỏa mãn trực tiếp mô tả của mã 29242930: Acetaminophen (paracetamol); salicylamide; ethoxybenzamide.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242930:8101"
+      ],
+      "loaiAnhEm": [],
+      "canCu": [
+        {
+          "idCau": "bieu:29242930#1",
+          "trich": "- - - Acetaminophen (paracetamol); salicylamide; ethoxybenzamide",
+          "vanTay": "86c710e1a0010a78d0f2f6f5a083c5d11a2a7372239761a2d006b405d355791e"
+        }
+      ]
+    },
+    {
+      "ma": "bieu:29242990",
+      "maSo": "29242990",
+      "cap": 8,
+      "ten": "- - - Loại khác",
+      "laLoaiKhac": true,
+      "ketQua": "ĐÚNG",
+      "lyDoChuaChot": null,
+      "lyDo": "Phân nhóm phần bù (29242990) cho các hợp chất thuộc bieu:292429 không thuộc các dòng cụ thể cùng cấp.",
+      "cauHoi": null,
+      "dieuKienIds": [
+        "hs:bieu:29242990:8101",
+        "hs:bieu:29242990:8102",
+        "hs:bieu:29242990:8103"
+      ],
+      "loaiAnhEm": [
+        {
+          "ma": "bieu:29242910",
+          "maSo": "29242910",
+          "lyDo": "Không thuộc loại: Aspartame",
+          "canCu": [
+            {
+              "idCau": "bieu:29242910#1",
+              "trich": "- - - Aspartame",
+              "vanTay": "8b426760b1bc41fd5b0c32e831eefef86fd21be3f0080fabd014636f07b698ec"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:29242920",
+          "maSo": "29242920",
+          "lyDo": "Không thuộc loại: Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate",
+          "canCu": [
+            {
+              "idCau": "bieu:29242920#1",
+              "trich": "- - - Butylphenylmethyl carbamate; methyl isopropyl phenyl carbamate",
+              "vanTay": "13fc9cf692e7834164feff97cfd42dd4abb26f05884e064049a72f82f5cce5a0"
+            }
+          ]
+        },
+        {
+          "ma": "bieu:29242930",
+          "maSo": "29242930",
+          "lyDo": "Không thuộc loại: Acetaminophen (paracetamol); salicylamide; ethoxybenzamide",
+          "canCu": [
+            {
+              "idCau": "bieu:29242930#1",
+              "trich": "- - - Acetaminophen (paracetamol); salicylamide; ethoxybenzamide",
+              "vanTay": "86c710e1a0010a78d0f2f6f5a083c5d11a2a7372239761a2d006b405d355791e"
+            }
+          ]
+        }
+      ],
+      "canCu": [
+        {
+          "idCau": "bieu:29242990#1",
+          "trich": "- - - Loại khác",
+          "vanTay": "7d77cf3b522f1099a494bb7ce724429be0389117f51e2cf39130239384241e4f"
+        }
+      ]
+    }
+  ],
+  "diemMoHo": []
+}
